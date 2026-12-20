@@ -46,3 +46,4 @@ Thumbs.db
 !.github/
 !.github/workflows/
 !.github/workflows/build-ipad-ipa.yml
+ipa_download/
