@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://nw8yg70xp6qo"]
+
+[ext_resource type="Script" uid="uid://nc48ojb3pd5t" path="res://addons/tdd_shared_code/editor/gameplay_tags/GameplayTagPickerWindow.cs" id="1"]
+
+[node name="Window" type="Window" unique_id=610595957 node_paths=PackedStringArray("TreeRoot")]
+oversampling_override = 1.0
+title = "Gameplay Tag Picker"
+initial_position = 1
+size = Vector2i(512, 512)
+always_on_top = true
+popup_window = true
+script = ExtResource("1")
+TreeRoot = NodePath("Container")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1834287788]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0392157, 0.0392157, 1)
+
+[node name="Container" type="Container" parent="." unique_id=267862309]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -37.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1999655647]
+offset_top = 481.0
+offset_right = 512.0
+offset_bottom = 512.0
+alignment = 1
+
+[node name="CloseButton" type="Button" parent="HBoxContainer" unique_id=112860849]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "Ok"
+
+[node name="Spacer" type="Control" parent="HBoxContainer" unique_id=1147464589]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="DeselectAll" type="Button" parent="HBoxContainer" unique_id=1809597331]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "Deselect All
+"
+
+[connection signal="pressed" from="HBoxContainer/CloseButton" to="." method="OnCloseButtonClicked"]
+[connection signal="pressed" from="HBoxContainer/DeselectAll" to="." method="OnDeselectAllButtonClicked"]

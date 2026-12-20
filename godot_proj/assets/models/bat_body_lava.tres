@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b5obvt63r124o"]
+
+[ext_resource type="Texture2D" uid="uid://ctnw6k8vrwr8e" path="res://assets/models/bat_bomb_bat_bomb_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dpxoesa4hajdv" path="res://assets/models/bat_bomb_bat_chomp_rough.png" id="2"]
+
+[resource]
+resource_name = "bat_body_lava"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1

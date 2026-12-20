@@ -1,0 +1,3282 @@
+# LANGUAGE translation for Pratfall for the following files:
+# res://scripts/localization/Localization.cs
+# res://addons/tdd_networking/helper/NetworkLocalization.cs
+# res://addons/tdd_shared_code/localization/Localization.cs
+# res://data/localization/pot_generation_config.tres
+# res://prefabs/ui/main_menu_ui.tscn
+# res://prefabs/ui/character_editor_ui.tscn
+# res://prefabs/ui/game_over_ui.tscn
+# res://prefabs/ui/options_ui.tscn
+# res://prefabs/ui/pause_ui.tscn
+# res://prefabs/ui/player_hud.tscn
+# res://prefabs/ui/story_panel_ui.tscn
+# res://prefabs/dogpark_sign.tscn
+# res://prefabs/ui/demo_endscreen_ui.tscn
+# res://prefabs/ui/game_customizer_ui.tscn
+# res://prefabs/ui/end_run_gif_capture_ui.tscn
+# res://prefabs/ui/mod_ui.tscn
+# res://scenes/intro.tscn
+# res://prefabs/ui_controls/input_remapping_control.tscn
+# res://prefabs/ui/rescue_victory_ui.tscn
+# res://prefabs/ui/game_start_progress_ui.tscn
+# res://prefabs/ui/toast_ui.tscn
+# res://prefabs/interactable_character_editor.tscn
+# res://prefabs/ui/host_ui.tscn
+# res://prefabs/ui/join_ui.tscn
+# res://prefabs/ui/custom_gamemode_ui.tscn
+# res://prefabs/ui/manage_blocked_players_ui.tscn
+# res://prefabs/ui_controls/blocked_player_entry_ui.tscn
+# res://prefabs/ui/report_player_ui.tscn
+# res://prefabs/ui/manage_player_ui.tscn
+#
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Pratfall\n"
+"PO-Revision-Date: 2026-10-26 09:57+0000\n"
+"Last-Translator: Robert <robert@quadhead.games>\n"
+"Language-Team: Thai <https://weblate.teamdomdom.de/projects/pratfall/game/th/"
+">\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "Go to Park"
+msgstr "ไปที่สวน"
+
+msgid "This will abort the run and you will not get rewards or gold!"
+msgstr "การกระทำนี้จะยุติการเล่นรอบนี้ และคุณจะไม่ได้รับรางวัลหรือทองใดๆ"
+
+msgid "Back To Main Menu"
+msgstr "กลับไปที่เมนูหลัก"
+
+#. TRANSLATORS: Finish Rescue.tres
+msgid "Finish Rescue"
+msgstr "จบภารกิจช่วยชีวิต"
+
+msgid "Finish rescue and go back to the park?"
+msgstr "จบภารกิจช่วยชีวิตแล้วกลับไปที่สวนหรือไม่"
+
+msgid "Steam In-Game Voice"
+msgstr "เสียงในเกมของ Steam"
+
+msgid "Change settings here:"
+msgstr "เปลี่ยนการตั้งค่าที่นี่:"
+
+msgid "Kick Player \"{0}\"?"
+msgstr "เตะผู้เล่น \"{0}\" หรือไม่"
+
+msgid ""
+"Return to the main menu?\n"
+"The run will end and all players will be disconnected."
+msgstr ""
+"กลับไปที่เมนูหลักหรือไม่\n"
+"รอบการเล่นนี้จะสิ้นสุดลง และผู้เล่นทุกคนจะถูกตัดการเชื่อมต่อ"
+
+msgid "Lobby not public"
+msgstr "ล็อบบี้ไม่ได้เป็นสาธารณะ"
+
+msgid "Search Party"
+msgstr "ทีมค้นหา"
+
+msgid "Lobby codes require a public lobby. Make this lobby public?"
+msgstr "ต้องเป็นล็อบบี้สาธารณะจึงจะใช้โค้ดล็อบบี้ได้ เปิดล็อบบี้นี้เป็นสาธารณะหรือไม่"
+
+msgid "Enter Lobby Code"
+msgstr "กรอกโค้ดล็อบบี้"
+
+msgid "[color=red]{0}[/color] triggered [color=green]{1}[/color]"
+msgstr "[color=red]{0}[/color] ได้สั่งเปิดใช้งาน [color=green]{1}[/color]"
+
+msgid "Chaos Tricks connection lost or couldn't connect"
+msgstr "ขาดการเชื่อมต่อกับ Chaos Tricks หรือไม่สามารถเชื่อมต่อได้"
+
+msgid "Unlocked achievement \"{0}\""
+msgstr "ปลดล็อกความสำเร็จ \"{0}\" แล้ว"
+
+msgid "Unlocked trophy \"{0}\""
+msgstr "ปลดล็อกถ้วยรางวัล \"{0}\" แล้ว"
+
+msgid "Unlocked Creator Code [color=green]{0}[/color]"
+msgstr "ปลดล็อกโค้ดครีเอเตอร์ [color=green]{0}[/color] แล้ว"
+
+msgid "Block Player"
+msgstr "บล็อคผู้เล่น"
+
+msgid "Do you want to block this player?"
+msgstr "คุณต้องการบล็อคผู้เล่นนี้หรือไม่"
+
+msgid "Unblock Player"
+msgstr "เลิกบล็อคผู้เล่น"
+
+msgid "Do you want to unblock this player?"
+msgstr "คุณต้องการเลิกบล็อคผู้เล่นนี้หรือไม่"
+
+msgid "Listening for input"
+msgstr "กำลังรอรับปุ่มกด"
+
+msgid "Press any key. Press Escape to cancel."
+msgstr "กดปุ่มใดก็ได้ กด Escape เพื่อยกเลิก"
+
+msgid "Press any button. Press Menu to cancel."
+msgstr "กดปุ่มใดก็ได้ กด Menu เพื่อยกเลิก"
+
+msgid "Press any button. Press the OPTIONS button to cancel."
+msgstr "กดปุ่มใดก็ได้ กดปุ่มตัวเลือกเพื่อยกเลิก"
+
+msgid "Duplicates found"
+msgstr "พบปุ่มซ้ำกัน"
+
+msgid "This input is also mapped in the following actions: "
+msgstr "ปุ่มนี้ถูกตั้งค่าไว้กับคำสั่งต่อไปนี้แล้วเช่นกัน: "
+
+msgid "Going to the park"
+msgstr "กำลังไปที่สวน"
+
+msgid "Generating new cave"
+msgstr "กำลังสร้างถ้ำใหม่"
+
+msgid "Loading weekly challenge cave"
+msgstr "กำลังโหลดถ้ำชาเลนจ์ประจำสัปดาห์"
+
+msgid "Heading Out. The pup will miss you!"
+msgstr "กำลังออกเดินทาง น้องหมาคงคิดถึงคุณแย่เลย!"
+
+msgid "Creating search party"
+msgstr "กำลังตั้งทีมค้นหา"
+
+msgid "Joining search party"
+msgstr "กำลังเข้าร่วมทีมค้นหา"
+
+msgid "Compiling shaders"
+msgstr "กำลังประมวลผลเชเดอร์"
+
+#. TRANSLATORS: Pickup.tres
+msgid "Pick Up"
+msgstr "หยิบ"
+
+msgid "Throw (hold)"
+msgstr "ขว้าง (กดค้าง)"
+
+msgid "Use (hold)"
+msgstr "ใช้ (กดค้าง)"
+
+msgid "Yourself"
+msgstr "ตัวเอง"
+
+msgid "Bastet's Yarn of Binding"
+msgstr "ก้อนไหมพรมพันธนาการแห่งบาสเตต"
+
+msgid "Goblin"
+msgstr "Goblin"
+
+msgid "Nose Color"
+msgstr "สีจมูก"
+
+msgid "Shirt Color"
+msgstr "สีเสื้อ"
+
+msgid "Unlocked by \"{0}\""
+msgstr "ปลดล็อกได้จาก \"{0}\""
+
+msgid "Preset {0}"
+msgstr "ชุดที่บันทึก {0}"
+
+msgid "Pulled from Gumball Machine"
+msgstr "สุ่มได้จากตู้กัมบอล"
+
+msgid "Unlocked during the Halloween event"
+msgstr "ปลดล็อกช่วงกิจกรรมฮาโลวีน"
+
+#. TRANSLATORS: UI Reset Category.tres
+msgid "Reset All Settings"
+msgstr "รีเซ็ตการตั้งค่าทั้งหมด"
+
+msgid "All settings in this category will be restored to their default values."
+msgstr "การตั้งค่าทั้งหมดในหมวดหมู่นี้จะกลับไปเป็นค่าเริ่มต้น"
+
+msgid "Enabled"
+msgstr "เปิดใช้งาน"
+
+msgid "Disabled"
+msgstr "ปิดใช้งาน"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "On"
+msgstr "เปิด"
+
+msgid "Depth Units"
+msgstr "หน่วยความลึก"
+
+msgid "Feet"
+msgstr "ฟุต"
+
+msgid "Meters"
+msgstr "เมตร"
+
+msgid "Small"
+msgstr "เล็ก"
+
+msgid "Medium"
+msgstr "กลาง"
+
+msgid "Big"
+msgstr "ใหญ่"
+
+msgid "Language"
+msgstr "ภาษา"
+
+msgid "LanguageName"
+msgstr "ไทย"
+
+msgid "Field of View"
+msgstr "มุมมองภาพ"
+
+msgid "Screenshake Intensity"
+msgstr "ความแรงการสั่นของหน้าจอ"
+
+msgid "Vibration"
+msgstr "การสั่น"
+
+msgid "Name Tag Size"
+msgstr "ขนาดป้ายชื่อ"
+
+msgid "Lobby Mode"
+msgstr "โหมดล็อบบี้"
+
+msgid "Crossplay"
+msgstr "การเล่นข้ามแพลตฟอร์ม"
+
+msgid "Invite Only"
+msgstr "เฉพาะคำเชิญ"
+
+msgid "Open For Friends"
+msgstr "เฉพาะเพื่อน"
+
+msgid "Public"
+msgstr "สาธารณะ"
+
+msgid "Data Collection"
+msgstr "การเก็บรวบรวมข้อมูล"
+
+msgid "Connect"
+msgstr "เชื่อมต่อ"
+
+msgid "Connecting"
+msgstr "กำลังเชื่อมต่อ"
+
+msgid "Disconnect"
+msgstr "เลิกเชื่อมต่อ"
+
+msgid "Speedrun Timer (LiveSplit)"
+msgstr "ตัวจับเวลาสปีดรัน (LiveSplit)"
+
+msgid "Blocked Players"
+msgstr "ผู้เล่นที่บล็อค"
+
+msgid "Manage"
+msgstr "จัดการ"
+
+msgid "Output Device"
+msgstr "อุปกรณ์เอาต์พุต"
+
+msgid "Master Volume"
+msgstr "ระดับเสียงหลัก"
+
+msgid "Music Volume"
+msgstr "ระดับเสียงดนตรี"
+
+msgid "Environment Volume"
+msgstr "ระดับเสียงสภาพแวดล้อม"
+
+msgid "Voice Volume"
+msgstr "ระดับเสียงพูด"
+
+msgid "Effects Volume"
+msgstr "ระดับเสียงเอฟเฟกต์"
+
+msgid "UI Volume"
+msgstr "ระดับเสียง UI"
+
+msgid "Voice Change Effects"
+msgstr "เอฟเฟกต์เปลี่ยนเสียง"
+
+#. TRANSLATORS: Open.tres
+#. Open2.tres
+#. Open3.tres
+msgid "Open"
+msgstr "เปิด"
+
+#. TRANSLATORS: Input Action
+msgid "Push To Talk"
+msgstr "กดเพื่อพูด"
+
+msgid "Push To Mute"
+msgstr "กดเพื่อปิดเสียง"
+
+msgid "Voice Chat"
+msgstr "แชทผ่านเสียง"
+
+msgid "Voice Settings"
+msgstr "การตั้งค่าเสียงพูด"
+
+msgid "Open Steam Voice Settings"
+msgstr "เปิดการตั้งค่าเสียง Steam"
+
+msgid "Window Mode"
+msgstr "โหมดแสดงผล"
+
+msgid "Fullscreen"
+msgstr "เต็มหน้าจอ"
+
+msgid "Borderless"
+msgstr "ไร้ขอบ"
+
+msgid "Window"
+msgstr "หน้าต่าง"
+
+msgid "VSync"
+msgstr "VSync"
+
+msgid "Max FPS"
+msgstr "FPS สูงสุด"
+
+msgid "Resolution Scale"
+msgstr "สเกลความละเอียด"
+
+msgid "UI Scale"
+msgstr "สเกล UI"
+
+msgid "Brightness"
+msgstr "ความสว่าง"
+
+msgid "Antialiasing"
+msgstr "ลบรอยหยัก"
+
+msgid "None"
+msgstr "ปิด"
+
+msgid "Foliage Density"
+msgstr "ความหนาแน่นพืชพรรณ"
+
+msgid "Package Lights"
+msgstr "แสงส่องกล่องพัสดุ"
+
+msgid "Low"
+msgstr "ต่ำ"
+
+msgid "High"
+msgstr "สูง"
+
+msgid "Very High"
+msgstr "สูงมาก"
+
+msgid "Shadow Quality"
+msgstr "คุณภาพเงา"
+
+msgid "Ambient Occlusion"
+msgstr "เงาตามซอกมุม"
+
+msgid "Volumetric Fog"
+msgstr "หมอกสมจริง"
+
+msgid "Player Light Shadows"
+msgstr "เงาจากไฟของผู้เล่น"
+
+msgid "Own Only"
+msgstr "เฉพาะของตัวเอง"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgid "Mesh Detail"
+msgstr "ความละเอียดโมเดล"
+
+msgid "Anisotropic Filtering"
+msgstr "การกรองพื้นผิว"
+
+msgid "Dynamic Resolution"
+msgstr "ความละเอียดแบบไดนามิก"
+
+msgid "Mouse Sensitivity"
+msgstr "ความไวเมาส์"
+
+msgid "Controller Camera Sensitivity"
+msgstr "ความไวกล้องคอนโทรลเลอร์"
+
+msgid "Controller Vertical Sensitivity"
+msgstr "ความไวแกนแนวตั้งของคอนโทรลเลอร์"
+
+msgctxt "PlayStation"
+msgid "Controller Vertical Sensitivity"
+msgstr "ความไวแกนแนวตั้งของคอนโทรลเลอร์"
+
+msgctxt "Nintendo"
+msgid "Controller Vertical Sensitivity"
+msgstr "ความไวแกนแนวตั้งของคอนโทรลเลอร์"
+
+msgid "Controller Response Curve"
+msgstr "เส้นโค้งการตอบสนองของคอนโทรลเลอร์"
+
+msgctxt "PlayStation"
+msgid "Controller Response Curve"
+msgstr "เส้นโค้งการตอบสนองของคอนโทรลเลอร์"
+
+msgctxt "Nintendo"
+msgid "Controller Response Curve"
+msgstr "เส้นโค้งการตอบสนองของคอนโทรลเลอร์"
+
+msgid "Linear"
+msgstr "แบบเชิงเส้น"
+
+msgctxt "PlayStation"
+msgid "Linear"
+msgstr "แบบเชิงเส้น"
+
+msgctxt "Nintendo"
+msgid "Linear"
+msgstr "แบบเชิงเส้น"
+
+msgid "Exponential"
+msgstr "แบบเอ็กซ์โพเนนเชียล"
+
+msgctxt "PlayStation"
+msgid "Exponential"
+msgstr "แบบเอ็กซ์โพเนนเชียล"
+
+msgctxt "Nintendo"
+msgid "Exponential"
+msgstr "แบบเอ็กซ์โพเนนเชียล"
+
+msgid "Controller Acceleration"
+msgstr "อัตราเร่งของคอนโทรลเลอร์"
+
+msgctxt "PlayStation"
+msgid "Controller Acceleration"
+msgstr "อัตราเร่งของคอนโทรลเลอร์"
+
+msgctxt "Nintendo"
+msgid "Controller Acceleration"
+msgstr "อัตราเร่งของคอนโทรลเลอร์"
+
+msgid "Stick Deadzone"
+msgstr "ระยะบอดของคันโยก"
+
+msgctxt "PlayStation"
+msgid "Stick Deadzone"
+msgstr "ระยะบอดของคันโยก"
+
+msgctxt "Nintendo"
+msgid "Stick Deadzone"
+msgstr "ระยะบอดของคันโยก"
+
+msgid "Touch Camera Sensitivity"
+msgstr "ความไวกล้องจอสัมผัส"
+
+msgid "Joy-Con 2 Mouse Controls"
+msgstr "ควบคุมด้วยเมาส์ (Joy-Con 2)"
+
+msgid "Joy-Con 2 (R)"
+msgstr "Joy-Con 2 (R)"
+
+msgid "Joy-Con 2 (L)"
+msgstr "Joy-Con 2 (L)"
+
+msgid "Joy-Con 2 Mouse Sensitivity"
+msgstr "ความไวเมาส์ (Joy-Con 2)"
+
+msgid "Invert X Axis"
+msgstr "กลับด้านแกน X"
+
+msgid "Invert Y Axis"
+msgstr "กลับด้านแกน Y"
+
+msgid "Auto Open Packages"
+msgstr "เปิดกล่องพัสดุอัตโนมัติ"
+
+msgid "Custom Layout"
+msgstr "เค้าโครงกำหนดเอง"
+
+msgid "Scale"
+msgstr "สเกล"
+
+msgid "Opacity"
+msgstr "ความทึบแสง"
+
+msgid "Visible"
+msgstr "แสดง"
+
+msgid "Double Tap Mode"
+msgstr "โหมดแตะสองครั้ง"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint"
+msgstr "วิ่งเร็ว"
+
+#. TRANSLATORS: Input Action
+msgid "Jump"
+msgstr "กระโดด"
+
+#. TRANSLATORS: Input Action
+msgid "Throw Glowstick"
+msgstr "ขว้างแท่งเรืองแสง"
+
+msgid "Dab"
+msgstr "แด็บ"
+
+msgid "Cry"
+msgstr "ร้องไห้"
+
+msgid "Dance"
+msgstr "เต้น"
+
+msgid "Rude"
+msgstr "กวนประสาท"
+
+msgid "Party"
+msgstr "ปาร์ตี้"
+
+msgid "No"
+msgstr "ไม่"
+
+msgid "Yes"
+msgstr "ใช่"
+
+msgid "Greet"
+msgstr "ทักทาย"
+
+msgid "Sit"
+msgstr "นั่ง"
+
+#. TRANSLATORS: Megaphone.tres
+msgid "Megaphone"
+msgstr "โทรโข่ง"
+
+#. TRANSLATORS: Squeakers.tres
+msgid "Squeakers"
+msgstr "เยลลี่เสียงแหลม"
+
+#. TRANSLATORS: Deep Dish Pizza.tres
+msgid "Deep Dish Pizza"
+msgstr "พิซซ่าเสียงทุ้ม"
+
+#. TRANSLATORS: Standard.tres
+msgid "Standard"
+msgstr "มาตรฐาน"
+
+#. TRANSLATORS: Weekly Challenge.tres
+msgid "Weekly Challenge"
+msgstr "ชาเลนจ์ประจำสัปดาห์"
+
+msgid "Steam Workshop"
+msgstr "เวิร์กช็อปบน Steam"
+
+msgid ""
+"[p]Pratfall is a game where you fall, dig, explode and rescue your dog! "
+"Navigate deadly caves solo or with friends in this chaotic co-op adventure. "
+"Team up with friends and watch your step on this journey full of traps, "
+"hazards, and the most deadly force of all: gravity. Will you jump into the "
+"unknown to rescue your dog?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]RESCUE YOUR DOG[\\/b]"
+"[\\/p][p]Wait, why is there even a construction site in this dog park? Your "
+"best friend fell down a hole and needs your help! Grab a helmet, a pickaxe, "
+"and some friends to head after your buddy.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]DON'T FALL (TOO MUCH)[\\/b][\\/p][p]There’s a huge system of caves "
+"down there, and this rescue mission might be tougher than expected! "
+"Luckily, [i]someone[\\/i] ordered a bunch of items that are scattered and "
+"buried all over the place. Find food to recover from injuries, use ziplines "
+"to cross crevasses, or create your own path with your pickaxe, drill, and "
+"magic beans. Don't forget to light the way with flares, it's dark down there!"
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]GO DOWN TOGETHER[\\/b][\\/p][p]Turns out, it's "
+"not only you who is missing their best bud! All the dogs are gone! Watch out "
+"for your friends, catch them if they fall. Too clumsy to catch? Revive them "
+"if they're down. Or don't. Feed them weird stuff, toss them a bomb, and see "
+"what happens.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]FEATURES[\\/b][\\/p]"
+"[list][*][p]Online co-op for up to 4 friends or offline singleplayer (4 "
+"players tested, but more is possible, try it out!)[\\/p][\\/*][*][p]Voice "
+"proximity chat[\\/p][\\/*][*][p]Dogs[\\/p][\\/*][*][p]Every run is different "
+"with 3 procedurally generated biomes[\\/p][\\/*][*][p]Destructible terrain, "
+"interactive items, and explosive chaos[\\/p][\\/*][*][p]Cosmetics[\\/p][\\/*]"
+"[*][p]Full key remapping and gamepad support[\\/p][\\/*][*][p]Fall damage is "
+"included[\\/p][\\/*][*][p]Mistakenly spelled as &quot;Prattfall&quot;[\\/p]"
+"[\\/*][\\/list]"
+msgstr ""
+"[p]Pratfall คือเกมที่คุณจะได้ร่วง ดิ่ง ขุด บึ้มแหลก แล้วไปช่วยน้องหมาของคุณ! "
+"ฝ่าถ้ำสุดอันตรายแบบฉายเดี่ยวหรือจะแท็กทีมไปกับเพื่อนในมหากาพย์ Co-op สุดปั่น "
+"รวมตี้กับแก๊งเพื่อนแล้วดูทางให้ดีบนเส้นทางที่เต็มไปด้วยกับดัก ภัยอันตราย และศัตรูตัวร้ายที่สุดตลอดกาล "
+"นั่นก็คือ แรงโน้มถ่วง พร้อมหรือยังที่จะกระโจนเข้าสู่ความมืดมิดเพื่อช่วยชีวิตน้องหมาของคุณ?[\\/p][p]"
+"[img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_01&quot;][\\/img]"
+"[\\/p][p][b]ไปช่วยน้องหมาของคุณกัน[\\/b][\\/p][p]แต่เดี๋ยวก่อน "
+"แล้วทำไมถึงมีเขตก่อสร้างมาโผล่กลางสวนหมาได้ล่ะเนี่ย? "
+"เจ้าตูบเพื่อนซี้ของคุณร่วงลงหลุมไปแล้วและต้องการความช่วยเหลือด่วน! คว้าหมวกนิรภัย อีเต้อขุดดิน "
+"แล้วลากเพื่อนๆ มาช่วยกันตามหาลูกรักของคุณได้เลย[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]อย่าร่วงบ่อยนักสิ (ขอร้องล่ะ)[\\/b][\\/p][p]ข้างล่างนั่นคือระบบถ้ำขนาดยักษ์ "
+"และภารกิจกู้ภัยครั้งนี้อาจโหดหินกว่าที่คิดไว้เยอะ! แต่ยังโชคดีที่[i]ใครบางคน[\\/i]ดันสั่งพัสดุไว้เพียบ "
+"ที่ทั้งกระจัดกระจายและถูกฝังอยู่เกลื่อนไปหมด หาของกินมาให้อาการบาดเจ็บดีขึ้น "
+"โหนซิปไลน์ข้ามหุบเหวลึก หรือจะเบิกทางขึ้นมาเองด้วยอีเต้อ สว่าน และถั่ววิเศษก็ย่อมได้ "
+"แต่อย่าลืมจุดพลุสัญญาณส่องทางด้วยล่ะ ข้างล่างนั้นมืดตึ๊ดตื๋อเลยนะ![\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]ดิ่งลงไปด้วยกัน[\\/b][\\/p][p]กลายเป็นว่า ไม่ได้มีแค่คุณคนเดียวที่เพื่อนซี้สี่ขาหายไป! "
+"เพราะแก๊งน้องหมาทุกตัวอันตรธานหายไปเกลี้ยง! คอยดูเพื่อนร่วมตี้ไว้ให้ดี "
+"แล้วช่วยคว้าตัวไว้เวลาเพื่อนพลาด แต่ถ้าเซ่อซ่าจนคว้าไม่ทันล่ะก็ "
+"ชุบชีวิตเพื่อนขึ้นมาทั้งที่ยังนอนแอ้งแม้งยังงั้นแหละ หรือจะไม่ชุบก็ได้นะ ลองเอาของกินพิลึกๆ "
+"ยัดใส่ปากเพื่อน โยนระเบิดใส่ แล้วรอดูซิว่าจะเกิดอะไรขึ้น[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]ฟีเจอร์เด่น[\\/b][\\/p][list][*][p]เล่นออนไลน์แบบ Co-op ร่วมกับเพื่อนได้สูงสุด 4 "
+"คน หรือจะเล่นคนเดียวแบบออฟไลน์ (ทดสอบแล้วว่าเล่นได้ 4 คน แต่มากกว่านั้นก็น่าจะได้อยู่ ลองดูสิ!)"
+"[\\/p][\\/*][*][p]แชตผ่านเสียงตามระยะใกล้-ไกลในเกม[\\/p][\\/*][*]"
+"[p]น้องหมาเต็มไปหมด[\\/p][\\/*][*][p]เล่นแต่ละรอบไม่เคยซ้ำด้วย 3 "
+"ไบโอมที่สุ่มสร้างขึ้นมาใหม่เสมอ[\\/p][\\/*][*][p]ภูมิประเทศที่ทำลายได้ "
+"ไอเทมที่ตอบสนองทุกการสัมผัส และความวินาศสันตะโรระดับระเบิดภูเขาเผากระท่อม[\\/p][\\/*][*]"
+"[p]ไอเทมแต่งตัว[\\/p][\\/*][*]"
+"[p]ตั้งค่าปุ่มกดใหม่ได้อย่างอิสระและรองรับจอยเกมแบบเต็มรูปแบบ[\\/p][\\/*][*]"
+"[p]แถมฟอลดาเมจมาให้ฟรีๆ[\\/p][\\/*][*][p]บางทีก็เขียนผิดเป็น &quot;Prattfall&quot; "
+"ไปซะงั้น[\\/p][\\/*][\\/list]"
+
+msgid ""
+"A co-op game where you fall, dig, and explode your way down a dangerous cave "
+"system to find your lost dog.\\r\\nCatch your friends and watch your step on "
+"this journey full of traps, hazards, and the most deadly force of all: "
+"gravity.\\r\\nWill you jump into the unknown to rescue your dog?"
+msgstr ""
+"เกม Co-op ที่คุณจะได้ร่วง ดิ่ง ขุด และบึ้มแหลก "
+"ฝ่าระบบถ้ำสุดอันตรายเพื่อตามหาน้องหมาที่หายไป\\r\\nคอยคว้าตัวเพื่อนร่วมตี้และดูทางให้ดีบนเส้นทางที่เต็มไปด้วยกับดัก "
+"ภัยอันตราย และศัตรูตัวร้ายที่สุดตลอดกาล นั่นก็คือ "
+"แรงโน้มถ่วง\\r\\nพร้อมหรือยังที่จะกระโจนเข้าสู่ความมืดมิดเพื่อช่วยชีวิตน้องหมาของคุณ?"
+
+msgid ""
+"[p]The [b]Pratfall - Supporter Pack[\\/b] is for those who wish to "
+"[b]support us[\\/b] even more in developing our games and also show it off "
+"to their friends.\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"timeline_1&quot;][\\/img][\\/p][p]It includes:[\\/p][p]- Fan #1 Hat (jiggly)"
+"[\\/p][p]- Fan #1 Shirt[\\/p][p]- Tracker Hat (Players Caught)[\\/p][p]- "
+"Tracker Hat (Deaths)[\\/p][p]- Tracker Hat (Dog Rescues)[\\/p][p]- This Is "
+"Fine Shirt\\r\\n[\\/p][p][\\/p][p]These are purely cosmetic additions.[\\/p]"
+"[p][\\/p][p][b]Thank you very much! &lt;3[\\/b][\\/p]"
+msgstr ""
+"[p][b]Pratfall - ชุดแพ็กเกจผู้สนับสนุน[\\/b] สร้างมาเพื่อทุกคนที่อยาก[b]สนับสนุนพวกเรา[\\/"
+"b]ให้พัฒนาเกมต่อไปได้ดียิ่งขึ้น พร้อมใส่ไปอวดแก๊งเพื่อนให้ตาค้าง\\r\\n[\\/p][p][img "
+"src=&quot;{STEAM_APP_IMAGE}\\/extras\\/timeline_1&quot;][\\/img][\\/p]"
+"[p]ในชุดประกอบด้วย:[\\/p][p]- หมวกแฟนพันธุ์แท้เบอร์ 1 (เด้งดึ๋งได้)[\\/p][p]- "
+"เสื้อแฟนพันธุ์แท้เบอร์ 1[\\/p][p]- หมวกนับสถิติ (เพื่อนที่คว้าไว้ได้)[\\/p][p]- หมวกนับสถิติ "
+"(จำนวนครั้งที่ตาย)[\\/p][p]- หมวกนับสถิติ (น้องหมาที่ช่วยไว้ได้)[\\/p][p]- เสื้อ This Is "
+"Fine\\r\\n[\\/p][p][\\/p][p]ทั้งหมดที่เพิ่มมาให้นี้เป็นไอเทมแต่งตัวแฟชั่นล้วนๆ[\\/p][p][\\/"
+"p][p][b]ขอบคุณทุกคนมากๆ เลยนะ! &lt;3[\\/b][\\/p]"
+
+msgid ""
+"The Pratfall - Supporter Pack is for those who wish to support us even more "
+"in developing our games and also show it off to their friends."
+msgstr ""
+"Pratfall - ชุดแพ็กเกจผู้สนับสนุน "
+"สร้างขึ้นมาเพื่อทุกคนที่อยากสนับสนุนพวกเราให้พัฒนาเกมต่อไปได้ดียิ่งขึ้น "
+"พร้อมใส่ไปอวดแก๊งเพื่อนให้ตาค้าง"
+
+msgid "Preset"
+msgstr "ชุดที่บันทึก"
+
+#. TRANSLATORS: Custom.tres
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+#. TRANSLATORS: Default.tres
+msgid "Default"
+msgstr "ค่าเริ่มต้น"
+
+#. TRANSLATORS: Moon.tres
+msgid "Moon"
+msgstr "ดวงจันทร์"
+
+#. TRANSLATORS: Hardcore.tres
+msgid "Hardcore"
+msgstr "ฮาร์ดคอร์"
+
+#. TRANSLATORS: Peaceful.tres
+msgid "Peaceful"
+msgstr "สงบสุข"
+
+msgid "Easy"
+msgstr "ง่าย"
+
+#. TRANSLATORS: Infinite.tres
+msgid "Infinite"
+msgstr "ไม่จำกัด"
+
+#. TRANSLATORS: Survival.tres
+msgid "Survival"
+msgstr "เอาชีวิตรอด"
+
+#. TRANSLATORS: Wild West.tres
+msgid "Wild West"
+msgstr "แดนเถื่อน"
+
+#. TRANSLATORS: Volcano.tres
+msgid "Volcano"
+msgstr "ภูเขาไฟ"
+
+#. TRANSLATORS: Bouncy Castle.tres
+msgid "Bouncy Castle"
+msgstr "บ้านเด้งดึ๋ง"
+
+msgid "Summit"
+msgstr "พิชิตยอดเขา"
+
+#. TRANSLATORS: General.tres
+msgid "General"
+msgstr "ทั่วไป"
+
+#. TRANSLATORS: Player.tres
+msgid "Player"
+msgstr "ผู้เล่น"
+
+#. TRANSLATORS: Items.tres
+msgid "Items"
+msgstr "ไอเทม"
+
+#. TRANSLATORS: Enemies.tres
+msgid "Enemies"
+msgstr "ศัตรู"
+
+#. TRANSLATORS: Cave.tres
+msgid "Cave"
+msgstr "ถ้ำ"
+
+msgid "Cave Generation"
+msgstr "ระบบสร้างถ้ำ"
+
+msgid "All Biomes"
+msgstr "ไบโอมทั้งหมด"
+
+msgid "Dirt Biome"
+msgstr "ไบโอมดิน"
+
+msgid "Ice Biome"
+msgstr "ไบโอมน้ำแข็ง"
+
+msgid "Lava Biome"
+msgstr "ไบโอมลาวา"
+
+msgid "Biome Length"
+msgstr "ความยาวไบโอม"
+
+msgid "Very Short"
+msgstr "สั้นมาก"
+
+msgid "Short"
+msgstr "สั้น"
+
+msgid "Long"
+msgstr "ยาว"
+
+msgid "Very Long"
+msgstr "ยาวมาก"
+
+msgid "Fixed Seed"
+msgstr "ล็อกค่าซีด"
+
+msgid "Seed"
+msgstr "ซีด"
+
+msgid "Inverted"
+msgstr "กลับด้าน"
+
+msgid "Reverse"
+msgstr "ย้อนกลับ"
+
+msgid "Bottom-Up"
+msgstr "จากล่างขึ้นบน"
+
+msgid "Hydrant Retries"
+msgstr "จำนวนครั้งเกิดใหม่ที่หัวดับเพลิง"
+
+msgid "Disable Direct Revive"
+msgstr "ปิดใช้การชุบชีวิตโดยตรง"
+
+msgid "Disable Hydrant Revive/Checkpoint"
+msgstr "ปิดใช้การเกิดใหม่/จุดเช็กพอยต์ที่หัวดับเพลิง"
+
+msgid "Explosion Radius"
+msgstr "รัศมีระเบิด"
+
+msgid "Explosion Damage"
+msgstr "ดาเมจระเบิด"
+
+msgid "Low Gravity"
+msgstr "แรงโน้มถ่วงต่ำ"
+
+msgid "Fall Damage"
+msgstr "ดาเมจตกจากที่สูง"
+
+msgid "Fall Ragdoll"
+msgstr "ปวกเปียกเมื่อตกจากที่สูง"
+
+msgid "Health Drain"
+msgstr "ลดพลังชีวิตต่อเนื่อง"
+
+msgid "Disable Ragdoll When Hit by Items"
+msgstr "ปิดใช้ปวกเปียกเมื่อโดนไอเทม"
+
+msgid "Disable Jump"
+msgstr "ปิดใช้การกระโดด"
+
+msgid "Disable Glowsticks"
+msgstr "ปิดใช้แท่งเรืองแสง"
+
+msgid "Disable Pickaxe"
+msgstr "ปิดใช้อีเต้อ"
+
+msgid "High Speed Pickaxe"
+msgstr "อีเต้อความเร็วสูง"
+
+msgid "Pickaxe Strength"
+msgstr "พลังขุดอีเต้อ"
+
+msgid "Package Amount"
+msgstr "จำนวนกล่องพัสดุ"
+
+msgid "Snack Box Amount"
+msgstr "จำนวนกล่องขนม"
+
+msgid "Silly Beans Pack Amount"
+msgstr "จำนวนแพ็กถั่วสุ่มป่วง"
+
+msgid "Revive/Checkpoint Idol Amount"
+msgstr "จำนวนเทวรูปชุบชีวิต/จุดเช็กพอยต์"
+
+msgid "Infinite Ammo"
+msgstr "กระสุนไม่จำกัด"
+
+msgid "Active Items"
+msgstr "ไอเทมกดใช้"
+
+msgid "Disable All"
+msgstr "ปิดใช้ทั้งหมด"
+
+msgid "Enable All"
+msgstr "เปิดใช้ทั้งหมด"
+
+msgid "Active Food"
+msgstr "อาหารกดใช้"
+
+msgid "Enemy Amount"
+msgstr "จำนวนศัตรู"
+
+msgid "Worm"
+msgstr "หนอน"
+
+msgid "Bonk Bat"
+msgstr "ค้างคาวจอมหวด"
+
+msgid "Boom Bat"
+msgstr "ค้างคาวบึ้ม"
+
+msgid "Bite Bat"
+msgstr "ค้างคาวจอมแทะ"
+
+msgid "Swap Materials"
+msgstr "สลับประเภทวัสดุ"
+
+#. TRANSLATORS: Dirt.tres
+msgid "Dirt"
+msgstr "ดิน"
+
+#. TRANSLATORS: Concrete.tres
+msgid "Concrete"
+msgstr "คอนกรีต"
+
+#. TRANSLATORS: Hard Rock.tres
+msgid "Hard Rock"
+msgstr "หินแกรนิต"
+
+#. TRANSLATORS: Ice.tres
+msgid "Ice"
+msgstr "น้ำแข็ง"
+
+#. TRANSLATORS: Snow.tres
+msgid "Snow"
+msgstr "หิมะ"
+
+#. TRANSLATORS: Hard Ice.tres
+msgid "Hard Ice"
+msgstr "น้ำแข็งหนา"
+
+#. TRANSLATORS: Lava.tres
+msgid "Lava"
+msgstr "ลาวา"
+
+#. TRANSLATORS: Obsidian.tres
+msgid "Obsidian"
+msgstr "หินออบซิเดียน"
+
+#. TRANSLATORS: Crust.tres
+msgid "Crust"
+msgstr "เปลือกหิน"
+
+#. TRANSLATORS: Ash Crust.tres
+msgid "Ash Crust"
+msgstr "เปลือกเถ้า"
+
+#. TRANSLATORS: Vine.tres
+msgid "Vine"
+msgstr "เถาวัลย์"
+
+#. TRANSLATORS: Foam.tres
+msgid "Foam"
+msgstr "โฟม"
+
+#. TRANSLATORS: Cheese.tres
+msgid "Cheese"
+msgstr "ชีส"
+
+#. TRANSLATORS: Pop.tres
+msgid "Pop"
+msgstr "ป๊อป"
+
+#. TRANSLATORS: Cloud.tres
+msgid "Cloud"
+msgstr "ก้อนเมฆ"
+
+#. TRANSLATORS: Carpet.tres
+msgid "Carpet"
+msgstr "พรม"
+
+msgid "Active Hazards"
+msgstr "กับดักและอันตราย"
+
+#. TRANSLATORS: Bonk Shroom.tres
+msgid "Bonk Shroom"
+msgstr "เห็ดจอมหวด"
+
+#. TRANSLATORS: Mine Trap.tres
+msgid "Mine Trap"
+msgstr "กับระเบิดใต้ดิน"
+
+#. TRANSLATORS: Drill Trap.tres
+msgid "Drill Trap"
+msgstr "กับดักสว่าน"
+
+#. TRANSLATORS: Lava Bubble.tres
+msgid "Lava Bubble"
+msgstr "ฟองลาวา"
+
+msgid "Active Plants"
+msgstr "พืชพรรณในฉาก"
+
+#. TRANSLATORS: Cucumber.tres
+msgid "Cucumber"
+msgstr "แตงกวา"
+
+#. TRANSLATORS: Wild Mint.tres
+msgid "Wild Mint"
+msgstr "มินต์ป่า"
+
+#. TRANSLATORS: Splash Berry.tres
+msgid "Splash Berry"
+msgstr "เบอร์รีดับลาวา"
+
+msgid "Clod Chance"
+msgstr "โอกาสดรอปก้อนเศษวัสดุ"
+
+msgid "Customize"
+msgstr "ปรับแต่ง"
+
+msgid "View"
+msgstr "ดู"
+
+msgid "Only the host can customize"
+msgstr "เฉพาะเจ้าของห้องเท่านั้นที่ปรับแต่งได้"
+
+msgid ""
+"Play how you like.\n"
+"Achievements are disabled."
+msgstr ""
+"เล่นในแบบที่คุณชอบ\n"
+"ความสำเร็จถูกปิดใช้งาน"
+
+msgid ""
+"Play how you like.\n"
+"Trophies are disabled."
+msgstr ""
+"เล่นในแบบที่คุณชอบ\n"
+"ถ้วยรางวัลถูกปิดใช้งาน"
+
+msgid "Trophies"
+msgstr "ถ้วยรางวัล"
+
+msgid "Quality Preset"
+msgstr "ชุดตั้งค่าคุณภาพกราฟิก"
+
+msgid "Auto-detect"
+msgstr "ตรวจจับอัตโนมัติ"
+
+msgid "Uncapped Framerate"
+msgstr "ไม่จำกัดเฟรมเรต"
+
+msgid "Performance Overlay"
+msgstr "ข้อมูลประสิทธิภาพบนหน้าจอ"
+
+msgid "Detailed"
+msgstr "แบบละเอียด"
+
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "เซสชันสิ้นสุดลงแล้ว เจ้าของห้องออกจากเกมหรือขาดการเชื่อมต่อกับเจ้าของห้อง"
+
+msgctxt "PlayStation"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "เซสชันสิ้นสุดลงแล้ว เจ้าของห้องออกจากเกมหรือขาดการเชื่อมต่อกับเจ้าของห้อง"
+
+msgctxt "Nintendo"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "เซสชันสิ้นสุดลงแล้ว เจ้าของห้องออกจากเกมหรือขาดการเชื่อมต่อกับเจ้าของห้อง"
+
+msgid "You have been removed from the session by the host."
+msgstr "คุณถูกเจ้าของห้องลบออกจากเซสชัน"
+
+msgctxt "PlayStation"
+msgid "You have been removed from the session by the host."
+msgstr "คุณถูกเจ้าของห้องลบออกจากเซสชัน"
+
+msgctxt "Nintendo"
+msgid "You have been removed from the session by the host."
+msgstr "คุณถูกเจ้าของห้องลบออกจากเซสชัน"
+
+msgid "Top Dog"
+msgstr "สุดยอดเบอร์หนึ่ง"
+
+msgid "Your dog is your everything."
+msgstr "น้องหมาคือทุกสิ่งทุกอย่างสำหรับคุณ"
+
+msgid "Show Timer"
+msgstr "แสดงตัวจับเวลา"
+
+msgid "Remove all ragdolling"
+msgstr "ยกเลิกระบบปวกเปียกทั้งหมด"
+
+msgid "Disable camera movement on ragdoll"
+msgstr "ปิดการเคลื่อนไหวมุมกล้องเมื่อปวกเปียก"
+
+msgid "Permanent Freeze Pop Effect"
+msgstr "เอฟเฟกต์ฟรีซป๊อปถาวร"
+
+msgid "Swap Material Around Player"
+msgstr "สลับวัสดุรอบตัวผู้เล่น"
+
+msgid "Starting Health"
+msgstr "พลังชีวิตเริ่มต้น"
+
+msgid "Disable Damage From Lava"
+msgstr "ปิดดาเมจจากลาวา"
+
+msgid "Disable Damage From Enemies"
+msgstr "ปิดดาเมจจากศัตรู"
+
+msgid "Disable All Damage"
+msgstr "ปิดดาเมจทั้งหมด"
+
+msgid "Player Light Intensity"
+msgstr "ความสว่างรอบตัวผู้เล่น"
+
+msgid "Double Jump"
+msgstr "กระโดดสองชั้น"
+
+msgid "Pickaxe Range"
+msgstr "ระยะอีเต้อ"
+
+msgid "Glowstick Light Intensity"
+msgstr "ความสว่างแท่งเรืองแสง"
+
+msgid "Disable Ragdoll On Fall"
+msgstr "ปิดสถานะปวกเปียกเมื่อตกจากที่สูง"
+
+msgid "Disable Ragdoll On Item Hit"
+msgstr "ปิดสถานะปวกเปียกเมื่อโดนไอเทม"
+
+msgid "Disable Ragdoll On Explosion"
+msgstr "ปิดสถานะปวกเปียกเมื่อโดนระเบิด"
+
+msgid "Disable All Ragdoll"
+msgstr "ปิดสถานะปวกเปียกทั้งหมด"
+
+msgid "Music"
+msgstr "ดนตรี"
+
+msgid "Room Code"
+msgstr "โค้ดห้อง"
+
+msgid "Moderate"
+msgstr "ปานกลาง"
+
+msgid "Strict"
+msgstr "จำกัด"
+
+msgid "Max Players"
+msgstr "ผู้เล่นสูงสุด"
+
+msgid "Show Room Code"
+msgstr "แสดงโค้ดห้อง"
+
+msgid "Lobby is full"
+msgstr "ล็อบบี้เต็ม"
+
+msgid "Server unreachable"
+msgstr "ไม่สามารถเชื่อมต่อเซิร์ฟเวอร์"
+
+msgid "Done"
+msgstr "เสร็จสิ้น"
+
+msgid "A player wants to join the game."
+msgstr "มีผู้เล่นต้องการเข้าร่วมเกม"
+
+#. TRANSLATORS: Accept.tres
+msgid "Accept"
+msgstr "ยอมรับ"
+
+msgid "Decline"
+msgstr "ปฏิเสธ"
+
+msgid "Accept join"
+msgstr "ยอมรับเข้าเกม"
+
+msgid "This will reload the cave at the last hydrant."
+msgstr "การกระทำนี้จะโหลดถ้ำใหม่ที่หัวจ่ายน้ำล่าสุด"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Singleplayer Bonus"
+msgstr "โบนัสผู้เล่นคนเดียว"
+
+msgid "- Fan #1 Pickaxe"
+msgstr "- อีเต้อแฟนพันธุ์แท้เบอร์ 1"
+
+msgid "Only the host can start the game"
+msgstr "เฉพาะเจ้าของห้องเท่านั้นที่เริ่มเกมได้"
+
+msgid ""
+"Input a country code to change the flag\n"
+"(e.g. USA = US, Brazil = BR, Germany = DE)"
+msgstr ""
+"กรอกรหัสประเทศเพื่อเปลี่ยนธง\n"
+"(เช่น สหรัฐอเมริกา = US, บราซิล = BR, เยอรมนี = DE)"
+
+msgid "Play only with Steam players"
+msgstr "เล่นกับผู้เล่นบน Steam เท่านั้น"
+
+msgid "Play with players on Steam and other platforms"
+msgstr "เล่นกับผู้เล่นบน Steam และแพลตฟอร์มอื่น"
+
+msgid "Walking their dog"
+msgstr "กำลังพาน้องหมาไปเดินเล่น"
+
+msgid "In menu"
+msgstr "อยู่ในเมนู"
+
+msgid "Rescuing their dog"
+msgstr "กำลังช่วยชีวิตน้องหมา"
+
+msgid "Rescuing their dog depth: %depth%"
+msgstr "กำลังช่วยน้องหมา ความลึก: %depth%"
+
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "Pratfall ใช้ไมโครโฟนเพื่อแชทผ่านเสียงกับผู้เล่นอื่น"
+
+msgctxt "PlayStation"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "Pratfall ใช้ไมโครโฟนเพื่อแชทผ่านเสียงกับผู้เล่นอื่น"
+
+msgctxt "Nintendo"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "Pratfall ใช้ไมโครโฟนเพื่อแชทผ่านเสียงกับผู้เล่นอื่น"
+
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"การเข้าถึงไมโครโฟนถูกปฏิเสธ คุณสามารถเปิดอนุญาตได้ในการตั้งค่าอุปกรณ์เพื่อใช้งานแชทผ่านเสียง"
+
+msgctxt "PlayStation"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"การเข้าถึงไมโครโฟนถูกปฏิเสธ คุณสามารถเปิดอนุญาตได้ในการตั้งค่าอุปกรณ์เพื่อใช้งานแชทผ่านเสียง"
+
+msgctxt "Nintendo"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"การเข้าถึงไมโครโฟนถูกปฏิเสธ คุณสามารถเปิดอนุญาตได้ในการตั้งค่าอุปกรณ์เพื่อใช้งานแชทผ่านเสียง"
+
+msgid "Sign in to {0} to see the leaderboard."
+msgstr "ลงชื่อเข้าใช้ {0} เพื่อดูกระดานผู้นำ"
+
+msgid "Sign in"
+msgstr "ลงชื่อเข้าใช้"
+
+msgid ""
+"Couldn't sign in to {0}. Achievements and the leaderboard are unavailable."
+msgstr "ไม่สามารถลงชื่อเข้าใช้ {0} ความสำเร็จและกระดานผู้นำไม่พร้อมใช้งาน"
+
+msgid "Your progress was restored from the cloud."
+msgstr "คืนค่าความคืบหน้าของคุณจากคลาวด์แล้ว"
+
+msgctxt "PlayStation"
+msgid "Your progress was restored from the cloud."
+msgstr "คืนค่าความคืบหน้าของคุณจากคลาวด์แล้ว"
+
+msgctxt "Nintendo"
+msgid "Your progress was restored from the cloud."
+msgstr "คืนค่าความคืบหน้าของคุณจากคลาวด์แล้ว"
+
+msgid "Buy"
+msgstr "ซื้อ"
+
+msgctxt "PlayStation"
+msgid "Buy"
+msgstr "ซื้อ"
+
+msgctxt "Nintendo"
+msgid "Buy"
+msgstr "ซื้อ"
+
+msgid "Restore Purchases"
+msgstr "คืนค่ารายการซื้อ"
+
+msgctxt "PlayStation"
+msgid "Restore Purchases"
+msgstr "คืนค่ารายการซื้อ"
+
+msgctxt "Nintendo"
+msgid "Restore Purchases"
+msgstr "คืนค่ารายการซื้อ"
+
+msgid "Purchase failed. Please try again."
+msgstr "การซื้อล้มเหลว โปรดลองอีกครั้ง"
+
+msgctxt "PlayStation"
+msgid "Purchase failed. Please try again."
+msgstr "การซื้อล้มเหลว โปรดลองอีกครั้ง"
+
+msgctxt "Nintendo"
+msgid "Purchase failed. Please try again."
+msgstr "การซื้อล้มเหลว โปรดลองอีกครั้ง"
+
+msgid "Purchase pending"
+msgstr "การซื้อรอดำเนินการ"
+
+msgctxt "PlayStation"
+msgid "Purchase pending"
+msgstr "การซื้อรอดำเนินการ"
+
+msgctxt "Nintendo"
+msgid "Purchase pending"
+msgstr "การซื้อรอดำเนินการ"
+
+msgid "Thank you for your support!"
+msgstr "ขอขอบคุณสำหรับการสนับสนุน!"
+
+msgid "Touch Controls"
+msgstr "การควบคุมแบบสัมผัส"
+
+msgctxt "PlayStation"
+msgid "Touch Controls"
+msgstr "การควบคุมแบบสัมผัส"
+
+msgctxt "Nintendo"
+msgid "Touch Controls"
+msgstr "การควบคุมแบบสัมผัส"
+
+msgid "Button Size"
+msgstr "ขนาดปุ่ม"
+
+msgctxt "PlayStation"
+msgid "Button Size"
+msgstr "ขนาดปุ่ม"
+
+msgctxt "Nintendo"
+msgid "Button Size"
+msgstr "ขนาดปุ่ม"
+
+msgid "Button Opacity"
+msgstr "ความทึบแสงของปุ่ม"
+
+msgctxt "PlayStation"
+msgid "Button Opacity"
+msgstr "ความทึบแสงของปุ่ม"
+
+msgctxt "Nintendo"
+msgid "Button Opacity"
+msgstr "ความทึบแสงของปุ่ม"
+
+msgid "Edit Layout"
+msgstr "แก้ไขการจัดวาง"
+
+msgid "Reset Layout"
+msgstr "รีเซ็ตการจัดวาง"
+
+msgid "Pickaxe"
+msgstr "อีเต้อ"
+
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+#. TRANSLATORS: Flare2.tres
+msgid "Flare"
+msgstr "พลุสัญญาณ"
+
+#. TRANSLATORS: Input Action
+msgid "Interact"
+msgstr "โต้ตอบ"
+
+#. TRANSLATORS: Use.tres
+msgid "Use"
+msgstr "ใช้"
+
+#. TRANSLATORS: Input Action
+msgid "Emote"
+msgstr "อีโมต"
+
+msgid "Next Item"
+msgstr "รายการถัดไป"
+
+msgid "Hide Button"
+msgstr "ซ่อนปุ่ม"
+
+msgctxt "PlayStation"
+msgid "Hide Button"
+msgstr "ซ่อนปุ่ม"
+
+msgctxt "Nintendo"
+msgid "Hide Button"
+msgstr "ซ่อนปุ่ม"
+
+msgid "Discard Changes?"
+msgstr "ละทิ้งการเปลี่ยนแปลงหรือไม่"
+
+msgid "Your changes to the layout will be lost."
+msgstr "การเปลี่ยนแปลงที่คุณทำกับการจัดวางจะสูญหาย"
+
+msgid "Higher settings can make your device warm and drain the battery faster."
+msgstr "การตั้งค่าที่สูงขึ้นอาจทำให้อุปกรณ์ของคุณร้อนและแบตเตอรี่หมดเร็วขึ้น"
+
+msgid "Network Error"
+msgstr "เกิดข้อผิดพลาดของเครือข่าย"
+
+msgid "Failed to create lobby"
+msgstr "สร้างห้องไม่สำเร็จ"
+
+msgid "Failed to find lobby"
+msgstr "ค้นหาล็อบบี้ไม่สำเร็จ"
+
+msgid "Failed to join lobby"
+msgstr "เข้าร่วมล็อบบี้ไม่สำเร็จ"
+
+msgid "Connection failed"
+msgstr "การเชื่อมต่อล้มเหลว"
+
+msgid ""
+"You don't have permission to communicate with other players. This may be "
+"restricted by your account or family settings."
+msgstr ""
+"คุณไม่ได้รับอนุญาตให้สื่อสารกับผู้เล่นอื่น "
+"ฟังก์ชันนี้อาจถูกจำกัดโดยการตั้งค่าบัญชีหรือการตั้งค่าครอบครัวของคุณ"
+
+msgid "Game version mismatch"
+msgstr "เวอร์ชันเกมไม่ตรงกัน"
+
+msgid "Game version mismatch. Please restart Steam and update the game."
+msgstr "เวอร์ชันเกมไม่ตรงกัน โปรดรีสตาร์ต Steam และอัปเดตเกม"
+
+msgid "Game already in progress"
+msgstr "เกมเริ่มเล่นไปแล้ว"
+
+msgid ""
+"Your connection to the lobby was lost. This can happen due to temporary "
+"network issues."
+msgstr "ขาดการเชื่อมต่อกับล็อบบี้ อาจเกิดจากปัญหาอินเทอร์เน็ตขัดข้องชั่วคราว"
+
+msgid "Voice Chat Enabled"
+msgstr "แชทผ่านเสียงเปิดใช้งาน"
+
+msgid "Noise Reduction"
+msgstr "ลดเสียงรบกวน"
+
+msgid "Always Use Relay Server"
+msgstr "ใช้รีเลย์เซิร์ฟเวอร์เสมอ"
+
+msgid "OK"
+msgstr "ตกลง"
+
+msgid "CANCEL"
+msgstr "ยกเลิก"
+
+msgid "YES"
+msgstr "ใช่"
+
+msgid "NO"
+msgstr "ไม่"
+
+msgid "ACCEPT"
+msgstr "ยอมรับ"
+
+msgid "CONFIRM"
+msgstr "ยืนยัน"
+
+msgid "DECLINE"
+msgstr "ปฏิเสธ"
+
+msgid "Quit"
+msgstr "ออก"
+
+msgid "Do you really want to quit the game?"
+msgstr "แน่ใจหรือไม่ว่าต้องการออกจากเกม?"
+
+msgid ""
+"We collect anonymous gameplay data and crash reports.\n"
+"\n"
+"Analytics help us improve gameplay.\n"
+"Crash reports help us fix technical issues.\n"
+"\n"
+"All data is processed on our own servers.\n"
+"No personal data is collected or shared.\n"
+"\n"
+"You can change this setting at any time."
+msgstr ""
+"เราเก็บรวบรวมข้อมูลการเล่นแบบไม่ระบุตัวตนและรายงานปัญหาเกมขัดข้อง\n"
+"\n"
+"ข้อมูลเชิงสถิติจะช่วยให้เราพัฒนาการเล่นเกมให้ดียิ่งขึ้น\n"
+"รายงานข้อขัดข้องจะช่วยให้เราแก้ไขปัญหาทางเทคนิคได้ตรงจุด\n"
+"\n"
+"ข้อมูลทั้งหมดได้รับการประมวลผลบนเซิร์ฟเวอร์ของเราเอง\n"
+"ไม่มีการจัดเก็บหรือส่งต่อข้อมูลส่วนบุคคล\n"
+"\n"
+"คุณสามารถเปลี่ยนการตั้งค่านี้ได้ทุกเมื่อ"
+
+#. TRANSLATORS: Air Horn.tres
+msgid "Air Horn"
+msgstr "แตรลม"
+
+#. TRANSLATORS: American Football.tres
+msgid "American Football"
+msgstr "อเมริกันฟุตบอล"
+
+#. TRANSLATORS: Arch Bean.tres
+msgid "Arch Bean"
+msgstr "ถั่วสะพานโค้ง"
+
+#. TRANSLATORS: Audio.tres
+msgid "Audio"
+msgstr "เสียง"
+
+#. TRANSLATORS: Ball.tres
+msgid "Ball"
+msgstr "บอล"
+
+#. TRANSLATORS: Basketball.tres
+msgid "Basketball"
+msgstr "บาสเก็ตบอล"
+
+#. TRANSLATORS: Beach Ball.tres
+msgid "Beach Ball"
+msgstr "บอลชายหาด"
+
+#. TRANSLATORS: Beam Blaster.tres
+msgid "Beam Blaster"
+msgstr "ปืนลำแสง"
+
+#. TRANSLATORS: Blow Bubble Once.tres
+msgid "Blow Bubble (Hold)"
+msgstr "พ่นฟอง (กดค้าง)"
+
+#. TRANSLATORS: Bomb.tres
+msgid "Bomb"
+msgstr "ระเบิด"
+
+#. TRANSLATORS: Boom Stick.tres
+msgid "Boom Stick"
+msgstr "แท่งบึ้ม"
+
+#. TRANSLATORS: Bouncy Ball.tres
+msgid "Bouncy Ball"
+msgstr "บอลเด้งดึ๋ง"
+
+#. TRANSLATORS: Cabbage.tres
+msgid "Cabbage"
+msgstr "กะหล่ำปลี"
+
+#. TRANSLATORS: Camera.tres
+msgid "Camera"
+msgstr "กล้อง"
+
+#. TRANSLATORS: Canned Tuna.tres
+msgid "Canned Tuna"
+msgstr "ทูน่ากระป๋อง"
+
+#. TRANSLATORS: Capsule.tres
+msgid "Capsule"
+msgstr "แคปซูล"
+
+#. TRANSLATORS: Catch Player.tres
+msgid "Catch Player"
+msgstr "คว้าตัวผู้เล่น"
+
+#. TRANSLATORS: Character Editor.tres
+msgid "Character Editor"
+msgstr "แก้ไขตัวละคร"
+
+#. TRANSLATORS: Checkpoint.tres
+msgid "Checkpoint"
+msgstr "จุดเช็กพอยต์"
+
+#. TRANSLATORS: Cheese Piece.tres
+msgid "Cheese Piece"
+msgstr "ก้อนชีส"
+
+#. TRANSLATORS: Clod.tres
+msgid "Clod"
+msgstr "ก้อนเศษวัสดุ"
+
+#. TRANSLATORS: Cloud Bit.tres
+msgid "Cloud Bit"
+msgstr "เศษก้อนเมฆ"
+
+#. TRANSLATORS: Cloud Bomb.tres
+msgid "Cloud Bomb"
+msgstr "ระเบิดก้อนเมฆ"
+
+#. TRANSLATORS: Cluster Bomb.tres
+msgid "Cluster Bomb"
+msgstr "ระเบิดพวง"
+
+#. TRANSLATORS: Color Balloon.tres
+msgid "Color Balloon"
+msgstr "บอลลูนสี"
+
+#. TRANSLATORS: Coming Soon.tres
+msgid "Coming Soon"
+msgstr "เร็วๆ นี้"
+
+#. TRANSLATORS: Continous Bomb.tres
+msgid "Pop Frog"
+msgstr "กบป๊อป"
+
+#. TRANSLATORS: Controls.tres
+msgid "Controls"
+msgstr "การควบคุม"
+
+#. TRANSLATORS: Crown.tres
+msgid "Crown"
+msgstr "มงกุฎ"
+
+#. TRANSLATORS: Custom Mode (Locked).tres
+msgid "Custom Mode (Locked)"
+msgstr "โหมดกำหนดเอง (ล็อก)"
+
+#. TRANSLATORS: Custom Mode.tres
+msgid "Custom Mode"
+msgstr "โหมดกำหนดเอง"
+
+#. TRANSLATORS: Dingus.tres
+msgid "Dingus"
+msgstr "เห็ดร่อน"
+
+#. TRANSLATORS: Dinosaur.tres
+msgid "Dinosaur"
+msgstr "ไดโนเสาร์"
+
+#. TRANSLATORS: Drill Launcher.tres
+#. Drill Launcher2.tres
+msgid "Drill Launcher"
+msgstr "ปืนยิงสว่าน"
+
+#. TRANSLATORS: Drill.tres
+msgid "Drill"
+msgstr "สว่าน"
+
+#. TRANSLATORS: Eat (hold).tres
+#. Eat (Hold)2.tres
+msgid "Eat (hold)"
+msgstr "กิน (กดค้าง)"
+
+#. TRANSLATORS: Extractor.tres
+msgid "Extractor"
+msgstr "เครื่องสกัดแร่"
+
+#. TRANSLATORS: Feed.tres
+msgid "Feed"
+msgstr "ป้อน"
+
+#. TRANSLATORS: Finish Dirt Cave To Unlock.tres
+msgid "Finish Dirt Cave To Unlock"
+msgstr "ผ่านถ้ำดินเพื่อปลดล็อก"
+
+#. TRANSLATORS: Finish Ice Cave To Unlock.tres
+msgid "Finish Ice Cave To Unlock"
+msgstr "ผ่านถ้ำน้ำแข็งเพื่อปลดล็อก"
+
+#. TRANSLATORS: Fireworks.tres
+msgid "Fireworks"
+msgstr "ดอกไม้ไฟ"
+
+#. TRANSLATORS: Flag.tres
+msgid "Flag"
+msgstr "ธง"
+
+#. TRANSLATORS: Flare Gun.tres
+msgid "Flare Gun"
+msgstr "ปืนพลุสัญญาณ"
+
+#. TRANSLATORS: Flare.tres
+msgid "Glowstick"
+msgstr "แท่งเรืองแสง"
+
+#. TRANSLATORS: Flashlight.tres
+msgid "Flashlight"
+msgstr "ไฟฉาย"
+
+#. TRANSLATORS: Foam Berry.tres
+msgid "Foam Jar"
+msgstr "โหลโฟม"
+
+#. TRANSLATORS: Foam Cannon.tres
+msgid "Foam Cannon"
+msgstr "ปืนใหญ่โฟม"
+
+#. TRANSLATORS: Football.tres
+msgid "Football"
+msgstr "ฟุตบอล"
+
+#. TRANSLATORS: Freeze Pop.tres
+msgid "Freeze Pop"
+msgstr "ฟรีซป๊อป"
+
+#. TRANSLATORS: Friends.tres
+msgid "Friends"
+msgstr "เพื่อน"
+
+#. TRANSLATORS: Frisbee.tres
+msgid "Frisbee"
+msgstr "จานร่อน"
+
+#. TRANSLATORS: Game.tres
+msgid "Game"
+msgstr "เกม"
+
+#. TRANSLATORS: Get Rewards.tres
+msgid "Get Rewards"
+msgstr "รับรางวัล"
+
+#. TRANSLATORS: Gold Bean.tres
+msgid "Gold Bean"
+msgstr "ถั่วทองคำ"
+
+#. TRANSLATORS: Gold Rock.tres
+msgid "Gold Rock"
+msgstr "หินทองคำ"
+
+#. TRANSLATORS: Gold.tres
+msgid "Gold"
+msgstr "ทองคำ"
+
+#. TRANSLATORS: Gomb.tres
+msgid "Beach Bomb"
+msgstr "ระเบิดชายหาด"
+
+#. TRANSLATORS: Grape Juice.tres
+msgid "Grape Juice"
+msgstr "น้ำองุ่น"
+
+#. TRANSLATORS: Graphics.tres
+msgid "Graphics"
+msgstr "กราฟิก"
+
+#. TRANSLATORS: Grapple Hook.tres
+msgid "Grapple Hook"
+msgstr "ตะขอเกี่ยว"
+
+#. TRANSLATORS: Grenade.tres
+msgid "Grenade"
+msgstr "ระเบิดมือ"
+
+#. TRANSLATORS: Gumball Machine (Locked).tres
+msgid "Gumball Machine (Locked)"
+msgstr "ตู้กัมบอล (ล็อก)"
+
+#. TRANSLATORS: Gumball Machine.tres
+msgid "Gumball Machine"
+msgstr "ตู้กัมบอล"
+
+#. TRANSLATORS: Gumball.tres
+msgid "Gumball"
+msgstr "กัมบอล"
+
+#. TRANSLATORS: Ham.tres
+msgid "Ham"
+msgstr "แฮม"
+
+#. TRANSLATORS: Hydrant.tres
+msgid "Hydrant"
+msgstr "หัวดับเพลิง"
+
+#. TRANSLATORS: Idol of the Ninth.tres
+msgid "Idol of the Ninth"
+msgstr "เทวรูปเก้าชีวิต"
+
+#. TRANSLATORS: Ignite.tres
+msgid "Ignite"
+msgstr "จุด"
+
+#. TRANSLATORS: Insert Coins (100).tres
+msgid "Insert Coins (100)"
+msgstr "หยอดเหรียญ (100)"
+
+#. TRANSLATORS: Insert Coins (300).tres
+msgid "Insert Coins (300)"
+msgstr "หยอดเหรียญ (300)"
+
+#. TRANSLATORS: Insert Coins (500).tres
+msgid "Insert Coins (500)"
+msgstr "หยอดเหรียญ (500)"
+
+#. TRANSLATORS: Invite Friends.tres
+msgid "Invite Friends"
+msgstr "เชิญเพื่อน"
+
+#. TRANSLATORS: Lantern.tres
+msgid "Lantern"
+msgstr "ตะเกียง"
+
+#. TRANSLATORS: Launch.tres
+msgid "Launch"
+msgstr "ยิง"
+
+#. TRANSLATORS: loc_interactable_dog_park_hole.tres
+msgid "Hole"
+msgstr "หลุม"
+
+#. TRANSLATORS: loc_reset.tres
+msgid "Reset Selected Setting"
+msgstr "รีเซ็ตการตั้งค่าที่เลือก"
+
+#. TRANSLATORS: Long Range Warp.tres
+msgid "Long Range Warp"
+msgstr "วาร์ประยะไกล"
+
+#. TRANSLATORS: Milk.tres
+msgid "Milk"
+msgstr "นม"
+
+#. TRANSLATORS: Nail Gun.tres
+msgid "Nail Gun"
+msgstr "ปืนตะปู"
+
+#. TRANSLATORS: new_resource.tres
+msgid "Skip"
+msgstr "ข้าม"
+
+#. TRANSLATORS: Next.tres
+msgid "Next"
+msgstr "ถัดไป"
+
+#. TRANSLATORS: Normal Description.tres
+msgid ""
+"{dot} [b]Basic[/b]\n"
+"The normal Pratfall experience"
+msgstr ""
+"{dot} [b]พื้นฐาน[/b]\n"
+"สัมผัสประสบการณ์ Pratfall แบบปกติ"
+
+#. TRANSLATORS: Normal.tres
+msgid "Normal"
+msgstr "ปกติ"
+
+#. TRANSLATORS: Package (Rare).tres
+msgid "Package (Rare)"
+msgstr "กล่องพัสดุ (หายาก)"
+
+#. TRANSLATORS: Package.tres
+msgid "Package"
+msgstr "กล่องพัสดุ"
+
+#. TRANSLATORS: Peaceful Description.tres
+msgid ""
+"{dot} [b]Carefree[/b]\n"
+"Worm does not appear\n"
+"Bats do not appear\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]ชิลๆ[/b]\n"
+"หนอนจะไม่ปรากฏตัว\n"
+"ค้างคาวจะไม่ปรากฏตัว\n"
+"\n"
+"{dot} [b]บทลงโทษหักทอง -50%[/b]"
+
+#. TRANSLATORS: Peaceful Mode Penalty.tres
+msgid "Peaceful Mode Penalty"
+msgstr "บทลงโทษโหมดสงบสุข"
+
+#. TRANSLATORS: Pet.tres
+msgid "Pet"
+msgstr "สัตว์เลี้ยง"
+
+#. TRANSLATORS: Pickup Cucumber.tres
+msgid "Pickup Cucumber"
+msgstr "หยิบแตงกวา"
+
+#. TRANSLATORS: Pickup Wild Mint.tres
+msgid "Pickup Wild Mint"
+msgstr "หยิบมินต์ป่า"
+
+#. TRANSLATORS: Plunger.tres
+msgid "Plunger"
+msgstr "ที่ปั๊มส้วม"
+
+#. TRANSLATORS: Pocket Bubble.tres
+msgid "Pocket Bubble"
+msgstr "ฟองสบู่พกพา"
+
+#. TRANSLATORS: Points Counter.tres
+msgid "Points Counter"
+msgstr "ป้ายนับแต้ม"
+
+#. TRANSLATORS: Poop Bag.tres
+msgid "Poop Bag"
+msgstr "ถุงเก็บอึ"
+
+#. TRANSLATORS: Pop Rock.tres
+msgid "Pop Rock"
+msgstr "หินป๊อป"
+
+#. TRANSLATORS: Previous Week.tres
+msgid "Previous Week"
+msgstr "สัปดาห์ก่อนหน้า"
+
+#. TRANSLATORS: Previous.tres
+msgid "Previous"
+msgstr "ก่อนหน้า"
+
+#. TRANSLATORS: Puppy Description.tres
+msgid ""
+"{dot} [b]Pampered[/b]\n"
+"Worm attacks less often\n"
+"Bats appear less often\n"
+"Explosion damage is 25% lower\n"
+"Retry run 3 times from last hydrant\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]ประคบประหงม[/b]\n"
+"หนอนโจมตีน้อยลง\n"
+"ค้างคาวโผล่ออกมาน้อยลง\n"
+"ดาเมจระเบิดลดลง 25%\n"
+"ลองเล่นใหม่จากหัวดับเพลิงได้ 3 รอบ\n"
+"\n"
+"{dot} [b]บทลงโทษหักทอง -50%[/b]"
+
+#. TRANSLATORS: Puppy Mode Penalty.tres
+msgid "Puppy Mode Penalty"
+msgstr "บทลงโทษโหมดลูกหมา"
+
+#. TRANSLATORS: Puppy.tres
+msgid "Puppy"
+msgstr "ลูกหมา"
+
+#. TRANSLATORS: Rescue 1 Description.tres
+msgid ""
+"{dot} [b]Hungry[/b]\n"
+"Health is draining constantly\n"
+"Increased amount of snack boxes"
+msgstr ""
+"{dot} [b]หิวโซ[/b]\n"
+"พลังชีวิตจะลดลงต่อเนื่อง\n"
+"จำนวนกล่องขนมเพิ่มขึ้น"
+
+#. TRANSLATORS: Rescue 1.tres
+msgid "Rescue 1"
+msgstr "ช่วยชีวิต 1"
+
+#. TRANSLATORS: Rescue 2 Description.tres
+msgid ""
+"{dot} [b]Fragile[/b]\n"
+"Fall damage is 50% higher"
+msgstr ""
+"{dot} [b]เปราะบาง[/b]\n"
+"ดาเมจตกจากที่สูงแรงขึ้น 50%"
+
+#. TRANSLATORS: Rescue 2.tres
+msgid "Rescue 2"
+msgstr "ช่วยชีวิต 2"
+
+#. TRANSLATORS: Rescue 3 Description.tres
+msgid ""
+"{dot} [b]Abysmal[/b]\n"
+"Cave is 50% deeper"
+msgstr ""
+"{dot} [b]ก้นเหวนรก[/b]\n"
+"ถ้ำลึกขึ้น 50%"
+
+#. TRANSLATORS: Rescue 3.tres
+msgid "Rescue 3"
+msgstr "ช่วยชีวิต 3"
+
+#. TRANSLATORS: Rescue 4 Description.tres
+msgid ""
+"{dot} [b]Obsessed[/b]\n"
+"Worm attacks more often"
+msgstr ""
+"{dot} [b]คลั่งรัก[/b]\n"
+"หนอนจะโจมตีบ่อยขึ้น"
+
+#. TRANSLATORS: Rescue 4.tres
+msgid "Rescue 4"
+msgstr "ช่วยชีวิต 4"
+
+#. TRANSLATORS: Rescue 5 Description.tres
+msgid ""
+"{dot} [b]Stoked[/b]\n"
+"Concrete is Lava\n"
+"Hard Ice is Lava\n"
+"Ash Crust is Lava"
+msgstr ""
+"{dot} [b]เดือดพล่าน[/b]\n"
+"คอนกรีตกลายเป็นลาวา\n"
+"น้ำแข็งหนากลายเป็นลาวา\n"
+"เปลือกเถ้ากลายเป็นลาวา"
+
+#. TRANSLATORS: Rescue 5.tres
+msgid "Rescue 5"
+msgstr "ช่วยชีวิต 5"
+
+#. TRANSLATORS: Rescue 6 Description.tres
+msgid ""
+"{dot} [b]Hardened[/b]\n"
+"Foam is Concrete"
+msgstr ""
+"{dot} [b]แข็งตัว[/b]\n"
+"โฟมกลายเป็นคอนกรีต"
+
+#. TRANSLATORS: Rescue 6.tres
+msgid "Rescue 6"
+msgstr "ช่วยชีวิต 6"
+
+#. TRANSLATORS: Rescue 7 Description.tres
+msgid ""
+"{dot} [b]Relentless[/b]\n"
+"No revive idols or direct revives"
+msgstr ""
+"{dot} [b]ไร้ปรานี[/b]\n"
+"ไม่มีเทวรูปชุบชีวิต แถมชุบชีวิตโดยตรงก็ไม่ได้"
+
+#. TRANSLATORS: Rescue 7.tres
+msgid "Rescue 7"
+msgstr "ช่วยชีวิต 7"
+
+#. TRANSLATORS: Rescue Mode (Locked).tres
+msgid "Rescue Mode (Locked)"
+msgstr "โหมดช่วยชีวิต (ล็อก)"
+
+#. TRANSLATORS: Rescue Mode.tres
+msgid "Rescue Mode"
+msgstr "โหมดช่วยชีวิต"
+
+#. TRANSLATORS: Rescue The Dog Once.tres
+msgid "Rescue The Dog in Normal Mode"
+msgstr "ช่วยชีวิตน้องหมาในโหมดปกติ"
+
+#. TRANSLATORS: Rescue.tres
+msgid "Rescue"
+msgstr "ช่วยชีวิต"
+
+#. TRANSLATORS: Revive (Hold).tres
+msgid "Revive (Hold)"
+msgstr "ชุบชีวิต (กดค้าง)"
+
+#. TRANSLATORS: Revive All Players.tres
+msgid "Revive All Players"
+msgstr "ชุบชีวิตผู้เล่นทั้งหมด"
+
+#. TRANSLATORS: Revive Random Player.tres
+msgid "Revive Random Player"
+msgstr "ชุบชีวิตผู้เล่นแบบสุ่ม"
+
+#. TRANSLATORS: Revive.tres
+msgid "Revive"
+msgstr "ชุบชีวิต"
+
+#. TRANSLATORS: Rotate.tres
+msgid "Rotate"
+msgstr "หมุน"
+
+#. TRANSLATORS: Select Game Mode.tres
+msgid "Select Game Mode"
+msgstr "เลือกโหมดเกม"
+
+#. TRANSLATORS: Set Checkpoint.tres
+msgid "Set Checkpoint"
+msgstr "ตั้งค่าจุดเช็กพอยต์"
+
+#. TRANSLATORS: Shoot.tres
+msgid "Shoot"
+msgstr "ยิง"
+
+#. TRANSLATORS: Silly Bean.tres
+msgid "Silly Bean"
+msgstr "ถั่วสุ่มป่วง"
+
+#. TRANSLATORS: Silly Beans Pack.tres
+msgid "Silly Beans Pack"
+msgstr "แพ็กถั่วสุ่มป่วง"
+
+#. TRANSLATORS: Snack Box (Rare).tres
+msgid "Snack Box (Rare)"
+msgstr "กล่องขนม (หายาก)"
+
+#. TRANSLATORS: Snack Box.tres
+msgid "Snack Box"
+msgstr "กล่องขนม"
+
+#. TRANSLATORS: Soda Can.tres
+msgid "Soda Can"
+msgstr "กระป๋องโซดา"
+
+#. TRANSLATORS: Sprout Pod.tres
+msgid "Sprout Pod"
+msgstr "ฝักต้นอ่อน"
+
+#. TRANSLATORS: Start Game.tres
+msgid "Start Game"
+msgstr "เริ่มเกม"
+
+#. TRANSLATORS: Start Timer.tres
+msgid "Start Timer"
+msgstr "เริ่มตัวจับเวลา"
+
+#. TRANSLATORS: Start.tres
+#. Start2.tres
+msgid "Start"
+msgstr "เริ่ม"
+
+#. TRANSLATORS: Tasty Bomb.tres
+msgid "Cheese Bomb"
+msgstr "ระเบิดชีส"
+
+#. TRANSLATORS: Tennis Ball.tres
+msgid "Tennis Ball"
+msgstr "Tennis Ball"
+
+#. TRANSLATORS: Thumper.tres
+msgid "Thumper"
+msgstr "เครื่องทุบล่อหนอน"
+
+#. TRANSLATORS: Time Bomb.tres
+msgid "Time Bomb"
+msgstr "ระเบิดเวลา"
+
+#. TRANSLATORS: Toggle.tres
+msgid "Toggle"
+msgstr "สลับเปิด/ปิด"
+
+#. TRANSLATORS: Top.tres
+msgid "Top"
+msgstr "อันดับสูงสุด"
+
+#. TRANSLATORS: Toy Car.tres
+msgid "Toy Car"
+msgstr "รถของเล่น"
+
+#. TRANSLATORS: Trashcan.tres
+msgid "Trashcan"
+msgstr "ถังขยะ"
+
+#. TRANSLATORS: Treasure.tres
+msgid "Treasure"
+msgstr "สมบัติ"
+
+#. TRANSLATORS: Trine Bean.tres
+msgid "Trine Bean"
+msgstr "ถั่วสามแฉก"
+
+#. TRANSLATORS: UI Back.tres
+msgid "Back"
+msgstr "กลับ"
+
+#. TRANSLATORS: Weekly Challenge Mode (Locked).tres
+msgid "Weekly Challenge Mode (Locked)"
+msgstr "โหมดชาเลนจ์ประจำสัปดาห์ (ล็อก)"
+
+#. TRANSLATORS: Weekly Challenge Mode.tres
+msgid "Weekly Challenge Mode"
+msgstr "โหมดชาเลนจ์ประจำสัปดาห์"
+
+#. TRANSLATORS: Whistle.tres
+msgid "Whistle"
+msgstr "นกหวีด"
+
+#. TRANSLATORS: Your Best Friend.tres
+msgid "Your Best Friend"
+msgstr "เพื่อนซี้ของคุณ"
+
+#. TRANSLATORS: Your Rank.tres
+msgid "Your Rank"
+msgstr "อันดับของคุณ"
+
+#. TRANSLATORS: Zipline Launcher.tres
+msgid "Zipline Launcher"
+msgstr "ปืนยิงซิปไลน์"
+
+#. TRANSLATORS: Zipline.tres
+msgid "Zipline"
+msgstr "ซิปไลน์"
+
+#. TRANSLATORS: cosmetic_default_ears.tres
+msgid "Default Ears"
+msgstr "หูเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_default_eyebrows.tres
+msgid "Default Eyebrows"
+msgstr "คิ้วเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_default_eyelids.tres
+msgid "Default Eyelids"
+msgstr "เปลือกตาเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_default_eyes.tres
+msgid "Default Eyes"
+msgstr "ตาเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_default_hat.tres
+msgid "Default Hat"
+msgstr "หมวกเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_default_nose.tres
+msgid "Default Nose"
+msgstr "จมูกเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_default_pickaxe.tres
+msgid "Default Pickaxe"
+msgstr "อีเต้อเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_default_shirt.tres
+msgid "Default Shirt"
+msgstr "เสื้อเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_default_teeth.tres
+msgid "Default Teeth"
+msgstr "ฟันเริ่มต้น"
+
+#. TRANSLATORS: cosmetic_ears_02.tres
+#. cosmetic_ears_03.tres
+#. cosmetic_ears_04.tres
+#. cosmetic_ears_05.tres
+#. cosmetic_ears_06.tres
+#. cosmetic_ears_07.tres
+#. cosmetic_ears_08.tres
+#. cosmetic_ears_09.tres
+#. cosmetic_ears_10.tres
+#. cosmetic_ears_11.tres
+#. cosmetic_ears_12.tres
+#. cosmetic_ears_13.tres
+#. cosmetic_ears_14.tres
+#. cosmetic_ears_15.tres
+msgid "Ears {0}"
+msgstr "หู {0}"
+
+#. TRANSLATORS: cosmetic_eyebrows_02.tres
+#. cosmetic_eyebrows_03.tres
+#. cosmetic_eyebrows_04.tres
+#. cosmetic_eyebrows_05.tres
+#. cosmetic_eyebrows_06.tres
+#. cosmetic_eyebrows_07.tres
+#. cosmetic_eyebrows_08.tres
+#. cosmetic_eyebrows_09.tres
+#. cosmetic_eyebrows_10.tres
+#. cosmetic_eyebrows_11.tres
+#. cosmetic_eyebrows_12.tres
+#. cosmetic_eyebrows_13.tres
+#. cosmetic_eyebrows_14.tres
+msgid "Eyebrows {0}"
+msgstr "คิ้ว {0}"
+
+#. TRANSLATORS: cosmetic_eyelids_02.tres
+#. cosmetic_eyelids_03.tres
+#. cosmetic_eyelids_04.tres
+#. cosmetic_eyelids_05.tres
+#. cosmetic_eyelids_06.tres
+#. cosmetic_eyelids_07.tres
+#. cosmetic_eyelids_08.tres
+#. cosmetic_eyelids_09.tres
+#. cosmetic_eyelids_10.tres
+#. cosmetic_eyelids_11.tres
+#. cosmetic_eyelids_12.tres
+#. cosmetic_eyelids_13.tres
+#. cosmetic_eyelids_14.tres
+#. cosmetic_eyelids_15.tres
+#. cosmetic_eyelids_16.tres
+msgid "Eyelids {0}"
+msgstr "เปลือกตา {0}"
+
+#. TRANSLATORS: cosmetic_eyes_02.tres
+#. cosmetic_eyes_03.tres
+#. cosmetic_eyes_04.tres
+#. cosmetic_eyes_05.tres
+#. cosmetic_eyes_06.tres
+#. cosmetic_eyes_07.tres
+#. cosmetic_eyes_08.tres
+#. cosmetic_eyes_09.tres
+#. cosmetic_eyes_10.tres
+#. cosmetic_eyes_11.tres
+#. cosmetic_eyes_12.tres
+#. cosmetic_eyes_13.tres
+#. cosmetic_eyes_14.tres
+#. cosmetic_eyes_15.tres
+#. cosmetic_eyes_16.tres
+#. cosmetic_eyes_17.tres
+#. cosmetic_eyes_18.tres
+#. cosmetic_eyes_19.tres
+#. cosmetic_eyes_20.tres
+#. cosmetic_eyes_21.tres
+msgid "Eyes {0}"
+msgstr "ตา {0}"
+
+#. TRANSLATORS: cosmetic_hat_02.tres
+#. cosmetic_hat_03.tres
+#. cosmetic_hat_04.tres
+#. cosmetic_hat_05.tres
+#. cosmetic_hat_06.tres
+#. cosmetic_hat_07.tres
+#. cosmetic_hat_08.tres
+#. cosmetic_hat_09.tres
+#. cosmetic_hat_10.tres
+#. cosmetic_hat_11_clown.tres
+#. cosmetic_hat_12_lumber.tres
+#. cosmetic_hat_13_pixel.tres
+#. cosmetic_hat_14_king.tres
+#. cosmetic_hat_15_skater.tres
+#. cosmetic_hat_16_magic.tres
+#. cosmetic_hat_17_pirate.tres
+#. cosmetic_hat_18_reaper.tres
+#. cosmetic_hat_19_hair01.tres
+#. cosmetic_hat_20_jester.tres
+#. cosmetic_hat_21_bowler.tres
+#. cosmetic_hat_22_sprout.tres
+#. cosmetic_hat_23_halo.tres
+#. cosmetic_hat_24_bunny.tres
+#. cosmetic_hat_25_horns.tres
+#. cosmetic_hat_26_referee.tres
+#. cosmetic_hat_27_hair_homer.tres
+#. cosmetic_hat_28_hair_pigtails.tres
+#. cosmetic_hat_29_hair_ponytail.tres
+#. cosmetic_hat_30_hair_spacebuns.tres
+#. cosmetic_hat_31_hair_mohawk.tres
+#. cosmetic_hat_32_franken.tres
+msgid "Hat {0}"
+msgstr "หมวก {0}"
+
+#. TRANSLATORS: cosmetic_hat_demo.tres
+msgid "DEMOlition Crew Hat"
+msgstr "หมวกทีมรื้อถอน DEMO"
+
+#. TRANSLATORS: cosmetic_hat_headphones_nin.tres
+#. cosmetic_hat_headphones_ps.tres
+#. cosmetic_hat_headphones_xbox.tres
+msgid "Pre-Order Headset"
+msgstr "ชุดหูฟังสั่งซื้อล่วงหน้า"
+
+#. TRANSLATORS: cosmetic_hat_supporter.tres
+msgid "Fan #1 Hat"
+msgstr "หมวกแฟนพันธุ์แท้เบอร์ 1"
+
+#. TRANSLATORS: cosmetic_hat_supporter_dog.tres
+msgid "Dog Plushie Hat"
+msgstr "หมวกตุ๊กตาน้องหมา"
+
+#. TRANSLATORS: cosmetic_hat_tracker_caught.tres
+msgid "Tracker Hat (Players Caught)"
+msgstr "หมวกนับสถิติ (เพื่อนที่คว้าไว้ได้)"
+
+#. TRANSLATORS: cosmetic_hat_tracker_deaths.tres
+msgid "Tracker Hat (Deaths)"
+msgstr "หมวกนับสถิติ (จำนวนครั้งที่ตาย)"
+
+#. TRANSLATORS: cosmetic_hat_tracker_wins.tres
+msgid "Tracker Hat (Dog Rescues)"
+msgstr "หมวกนับสถิติ (ช่วยชีวิตน้องหมา)"
+
+#. TRANSLATORS: cosmetic_nose_02.tres
+#. cosmetic_nose_03.tres
+#. cosmetic_nose_04.tres
+#. cosmetic_nose_05.tres
+#. cosmetic_nose_06.tres
+#. cosmetic_nose_07.tres
+#. cosmetic_nose_08.tres
+#. cosmetic_nose_09.tres
+#. cosmetic_nose_10.tres
+#. cosmetic_nose_11.tres
+#. cosmetic_nose_12.tres
+#. cosmetic_nose_13.tres
+#. cosmetic_nose_14.tres
+#. cosmetic_nose_15.tres
+#. cosmetic_nose_16.tres
+#. cosmetic_nose_17.tres
+#. cosmetic_nose_18.tres
+#. cosmetic_nose_19.tres
+msgid "Nose {0}"
+msgstr "จมูก {0}"
+
+#. TRANSLATORS: cosmetic_pickaxe_02_balloon.tres
+#. cosmetic_pickaxe_03_axe.tres
+#. cosmetic_pickaxe_04_pixel.tres
+#. cosmetic_pickaxe_05_king.tres
+#. cosmetic_pickaxe_06_squeakyhammer.tres
+#. cosmetic_pickaxe_07_magical.tres
+#. cosmetic_pickaxe_08_anker.tres
+#. cosmetic_pickaxe_09_scythe.tres
+#. cosmetic_pickaxe_10.tres
+#. cosmetic_pickaxe_11_mjolnir.tres
+#. cosmetic_pickaxe_12_tennis.tres
+#. cosmetic_pickaxe_13_duster.tres
+#. cosmetic_pickaxe_14_laser.tres
+#. cosmetic_pickaxe_15_ice.tres
+#. cosmetic_pickaxe_16_cardboard.tres
+#. cosmetic_pickaxe_17_marshmallow.tres
+#. cosmetic_pickaxe_18_sword.tres
+#. cosmetic_pickaxe_19_pan.tres
+#. cosmetic_pickaxe_20_crowbar.tres
+#. cosmetic_pickaxe_21_lolly.tres
+#. cosmetic_pickaxe_22_scifi.tres
+#. cosmetic_pickaxe_23_cleaver.tres
+#. cosmetic_pickaxe_supporter.tres
+msgid "Pickaxe {0}"
+msgstr "อีเต้อ {0}"
+
+#. TRANSLATORS: cosmetic_shirt_02.tres
+#. cosmetic_shirt_03.tres
+#. cosmetic_shirt_04.tres
+#. cosmetic_shirt_05.tres
+#. cosmetic_shirt_06.tres
+#. cosmetic_shirt_07.tres
+#. cosmetic_shirt_08.tres
+#. cosmetic_shirt_10.tres
+#. cosmetic_shirt_11.tres
+#. cosmetic_shirt_12.tres
+#. cosmetic_shirt_13.tres
+#. cosmetic_shirt_14.tres
+#. cosmetic_shirt_15_clown.tres
+#. cosmetic_shirt_16_lumber.tres
+#. cosmetic_shirt_17_pixel.tres
+#. cosmetic_shirt_18_king.tres
+#. cosmetic_shirt_19_flames.tres
+#. cosmetic_shirt_20_magic.tres
+#. cosmetic_shirt_21_pirate.tres
+#. cosmetic_shirt_22_reaper.tres
+#. cosmetic_shirt_23.tres
+#. cosmetic_shirt_24.tres
+#. cosmetic_shirt_25.tres
+#. cosmetic_shirt_26.tres
+#. cosmetic_shirt_27.tres
+#. cosmetic_shirt_28.tres
+#. cosmetic_shirt_29.tres
+#. cosmetic_shirt_30.tres
+#. cosmetic_shirt_32.tres
+#. cosmetic_shirt_33_franken.tres
+#. cosmetic_shirt_34_pumpkin.tres
+msgid "Shirt {0}"
+msgstr "เสื้อ {0}"
+
+#. TRANSLATORS: cosmetic_shirt_09.tres
+msgid "Avatar Shirt"
+msgstr "เสื้อลายอวาตาร์"
+
+#. TRANSLATORS: cosmetic_shirt_31.tres
+msgid "Flag Shirt"
+msgstr "เสื้อลายธง"
+
+#. TRANSLATORS: cosmetic_shirt_creator_badger.tres
+msgid "Badger Pride Shirt"
+msgstr "Badger Pride Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_be_kinder.tres
+msgid "Be Kinder Shirt"
+msgstr "Be Kinder Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_moogle.tres
+msgid "Alaric Shirt"
+msgstr "เสื้อลาย Alaric"
+
+#. TRANSLATORS: cosmetic_shirt_creator_ourda.tres
+msgid "Ourda Shirt"
+msgstr "Ourda Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_demo.tres
+msgid "DEMOlition Crew Shirt"
+msgstr "เสื้อทีมรื้อถอน DEMO"
+
+#. TRANSLATORS: cosmetic_shirt_supporter.tres
+msgid "Fan #1 Shirt"
+msgstr "เสื้อแฟนพันธุ์แท้เบอร์ 1"
+
+#. TRANSLATORS: cosmetic_shirt_supporter_fine.tres
+msgid "This Is Fine Shirt"
+msgstr "เสื้อ This Is Fine"
+
+#. TRANSLATORS: cosmetic_teeth_02.tres
+#. cosmetic_teeth_03.tres
+#. cosmetic_teeth_04.tres
+#. cosmetic_teeth_05.tres
+#. cosmetic_teeth_06.tres
+#. cosmetic_teeth_07.tres
+#. cosmetic_teeth_08.tres
+#. cosmetic_teeth_09.tres
+#. cosmetic_teeth_10.tres
+#. cosmetic_teeth_11.tres
+#. cosmetic_teeth_12.tres
+#. cosmetic_teeth_13.tres
+#. cosmetic_teeth_14.tres
+#. cosmetic_teeth_15.tres
+msgid "Teeth {0}"
+msgstr "ฟัน {0}"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "A ball for a friend"
+msgstr "ลูกบอลให้เพื่อนซี้"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "Bring your dog a ball"
+msgstr "เอาลูกบอลไปให้น้องหมาของคุณ"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Good aim"
+msgstr "เล็งแม่นใช้ได้"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Hit a bat with something"
+msgstr "เอาอะไรก็ได้ฟาดค้างคาว"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Fetch!"
+msgstr "คาบมา!"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Catch another player 50 times"
+msgstr "คว้าตัวผู้เล่นคนอื่น 50 ครั้ง"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Good job!"
+msgstr "เก่งมาก!"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Finish a challenge run"
+msgstr "เล่นจบโหมดท้าทายหนึ่งรอบ"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Cheese Strings"
+msgstr "ชีสยืดเป็นเส้น"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Use a Sprout Pod on cheese"
+msgstr "ใช้ฝักต้นอ่อนกับชีส"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Golden Retriever"
+msgstr "ผู้คืนชีพนักล่าทองคำ"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Collect 20000 gold coins"
+msgstr "เก็บสะสม 20,000 เหรียญทอง"
+
+#. TRANSLATORS: stats_demo_win_fast.tres
+msgid "Complete the demo within 25mins"
+msgstr "เคลียร์เดโมภายใน 25 นาที"
+
+#. TRANSLATORS: stats_demo_win_no_eating.tres
+msgid "Complete the demo without eating anything"
+msgstr "เคลียร์เดโมโดยไม่กินอะไรเลย"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Hobbyist shoveler"
+msgstr "นักขุดมือสมัครเล่น"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Descend 2000m in total"
+msgstr "ลงถ้ำลึกสะสมรวม 2,000 ม."
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Professional digger"
+msgstr "นักขุดมืออาชีพ"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Descend 5000m in total"
+msgstr "ลงถ้ำลึกสะสมรวม 5,000 ม."
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Master caver"
+msgstr "นักขุดขั้นเทพ"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Descend 10000m in total"
+msgstr "ลงถ้ำลึกสะสมรวม 10,000 ม."
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Boom"
+msgstr "บึ้ม"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Die from an explosion 50 times"
+msgstr "ตายจากแรงระเบิด 50 ครั้ง"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Pupsicle"
+msgstr "ไอติมตูบ"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Eat 5 Freeze Pops in a single run"
+msgstr "กินฟรีซป๊อบ 5 ครั้งในรอบเดียว"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Hair of the dog"
+msgstr "ดื่มแก้แฮงก์"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Drink 5 Grape Juices in a single run"
+msgstr "ดื่มน้ำองุ่น 5 ครั้งในรอบเดียว"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Parkour"
+msgstr "พากัวร์!"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Save a bad fall with foam"
+msgstr "รอดจากการร่วงลงมาด้วยโฟม"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Walk (under) the park"
+msgstr "เดินเล่น (ใต้) สวนชิลๆ"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Finish Dirt Cave"
+msgstr "ผ่านถ้ำดิน"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Cold nose"
+msgstr "จมูกเย็นเฉียบ"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Finish Ice Cave"
+msgstr "ผ่านถ้ำน้ำแข็ง"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Hot Dog"
+msgstr "หอนระอุ"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Finish Lava Cave"
+msgstr "ผ่านถ้ำลาวา"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Ruff day"
+msgstr "หมดสภาพหมา"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Reach the end of the last cave with less than 5% health"
+msgstr "ไปถึงสุดทางถ้ำสุดท้ายโดยเหลือพลังชีวิตน้อยกว่า 5%"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Underdog"
+msgstr "หมาพื้นๆ (และใต้ดิน)"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Rescue the dog in normal mode"
+msgstr "ช่วยชีวิตน้องหมาในโหมดปกติ"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Digging for treasure"
+msgstr "ขุดหาสมบัติ"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Finish a run with treasure"
+msgstr "เล่นจบหนึ่งรอบพร้อมสมบัติ"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Flump"
+msgstr "แหมะ!"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Stick a Boom Stick to a player"
+msgstr "แปะแท่งบึ้มใส่ผู้เล่น"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "All the treats"
+msgstr "เหมาหมดขนมหมา"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "Heal yourself by 500HP in one session"
+msgstr "ฟื้นฟูพลังชีวิตให้ตัวเอง 500 HP ในหนึ่งเซสชัน"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Who ordered all of this?"
+msgstr "ใครสั่งของมาเยอะแยะเนี่ย?"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Open 50 packages in a single run"
+msgstr "เปิด 50 กล่องพัสดุในรอบการเล่นเดียว"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Hungry Rescue"
+msgstr "ช่วยเพื่อนผู้หิวโหย"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Finish Rescue 1"
+msgstr "จบภารกิจช่วยชีวิต 1"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Fragile Rescue"
+msgstr "ช่วยเพื่อนผู้เปราะบาง"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Finish Rescue 2"
+msgstr "จบภารกิจช่วยชีวิต 2"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Abysmal Rescue"
+msgstr "ช่วยเพื่อนจากก้นเหวนรก"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Finish Rescue 3"
+msgstr "จบภารกิจช่วยชีวิต 3"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Obsessed Rescue"
+msgstr "ช่วยเพื่อนผู้หมกมุ่น"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Finish Rescue 4"
+msgstr "จบภารกิจช่วยชีวิต 4"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Stoked Rescue"
+msgstr "ช่วยเพื่อนสายไฮป์"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Finish Rescue 5"
+msgstr "จบภารกิจช่วยชีวิต 5"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Hardened Rescue"
+msgstr "ช่วยเพื่อนสายแข็ง"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Finish Rescue 6"
+msgstr "จบภารกิจช่วยชีวิต 6"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Relentless Rescue"
+msgstr "ช่วยเพื่อนผู้ไม่ยอมอ่อนข้อ"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Finish Rescue 7"
+msgstr "จบภารกิจช่วยชีวิต 7"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Retriever"
+msgstr "ผู้คืนชีพ"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Revive other players directly 25 times"
+msgstr "ชุบชีวิตผู้เล่นคนอื่นๆ โดยตรง 25 ครั้ง"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "A dog's life"
+msgstr "ชีวิตหมาๆ"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "Get revived by an idol 5 times"
+msgstr "เทวรูปชุบชีวิตให้ 5 ครั้ง"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "It's dark down there"
+msgstr "ข้างล่างนั้นมืดตึ๊ดตื๋อเลย"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "Throw 1000 Glowsticks"
+msgstr "ขว้าง 1,000 แท่งเรืองแสง"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Zoomies"
+msgstr "บ้าพลัง"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Finish the game within 1 hour"
+msgstr "เล่นจบเกมภายใน 1 ชั่วโมง"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Deworming"
+msgstr "ถ่ายพยาธิ"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Chase off the worm 10 times"
+msgstr "ไล่หนอนไป 10 ครั้ง"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Nice try"
+msgstr "พยายามได้ดี"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Try to damage the worm"
+msgstr "ลองทำดาเมจใส่หนอน"
+
+#. TRANSLATORS: Input Action
+msgid "Move Left"
+msgstr "ไปซ้าย"
+
+#. TRANSLATORS: Input Action
+msgid "Move Right"
+msgstr "ไปขวา"
+
+#. TRANSLATORS: Input Action
+msgid "Move Forward"
+msgstr "ไปข้างหน้า"
+
+#. TRANSLATORS: Input Action
+msgid "Move Backward"
+msgstr "ไปข้างหลัง"
+
+#. TRANSLATORS: Input Action
+msgid "Use / Eat (hold)"
+msgstr "ใช้ / กิน (กดค้าง)"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint Toggle"
+msgstr "สลับเปิด/ปิดวิ่งเร็ว"
+
+#. TRANSLATORS: Input Action
+msgid "Drop / Throw (hold)"
+msgstr "ทิ้ง / ขว้าง (กดค้าง)"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Previous Player"
+msgstr "ส่องผู้เล่นคนก่อนหน้า"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Next Player"
+msgstr "ส่องผู้เล่นคนถัดไป"
+
+#. TRANSLATORS: Input Action
+msgid "Look Left"
+msgstr "มองซ้าย"
+
+#. TRANSLATORS: Input Action
+msgid "Look Right"
+msgstr "มองขวา"
+
+#. TRANSLATORS: Input Action
+msgid "Look Up"
+msgstr "มองบน"
+
+#. TRANSLATORS: Input Action
+msgid "Look Down"
+msgstr "มองล่าง"
+
+#. TRANSLATORS: Input Action
+msgid "Catch (hold)"
+msgstr "คว้าตัว (กดค้าง)"
+
+#. TRANSLATORS: Input Action
+msgid "Catch Toggle"
+msgstr "สลับเปิด/ปิดคว้าตัว"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Next"
+msgstr "เลือกไอเทมถัดไป"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Previous"
+msgstr "เลือกไอเทมก่อนหน้า"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 1"
+msgstr "เลือกไอเทม 1"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 2"
+msgstr "เลือกไอเทม 2"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 3"
+msgstr "เลือกไอเทม 3"
+
+#. TRANSLATORS: Input Action
+msgid "Item Stash"
+msgstr "เก็บไอเทมทั้งหมด"
+
+#. TRANSLATORS: Input Action
+msgid "Use Pickaxe"
+msgstr "ใช้อีเต้อ"
+
+#. TRANSLATORS: Input Action
+msgid "Ping A Point"
+msgstr "ปิงตำแหน่ง"
+
+#. TRANSLATORS: Input Action
+msgid "Squeeze Dog Toy"
+msgstr "บีบของเล่นน้องหมา"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom In"
+msgstr "ซูมเข้าขณะส่อง"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom Out"
+msgstr "ซูมออกขณะส่อง"
+
+#. TRANSLATORS: Input Action
+msgid "Hide Hud"
+msgstr "ซ่อน HUD"
+
+msgid "Host Game"
+msgstr "สร้างห้องเกม"
+
+msgid "Join Game"
+msgstr "เข้าร่วมเกม"
+
+msgid "Play Offline"
+msgstr "เล่นออฟไลน์"
+
+msgid "Options"
+msgstr "ตัวเลือก"
+
+msgid "Mods"
+msgstr "ม็อด"
+
+msgid "Credits"
+msgstr "เครดิต"
+
+msgid "Quit Game"
+msgstr "ออกจากเกม"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid ""
+"Ideally, the player with the best PC and internet connection should host"
+msgstr "แนะนำให้ผู้เล่นที่มีสเปกคอมพิวเตอร์และการเชื่อมต่ออินเทอร์เน็ตดีที่สุดเป็นคนสร้างห้องเกม"
+
+msgid ""
+"[font_size=92][b][color=EFE69C]Beans & Gadgets[/color][/b][/font_size]\n"
+"[b]Update[/b]\n"
+"[font_size=48]\n"
+"Silly Beans!\n"
+"Taste all 12  [b][color=EFE69C]Silly Bean[/color][/b] flavors! Every flavor "
+"comes with its own silly effect!\n"
+"\n"
+"Go Go Gadgets!\n"
+"Introducing 3 brand new high tech items: The [b][color=EFE69C]Grapple Hook, "
+"Nail Gun [/color][/b]and the [b][color=EFE69C]Pocket Bubble![/color][/b]\n"
+"\n"
+"Choose Your Weapon!\n"
+"The third [b][color=EFE69C]gumball machine[/color][/b] just got a refill of "
+"all new [b][color=EFE69C]pickaxes![/color][/b] \n"
+"[/font_size]"
+msgstr ""
+"[font_size=92][b][color=EFE69C]ถั่วและแก็ตเจ็ต[/color][/b][/font_size]\n"
+"[b]อัปเดตใหม่[/b]\n"
+"[font_size=48]\n"
+"ถั่วสุ่มป่วงแบบจัดเต็ม!\n"
+"มาลิ้มลอง[b][color=EFE69C]ถั่วสุ่มป่วง[/color][/b]กันให้ครบทั้ง 12 รสชาติ! "
+"เพราะแต่ละรสมาพร้อมเอฟเฟกต์สุดป่วงในแบบฉบับของตัวเอง!\n"
+"\n"
+"แก็ตเจ็ตพร้อมลุย!\n"
+"ขอแนะนำ 3 ไอเทมใหม่สุดล้ำ ทั้ง[b][color=EFE69C]ตะขอเกี่ยว ปืนตะปู [/color][/b]และ[b]"
+"[color=EFE69C]ฟองสบู่พกพา![/color][/b]\n"
+"\n"
+"เลือกอาวุธคู่ใจของคุณ!\n"
+"ใน[b][color=EFE69C]ตู้กัมบอล[/color][/b]ตู้ที่สามเพิ่งมี[b][color=EFE69C]อีเต้อ[/"
+"color]โฉมใหม่มาเติมสต็อกให้แบบฉ่ำๆ[/b] \n"
+"[/font_size]"
+
+msgid "Save Current"
+msgstr "บันทึกชุดปัจจุบัน"
+
+msgid "§Cosmetic Name"
+msgstr "§Cosmetic Name"
+
+msgid "§Achievement Name"
+msgstr "§Achievement Name"
+
+msgid "§Achievement text goes here. This tells you how to unlock something."
+msgstr "§Achievement text goes here. This tells you how to unlock something."
+
+msgid "§10/50"
+msgstr "§10/50"
+
+msgid "Not In Demo!"
+msgstr "ไม่มีในตัวเดโม!"
+
+msgid "Enter Code"
+msgstr "กรอกโค้ด"
+
+msgid "CODE"
+msgstr "โค้ด"
+
+msgid "Apply"
+msgstr "ใช้งาน"
+
+msgid "Good Luck Next Time"
+msgstr "คราวหน้ายังมีหวัง"
+
+msgid "Congratulations"
+msgstr "ยินดีด้วย"
+
+msgid "You Reached"
+msgstr "คุณลงไปลึกถึง"
+
+msgid "§123 m"
+msgstr "§123 m"
+
+msgid "§404 ft"
+msgstr "§404 ft"
+
+msgid "Mode"
+msgstr "โหมด"
+
+msgid "§Standard"
+msgstr "§Standard"
+
+msgid "Time"
+msgstr "เวลา"
+
+msgid "§00:24:33.000"
+msgstr "§00:24:33.000"
+
+msgid "Weekly Rank"
+msgstr "อันดับประจำสัปดาห์"
+
+msgid "§1212"
+msgstr "§1212"
+
+msgid "Weekly Best"
+msgstr "ดีที่สุดประจำสัปดาห์"
+
+msgid "Numbers"
+msgstr "ตัวเลขสถิติ"
+
+msgid "Deaths"
+msgstr "จำนวนครั้งที่ตาย"
+
+msgid "Players Caught"
+msgstr "เพื่อนที่คว้าไว้ได้"
+
+msgid "Players Revived Directly"
+msgstr "ชุบชีวิตผู้เล่นโดยตรง"
+
+msgid "Total Damage Taken"
+msgstr "ดาเมจที่ได้รับทั้งหมด"
+
+msgid "Total Amount Healed"
+msgstr "ฟื้นฟูพลังชีวิตทั้งหมด"
+
+msgid "Packages Opened"
+msgstr "กล่องพัสดุที่เปิด"
+
+msgid "GIF"
+msgstr "บันทึก GIF"
+
+msgid "Gold Collected"
+msgstr "ทองคำที่เก็บสะสม"
+
+msgid "Treasures Collected"
+msgstr "สมบัติที่เก็บสะสม"
+
+msgid "Rescue Bonus"
+msgstr "โบนัสช่วยชีวิต"
+
+msgid "Gold Coins"
+msgstr "เหรียญทองคำ"
+
+msgid "§100"
+msgstr "§100"
+
+msgid "Achievements"
+msgstr "ความสำเร็จ"
+
+msgid "Quick Restart"
+msgstr "รีสตาร์ทด่วน"
+
+msgid "Main Menu"
+msgstr "เมนูหลัก"
+
+msgid "Login Twitch"
+msgstr "ล็อกอิน Twitch"
+
+msgid "Login Youtube"
+msgstr "ล็อกอิน Youtube"
+
+msgid "Login Discord"
+msgstr "ล็อกอิน Discord"
+
+msgid "Players"
+msgstr "ผู้เล่น"
+
+msgid "§3/16"
+msgstr "§3/16"
+
+msgid "Voice Input Device"
+msgstr "อุปกรณ์อินพุตเสียง"
+
+msgid "Lobby Code"
+msgstr "โค้ดล็อบบี้"
+
+msgid "Copy"
+msgstr "คัดลอก"
+
+msgid "$LOBBY"
+msgstr "$LOBBY"
+
+msgid "Continue"
+msgstr "ไปต่อ"
+
+msgid "Wishlist!"
+msgstr "เพิ่มใน Wishlist!"
+
+msgid "Unstuck"
+msgstr "แก้ติดบั๊ก"
+
+msgid "100"
+msgstr "100"
+
+msgid "Now Watching"
+msgstr "กำลังดู"
+
+msgid "Point"
+msgstr "ชี้"
+
+msgid "Think"
+msgstr "คิด"
+
+msgid "PARK RULES"
+msgstr "กฎของสวน"
+
+msgid ""
+"Keep your friends close!\n"
+"Use your squeaky toy to call \n"
+"for your dog and other players"
+msgstr ""
+"เกาะกลุ่มกับเพื่อนไว้!\n"
+"บีบของเล่นเพื่อส่งเสียงเรียก\n"
+"น้องหมาและเพื่อนร่วมทีม"
+
+msgid ""
+"Keep the park clean!\n"
+"Dig through the ground and destroy\n"
+"obstacles with your pickaxe"
+msgstr ""
+"ช่วยกันรักษาความสะอาดสวน!\n"
+"ใช้อีเต้อขุดทะลวงพื้นดินและ\n"
+"ทำลายสิ่งกีดขวางให้สิ้นซาก"
+
+msgid ""
+"Lookout for other visitors!\n"
+"Talk to each other and find the best way down.\n"
+"Catch your friends when they fall"
+msgstr ""
+"คอยระวังให้เพื่อนร่วมทางด้วย!\n"
+"พูดคุยสื่อสารกันเพื่อหาทางลงที่ดีที่สุด\n"
+"และคอยคว้าตัวเพื่อนไว้เวลาที่พวกเขาพลาด"
+
+msgid ""
+"Safety First!\n"
+"Beware of sudden drops and\n"
+"use glowsticks to light your way"
+msgstr ""
+"ปลอดภัยไว้ก่อน!\n"
+"ระวังทางลาดชันกะทันหันและ\n"
+"ใช้แท่งเรืองแสงส่องนำทาง"
+
+msgid "Thanks for playing!"
+msgstr "ขอบคุณที่มาเล่นด้วยกัน!"
+
+msgid ""
+"At launch, the full game will include\n"
+"\n"
+"[ul]\n"
+"More biomes\n"
+"[ul]Ice Cave and Lava Cave for now[/ul]\n"
+"More materials & hazards\n"
+"[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+"More items\n"
+"Achievements & Cosmetics\n"
+"[/ul]"
+msgstr ""
+"เมื่อเกมตัวเต็มเปิดตัว จะมีคอนเทนต์เพิ่มเติมได้แก่ \n"
+"\n"
+"[ul]\n"
+"ไบโอมใหม่ๆ \n"
+"[ul]เบื้องต้นจะมีถ้ำน้ำแข็งและถ้ำลาวา[/ul]\n"
+"วัสดุและอันตรายใหม่ๆ \n"
+"[ul]น้ำแข็ง, ลาวา, กับระเบิด, วัตถุระเบิด, หินออบซิเดียน ฯลฯ[/ul]\n"
+"ไอเทมใหม่ๆ\n"
+"ความสำเร็จและไอเทมแต่งตัว\n"
+"[/ul]"
+
+msgid "Wishlist Pratfall on Steam!"
+msgstr "เพิ่ม Pratfall ใน Wishlish บน Steam เลย!"
+
+msgid "Exporting"
+msgstr "กำลังส่งออก"
+
+msgid ""
+"[color=yellow]Warning: Mods can run custom code on your computer. Only "
+"install mods from creators you trust. The developers of this game are not "
+"responsible for mods or their behavior.[/color]"
+msgstr ""
+"[color=yellow]คำเตือน: ม็อดอาจมีการรันโค้ดภายนอกบนเครื่องของคุณ "
+"ควรติดตั้งม็อดจากครีเอเตอร์ที่เชื่อถือได้เท่านั้น ทั้งนี้ "
+"ผู้พัฒนาเกมนี้ไม่มีส่วนรับผิดชอบต่อความเสียหายหรือพฤติกรรมใดๆ ของม็อด[/color]"
+
+msgid "Open Steam Workshop"
+msgstr "เปิดเวิร์กช็อปบน Steam"
+
+msgid ""
+"[color=orange][b]Health and Safety Warning[/b][/color]\n"
+"\n"
+"This game includes flashing lights, visual effects, or patterns that may "
+"trigger seizures in individuals with photosensitive epilepsy.\n"
+"\n"
+"If you experience any discomfort while playing, please stop immediately and "
+"seek medical advice."
+msgstr ""
+"[color=orange][b]คำเตือนด้านสุขภาพและความปลอดภัย[/b][/color]\n"
+"\n"
+"เกมนี้ประกอบด้วยแสงกะพริบ เอฟเฟกต์ภาพ "
+"หรือรูปแบบแสงที่อาจกระตุ้นอาการชักในผู้ป่วยโรคลมชักที่ไวต่อแสง\n"
+"\n"
+"หากคุณมีอาการผิดปกติระหว่างเล่นเกม โปรดหยุดเล่นทันทีและไปพบแพทย์"
+
+msgid "§Binding"
+msgstr "§Binding"
+
+msgid "Restore"
+msgstr "คืนค่า"
+
+msgid "Successful!"
+msgstr "สำเร็จ!"
+
+msgid "Unlocked"
+msgstr "ปลดล็อกแล้ว"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid ""
+"Multiple biomes.\n"
+"Generates a new\n"
+"cave every run."
+msgstr ""
+"หลากหลายไบโอม\n"
+"สร้างถ้ำใหม่ไม่ซ้ำกัน\n"
+"ในทุกรอบการเล่น"
+
+msgid "Rescue Effects:"
+msgstr "เอฟเฟกต์ช่วยชีวิต:"
+
+msgid ""
+"[b]Persistent[/b]\n"
+"Previous rescue effects remain"
+msgstr ""
+"[b]คงอยู่ถาวร[/b]\n"
+"เอฟเฟกต์จากการช่วยชีวิตในรอบก่อนหน้าจะยังคงอยู่"
+
+msgid "Rewards"
+msgstr "รางวัล"
+
+msgid "§This is a notification"
+msgstr "§This is a notification"
+
+msgid "Cosmetic Unlocked"
+msgstr "ปลดล็อกไอเทมแต่งตัวแล้ว"
+
+msgid ""
+"Beans & Gadgets\n"
+"Update"
+msgstr ""
+"ถั่วและแก็ตเจ็ต\n"
+"อัปเดตใหม่"
+
+msgid "Network Selection"
+msgstr "เลือกเครือข่าย"
+
+msgid "Choose how the game connects to other players."
+msgstr "เลือกวิธีที่ตัวเกมจะเชื่อมต่อกับผู้เล่นอื่น"
+
+msgid "Steam"
+msgstr "Steam"
+
+msgid "Recommended"
+msgstr "แนะนำ"
+
+msgid "Best choice for most players."
+msgstr "ตัวเลือกที่ดีที่สุดสำหรับผู้เล่นส่วนใหญ่"
+
+msgid "EOS"
+msgstr "EOS"
+
+msgid "Alternative"
+msgstr "ทางเลือก"
+
+msgid "Try this if Steam connections aren't working."
+msgstr "ลองใช้ตัวเลือกนี้หากการเชื่อมต่อผ่าน Steam มีปัญหา"
+
+msgid "Failed to Connect to Servers"
+msgstr "เชื่อมต่อกับเซิร์ฟเวอร์ไม่สำเร็จ"
+
+msgid "Join A Game"
+msgstr "เข้าร่วมเกม"
+
+msgid "How do you want to join?"
+msgstr "คุณต้องการเข้าร่วมด้วยวิธีใด?"
+
+msgid "Join a Steam friend"
+msgstr "เข้าร่วมผ่านเพื่อนใน Steam"
+
+msgid "Open Friends List"
+msgstr "เปิดรายชื่อเพื่อน"
+
+msgid "Join anyone with a lobby code"
+msgstr "เข้าร่วมด้วยโค้ดล็อบบี้"
+
+msgid "Join"
+msgstr "เข้าร่วม"
+
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "§Button Options"
+msgstr "§Button Options"
+
+msgid "Unblock"
+msgstr "เลิกบล็อค"
+
+msgid "Report Player"
+msgstr "รายงานผู้เล่น"
+
+msgid "Description"
+msgstr "คำอธิบาย"
+
+msgid "Send Report"
+msgstr "ส่งรายงาน"
+
+msgid "Pratfall"
+msgstr "Pratfall"

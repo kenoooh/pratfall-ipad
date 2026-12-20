@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bmovuiojdb3o0"]
+
+[ext_resource type="Texture2D" uid="uid://du3w4pxnrfoch" path="res://assets/textures/snow_a.png" id="1"]
+
+[resource]
+resource_name = "park_path_material"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0.2161969, 0.31357998, 0.3787062, 1)
+albedo_texture = ExtResource("1")
+uv1_scale = Vector3(2, 0.2, 0.2)

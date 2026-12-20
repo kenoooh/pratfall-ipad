@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://dkojkoasqi63g"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Resource" uid="uid://ck05xjtovnidi" path="res://data/gameplay_tags/stats_gameplay_win.tres" id="2"]
+[ext_resource type="Script" uid="uid://b6xwynopxaau1" path="res://scripts/stats/StatsRuntimeBehavior_ProgressionLevel.cs" id="3"]
+[ext_resource type="Texture2D" uid="uid://dfbddls8ptna8" path="res://assets/sprites/achievements/abysmal.png" id="4"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_v1441"]
+script = ExtResource("1")
+SteamAchievementId = "FINISH_RESCUE_3"
+Ps5TrophyId = 28
+GdkAchievementId = "28"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_ksti6"]
+script = ExtResource("3")
+DifficultyLevel = 5
+EventTag = ExtResource("2")
+ToDisqualify = []
+IsSpecificEntity = false
+
+[resource]
+script = ExtResource("5")
+PersistentId = "ID_STATS_PROGRESSION_3"
+Name = "Abysmal Rescue"
+Description = "Finish Rescue 3"
+Icon = ExtResource("4")
+BehaviorType = SubResource("Resource_ksti6")
+ShowProgressbarIfAvailable = false
+Achievement = SubResource("Resource_v1441")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

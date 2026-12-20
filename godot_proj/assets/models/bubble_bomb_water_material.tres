@@ -1,0 +1,40 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bxsyuc7hxdpfs"]
+
+[ext_resource type="Shader" uid="uid://34r6vhkv63sc" path="res://shaders/water_bubble_shader.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://qho54vtqf42m" path="res://assets/textures/water_01_n.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://gdxdpmux6768" path="res://assets/textures/water_01_r.png" id="3"]
+
+[resource]
+resource_name = "bubble_bomb_water_material"
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/wave = ExtResource("3")
+shader_parameter/wave_height_scale = 0.03
+shader_parameter/wave_noise_scale = 0.2
+shader_parameter/wave_move_direction = Vector2(0, 1)
+shader_parameter/wave_time_scale = 0.15
+shader_parameter/flow_time_scale = -0.3
+shader_parameter/albedo = Color(0.48561013, 0.93389386, 1.353256, 0.5137255)
+shader_parameter/texture_albedo = null
+shader_parameter/albedo_texture_size = Vector2i(0, 0)
+shader_parameter/point_size = 1.0000000149012
+shader_parameter/roughness = 0.1150000054625
+shader_parameter/texture_metallic = null
+shader_parameter/metallic_texture_channel = Vector4(1, 0, 0, 0)
+shader_parameter/texture_roughness = ExtResource("3")
+shader_parameter/specular = 0.499999988824
+shader_parameter/metallic = 0.0
+shader_parameter/texture_refraction = null
+shader_parameter/refraction = 0.4000000665000001
+shader_parameter/refraction_texture_channel = Vector4(0, 0, 0, 0)
+shader_parameter/texture_normal = ExtResource("2")
+shader_parameter/normal_scale = 6.959001090552501
+shader_parameter/rim = 0.61999998614176
+shader_parameter/rim_tint = 0.0
+shader_parameter/texture_rim = null
+shader_parameter/uv1_blend_sharpness = 1.0000000475
+shader_parameter/uv1_scale = Vector3(5, 10, 5)
+shader_parameter/uv1_offset = Vector3(0, 0, 0)
+shader_parameter/uv2_scale = Vector3(1, 1, 1)
+shader_parameter/uv2_offset = Vector3(0, 0, 0)

@@ -1,0 +1,352 @@
+[gd_scene format=3 uid="uid://jtc2h4usplyr"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://bvka64tb55ujx" path="res://data/localization/localized_strings/Splash Berry.tres" id="4"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://dr7wsmy1pxtu1" path="res://assets/icons/interactable_grenade_water.png" id="7"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="8"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="9"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="10"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://bhim8ygxivgnn" path="res://scripts/gameplay/components/InteractableSpinComponent.cs" id="14"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="15"]
+[ext_resource type="Script" uid="uid://c5maf0u88xijn" path="res://scripts/gameplay/components/ChangeMaterialContinuouslyComponent.cs" id="16"]
+[ext_resource type="Resource" uid="uid://ckdl2ccbvv32" path="res://materials/8_material_lava.tres" id="17"]
+[ext_resource type="Resource" uid="uid://b51qfc1tx7q1b" path="res://materials/9_material_obsidian.tres" id="18"]
+[ext_resource type="AudioStream" uid="uid://b26pe7lsi7r41" path="res://assets/audio/pickaxe/bricks_c.wav" id="19"]
+[ext_resource type="AudioStream" uid="uid://ckpesd45aho5y" path="res://assets/audio/pickaxe/bricks_d.wav" id="20"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="21"]
+[ext_resource type="PackedScene" uid="uid://cmx0em7hn12dh" path="res://prefabs/lava_water_splash_particles.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://bfjp8i5otyjhj" path="res://assets/models/splash_berry.glb" id="23"]
+[ext_resource type="Script" uid="uid://cwookh3rcb33g" path="res://scripts/gameplay/components/InteractableParticleComponent.cs" id="24"]
+[ext_resource type="Texture2D" uid="uid://cqq834du0c1fy" path="res://assets/sprites/circle_filled.svg" id="25"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="26"]
+[ext_resource type="Script" uid="uid://deag1ladkjapl" path="res://scripts/gameplay/components/InteractableAudioPlayerComponent.cs" id="27"]
+[ext_resource type="AudioStream" uid="uid://dxrxnro2ylq8m" path="res://assets/audio/items/foam_splash.wav" id="28"]
+[ext_resource type="Script" uid="uid://dklr027uycmcw" path="res://scripts/gameplay/components/ChangeLightOverTimeComponent.cs" id="29"]
+[ext_resource type="Script" uid="uid://dc7kj1g2u08ji" path="res://scripts/gameplay/components/InteractableNodeVisibilityComponent.cs" id="30"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="31"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ga2sa"]
+points = PackedVector3Array(-3.4734607e-05, 0.0017147213, -0.1723946, -3.4734607e-05, 0.04763122, -0.16434002, 0.072650224, 0.0008274466, -0.16328646, -3.4734607e-05, -0.047279514, -0.1638982, -0.072719686, 0.0008274466, -0.16328646, -3.4734607e-05, 0.093880445, -0.13405885, 0.06899683, 0.048241213, -0.15506195, -0.06903151, 0.048241213, -0.15506195, 0.12609401, 0.048241213, -0.113565534, 0.13277447, 0.0008274466, -0.11958099, 0.12578085, -0.04974725, -0.113293655, 0.06882286, -0.04974725, -0.15465412, -3.4734607e-05, -0.096911475, -0.13405885, -0.068857536, -0.04974725, -0.15465412, -0.12581554, -0.04974725, -0.113293655, -0.13280916, 0.0008274466, -0.11958099, -0.12612867, 0.048241213, -0.113565534, -0.038691014, 0.14606333, -0.08671692, 0.038482368, 0.14609104, -0.08671692, 0.070388585, 0.14609104, -0.063538745, -0.07063204, 0.14606333, -0.063538745, 0.12745097, 0.093880445, -0.041448116, 0.15626052, 0.04763122, -0.050794147, 0.16395003, 0.0017147213, -0.053309083, 0.15584299, -0.047279514, -0.050658204, 0.12745097, -0.096911475, -0.041448116, 0.099580884, -0.096911475, -0.08970765, 0.054487675, -0.096911475, -0.12246977, 0.029470682, -0.12588656, -0.06629158, -3.4734607e-05, -0.12588656, -0.072544925, -0.029505372, -0.12588656, -0.06629158, -0.05452235, -0.096911475, -0.12246977, -0.09961555, -0.096911475, -0.08970765, -0.12748566, -0.096911475, -0.041448116, -0.15587766, -0.047279514, -0.050658204, -0.1639847, 0.0017147213, -0.053309083, -0.1562952, 0.04763122, -0.050794147, -0.12748566, 0.093880445, -0.041448116, -0.08228807, 0.14609104, 0.047390237, 0.094257355, 0.14609104, 0.009870142, -0.09446602, 0.14606333, 0.009870142, 0.1687516, 0.048241213, 0.017720804, 0.1777285, 0.0008274466, 0.018672407, 0.1683341, -0.04974725, 0.017686829, 0.13326159, -0.096911475, 0.0139824, 0.072128296, -0.12588656, 0.0075591207, 0.06896204, -0.12588656, -0.022450164, 0.053896174, -0.12588656, -0.048551098, 0.012212798, -0.13597932, -0.027480036, -0.012247473, -0.13597932, -0.027480036, -3.4734607e-05, -0.13597932, -0.030062929, -0.05393085, -0.12588656, -0.048551098, -0.06899671, -0.12588656, -0.022450164, -0.07216298, -0.12588656, 0.0075591207, -0.13329628, -0.096911475, 0.0139824, -0.16836876, -0.04974725, 0.017686829, -0.17772838, 0.0008274466, 0.018672407, -0.16878629, 0.048241213, 0.017720804, -0.14697036, 0.048241213, 0.084842354, -0.07880866, 0.093880445, 0.10842836, -0.019832596, 0.14609104, 0.09276101, 0.01962395, 0.14609104, 0.09276101, 0.08204463, 0.14606333, 0.047390237, 0.1469357, 0.048241213, 0.084842354, 0.15472957, 0.0008274466, 0.08932847, 0.14658776, -0.04974725, 0.08460447, 0.1160385, -0.096911475, 0.06699993, 0.06280348, -0.12588656, 0.036242962, 0.025991276, -0.13597932, 0.015001968, 0.029853418, -0.13597932, 0.0031070113, 0.028566048, -0.13597932, -0.009297743, 0.022303104, -0.13597932, -0.020139143, -3.4734607e-05, -0.1371716, -1.9669533e-05, -0.02233778, -0.13597932, -0.020139143, -0.028600723, -0.13597932, -0.009297743, -0.11610797, -0.096911475, 0.06699993, -0.029888108, -0.13597932, 0.0031070113, -0.02602595, -0.13597932, 0.015001968, -0.06283815, -0.12588656, 0.036242962, -0.14662243, -0.04974725, 0.08460447, -0.15479904, 0.0008274466, 0.08932847, -0.09658846, 0.04763122, 0.132898, -0.03531599, 0.048241213, 0.16596597, 0.03524652, 0.048241213, 0.16596597, 0.078773975, 0.093880445, 0.10842836, 0.09655377, 0.04763122, 0.132898, 0.101320565, 0.0017147213, 0.1394572, 0.09631023, -0.047279514, 0.13255814, 0.078773975, -0.096911475, 0.10842836, 0.04262288, -0.12588656, 0.058673456, 0.01764068, -0.13597932, 0.024280027, 0.0062282085, -0.13597932, 0.029377863, -0.0062628835, -0.13597932, 0.029377863, -0.01767537, -0.13597932, 0.024280027, -0.042657554, -0.12588656, 0.058673456, -0.07880866, -0.096911475, 0.10842836, -0.0963449, -0.047279514, 0.13255814, -0.10135526, 0.0017147213, 0.1394572, -0.037160084, 0.0008274466, 0.17480221, 0.037125394, 0.0008274466, 0.17480221, 0.035176933, -0.04974725, 0.16555816, 0.02783537, -0.096911475, 0.13106278, 0.015065923, -0.12588656, 0.07094225, -0.015100598, -0.12588656, 0.07094225, -0.027904838, -0.096911475, 0.13106278, -0.035211608, -0.04974725, 0.16555816)
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("10")
+Tags = [ExtResource("9")]
+
+[sub_resource type="Resource" id="Resource_kd584"]
+script = ExtResource("15")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_ga2sa"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_1h43g"]
+script = ExtResource("21")
+AudioStreams = [ExtResource("19"), ExtResource("20")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_tryty"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_xu0l2"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_vwqde"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_l58uk"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Curve" id="Curve_l58uk"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 8), 0.0, 0.0, 0, 0, Vector2(0.23641524, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_xu0l2"]
+curve = SubResource("Curve_l58uk")
+
+[sub_resource type="Curve" id="Curve_vri0h"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.50358427, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -5.795338, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_l58uk"]
+curve = SubResource("Curve_vri0h")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_q60x1"]
+direction = Vector3(0, 0, 1)
+spread = 180.0
+initial_velocity_min = 6.0
+initial_velocity_max = 10.0
+damping_min = 5.0
+damping_max = 6.0000005
+damping_curve = SubResource("CurveTexture_xu0l2")
+scale_min = 0.049999997
+scale_max = 0.14999999
+scale_curve = SubResource("CurveTexture_l58uk")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o2hmx"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.90552306, 0.913376, 0.98405236, 1)
+albedo_texture = ExtResource("25")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_nclhn"]
+material = SubResource("StandardMaterial3D_o2hmx")
+
+[sub_resource type="Curve" id="Curve_o2hmx"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 8), 0.0, 0.0, 0, 0, Vector2(0.23641524, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_q60x1"]
+curve = SubResource("Curve_o2hmx")
+
+[sub_resource type="Curve" id="Curve_bvawv"]
+_data = [Vector2(0, 0.48460567), 0.0, 1.639001, 0, 0, Vector2(0.030465946, 1), 16.39, -3.0006337, 0, 0, Vector2(0.49999997, 0), -0.047481578, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_bvawv"]
+curve = SubResource("Curve_bvawv")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_q1ft3"]
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 0, 1)
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+damping_curve = SubResource("CurveTexture_q60x1")
+scale_min = 0.5
+scale_max = 1.5
+scale_curve = SubResource("CurveTexture_bvawv")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nclhn"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.922164, 0.95873785, 1.0469977, 1)
+albedo_texture = ExtResource("26")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+stencil_flags = 2
+
+[sub_resource type="QuadMesh" id="QuadMesh_3e72d"]
+material = SubResource("StandardMaterial3D_nclhn")
+
+[sub_resource type="Resource" id="Resource_82fth"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_q1ft3"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Curve" id="Curve_u2xmj"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1e-05, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Resource" id="Resource_3e72d"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_0i3wf"]
+script = ExtResource("15")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="SplashBerry" type="RigidBody3D" unique_id=1879732135]
+collision_layer = 8
+collision_mask = 45
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1718822537]
+shape = SubResource("ConvexPolygonShape3D_ga2sa")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1317832665]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1751828365 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+InteractableName = "Splash Berry"
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+BrieflyShrinkColliderOnThrow = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=750484476]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1437215434]
+shape = SubResource("ConvexPolygonShape3D_ga2sa")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=514839667]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=1978330946]
+transform = Transform3D(0.097585686, -0.92846614, -0.35836795, 0.9945219, 0.10452842, 0, 0.037459634, -0.35640478, 0.9335804, 0.007, -0.084, 0)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1005319918]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=1136263927]
+script = ExtResource("6")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=2139243546]
+script = ExtResource("8")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=1121659478]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=254248144]
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=311891316]
+script = ExtResource("13")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="InteractableSpinComponent" type="Node" parent="." unique_id=334268700 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("14")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+SpinVelocity = Vector3(10, 10, 10)
+Randomize = 5.0
+SpinActivation = SubResource("Resource_kd584")
+
+[node name="ChangeMaterialCotineouslyComponent" type="Node" parent="." unique_id=837042109 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("16")
+InteractableComponent = NodePath("../InteractableComponent")
+ChangeMaterialFrom = ExtResource("17")
+ChangeMaterialTo = ExtResource("18")
+MaxSteps = 8
+ChangeActivation = SubResource("Resource_ga2sa")
+StepDelay = 0.1
+SplashSound = SubResource("Resource_1h43g")
+WaterSplashScene = ExtResource("22")
+metadata/_custom_type_script = "uid://c5maf0u88xijn"
+
+[node name="splash_berry2" parent="." unique_id=469527218 instance=ExtResource("23")]
+
+[node name="InteractableParticleComponent_Burst" type="Node" parent="." unique_id=985105305 node_paths=PackedStringArray("InteractableComponent", "Particles")]
+script = ExtResource("24")
+InteractableComponent = NodePath("../InteractableComponent")
+Particles = NodePath("../GPUParticles_Burst")
+DestroyDelay = 2.0
+StartEmittingActivation = SubResource("Resource_tryty")
+DelayDestroyActivation = SubResource("Resource_xu0l2")
+metadata/_custom_type_script = "uid://cwookh3rcb33g"
+
+[node name="InteractableParticleComponent_Pop" type="Node" parent="." unique_id=488784296 node_paths=PackedStringArray("InteractableComponent", "Particles")]
+script = ExtResource("24")
+InteractableComponent = NodePath("../InteractableComponent")
+Particles = NodePath("../GPUParticles_Pop")
+DestroyDelay = 0.5
+StartEmittingActivation = SubResource("Resource_vwqde")
+DelayDestroyActivation = SubResource("Resource_l58uk")
+metadata/_custom_type_script = "uid://cwookh3rcb33g"
+
+[node name="GPUParticles_Burst" type="GPUParticles3D" parent="." unique_id=1818170660]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+emitting = false
+amount = 32
+one_shot = true
+explosiveness = 0.94
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_q60x1")
+draw_pass_1 = SubResource("QuadMesh_nclhn")
+
+[node name="GPUParticles_Pop" type="GPUParticles3D" parent="." unique_id=1945938156]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+emitting = false
+amount = 4
+lifetime = 0.3
+one_shot = true
+explosiveness = 0.94
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_q1ft3")
+draw_pass_1 = SubResource("QuadMesh_3e72d")
+
+[node name="InteractableAudioPlayerComponent_Burst" type="Node" parent="." unique_id=1682009734 node_paths=PackedStringArray("InteractableComponent", "AudioPlayer")]
+script = ExtResource("27")
+InteractableComponent = NodePath("../InteractableComponent")
+AudioPlayer = NodePath("../AudioStreamPlayer3D_Burst")
+StartAudioPlayerActivation = SubResource("Resource_82fth")
+metadata/_custom_type_script = "uid://deag1ladkjapl"
+
+[node name="AudioStreamPlayer3D_Burst" type="AudioStreamPlayer3D" parent="." unique_id=1687164189]
+stream = ExtResource("28")
+volume_db = 1.0
+
+[node name="ChangeLightOverTimeComponent" type="Node" parent="." unique_id=1722593078 node_paths=PackedStringArray("InteractableComponent", "Light")]
+script = ExtResource("29")
+InteractableComponent = NodePath("../InteractableComponent")
+Light = NodePath("../OmniLight3D")
+StartLightChangeActivation = SubResource("Resource_q1ft3")
+TotalTime = 0.5
+EnergyMultiCurve = SubResource("Curve_u2xmj")
+metadata/_custom_type_script = "uid://dklr027uycmcw"
+
+[node name="InteractableNodeVisibilityComponent_Light" type="Node" parent="." unique_id=896368148 node_paths=PackedStringArray("InteractableComponent", "Node3D")]
+script = ExtResource("30")
+InteractableComponent = NodePath("../InteractableComponent")
+Node3D = NodePath("../OmniLight3D")
+DestroyDelay = 2.0
+VisibleActivation = SubResource("Resource_3e72d")
+DelayDestroyActivation = SubResource("Resource_0i3wf")
+metadata/_custom_type_script = "uid://dc7kj1g2u08ji"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1184137354]
+visible = false
+light_color = Color(0.7796817, 0.7893056, 0.8956911, 1)
+omni_range = 4.0
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=2053319464]
+script = ExtResource("31")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="splash_berry2"]

@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="DifficultyMode" format=3 uid="uid://dkq7a6qw8unw5"]
+
+[ext_resource type="Resource" uid="uid://plrau3ltbige" path="res://data/localization/localized_strings/Rescue 7 Description.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://cgje2sgqxhpvs" path="res://assets/sprites/rescue_07.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://dhhqyvo54l8fi" path="res://assets/sprites/achievements/relentless_ingame.png" id="3"]
+[ext_resource type="Resource" uid="uid://vkvppkulixi2" path="res://data/localization/localized_strings/Rescue 7.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bfesy1h4uayjt" path="res://data/cosmetics/cosmetic_pickaxe_09_scythe.tres" id="5"]
+[ext_resource type="Resource" uid="uid://35oc51g848xh" path="res://data/cosmetics/cosmetic_hat_18_reaper.tres" id="6"]
+[ext_resource type="Resource" uid="uid://uirucs17uts" path="res://data/cosmetics/cosmetic_shirt_22_reaper.tres" id="7"]
+[ext_resource type="Script" uid="uid://bivxn6cg8e7ed" path="res://scripts/gameplay/manager/CustomGamePresetEntry.cs" id="8"]
+[ext_resource type="Script" uid="uid://ciuwfqa3iphn8" path="res://scripts/gameplay/manager/DifficultyMode.cs" id="9"]
+
+[sub_resource type="Resource" id="Resource_tx6kw"]
+script = ExtResource("8")
+Setting = 5
+Value = 1
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_u46n8"]
+script = ExtResource("8")
+Setting = 17
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[resource]
+script = ExtResource("9")
+Difficulty = 9
+Name = ExtResource("4")
+Description = ExtResource("1")
+IsConsecutive = true
+Icon = ExtResource("3")
+HudIcon = ExtResource("2")
+Rewards = [ExtResource("5"), ExtResource("6"), ExtResource("7")]
+Settings = [SubResource("Resource_tx6kw"), SubResource("Resource_u46n8")]
+GoldPercentageDescription = null
+GoldBonus = 3500
+metadata/_custom_type_script = "uid://ciuwfqa3iphn8"

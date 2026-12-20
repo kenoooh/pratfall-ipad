@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://mixr7le8s30b"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://sywgj4du0daq" path="res://scripts/gameplay/interaction/interactables/InteractableCameraComponent.cs" id="4"]
+[ext_resource type="AudioStream" uid="uid://qty6s3hk1o7y" path="res://assets/audio/535062__tissman__alert2-version-12.wav" id="5"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="6"]
+[ext_resource type="AudioStream" uid="uid://dv58no4th3lea" path="res://assets/audio/693869__fission9__35mm-film-camera-shutter-with-motorised-winder-3.wav" id="7"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="8"]
+[ext_resource type="Resource" uid="uid://br0f1sl7apnlo" path="res://data/localization/localized_strings/Camera.tres" id="9"]
+[ext_resource type="Resource" uid="uid://red6jjmyxgun" path="res://data/button_prompts/Start Timer.tres" id="10"]
+[ext_resource type="Script" uid="uid://hjr7s48fpo6s" path="res://scripts/gameplay/components/ScreenshotComponent.cs" id="11"]
+[ext_resource type="PackedScene" uid="uid://cnd5gcn56a3tg" path="res://assets/models/camera.glb" id="12"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="13"]
+[ext_resource type="PackedScene" uid="uid://b5xks8h4a5564" path="res://prefabs/food/interactable_food_buff_poop_gold.tscn" id="14"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_nv6fk"]
+points = PackedVector3Array(-0.31853497, 1.5836198, -0.014019683, -0.31853497, 1.5836198, 0.012910545, -0.31282723, 1.5980518, -0.013245828, -0.30940256, 1.5836198, -0.048262857, -0.31625187, 1.5231903, -0.013903603, -0.30940256, 1.5836198, 0.04715371, -0.11528702, 2.0146596, 0.22161978, -0.31282723, 1.5980518, 0.012136683, -0.31625187, 1.5231903, 0.012794465, -0.3042137, 1.5980518, -0.045244813, -0.1254572, 2.0066261, -0.011582032, -0.12623553, 1.9978817, -0.044200107, -0.12877807, 1.9736388, -0.06807359, -0.12410809, 1.9755583, -0.07213634, -0.28434032, 1.5836198, -0.07333583, -0.28231668, 1.5231903, -0.072678044, -0.30711946, 1.5231903, -0.047837235, -0.29020375, 1.3332995, -0.044703115, -0.2987135, 1.3332995, -0.013013668, -0.12851864, 1.9581404, 0.22161978, -0.30711946, 1.5231903, 0.04672809, -0.12649497, 1.4201758, 0.28995135, -0.12130611, 1.4533765, 0.2891388, -0.10854149, 1.4850842, 0.2887132, -0.08934268, 1.5150145, 0.2887132, -0.06511068, 1.5398262, 0.28906143, -0.036364347, 1.5565331, 0.28983527, -0.0039339066, 1.562576, 0.29091868, 0.02979371, 1.557884, 0.29227293, 0.13772216, 2.0064127, 0.22161978, -0.120527774, 2.0108917, -0.011582032, -0.2987135, 1.3332995, 0.01190453, -0.29020375, 1.3332995, 0.043593973, -0.12135799, 2.0015073, -0.04652168, 0.14612815, 1.9528794, -0.07213634, 0.14239216, 1.9190389, -0.081500016, -0.12815541, 1.9394426, -0.081500016, -0.2500419, 1.5835487, -0.08246733, -0.24838148, 1.5231903, -0.08177087, -0.2670614, 1.3332995, -0.06788013, -0.28195345, 1.3035114, -0.04033082, -0.2895811, 1.3035114, -0.011891574, -0.123744875, 1.3871884, 0.29107344, -0.112952024, 1.3568316, 0.2924277, -0.09458344, 1.3314512, 0.29393673, -0.06957309, 1.3123981, 0.29548442, -0.03818044, 1.3003122, 0.29699346, 0.058591932, 1.5369114, 0.29382065, 0.06196469, 1.5428121, 0.29374325, -0.0020659268, 1.3030849, 0.29819295, 0.15365198, 1.9823121, -0.011582032, 0.14960468, 1.9873598, -0.011582032, 0.089984596, 1.5182137, 0.29529098, 0.11120707, 1.487999, 0.2968, 0.12443867, 1.4557936, 0.29819295, 0.13071719, 1.423446, 0.29927632, 0.14519414, 1.9513865, 0.22161978, 0.21155977, 1.5836198, 0.012910545, 0.15795875, 1.954941, -0.011582032, -0.2895811, 1.3035114, 0.010782436, -0.28195345, 1.3035114, 0.039221674, 0.14877445, 1.9779754, -0.04652168, 0.15292555, 1.9735676, -0.044200107, 0.15043488, 1.9501779, -0.06807359, 0.14695835, 1.9186122, -0.07681818, 0.10570684, 1.8854117, -0.08981898, 0.20237547, 1.5836198, -0.048262857, 0.17731324, 1.5836198, -0.07333583, 0.14301482, 1.5835487, -0.08246733, -0.10319696, 1.8931608, -0.08981898, -0.1332405, 1.4738514, -0.09473297, -0.13848126, 1.3607416, -0.09473297, -0.23535742, 1.3332995, -0.07635386, -0.23354131, 1.3035114, -0.06795752, -0.2619763, 1.3035114, -0.060335025, -0.2780618, 1.2991747, -0.038047943, -0.28522244, 1.2991747, -0.011311181, -0.2780618, 1.2991747, 0.0369388, -0.039114445, 1.2927762, 0.26565224, -0.0016508102, 1.2883685, 0.26692912, -0.0022215843, 1.2961177, 0.29830903, 0.123919785, 1.423446, 0.29912156, 0.10513607, 1.4848709, 0.2967613, 0.035034478, 1.3005966, 0.2993924, 0.03337404, 1.3072793, 0.29919896, 0.06570068, 1.3195785, 0.29993412, 0.092734694, 1.3390582, 0.30032104, 0.12251878, 1.392947, 0.29989544, 0.15754363, 1.9498224, -0.030541532, 0.12916052, 1.3911697, 0.30008888, 0.20922476, 1.5231903, 0.012794465, 0.20237547, 1.5836198, 0.04715371, 0.21155977, 1.5836198, -0.014019683, -0.28522244, 1.2991747, 0.010202043, 0.026005834, 1.3531346, -0.09473297, 0.031246603, 1.4662445, -0.09473297, 0.20922476, 1.5231903, -0.013903603, 0.20009238, 1.5231903, -0.047837235, 0.17528957, 1.5231903, -0.072678044, 0.14135438, 1.5231903, -0.08177087, 0.12651423, 1.3035114, -0.06795752, -0.23297054, 1.2991747, -0.06358522, -0.2596932, 1.2991747, -0.056427047, 0.037421346, 1.2929895, 0.26793513, 0.12594345, 1.2991747, -0.06358522, 0.15266612, 1.2991747, -0.056427047, 0.1710347, 1.2991747, -0.038047943, 0.17819533, 1.2991747, -0.011311181, 0.17819533, 1.2991747, 0.010202043, 0.1710347, 1.2991747, 0.0369388, 0.07353589, 1.3067106, 0.2686703, 0.06917724, 1.3136066, 0.30016628, 0.09766412, 1.3341527, 0.3005532, 0.118315816, 1.3606706, 0.30051452, 0.112348616, 1.364083, 0.30028236, 0.17492634, 1.3035114, 0.039221674, 0.18317664, 1.3332995, 0.043593973, 0.19168639, 1.3332995, 0.01190453, 0.12833032, 1.3332995, -0.07635386, 0.19168639, 1.3332995, -0.013013668, 0.18317664, 1.3332995, -0.044703115, 0.1600343, 1.3332995, -0.06788013, 0.15494922, 1.3035114, -0.060335025, 0.17492634, 1.3035114, -0.04033082, 0.182554, 1.3035114, -0.011891574, 0.182554, 1.3035114, 0.010782436)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_chfkn"]
+points = PackedVector3Array(0.16970003, 0.075036064, 0.48569345, 0.121542335, 0.0595309, 0.45927566, 0.18530929, -0.021542681, 0.46846032, 0.21904767, 0.075036064, 0.45719254, 0.019277215, 1.2995493, 0.07929492, -0.105526775, 1.2995493, 0.07929492, -0.4947781, 0.063078694, 0.003260851, -0.48532856, -0.033762846, -0.023440987, -0.47615898, -0.03678504, -0.017854452, 0.17585969, -0.024564873, 0.46325254, 0.19524878, -0.024564873, 0.45207942, 0.19496882, -0.021542681, 0.46287376, 0.22030759, 0.0595309, 0.4023685, 0.21260798, 0.06662648, -0.45322737, 0.07870436, 1.0266323, -0.098433465, 0.07870436, 1.0378013, 0.095581114, 0.019277215, 1.2995493, -0.0793066, 0.016127408, 1.302703, 0.076075494, -0.10237694, 1.302703, 0.076075494, -0.105526775, 1.2995493, -0.0793066, -0.17321354, 1.1279415, -0.33022836, -0.4947081, 0.063078694, -0.053646296, -0.48532856, -0.033762846, -0.034614116, -0.47615898, -0.03678504, -0.04020068, -0.46691942, -0.03967583, -0.023440987, 0.17606968, -0.027587064, 0.45245814, 0.18579924, -0.027587064, 0.44687158, 0.17858958, -0.03612804, -0.44148612, 0.18803912, -0.03310585, -0.44669393, 0.21379787, 0.051252723, -0.39830863, 0.18775916, -0.030083656, -0.45739362, 0.17809963, -0.030083656, -0.46307486, 0.16326034, 0.06662648, -0.4816336, -0.1297456, 1.1523818, -0.34547305, -0.11357638, 1.12781, -0.33912897, 0.016127408, 1.302703, -0.07618192, -0.10237694, 1.302703, -0.07618192, -0.15942419, 1.1525131, -0.3411174, -0.15522438, 1.1241308, -0.34367397, 0.11510265, 0.051252723, -0.4553105, -0.44781035, 0.047704935, -0.08214721, -0.15039462, 1.1328032, -0.34746146, 0.16865003, -0.03310585, -0.45786706, 0.16886008, -0.03612804, -0.44707268, -0.46691942, -0.03967583, -0.034614116, -0.13996512, 1.1328032, -0.3489765)
+
+[sub_resource type="Resource" id="Resource_i2y6r"]
+script = ExtResource("6")
+AudioStreams = [ExtResource("5")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_chfkn"]
+script = ExtResource("6")
+AudioStreams = [ExtResource("7")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_gnoxt"]
+
+[node name="InteractableCoreCamera" type="StaticBody3D" unique_id=1877572495]
+collision_layer = 8
+collision_mask = 45
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2109607789]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_nv6fk")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=958807148]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_chfkn")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=693872492]
+script = ExtResource("2")
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1860744993]
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="InteractableCameraComponent" type="Node" parent="." unique_id=1038197089 node_paths=PackedStringArray("Interactable", "CameraPosition", "Camera", "WhiteFlash", "WhiteFlashCanvas", "CountdownLabel")]
+script = ExtResource("4")
+Interactable = NodePath("../InteractableComponent")
+TimerSound = SubResource("Resource_i2y6r")
+TakePictureSound = SubResource("Resource_chfkn")
+CameraPosition = NodePath("../CameraPosition")
+Camera = NodePath("../ScreenshotComponent/SubViewport/Camera3D")
+WhiteFlash = NodePath("../CanvasLayer/Control/ColorRect")
+WhiteFlashCanvas = NodePath("../CanvasLayer")
+CountdownLabel = NodePath("../Label3D")
+TargetFadeColor = Color(0.57700807, 0.5770085, 0.5770081, 1)
+metadata/_custom_type_script = "uid://sywgj4du0daq"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1320132247]
+layer = 100
+visible = false
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1628064015]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Control" unique_id=2069598907]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0)
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1888698934 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0, 0)
+script = ExtResource("8")
+LocalizedInteractableName = ExtResource("9")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("10")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=2129670069]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=479754755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5653871, -0.06961272)
+shape = SubResource("SphereShape3D_gnoxt")
+
+[node name="CameraPosition" type="Node3D" parent="." unique_id=1854990352]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -0.15111735, 1.4252496, -0.15111735)
+
+[node name="ScreenshotComponent" type="Node3D" parent="." unique_id=175309648 node_paths=PackedStringArray("Camera", "PhotoViewport")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0, 0)
+script = ExtResource("11")
+Camera = NodePath("SubViewport/Camera3D")
+PhotoViewport = NodePath("SubViewport")
+metadata/_custom_type_script = "uid://hjr7s48fpo6s"
+
+[node name="SubViewport" type="SubViewport" parent="ScreenshotComponent" unique_id=688646312]
+msaa_3d = 3
+size = Vector2i(1920, 1080)
+render_target_update_mode = 0
+
+[node name="Camera3D" type="Camera3D" parent="ScreenshotComponent/SubViewport" unique_id=3778123]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -0.1487748, 1.4252496, -0.1484802)
+fov = 30.0
+
+[node name="Label3D" type="Label3D" parent="." unique_id=396428760]
+transform = Transform3D(-0.70710665, 0, -0.7071069, 0, 1, 0, 0.7071069, 0, -0.70710665, -0.13683227, 2.1905777, -0.13683224)
+pixel_size = 0.002
+text = "5"
+font_size = 150
+outline_size = 31
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=929041072]
+transform = Transform3D(-0.7071068, -0.3499776, 0.61442304, 2.1073424e-08, 0.8689254, 0.4949431, -0.70710677, 0.34997764, -0.6144231, 2.0172458, 3.041, -1.995872)
+light_energy = 2.0
+spot_range = 4.017415
+spot_angle = 19.667233
+
+[node name="camera2" parent="." unique_id=378600005 instance=ExtResource("12")]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, 0, 0, 0)
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=32284708]
+script = ExtResource("13")
+Scene = ExtResource("14")
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="camera2"]

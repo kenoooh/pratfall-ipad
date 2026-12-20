@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://dg6we462j205a"]
+
+[ext_resource type="PackedScene" uid="uid://bg1h6fxxm28ii" path="res://assets/models/character/customisations/hat_tracker.glb" id="1"]
+[ext_resource type="Script" uid="uid://d0h3o7nrlvg30" path="res://scripts/gameplay/components/ApplyPhysicsDeltaComponent.cs" id="2"]
+[ext_resource type="FontFile" uid="uid://dhota8pkllleq" path="res://data/fonts/DSEG7-Classic/DSEG7Classic-Bold.ttf" id="3"]
+[ext_resource type="Script" uid="uid://bka7kski3xbcv" path="res://scripts/gameplay/components/TrackerHatNumberComponent.cs" id="4"]
+[ext_resource type="Resource" uid="uid://bwf7qoeogyoi" path="res://data/stats/stats_total_deaths.tres" id="5"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_jt654"]
+radius = 0.28642794
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3wgkq"]
+radius = 0.03955078
+height = 0.26989746
+
+[node name="CustomizationHatTrackerBase" type="RigidBody3D" unique_id=2037584313]
+physics_interpolation_mode = 1
+collision_layer = 0
+collision_mask = 0
+freeze = true
+
+[node name="hat_tracker" parent="." unique_id=1328826405 instance=ExtResource("1")]
+
+[node name="Skeleton3D" parent="hat_tracker/Antenna_Rig" parent_id_path=PackedInt32Array(1328826405, 1997673931) index="0" unique_id=1827581741]
+bones/0/rotation = Quaternion(0.009490742, -0.007323159, 0.10429623, 0.99447405)
+bones/1/rotation = Quaternion(-0.003541733, -0.0037138152, -0.21400459, 0.97681916)
+
+[node name="LookAtModifier3D" type="LookAtModifier3D" parent="hat_tracker/Antenna_Rig/Skeleton3D" index="1" unique_id=549390954]
+target_node = NodePath("../../../../RigidBody3D/LookAt")
+bone_name = "Root_Antenna"
+bone = 0
+forward_axis = 2
+primary_rotation_axis = 0
+
+[node name="LookAtModifier3D2" type="LookAtModifier3D" parent="hat_tracker/Antenna_Rig/Skeleton3D" index="2" unique_id=209810818]
+target_node = NodePath("../../../../RigidBody3D/LookAt2")
+bone_name = "Antenna01"
+bone = 1
+forward_axis = 2
+primary_rotation_axis = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2118066320]
+physics_interpolation_mode = 1
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2320148, 0.06869334)
+shape = SubResource("SphereShape3D_jt654")
+
+[node name="ApplyPhysicsDeltaComponent" type="Node3D" parent="." unique_id=508220737 node_paths=PackedStringArray("Reference", "RigidBody")]
+physics_interpolation_mode = 1
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3463961, -0.22361559)
+script = ExtResource("2")
+Reference = NodePath(".")
+RigidBody = NodePath("../RigidBody3D")
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=87904039]
+physics_interpolation_mode = 1
+transform = Transform3D(0.9999994, 0.001064688, 0, -0.001064688, 0.9999994, 0, 0, 0, 1, -0.12285032, 0.4280687, 0.25460553)
+collision_layer = 0
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=1219626579]
+physics_interpolation_mode = 1
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, -0.00012519956, 0.022702247, 0)
+shape = SubResource("CapsuleShape3D_3wgkq")
+
+[node name="LookAt" type="Node3D" parent="RigidBody3D" unique_id=1730012864]
+transform = Transform3D(1.0000002, 0, 0, 0, 1.0000002, 0, 0, 0, 1, 3.6358833e-05, 0.050852954, 0)
+
+[node name="LookAt2" type="Node3D" parent="RigidBody3D" unique_id=839968391]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0.231, 0)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="." unique_id=1859304607]
+physics_interpolation_mode = 1
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12900397, 0.36553308, 0.25880405)
+node_a = NodePath("../RigidBody3D")
+node_b = NodePath("..")
+angular_limit_x/enabled = false
+angular_limit_y/enabled = false
+angular_limit_z/enabled = false
+angular_spring_x/enabled = true
+angular_spring_x/stiffness = 5.0
+angular_spring_y/enabled = true
+angular_spring_y/stiffness = 5.0
+angular_spring_z/enabled = true
+angular_spring_z/stiffness = 5.0
+
+[node name="LabelBackground" type="Label3D" parent="." unique_id=1131601635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055805497, 0.2697296, 0.2951963)
+sorting_offset = -1.0
+pixel_size = 0.0012
+modulate = Color(0.23031491, 0.23031494, 0.23031494, 1)
+text = "888"
+font = ExtResource("3")
+font_size = 64
+outline_size = 0
+
+[node name="Label" type="Label3D" parent="LabelBackground" unique_id=172758496]
+pixel_size = 0.0012
+modulate = Color(0, 1, 0, 1)
+text = "010"
+font = ExtResource("3")
+font_size = 64
+outline_size = 0
+
+[node name="TrackerHatNumberComponent" type="Node" parent="." unique_id=921914565 node_paths=PackedStringArray("Label")]
+script = ExtResource("4")
+Label = NodePath("../LabelBackground/Label")
+TargetStats = ExtResource("5")
+TextColors = PackedColorArray(0, 1, 0, 1, 1, 0, 0, 1)
+
+[editable path="hat_tracker"]

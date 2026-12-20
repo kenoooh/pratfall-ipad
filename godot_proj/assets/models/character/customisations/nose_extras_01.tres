@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ck1xpoyax2x75"]
+
+[ext_resource type="Texture2D" uid="uid://ca8u8sygqacpf" path="res://assets/models/character/customisations/nose_extras_01_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b7olk5uvyvj35" path="res://assets/models/character/customisations/nose_bandaid_nose_extras_01_norm.png" id="2"]
+
+[resource]
+resource_name = "nose_extras_01"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.604447
+normal_texture = ExtResource("2")

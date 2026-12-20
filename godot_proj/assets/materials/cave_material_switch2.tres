@@ -1,0 +1,31 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bjtoir87xmuhn"]
+
+[ext_resource type="Shader" path="res://assets/materials/procedural_cave_switch2.gdshader" id="1"]
+[ext_resource type="CompressedTexture2DArray" uid="uid://ctsglq0da1ovo" path="res://assets/textures/texarrays/albedo_texarray_02.png" id="2"]
+[ext_resource type="CompressedTexture2DArray" uid="uid://bhe1xoesflx0h" path="res://assets/textures/texarrays/normal_texarray.png" id="3"]
+[ext_resource type="CompressedTexture2DArray" uid="uid://obqcdodkchrd" path="res://assets/textures/texarrays/grunge_texarray.png" id="4"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_jl3dd"]
+frequency = 0.0048
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jl3dd"]
+noise = SubResource("FastNoiseLite_jl3dd")
+seamless = true
+seamless_blend_skirt = 0.271
+
+[sub_resource type="CompressedTexture2DArray" id="CompressedTexture2DArray_1kfoe"]
+
+[resource]
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/texture_ambient_occlusion = null
+shader_parameter/ao_texture_channel = Vector4(1, 0, 0, 0)
+shader_parameter/ao_light_affect = 0.89
+shader_parameter/meta = null
+shader_parameter/x_albedo = SubResource("CompressedTexture2DArray_1kfoe")
+shader_parameter/x_albedo_wall = ExtResource("2")
+shader_parameter/x_emission = null
+shader_parameter/x_normal_map = ExtResource("3")
+shader_parameter/x_roughness = ExtResource("4")
+shader_parameter/noise = SubResource("NoiseTexture2D_jl3dd")

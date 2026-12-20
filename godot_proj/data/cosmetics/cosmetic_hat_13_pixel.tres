@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://u5my1ko24jdb"]
+
+[ext_resource type="Texture2D" uid="uid://4tpqrkgw4ncb" path="res://assets/sprites/achievements/fragile_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dlp08u33qr70f" path="res://assets/icons/hat_pixel_flat_glb.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://bp4tmnbuskuva" path="res://assets/models/character/customisations/hat_pixel_flat.glb" id="3"]
+[ext_resource type="Resource" uid="uid://bpt1avrn4d04i" path="res://data/stats/stats_progression_2.tres" id="4"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="5"]
+
+[resource]
+script = ExtResource("5")
+PersistentId = "COSMETIC_HAT_PIXEL"
+ForceDisplayId = 13
+SlotType = 1
+Requirement = ExtResource("4")
+MeshScene = ExtResource("3")
+Texture = null
+Icon = ExtResource("2")
+Mask = null
+Emission = null
+Normal = null
+Name = "Hat {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

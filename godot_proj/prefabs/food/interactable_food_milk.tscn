@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bxb07g8bx0b87"]
+
+[ext_resource type="PackedScene" uid="uid://bevayhvput8km" path="res://prefabs/food/interactable_food_base.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://134bhmlvfg13" path="res://data/localization/localized_strings/Milk.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bn483prtx87s5" path="res://assets/icons/interactable_food_milk.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://bith3l248rkd7" path="res://assets/models/milk.glb" id="4"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ox36e"]
+points = PackedVector3Array(-0.10430961, 0.088051066, 0.11678316, 0.10470869, 0.23360209, 0.11043513, -0.10496587, 0.23424777, 0.11050314, -0.11008469, 0.2372723, 0.1050393, -0.1093628, 0.0885948, 0.111478016, -0.11025969, 0.005301415, 0.10535669, -0.104944, 0.005301415, 0.110661834, 0.09775235, 0.056106642, 0.115037456, 0.10422742, 0.005301415, 0.11072986, 0.10960874, 0.0052674315, 0.10540204, 0.1101775, 0.23710239, 0.104971275, 0.10674308, 0.24243778, 0.10610485, -0.10490025, 0.2426077, 0.1058328, -0.10800654, 0.34299475, 0.01621212, -0.10879405, 0.34714073, 0.011745825, -0.1132566, 0.34217915, 0.009841412, -0.111659706, 0.2432534, 0.0964241, -0.1095378, 0.0052674315, -0.10408317, -0.10498775, 0, -0.104990035, -0.10498775, 0, 0.10494861, -0.1132566, 0.34217915, -0.009860173, 0.10494931, 0, 0.10494861, 0.10960874, 0.0052674315, -0.1054208, 0.11022125, 0.24257372, -0.09918612, 0.11019938, 0.2428456, 0.098033786, 0.10578057, 0.34173736, 0.007823646, 0.10098988, 0.34649506, 0.008979894, -0.10879405, 0.34714073, -0.011787258, -0.10413461, 0.005233448, -0.109433666, -0.111659706, 0.2432534, -0.09644286, -0.11034719, 0.23757815, -0.10467264, 0.10494931, 0, -0.104990035, 0.10422742, 0.005301415, -0.11074861, 0.10470869, 0.23360209, -0.11045388, 0.1101775, 0.23710239, -0.10501271, 0.10578057, 0.34173736, -0.007842407, 0.10098988, 0.34649506, -0.008998655, -0.10800654, 0.34299475, -0.016230881, 0.09755546, 0.057601914, -0.114829496, -0.10461587, 0.23424777, -0.10988709, -0.10490025, 0.2426077, -0.105874225, 0.10674308, 0.24243778, -0.10612362)
+
+[node name="Milk" unique_id=1110404360 instance=ExtResource("1")]
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1308068775]
+InteractableName = "Milk"
+LocalizedInteractableName = ExtResource("2")
+
+[node name="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(1382165212) index="0" unique_id=1908849168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.158, 0)
+shape = SubResource("ConvexPolygonShape3D_ox36e")
+
+[node name="SocketTransform" parent="InteractableComponent/Node3D" parent_id_path=PackedInt32Array(1556327840) index="0" unique_id=1745849185]
+transform = Transform3D(-0.62253374, 0.23922172, -0.74513406, -0.1868698, 0.87915325, 0.43837115, 0.759955, 0.4121439, -0.5025992, 0.072, -0.027, -0.063)
+
+[node name="IconComponent" parent="." index="3" unique_id=91891281]
+Icon = ExtResource("3")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." index="6" unique_id=829858486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15768668, 0)
+shape = SubResource("ConvexPolygonShape3D_ox36e")
+
+[node name="milk" parent="." index="8" unique_id=1958930082 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15768668, 0)
+
+[editable path="milk"]

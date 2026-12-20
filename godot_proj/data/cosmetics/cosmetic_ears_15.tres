@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://cnmc2v5re5vid"]
+
+[ext_resource type="PackedScene" uid="uid://fvvluuft3ng7" path="res://assets/models/character/customisations/ears_franken.glb" id="1"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+PersistentId = "COSMETIC_EARS_15"
+ForceDisplayId = 15
+SlotType = 4
+Requirement = null
+MeshScene = ExtResource("1")
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Ears {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = null
+IsVendingMachineCosmetic = true
+IsSeasonalEventCosmetic = true
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

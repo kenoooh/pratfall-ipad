@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://djib4e8wse1v"]
+
+[ext_resource type="Texture2D" uid="uid://dcxobcay8lrys" path="res://assets/sprites/achievements/stoked_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://15yp1y07rd7g" path="res://assets/icons/axe_magical.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://5q7twjqjmjcn" path="res://assets/models/character/customisations/axes/axe_magical.tscn" id="3"]
+[ext_resource type="Resource" uid="uid://dlypg2wsjrppo" path="res://data/stats/stats_progression_5.tres" id="4"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="5"]
+
+[resource]
+script = ExtResource("5")
+PersistentId = "COSMETIC_PICKAXE_MAGICAL"
+ForceDisplayId = 7
+SlotType = 9
+Requirement = ExtResource("4")
+MeshScene = ExtResource("3")
+Texture = null
+Icon = ExtResource("2")
+Mask = null
+Emission = null
+Normal = null
+Name = "Pickaxe {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dy3qo6w3mbq2l"]
+
+[ext_resource type="Script" uid="uid://ialijexmpir7" path="res://scripts/ui/controls/TabBarButtonControl.cs" id="1"]
+
+[node name="TabBarButton" type="MarginContainer" unique_id=12973492 node_paths=PackedStringArray("Button")]
+custom_minimum_size = Vector2(250, 0)
+offset_right = 250.0
+offset_bottom = 128.0
+script = ExtResource("1")
+Button = NodePath("TabButton")
+SelectedButtonColor = Color(0.09803922, 0.5058824, 0.59607846, 1)
+
+[node name="TabButton" type="Button" parent="." unique_id=2076794301]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2

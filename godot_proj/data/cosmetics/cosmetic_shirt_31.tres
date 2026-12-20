@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FlagCosmeticConfig" format=3 uid="uid://baoyxk5v43uhd"]
+
+[ext_resource type="Texture2D" uid="uid://c551qno6swmvg" path="res://assets/textures/kenney_flag-pack/Large (2×)/special_unavailable.png" id="1"]
+[ext_resource type="Script" uid="uid://c4ntl76p87b15" path="res://scripts/gameplay/components/cosmetics/FlagCosmeticConfig.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+OffsetY = 150
+SampleFlag = ExtResource("1")
+PersistentId = "COSMETIC_SHIRT_FLAG"
+ForceDisplayId = 31
+SlotType = 8
+Requirement = null
+HasMesh = false
+MeshScene = null
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Flag Shirt"
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://c4ntl76p87b15"

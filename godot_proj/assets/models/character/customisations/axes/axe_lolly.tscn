@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bavpvf6k73cy4"]
+
+[ext_resource type="PackedScene" uid="uid://c2lsiytji3exr" path="res://assets/models/character/customisations/axes/lolly_axe.glb" id="1"]
+
+[node name="AxeLolly" type="Node3D" unique_id=711102452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03458196, 0)
+
+[node name="lolly_axe2" parent="." unique_id=754952970 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.22098762, 0)

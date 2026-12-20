@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://ctmlos808q3pf"]
+
+[ext_resource type="Texture2D" uid="uid://jcmglyhd43s6" path="res://assets/textures/carpet_01_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://5mk7qjisiu0t" path="res://assets/textures/test_white.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://cva2erflqgw8l" path="res://prefabs/interactable_material_chunk_carpet.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://dsobjfjxij8if" path="res://assets/audio/kenney_rpg-audio/cloth3.ogg" id="4"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="5"]
+[ext_resource type="Texture2D" uid="uid://d1goum1whvibs" path="res://assets/icons/interactable_material_chunk_carpet.png" id="6"]
+[ext_resource type="AudioStream" uid="uid://dolm5jex63kht" path="res://assets/audio/player/landing_foam_01.wav" id="7"]
+[ext_resource type="Resource" uid="uid://ipcsqm7ukkpk" path="res://data/localization/localized_strings/Carpet.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://b15ek01wbwtf0" path="res://assets/textures/carpet_01_n.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://q4ynaerpjxq5" path="res://assets/textures/rubber_r.png" id="10"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="11"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="12"]
+
+[sub_resource type="Resource" id="Resource_pr13j"]
+script = ExtResource("5")
+AudioStreams = [ExtResource("4")]
+PitchRange = Vector2(0.9, 1.1)
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_f75ig"]
+script = ExtResource("5")
+AudioStreams = [ExtResource("7")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("12")
+MaterialId = 14
+Name = ExtResource("8")
+Icon = ExtResource("6")
+Bounce = 0.5
+HitsNeededToBreak = 2
+HitClip = SubResource("Resource_pr13j")
+DebugColor = Color(0.7800495, 0.4453255, 0.09049109, 1)
+FallDamage = false
+MaterialChunkScene = null
+ExtractorChunkScene = ExtResource("3")
+LandingSound = SubResource("Resource_f75ig")
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("11")
+ParticleColor = Color(0.7490196, 0.50980395, 0.5686275, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("1")
+AlbedoColor = Color(0.44, 0.22, 0.2529999, 1)
+AlbedoScale = 0.2
+EmissionTexture = ExtResource("2")
+NormalTexture = ExtResource("9")
+NormalDepth = 0.2
+NormalScale = 0.8
+RoughnessTexture = ExtResource("10")
+RoughnessScale = 0.75
+BacklightColor = Color(0.63583064, 0.41770822, 0.42203614, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

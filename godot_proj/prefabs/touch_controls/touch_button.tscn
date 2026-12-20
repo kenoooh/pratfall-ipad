@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bf2rdo21wnmh0"]
+
+[ext_resource type="Script" uid="uid://cgxlmmbyal3sn" path="res://scripts/ui/touch/TouchButton.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://ci3nc75xtmvts" path="res://assets/sprites/circle.svg" id="2"]
+
+[node name="TouchButton" type="MarginContainer" unique_id=198685024 node_paths=PackedStringArray("TitleLabel", "IconRect", "BackgroundRect")]
+custom_minimum_size = Vector2(256, 256)
+offset_right = 128.0
+offset_bottom = 128.0
+mouse_filter = 0
+script = ExtResource("1")
+TitleLabel = NodePath("Label")
+IconRect = NodePath("Icon")
+BackgroundRect = NodePath("Background")
+metadata/_custom_type_script = "uid://cgxlmmbyal3sn"
+
+[node name="Background" type="TextureRect" parent="." unique_id=517825477]
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 3
+
+[node name="Icon" type="TextureRect" parent="." unique_id=954389507]
+layout_mode = 2
+expand_mode = 3
+
+[node name="Label" type="Label" parent="." unique_id=875258363]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1

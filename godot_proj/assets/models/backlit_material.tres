@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d0fg5n7c8syrq"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+
+[resource]
+resource_name = "backlit_material"
+albedo_texture = ExtResource("1")
+backlight_enabled = true
+backlight = Color(0.53436106, 0.53436106, 0.534361, 1)

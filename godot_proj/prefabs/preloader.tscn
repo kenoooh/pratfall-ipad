@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dcqkaw73fq4lk"]
+
+[ext_resource type="Script" uid="uid://dftsok3kdo7u7" path="res://scripts/helper/Preloader.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://mpje7ub6w8wv" path="res://prefabs/particles/cloud_bit_particles.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://dxm8aomru2bxm" path="res://prefabs/particles/bat_hit_particle_effect.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://c5flleqqfmeqt" path="res://prefabs/particles/bat_aggro_particles.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://b6awo8hlix6e2" path="res://prefabs/particles/bat_death_particles.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dsboxnaungnj6" path="res://prefabs/particles/clod_burst.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://b8b8bn4533nwo" path="res://prefabs/particles/fuse_sparks.tscn" id="7"]
+[ext_resource type="Environment" uid="uid://b6el4mmbv610a" path="res://environments/environment_normal_cave.tres" id="8"]
+
+[sub_resource type="World3D" id="World3D_icxb1"]
+environment = ExtResource("8")
+
+[node name="Preloader" type="Node" unique_id=1649854736 node_paths=PackedStringArray("PrefabParent", "AudioPlayer")]
+script = ExtResource("1")
+Prefabs = [ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")]
+MobilePrefabPaths = PackedStringArray("res://assets/models/start_drill.glb", "res://assets/models/cat_tree_base.glb", "res://assets/models/cat_tree_house.glb", "res://assets/models/cat_tree_platform_01.glb", "res://assets/models/bat.glb", "res://assets/models/worm_body.glb", "res://assets/models/worm_head.glb", "res://assets/models/drill_trap.glb", "res://assets/models/splash_berry.glb", "res://assets/models/bomb.glb", "res://assets/models/gomb.glb", "res://assets/models/bubble_bomb.glb", "res://assets/models/sproutpod.glb", "res://assets/models/pop_rock.glb", "res://assets/models/cheese_clod.glb", "res://assets/models/cloud_bit.glb", "res://prefabs/particle_shard.tscn", "res://prefabs/core_platforms.tscn", "res://prefabs/procedural/gold_statue_C.tscn")
+RenderCopyPaths = PackedStringArray("res://prefabs/interactable_teleporter.tscn", "res://prefabs/interactable_grenade_branch_chameleon.tscn", "res://prefabs/interactable_material_chunk_rock_hard.tscn", "res://prefabs/interactable_horn.tscn", "res://prefabs/interactable_cheese.tscn", "res://prefabs/worm_gold_clump.tscn", "res://prefabs/interactable_explosives.tscn", "res://prefabs/interactable_cloud_bit.tscn", "res://prefabs/interactable_material_chunk_foam.tscn", "res://prefabs/interactable_grenade_bomb.tscn", "res://prefabs/interactable_grenade_bouncy.tscn", "res://prefabs/interactable_fireworks.tscn", "res://prefabs/interactable_gumball.tscn", "res://prefabs/interactable_driller.tscn", "res://prefabs/branch_light.tscn", "res://prefabs/hit_decal.tscn", "res://prefabs/laser_line.tscn", "res://prefabs/procedural/enemy_worm.tscn", "res://prefabs/procedural/enemy_bat_kick.tscn", "res://prefabs/procedural/structure_plants_C.tscn", "res://prefabs/food/interactable_food_buff_glow.tscn", "res://prefabs/food/interactable_food_buff_armor.tscn", "res://prefabs/food/interactable_food_buff_pickaxe_strength.tscn", "res://prefabs/particles/bean_particles_base.tscn", "res://prefabs/particles/bean_particles_glow.tscn", "res://prefabs/explosion_instance.tscn", "res://prefabs/unbreakable_hit_particles.tscn", "res://prefabs/interactable_grenade_branches.tscn")
+PrefabParent = NodePath("SubViewport/PrefabParent")
+AudioStreamsConfigPath = "res://data/preloading/audio_preload_config.tres"
+AudioPlayer = NodePath("AudioStreamPlayer")
+metadata/_custom_type_script = "uid://dftsok3kdo7u7"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1778110118]
+volume_db = -80.0
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1770885728]
+own_world_3d = true
+world_3d = SubResource("World3D_icxb1")
+render_target_update_mode = 4
+
+[node name="PrefabParent" type="Node3D" parent="SubViewport" unique_id=211497803]
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport/PrefabParent" unique_id=1382449234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1000)
+fov = 179.0

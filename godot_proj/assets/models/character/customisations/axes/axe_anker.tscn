@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c22esttj5qu8m"]
+
+[ext_resource type="PackedScene" uid="uid://csr7xjiccnl03" path="res://assets/models/character/customisations/axes/axe_anker.glb" id="1"]
+
+[node name="AxeAnker" type="Node3D" unique_id=711102452]
+
+[node name="axe_anker" parent="." unique_id=1294462894 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34024677, 0)

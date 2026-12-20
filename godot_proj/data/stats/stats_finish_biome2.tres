@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://rt48sjlcm3ou"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Script" uid="uid://el6iprtrykxb" path="res://scripts/stats/StatsRuntimeBehavior_DepthReached.cs" id="2"]
+[ext_resource type="Texture2D" uid="uid://ex8u6frcf8ub" path="res://assets/sprites/achievements/Cold nose.png" id="3"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="4"]
+
+[sub_resource type="Resource" id="Resource_btkds"]
+script = ExtResource("1")
+SteamAchievementId = "FINISH_BIOME_2"
+Ps5TrophyId = 12
+GdkAchievementId = "12"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_258r1"]
+script = ExtResource("2")
+MinValue = 1104.0
+metadata/_custom_type_script = "uid://el6iprtrykxb"
+
+[resource]
+script = ExtResource("4")
+PersistentId = "ID_STATS_FINISH_BIOME_2"
+Name = "Cold nose"
+Description = "Finish Ice Cave"
+Icon = ExtResource("3")
+BehaviorType = SubResource("Resource_258r1")
+CanUnlockInChallengeMode = false
+Achievement = SubResource("Resource_btkds")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

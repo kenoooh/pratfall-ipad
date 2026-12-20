@@ -1,0 +1,6 @@
+[gd_resource type="PanoramaSkyMaterial" format=3 uid="uid://b6ql0uapkeanb"]
+
+[ext_resource type="Texture2D" uid="uid://bons2123pgawv" path="res://assets/models/dogpark/park_sky_halloween.png" id="1"]
+
+[resource]
+panorama = ExtResource("1")

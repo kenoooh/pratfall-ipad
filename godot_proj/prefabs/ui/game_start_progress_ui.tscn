@@ -1,0 +1,544 @@
+[gd_scene format=3 uid="uid://b7dwaqykdosnd"]
+
+[ext_resource type="Script" uid="uid://capw6lp0ht4j0" path="res://scripts/ui/hud/GameStartProgressionUIController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://bvo5h805en7d5" path="res://assets/sprites/challenge.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://t2l8clg6yfed" path="res://assets/sprites/lock.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://odg5a8xtggkg" path="res://assets/sprites/unlocked.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://pwb2u6lxn06y" path="res://assets/sprites/check.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://d2po3i30bnfli" path="res://assets/sprites/ui_border_end_center.svg" id="8"]
+[ext_resource type="Texture2D" uid="uid://dvvp332a5cj5w" path="res://assets/sprites/dog_happy.svg" id="9"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="10"]
+[ext_resource type="Texture2D" uid="uid://dpeqs0dxuqx8d" path="res://assets/sprites/quit.svg" id="11"]
+[ext_resource type="Texture2D" uid="uid://d1yvbg3d5jpm3" path="res://assets/sprites/ui_border_end_right.svg" id="12"]
+[ext_resource type="Texture2D" uid="uid://c8hihx0744mcr" path="res://assets/sprites/ui_border_slim_right.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://vqxli087gdj7" path="res://assets/sprites/puppy_pacifier.svg" id="14"]
+[ext_resource type="Texture2D" uid="uid://dggpd1lhmeiao" path="res://assets/sprites/peaceful.svg" id="15"]
+[ext_resource type="Texture2D" uid="uid://b4xnp2h68rxgw" path="res://assets/sprites/ui_border_panel_text.svg" id="16"]
+[ext_resource type="Texture2D" uid="uid://yabuooobwdao" path="res://assets/icons/interactable_gun_foam.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://bijg5ear8kvii" path="res://assets/icons/interactable_food_squeakers.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://d2q6dvnqpn138" path="res://assets/icons/digging_mine.png" id="19"]
+
+[node name="GameStartProgressUI" type="Node" unique_id=255608202 node_paths=PackedStringArray("StartGameButtons", "ConsecutiveLabel", "NameLabel", "DescriptionLabel", "RewardIcons", "Icon", "RewardsContainer", "StartButton", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+StartGameButtons = [NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/StartGameButtonEasy"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/StartGameButtonPeaceful"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/StartGameButtonStandard"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty1"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty2"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty3"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty4"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty5"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty6"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty7")]
+ConsecutiveLabel = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ConsecutiveLabel")
+NameLabel = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer/MarginContainer3/HBoxContainer/Label2")
+DescriptionLabel = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/Description")
+AvailableIcon = ExtResource("2")
+LockedIcon = ExtResource("3")
+UnlockedIcon = ExtResource("4")
+DoneIcon = ExtResource("5")
+RewardIcons = [NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer/HBoxContainer/TextureRect"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer/HBoxContainer/TextureRect2"), NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer/HBoxContainer/TextureRect3")]
+Icon = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer/MarginContainer3/HBoxContainer/DifficultyIcon")
+RewardsContainer = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer")
+RescueDescriptionDotText = "[img=48]res://assets/sprites/eat_circle_full.svg[/img]"
+StartButton = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/StartGameButton")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/StartGameButton")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1361405804]
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=676671352]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=174001602]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0429, 0.09434335, 0.11, 0.5019608)
+
+[node name="MenuContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1189703668]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/MenuContainer" unique_id=2103587581]
+layout_mode = 2
+size_flags_horizontal = 0
+texture = ExtResource("6")
+expand_mode = 3
+flip_v = true
+
+[node name="Spacer1" type="Control" parent="RootCanvasLayer/Root/MenuContainer" unique_id=923971230]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MenuContainer" unique_id=1771111446]
+layout_mode = 2
+texture = ExtResource("7")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=1486164795]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_right = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="VBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=1315024975]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer" unique_id=170173468]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="MarginContainerGameMode" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2" unique_id=74931048]
+custom_minimum_size = Vector2(400, 600)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode" unique_id=1445411346]
+layout_mode = 2
+texture = ExtResource("8")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode" unique_id=473059980]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer" unique_id=1724678543]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=1596429481]
+custom_minimum_size = Vector2(0, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("9")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=1306175146]
+visible = false
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Custom"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=2067408041]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 32
+
+[node name="StartGameButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1621537380]
+custom_minimum_size = Vector2(0, 192)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Start"
+icon = ExtResource("10")
+alignment = 0
+
+[node name="CloseButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer" unique_id=933753731]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Close"
+icon = ExtResource("11")
+alignment = 0
+
+[node name="MarginContainerDescription" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2" unique_id=1999684841]
+custom_minimum_size = Vector2(400, 600)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerDescription" unique_id=1751782992]
+layout_mode = 2
+texture = ExtResource("12")
+expand_mode = 3
+flip_h = true
+flip_v = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerDescription" unique_id=1514280617]
+layout_mode = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 148
+
+[node name="CustomDescription" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerDescription/MarginContainer" unique_id=2137988738]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerDescription/MarginContainer/CustomDescription" unique_id=2066056407]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Rescue"
+horizontal_alignment = 1
+
+[node name="Title2" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerDescription/MarginContainer/CustomDescription" unique_id=2142690608]
+custom_minimum_size = Vector2(558, 0)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+text = "Multiple biomes.
+Generates a new
+cave every run."
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer" unique_id=658270302]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer" unique_id=722841191]
+layout_mode = 2
+texture = ExtResource("13")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer" unique_id=859357618]
+custom_minimum_size = Vector2(1800, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer" unique_id=482099273]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainerContent" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer" unique_id=1772864255]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent" unique_id=1772950849]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer" unique_id=435779501]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer" unique_id=1767542360]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer" unique_id=1667829250]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="StartGameButtonEasy" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer" unique_id=695331081]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+text = "Puppy"
+icon = ExtResource("14")
+alignment = 0
+
+[node name="StartGameButtonPeaceful" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer" unique_id=2022488298]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+text = "Peaceful"
+icon = ExtResource("15")
+alignment = 0
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer" unique_id=2075236049]
+layout_mode = 2
+
+[node name="StartGameButtonStandard" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer" unique_id=102422030]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+toggle_mode = true
+button_pressed = true
+text = "Normal"
+icon = ExtResource("5")
+alignment = 0
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer" unique_id=2096865017]
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer" unique_id=282054082]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 16
+
+[node name="StartGameButtonDifficulty1" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=1744094524]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+text = "Rescue 1"
+icon = ExtResource("5")
+alignment = 0
+
+[node name="StartGameButtonDifficulty2" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=1342230930]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+text = "Rescue 2"
+icon = ExtResource("4")
+alignment = 0
+
+[node name="StartGameButtonDifficulty3" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=223672202]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+disabled = true
+text = "Rescue 3"
+icon = ExtResource("3")
+alignment = 0
+
+[node name="StartGameButtonDifficulty4" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=917416750]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+disabled = true
+text = "Rescue 4"
+icon = ExtResource("3")
+alignment = 0
+
+[node name="StartGameButtonDifficulty5" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=1076519454]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+disabled = true
+text = "Rescue 5"
+icon = ExtResource("3")
+alignment = 0
+
+[node name="StartGameButtonDifficulty6" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=1996175668]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+disabled = true
+text = "Rescue 6"
+icon = ExtResource("3")
+alignment = 0
+
+[node name="StartGameButtonDifficulty7" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=2076182422]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+theme_override_constants/icon_max_width = 112
+disabled = true
+text = "Rescue 7"
+icon = ExtResource("3")
+alignment = 0
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer" unique_id=685776230]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 0
+
+[node name="Panel" type="Panel" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2" unique_id=325603711]
+layout_mode = 2
+theme_type_variation = &"panel_darkbox"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2" unique_id=1481709591]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer" unique_id=1986211183]
+layout_mode = 2
+
+[node name="MarginContainer3" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer" unique_id=1470268068]
+layout_mode = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 32
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer/MarginContainer3" unique_id=2067975023]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="DifficultyIcon" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer/MarginContainer3/HBoxContainer" unique_id=1568461697]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+texture = ExtResource("9")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="Label2" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer/MarginContainer3/HBoxContainer" unique_id=1910717788]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Rescue 2"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer/MarginContainer3/HBoxContainer" unique_id=361562335]
+custom_minimum_size = Vector2(16, 0)
+layout_mode = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer" unique_id=686422671]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_right = 64
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2" unique_id=26991213]
+layout_mode = 2
+texture = ExtResource("16")
+flip_h = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2" unique_id=1546270089]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2/MarginContainer" unique_id=639845948]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 16
+
+[node name="Label5" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=362738224]
+layout_mode = 2
+theme_type_variation = &"label_list"
+theme_override_font_sizes/font_size = 56
+text = "Rescue Effects:"
+
+[node name="ConsecutiveLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=415836389]
+layout_mode = 2
+theme_type_variation = &"richtext_credits_text"
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_constants/line_separation = 0
+theme_override_font_sizes/normal_font_size = 56
+theme_override_font_sizes/bold_font_size = 64
+bbcode_enabled = true
+text = "[b]Persistent[/b]
+Previous rescue effects remain"
+fit_content = true
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=1411947521]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="Description" type="RichTextLabel" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=826265984]
+layout_mode = 2
+theme_type_variation = &"richtext_credits_text"
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_constants/line_separation = 0
+theme_override_font_sizes/normal_font_size = 56
+theme_override_font_sizes/bold_font_size = 64
+bbcode_enabled = true
+fit_content = true
+
+[node name="MarginContainer4" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer" unique_id=1346942763]
+custom_minimum_size = Vector2(0, 400)
+layout_mode = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 92
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4" unique_id=1212583176]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer" unique_id=2022116308]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Rewards"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer" unique_id=634648136]
+layout_mode = 2
+theme_override_constants/separation = 64
+alignment = 1
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer/HBoxContainer" unique_id=1375394321]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer/HBoxContainer" unique_id=1360289204]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("17")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer/HBoxContainer" unique_id=489953812]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("18")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer/HBoxContainer" unique_id=974736014]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("19")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer2/VBoxContainer/MarginContainer4/VBoxContainer/HBoxContainer" unique_id=1153088801]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/StartGameButton" to="." method="OnStartGameClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer2/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/CloseButton" to="." method="OnCloseButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/StartGameButtonEasy" to="." method="OnStartGameClickedEasy"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/StartGameButtonPeaceful" to="." method="OnStartGameClickedPeaceful"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/StartGameButtonStandard" to="." method="OnStartGameClickedStandard"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty1" to="." method="OnStartGameClickedStandard"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty2" to="." method="OnStartGameClickedStandard"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty3" to="." method="OnStartGameClickedStandard"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty4" to="." method="OnStartGameClickedStandard"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty5" to="." method="OnStartGameClickedStandard"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty6" to="." method="OnStartGameClickedStandard"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/HBoxContainer/MarginContainer/ScrollContainer/VBoxContainer/VBoxContainer2/StartGameButtonDifficulty7" to="." method="OnStartGameClickedStandard"]

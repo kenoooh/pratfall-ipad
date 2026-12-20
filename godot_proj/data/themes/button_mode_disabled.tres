@@ -1,0 +1,13 @@
+[gd_resource type="StyleBoxFlat" format=3 uid="uid://ctjixnewdwx62"]
+
+[resource]
+content_margin_left = 24.0
+content_margin_right = 24.0
+bg_color = Color(0.29610002, 0.56878495, 0.63, 0.39215687)
+border_color = Color(0.22405902, 0.45880085, 0.51240754, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+corner_detail = 2
+shadow_color = Color(0, 0, 0, 0.23529412)

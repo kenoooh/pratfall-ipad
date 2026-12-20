@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dy78oicv5pbqv"]
+
+[ext_resource type="PackedScene" uid="uid://bwui1x56ugx7v" path="res://prefabs/interactable_vending_machine.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://8rrg504wf8ue" path="res://data/button_prompts/Insert Coins (300).tres" id="2"]
+[ext_resource type="Resource" uid="uid://e320px52v0gu" path="res://data/cosmetics/cosmetic_shirt_26.tres" id="3"]
+[ext_resource type="Resource" uid="uid://dimbek3edbdix" path="res://data/cosmetics/cosmetic_shirt_27.tres" id="4"]
+[ext_resource type="Resource" uid="uid://cg0w4k6yibebx" path="res://data/cosmetics/cosmetic_shirt_28.tres" id="5"]
+[ext_resource type="Resource" uid="uid://8s443b4l4pyw" path="res://data/cosmetics/cosmetic_shirt_29.tres" id="6"]
+[ext_resource type="Resource" uid="uid://qlrarfnjlk3g" path="res://data/cosmetics/cosmetic_shirt_30.tres" id="7"]
+[ext_resource type="Resource" uid="uid://cau78vjyogog" path="res://data/cosmetics/cosmetic_hat_19_hair01.tres" id="8"]
+[ext_resource type="Resource" uid="uid://bwqayvsrj53m2" path="res://data/cosmetics/cosmetic_hat_20_jester.tres" id="9"]
+[ext_resource type="Resource" uid="uid://ckjr837nqw7mv" path="res://data/cosmetics/cosmetic_hat_21_bowler.tres" id="10"]
+[ext_resource type="Resource" uid="uid://qqc7c0rgyuim" path="res://data/cosmetics/cosmetic_hat_22_sprout.tres" id="11"]
+[ext_resource type="Resource" uid="uid://cudkn058eqfr0" path="res://data/cosmetics/cosmetic_hat_23_halo.tres" id="12"]
+[ext_resource type="Resource" uid="uid://cvegg5oolcimu" path="res://data/cosmetics/cosmetic_hat_24_bunny.tres" id="13"]
+[ext_resource type="Resource" uid="uid://bxge3kgws5vyc" path="res://data/cosmetics/cosmetic_hat_25_horns.tres" id="14"]
+[ext_resource type="Resource" uid="uid://bn1pojrkla1kx" path="res://data/cosmetics/cosmetic_shirt_32.tres" id="15"]
+[ext_resource type="Resource" uid="uid://pbwdv3y1jqs3" path="res://data/cosmetics/cosmetic_hat_26_referee.tres" id="16"]
+[ext_resource type="Resource" uid="uid://cixb6m3sclkyu" path="res://data/cosmetics/cosmetic_hat_27_hair_homer.tres" id="17"]
+[ext_resource type="Resource" uid="uid://fx3gjbq1wqmv" path="res://data/cosmetics/cosmetic_hat_28_hair_pigtails.tres" id="18"]
+[ext_resource type="Resource" uid="uid://d2uykcpkivmra" path="res://data/cosmetics/cosmetic_hat_29_hair_ponytail.tres" id="19"]
+[ext_resource type="Resource" uid="uid://cegq6w4vrk8od" path="res://data/cosmetics/cosmetic_hat_30_hair_spacebuns.tres" id="20"]
+[ext_resource type="Resource" uid="uid://1cob1gwrnc2r" path="res://data/cosmetics/cosmetic_hat_31_hair_mohawk.tres" id="21"]
+[ext_resource type="Texture2D" uid="uid://bgn3otpo5vriw" path="res://assets/textures/vending_machine_label_02.png" id="22"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jy4s2"]
+resource_name = "vending_machine_label_material"
+cull_mode = 2
+albedo_texture = ExtResource("22")
+
+[node name="InteractableVendingMachineHats" unique_id=1998476997 instance=ExtResource("1")]
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1881615203]
+LookAtButtonPrompt = ExtResource("2")
+
+[node name="InteractableVendingMachineComponent" parent="." index="7" unique_id=1681416323]
+Cosmetics = [ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15"), ExtResource("16"), ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20"), ExtResource("21")]
+Price = 300
+EnableFirstRollIsAlwaysCosmetic = false
+
+[node name="vending_machine_mesh" parent="vending_machine/vending_machine/Skeleton3D" parent_id_path=PackedInt32Array(1530977638, 1900450066) index="0" unique_id=2097062298]
+surface_material_override/3 = SubResource("StandardMaterial3D_jy4s2")
+
+[editable path="vending_machine"]

@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dhpq0e5y66eur"]
+
+[ext_resource type="Texture2D" uid="uid://fkp5pn4qmnt6" path="res://assets/textures/cheese_a.png" id="1"]
+
+[resource]
+resource_name = "cheese_clod_material"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.90588236, 0.72156864, 0.15686275, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.61
+rim = 0.11
+rim_tint = 0.9

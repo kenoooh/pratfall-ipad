@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://jio5kbydt4sl"]
+
+[ext_resource type="Texture2D" uid="uid://bgt16xwacyxis" path="res://assets/models/character/customisations/shirt_print_moogle_mask.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bc6x8o76g0ud2" path="res://assets/models/character/customisations/shirt_print_moogle.png" id="2"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="3"]
+
+[resource]
+script = ExtResource("3")
+PersistentId = "COSMETIC_SHIRT_CREATOR_ALARIC"
+SlotType = 8
+Requirement = null
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("2")
+Icon = null
+Mask = ExtResource("1")
+Emission = null
+Normal = null
+Name = "Alaric Shirt"
+LockedInDemo = false
+CreatorCode = "0930"
+IsSpecialCosmetic = true
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

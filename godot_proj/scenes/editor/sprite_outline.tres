@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dsrcr5d3ennmn"]
+
+[ext_resource type="Shader" uid="uid://cs1wxjbf1gii1" path="res://shaders/sprite_outline.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/outline_color = Color(0, 0, 0, 1)
+shader_parameter/outline_size = 10.000000149012
+shader_parameter/alpha_threshold = 0.71999998390656
+shader_parameter/outline_samples = 8
+shader_parameter/shade_color = Color(0, 0, 0, 0)

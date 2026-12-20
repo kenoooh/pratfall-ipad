@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dbmorykt64uto"]
+
+[ext_resource type="Texture2D" uid="uid://b4c1dh4hncfhv" path="res://assets/textures/grass_normal_cave.png" id="1"]
+
+[resource]
+resource_name = "grass_normal_cave_01_material"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0.78217864, 0.7639001, 0.20796514, 1)
+albedo_texture = ExtResource("1")
+backlight_enabled = true
+backlight = Color(0.52, 0.49789998, 0.442, 1)
+texture_repeat = false

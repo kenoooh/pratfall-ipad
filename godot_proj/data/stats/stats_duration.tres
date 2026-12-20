@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://ddai3df77dli3"]
+
+[ext_resource type="Resource" uid="uid://ck05xjtovnidi" path="res://data/gameplay_tags/stats_gameplay_win.tres" id="1"]
+[ext_resource type="Script" uid="uid://b5fujtt2ggl4m" path="res://scripts/stats/StatsRuntimeBehavior_TimeUntilWin.cs" id="2"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="3"]
+
+[sub_resource type="Resource" id="Resource_n4x4q"]
+script = ExtResource("2")
+MaxSecondsUntilWin = 3600.0
+EventTag = ExtResource("1")
+ToDisqualify = []
+IsSpecificEntity = false
+metadata/_custom_type_script = "uid://b5fujtt2ggl4m"
+
+[resource]
+script = ExtResource("3")
+PersistentId = "ID_STATS_DURATION"
+Icon = null
+BehaviorType = SubResource("Resource_n4x4q")
+LoadFromSavegame = false
+ShowToastOnUnlock = false
+ShowProgressbarIfAvailable = false
+AllowProgressInCustomMode = true
+Achievement = null
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bay8aggcktrhm"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bm4o6e4pshbrc" path="res://assets/textures/rock__02_a.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bymscohkrk6py" path="res://assets/textures/snow_n_root.png" id="3"]
+
+[resource]
+resource_name = "root_normal_cave_01_material"
+albedo_color = Color(0.87164146, 0.6047213, 0.7319918, 1)
+albedo_texture = ExtResource("1")
+emission_enabled = true
+emission_energy_multiplier = 0.1
+emission_texture = ExtResource("1")
+detail_enabled = true
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("2")
+detail_normal = ExtResource("3")
+uv2_scale = Vector3(1.205, 1.205, 1.205)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 3.0314314

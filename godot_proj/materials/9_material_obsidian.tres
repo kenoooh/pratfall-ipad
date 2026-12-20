@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://b51qfc1tx7q1b"]
+
+[ext_resource type="Texture2D" uid="uid://dc3yvrsavdv0u" path="res://assets/textures/lava_02_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cytmwu78chvai" path="res://assets/textures/lava_02_e.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://b5q77hm2lruc7" path="res://prefabs/interactable_material_chunk_obsidian.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://dw0h1nt4iib2w" path="res://assets/audio/pickaxe/weapon-axe-hit-01-153372_short.wav" id="4"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="5"]
+[ext_resource type="Texture2D" uid="uid://w8v6s2npehu3" path="res://assets/icons/interactable_material_chunk_obsidian.png" id="6"]
+[ext_resource type="Resource" uid="uid://crapdbl2l5pts" path="res://data/localization/localized_strings/Obsidian.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://c0k07hxml8wyp" path="res://assets/textures/lava_01_n.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://q4ynaerpjxq5" path="res://assets/textures/rubber_r.png" id="9"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="10"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="11"]
+
+[sub_resource type="Resource" id="Resource_yliqh"]
+script = ExtResource("5")
+AudioStreams = [ExtResource("4")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("11")
+MaterialId = 9
+Name = ExtResource("7")
+Icon = ExtResource("6")
+DestructibleByPickaxe = false
+HitsNeededToBreak = 4
+CanBeReplacedWithOtherMaterial = false
+HitClip = SubResource("Resource_yliqh")
+DebugColor = Color(0, 0, 0, 1)
+MaterialChunkScene = null
+ExtractorChunkScene = ExtResource("3")
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("10")
+ParticleColor = Color(0.05760172, 0.034077045, 0.05760277, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("1")
+AlbedoColor = Color(0.72778493, 0.5751, 0.81, 1)
+AlbedoScale = 0.2
+EmissionColor = Color(0.5529412, 0.019607844, 0, 1)
+EmissionTexture = ExtResource("2")
+EmissionScale = 0.2
+NormalTexture = ExtResource("8")
+NormalScale = 0.2
+RoughnessTexture = ExtResource("9")
+BacklightColor = Color(0.43137255, 0.3647059, 0.47058824, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

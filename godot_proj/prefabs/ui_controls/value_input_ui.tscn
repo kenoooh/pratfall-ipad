@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://t0wqqaa53xdg"]
+
+[ext_resource type="Script" uid="uid://bj5xtlyarbj7t" path="res://scripts/ui/controls/ValueInputUIControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cgq2vy3pofvs4" path="res://assets/sprites/refresh.svg" id="3"]
+
+[node name="ValueInputUI" type="MarginContainer" unique_id=145440746 node_paths=PackedStringArray("Title", "BackgroundRect", "ChangeControl", "ResetButton", "ShowGamepadControl", "ShowKeyboardControl", "LineEdit")]
+texture_filter = 4
+custom_minimum_size = Vector2(0, 112)
+offset_right = 1169.0
+offset_bottom = 112.0
+size_flags_horizontal = 3
+focus_mode = 2
+script = ExtResource("1")
+Title = NodePath("MarginContainer/MarginContainer/HBoxContainer/TitleLabel")
+BackgroundRect = NodePath("MarginContainer/Panel")
+ChangeControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer")
+ResetButton = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton")
+ShowGamepadControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeMarker")
+ShowKeyboardControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton")
+LineEdit = NodePath("MarginContainer/MarginContainer/HBoxContainer/LineEdit")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1118367236]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=1408282786]
+visible = false
+layout_mode = 2
+theme_type_variation = &"options_focus"
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer" unique_id=1126167898]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer" unique_id=293971544]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ChangeContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=737495976]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+
+[node name="ChangeMarker" type="TextureRect" parent="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer" unique_id=1451537232]
+visible = false
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="ChangeResetButton" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer" unique_id=504609589]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+focus_mode = 0
+focus_behavior_recursive = 1
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("3")
+icon_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1063665591]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "§Carousel Options"
+vertical_alignment = 1
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1508893639]
+custom_minimum_size = Vector2(650, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.54509807, 0.69803923, 0.7411765, 1)
+placeholder_text = "Seed"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1617682053]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MarginContainer2" type="MarginContainer" parent="HBoxContainer" unique_id=1431496447]
+visible = false
+custom_minimum_size = Vector2(92, 112)
+layout_mode = 2
+
+[node name="Changed" type="Control" parent="." unique_id=1360840435]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[connection signal="pressed" from="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton" to="." method="ApplyDefaultValue"]
+[connection signal="text_changed" from="MarginContainer/MarginContainer/HBoxContainer/LineEdit" to="." method="LineEditOnTextChanged"]

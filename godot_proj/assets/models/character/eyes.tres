@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dtmq05fahkfb7"]
+
+[ext_resource type="Texture2D" uid="uid://b80hpd3wbga77" path="res://assets/models/character/diggahChar02_eyes_diff01.png" id="1"]
+
+[resource]
+resource_name = "eyes"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.5
+backlight_enabled = true
+backlight = Color(0.25565916, 0.2556586, 0.25565886, 1)

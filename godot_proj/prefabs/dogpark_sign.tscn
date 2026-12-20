@@ -1,0 +1,208 @@
+[gd_scene format=3 uid="uid://c16glufljajdm"]
+
+[ext_resource type="Texture2D" uid="uid://dtyihirxyx5ok" path="res://assets/textures/white.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://ds1llvv0kut5r" path="res://assets/sprites/squeaky_toy.svg" id="2"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://bo7ux3hvgvvya" path="res://assets/sprites/pickaxe.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://q6qex16uibw8" path="res://assets/sprites/catch.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://cexlvkfnkh8fu" path="res://assets/sprites/glowstick.svg" id="6"]
+[ext_resource type="PackedScene" uid="uid://d0pkmx8gkgyet" path="res://assets/models/dogpark/Sign.glb" id="7"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_m208l"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_qcxej"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7j3u7"]
+resource_local_to_scene = true
+transparency = 1
+shading_mode = 0
+albedo_texture = SubResource("ViewportTexture_qcxej")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hud5m"]
+size = Vector3(1.5732422, 3.1835938, 0.22070313)
+
+[node name="DogparkSign" type="StaticBody3D" unique_id=959814962]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=75812728]
+transform = Transform3D(2.005, 0, 0, 0, 2.005, 0, 0, 0, 2.005, 0.51057035, 1.242709, 0.056)
+mesh = SubResource("QuadMesh_m208l")
+surface_material_override/0 = SubResource("StandardMaterial3D_7j3u7")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1454852033]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(1024, 1024)
+
+[node name="Control" type="Control" parent="SubViewport" unique_id=1583284981]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 512.0
+offset_bottom = 1024.0
+
+[node name="TextureRect" type="TextureRect" parent="SubViewport/Control" unique_id=1699445393]
+visible = false
+modulate = Color(0.46019995, 0.58351, 0.59, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="SubViewport/Control" unique_id=2102042370]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -28.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SubViewport/Control/MarginContainer" unique_id=2945851]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=2026038042]
+layout_mode = 2
+theme_override_constants/margin_left = 70
+
+[node name="Title" type="Label" parent="SubViewport/Control/MarginContainer/VBoxContainer/MarginContainer" unique_id=1899860176]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "PARK RULES"
+
+[node name="Spacer" type="Control" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=1607632921]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=1168797530]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="SubViewport/Control/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1316707685]
+texture_filter = 6
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="ButtonPrompt" parent="SubViewport/Control/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1274646680 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "honk"
+
+[node name="Label" type="Label" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=1442384927]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 18
+text = "Keep your friends close!
+Use your squeaky toy to call 
+for your dog and other players"
+autowrap_mode = 2
+uppercase = true
+
+[node name="Spacer2" type="Control" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=679091155]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=1781278955]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="SubViewport/Control/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1340338850]
+texture_filter = 6
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="ButtonPrompt2" parent="SubViewport/Control/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=676055736 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "use_pickaxe"
+
+[node name="Label2" type="Label" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=1968353559]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 18
+text = "Keep the park clean!
+Dig through the ground and destroy
+obstacles with your pickaxe"
+autowrap_mode = 2
+uppercase = true
+
+[node name="Spacer3" type="Control" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=829689213]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=204719835]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="SubViewport/Control/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1204423444]
+texture_filter = 6
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="ButtonPrompt3" parent="SubViewport/Control/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1284505733 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "catch"
+FallbackActionName = &"catch_toggle"
+
+[node name="Label3" type="Label" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=1617570022]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 18
+text = "Lookout for other visitors!
+Talk to each other and find the best way down.
+Catch your friends when they fall"
+autowrap_mode = 2
+uppercase = true
+
+[node name="Spacer4" type="Control" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=1869421094]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=1736240869]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="SubViewport/Control/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=183709808]
+texture_filter = 6
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("6")
+expand_mode = 1
+
+[node name="ButtonPrompt4" parent="SubViewport/Control/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=937131835 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "throw_flare"
+
+[node name="Label4" type="Label" parent="SubViewport/Control/MarginContainer/VBoxContainer" unique_id=85690138]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 18
+text = "Safety First!
+Beware of sudden drops and
+use glowsticks to light your way"
+autowrap_mode = 2
+uppercase = true
+
+[node name="Sign" parent="." unique_id=1047711240 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.01, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=453705583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5640515, 0)
+shape = SubResource("BoxShape3D_hud5m")

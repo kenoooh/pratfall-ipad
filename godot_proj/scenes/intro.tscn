@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://bl6kb3dfv6yrr"]
+
+[ext_resource type="Script" uid="uid://cpphptael3pp3" path="res://scripts/scenes/intro/IntroSceneManager.cs" id="1"]
+[ext_resource type="FontFile" uid="uid://cr44xhdtxltge" path="res://data/fonts/Roboto/Roboto-Bold.ttf" id="2"]
+[ext_resource type="Texture2D" uid="uid://bfcs34n07w5dk" path="res://assets/sprites/quad_head_logo_white_trans.png" id="3"]
+
+[node name="Intro" type="Node" unique_id=54108460 node_paths=PackedStringArray("WarningPanel", "LogoPanel")]
+script = ExtResource("1")
+WarningPanel = NodePath("CanvasLayer/Warning")
+LogoPanel = NodePath("CanvasLayer/Logo")
+metadata/_custom_type_script = "uid://cpphptael3pp3"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2134331187]
+
+[node name="Background" type="ColorRect" parent="CanvasLayer" unique_id=875965368]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Warning" type="Control" parent="CanvasLayer" unique_id=1100389544]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Warning" unique_id=1036868440]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 800
+theme_override_constants/margin_top = 200
+theme_override_constants/margin_right = 800
+theme_override_constants/margin_bottom = 200
+
+[node name="Label" type="RichTextLabel" parent="CanvasLayer/Warning/MarginContainer" unique_id=330691545]
+layout_mode = 2
+theme_override_constants/line_separation = 0
+theme_override_fonts/normal_font = ExtResource("2")
+theme_override_fonts/bold_font = ExtResource("2")
+theme_override_fonts/mono_font = ExtResource("2")
+theme_override_font_sizes/normal_font_size = 70
+theme_override_font_sizes/bold_font_size = 80
+bbcode_enabled = true
+text = "[color=orange][b]Health and Safety Warning[/b][/color]
+
+This game includes flashing lights, visual effects, or patterns that may trigger seizures in individuals with photosensitive epilepsy.
+
+If you experience any discomfort while playing, please stop immediately and seek medical advice."
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Logo" type="Control" parent="CanvasLayer" unique_id=1006112462]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Logo" unique_id=822793052]
+custom_minimum_size = Vector2(1000, 1000)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -270.885
+offset_right = 250.0
+offset_bottom = 229.11499
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 4

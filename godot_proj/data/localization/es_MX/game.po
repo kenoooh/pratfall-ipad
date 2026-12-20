@@ -1,0 +1,3460 @@
+# LANGUAGE translation for Pratfall for the following files:
+# res://scripts/localization/Localization.cs
+# res://addons/tdd_networking/helper/NetworkLocalization.cs
+# res://addons/tdd_shared_code/localization/Localization.cs
+# res://data/localization/pot_generation_config.tres
+# res://prefabs/ui/main_menu_ui.tscn
+# res://prefabs/ui/character_editor_ui.tscn
+# res://prefabs/ui/game_over_ui.tscn
+# res://prefabs/ui/options_ui.tscn
+# res://prefabs/ui/pause_ui.tscn
+# res://prefabs/ui/player_hud.tscn
+# res://prefabs/ui/story_panel_ui.tscn
+# res://prefabs/dogpark_sign.tscn
+# res://prefabs/ui/demo_endscreen_ui.tscn
+# res://prefabs/ui/game_customizer_ui.tscn
+# res://prefabs/ui/end_run_gif_capture_ui.tscn
+# res://scenes/intro.tscn
+# res://prefabs/ui_controls/input_remapping_control.tscn
+#
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Pratfall\n"
+"PO-Revision-Date: 2026-09-16 13:33+0000\n"
+"Last-Translator: Robert <robert@quadhead.games>\n"
+"Language-Team: Spanish (Mexico) <https://weblate.teamdomdom.de/projects/"
+"pratfall/game/es_MX/>\n"
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+msgid "Go to Park"
+msgstr "Parque"
+
+msgid "This will abort the run and you will not get rewards or gold!"
+msgstr "Abandonarás la partida y no obtendrás ningún premio ni tampoco oro."
+
+msgid "Back To Main Menu"
+msgstr "Menú principal"
+
+#. TRANSLATORS: Finish Rescue.tres
+msgid "Finish Rescue"
+msgstr "Fin del rescate"
+
+msgid "Finish rescue and go back to the park?"
+msgstr "¿Quieres finalizar el rescate y volver al parque?"
+
+msgid "Steam In-Game Voice"
+msgstr "Voz (Steam)"
+
+msgid "Change settings here:"
+msgstr "Cambia los ajustes desde aquí:"
+
+msgid "Kick Player \"{0}\"?"
+msgstr "¿Quieres echar a {0}?"
+
+msgid ""
+"Return to the main menu?\n"
+"The run will end and all players will be disconnected."
+msgstr ""
+"¿Quieres volver al menú principal?\n"
+"La partida terminará y todos los jugadores saldrán."
+
+msgid "Lobby not public"
+msgstr "Sala privada"
+
+msgid "Search Party"
+msgstr "Equipo de rescate"
+
+msgid "Lobby codes require a public lobby. Make this lobby public?"
+msgstr ""
+"Los códigos de sala solo se pueden usar con salas públicas. ¿Quieres hacer "
+"pública esta sala?"
+
+msgid "Enter Lobby Code"
+msgstr "Introducir código de sala"
+
+msgid "[color=red]{0}[/color] triggered [color=green]{1}[/color]"
+msgstr "[color=red]{0}[/color] activó [color=green]{1}[/color]."
+
+msgid "Chaos Tricks connection lost or couldn't connect"
+msgstr "Se perdió la conexión o no se puede conectar con Chaos Tricks."
+
+msgid "Unlocked achievement \"{0}\""
+msgstr "Logro desbloqueado: {0}"
+
+msgid "Unlocked trophy \"{0}\""
+msgstr "Trofeo desbloqueado: {0}"
+
+msgid "Unlocked Creator Code [color=green]{0}[/color]"
+msgstr "Código de creador desbloqueado: [color=green]{0}[/color]"
+
+msgid "Block Player"
+msgstr "Bloquear jugador"
+
+msgid "Do you want to block this player?"
+msgstr "¿Quieres bloquear a este jugador?"
+
+msgid "Unblock Player"
+msgstr "Desbloquear jugador"
+
+msgid "Do you want to unblock this player?"
+msgstr "¿Quieres desbloquear a este jugador?"
+
+msgid "Listening for input"
+msgstr "Esperando una asignación"
+
+msgid "Press any key. Press Escape to cancel."
+msgstr "Presiona cualquier tecla. Para cancelar, presiona Esc."
+
+msgid "Press any button. Press Menu to cancel."
+msgstr "Presiona cualquier botón. Presiona el botón menú para cancelar."
+
+msgid "Press any button. Press the OPTIONS button to cancel."
+msgstr "Presiona cualquier botón. Presiona el botón opciones para cancelar."
+
+msgid "Duplicates found"
+msgstr "Hay duplicados."
+
+msgid "This input is also mapped in the following actions: "
+msgstr "Este comando está asignado a estas acciones: "
+
+msgid "Going to the park"
+msgstr "Yendo al parque..."
+
+msgid "Generating new cave"
+msgstr "Generando una cueva nueva..."
+
+msgid "Loading weekly challenge cave"
+msgstr "Cargando la cueva del desafío semanal..."
+
+msgid "Heading Out. The pup will miss you!"
+msgstr "Saliendo. ¡El perrito te extrañará!"
+
+msgid "Creating search party"
+msgstr "Creando equipo de rescate..."
+
+msgid "Joining search party"
+msgstr "Uniéndote al equipo de rescate..."
+
+msgid "Compiling shaders"
+msgstr "Compilando sombreadores"
+
+#. TRANSLATORS: Pickup.tres
+msgid "Pick Up"
+msgstr "Recoger"
+
+msgid "Throw (hold)"
+msgstr "Lanzar (mantener)"
+
+msgid "Use (hold)"
+msgstr "Usar (mantener)"
+
+msgid "Yourself"
+msgstr "A ti"
+
+msgid "Bastet's Yarn of Binding"
+msgstr "Ovillo Vinculante de Bastet"
+
+msgid "Goblin"
+msgstr "Goblin"
+
+msgid "Nose Color"
+msgstr "Color de la nariz"
+
+msgid "Shirt Color"
+msgstr "Color de la camiseta"
+
+msgid "Unlocked by \"{0}\""
+msgstr "{0} para desbloquear"
+
+msgid "Preset {0}"
+msgstr "Predeterminado {0}"
+
+msgid "Pulled from Gumball Machine"
+msgstr "Viene de una máquina expendedora."
+
+msgid "Unlocked during the Halloween event"
+msgstr "Se desbloquea durante el evento de Halloween."
+
+#. TRANSLATORS: UI Reset Category.tres
+msgid "Reset All Settings"
+msgstr "Restablecer los ajustes"
+
+msgid "All settings in this category will be restored to their default values."
+msgstr ""
+"Se restablecerán todos los ajustes de esta categoría a los valores "
+"predeterminados."
+
+msgid "Enabled"
+msgstr "Sí"
+
+msgid "Disabled"
+msgstr "No"
+
+msgid "Off"
+msgstr "No"
+
+msgid "On"
+msgstr "Sí"
+
+msgid "Depth Units"
+msgstr "Unidad de profundidad"
+
+msgid "Feet"
+msgstr "Pies"
+
+msgid "Meters"
+msgstr "Metros"
+
+msgid "Small"
+msgstr "Pequeño"
+
+msgid "Medium"
+msgstr "Mediano"
+
+msgid "Big"
+msgstr "Grande"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "LanguageName"
+msgstr "Español (Latinoamérica)"
+
+msgid "Field of View"
+msgstr "Campo de visión"
+
+msgid "Screenshake Intensity"
+msgstr "Vibración de la pantalla"
+
+msgid "Vibration"
+msgstr "Vibración"
+
+msgid "Name Tag Size"
+msgstr "Tamaño del nombre"
+
+msgid "Lobby Mode"
+msgstr "Modo de sala"
+
+msgid "Crossplay"
+msgstr "Crossplay"
+
+msgid "Invite Only"
+msgstr "Solo con invitación"
+
+msgid "Open For Friends"
+msgstr "Abierta para amigos"
+
+msgid "Public"
+msgstr "Pública"
+
+msgid "Data Collection"
+msgstr "Recopilación de datos"
+
+msgid "Connect"
+msgstr "Vincular"
+
+msgid "Connecting"
+msgstr "Vinculando"
+
+msgid "Disconnect"
+msgstr "Desvincular"
+
+msgid "Speedrun Timer (LiveSplit)"
+msgstr "Cronómetro (LiveSplit)"
+
+msgid "Blocked Players"
+msgstr "Jugadores bloqueados"
+
+msgid "Manage"
+msgstr "Gestionar"
+
+msgid "Output Device"
+msgstr "Dispositivo de salida"
+
+msgid "Master Volume"
+msgstr "Volumen general"
+
+msgid "Music Volume"
+msgstr "Volumen de música"
+
+msgid "Environment Volume"
+msgstr "Volumen ambiental"
+
+msgid "Voice Volume"
+msgstr "Volumen de voces"
+
+msgid "Effects Volume"
+msgstr "Volumen de efectos"
+
+msgid "UI Volume"
+msgstr "Volumen de interfaz"
+
+msgid "Voice Change Effects"
+msgstr "Efectos que cambian la voz"
+
+#. TRANSLATORS: Open.tres
+#. Open2.tres
+#. Open3.tres
+msgid "Open"
+msgstr "Abrir"
+
+#. TRANSLATORS: Input Action
+msgid "Push To Talk"
+msgstr "Presionar para hablar"
+
+msgid "Push To Mute"
+msgstr "Presiona para silenciar"
+
+msgid "Voice Chat"
+msgstr "Chat de voz"
+
+msgid "Voice Settings"
+msgstr "Ajustes de voz"
+
+msgid "Open Steam Voice Settings"
+msgstr "Ver ajustes de voz de Steam"
+
+msgid "Window Mode"
+msgstr "Modo de ventana"
+
+msgid "Fullscreen"
+msgstr "Pantalla completa"
+
+msgid "Borderless"
+msgstr "Sin bordes"
+
+msgid "Window"
+msgstr "En ventana"
+
+msgid "VSync"
+msgstr "Sincronización vertical"
+
+msgid "Max FPS"
+msgstr "Máximo de FPS"
+
+msgid "Resolution Scale"
+msgstr "Escala de resolución"
+
+msgid "UI Scale"
+msgstr "Escala de interfaz"
+
+msgid "Brightness"
+msgstr "Brillo"
+
+msgid "Antialiasing"
+msgstr "Suavizado de bordes"
+
+msgid "None"
+msgstr "Nada"
+
+msgid "Foliage Density"
+msgstr "Densidad de follaje"
+
+msgid "Package Lights"
+msgstr "Luces de cajas"
+
+msgid "Low"
+msgstr "Baja"
+
+msgid "High"
+msgstr "Alta"
+
+msgid "Very High"
+msgstr "Muy alta"
+
+msgid "Shadow Quality"
+msgstr "Calidad de sombras"
+
+msgid "Ambient Occlusion"
+msgstr "Oclusión ambiental"
+
+msgid "Volumetric Fog"
+msgstr "Niebla volumétrica"
+
+msgid "Player Light Shadows"
+msgstr "Sombras de las luces del jugador"
+
+msgid "Own Only"
+msgstr "Solo las mías"
+
+msgid "All"
+msgstr "Todo"
+
+msgid "Mesh Detail"
+msgstr "Detalle de malla"
+
+msgid "Anisotropic Filtering"
+msgstr "Filtrado anisotrópico"
+
+msgid "Dynamic Resolution"
+msgstr "Resolución dinámica"
+
+msgid "Mouse Sensitivity"
+msgstr "Sensibilidad del mouse"
+
+msgid "Controller Camera Sensitivity"
+msgstr "Sensibilidad de cámara con control"
+
+msgid "Controller Vertical Sensitivity"
+msgstr "Sensibilidad vertical del control"
+
+msgctxt "PlayStation"
+msgid "Controller Vertical Sensitivity"
+msgstr "Sensibilidad vertical del control"
+
+msgctxt "Nintendo"
+msgid "Controller Vertical Sensitivity"
+msgstr "Sensibilidad vertical del control"
+
+msgid "Controller Response Curve"
+msgstr "Curva de respuesta del control"
+
+msgctxt "PlayStation"
+msgid "Controller Response Curve"
+msgstr "Curva de respuesta del control"
+
+msgctxt "Nintendo"
+msgid "Controller Response Curve"
+msgstr "Curva de respuesta del control"
+
+msgid "Linear"
+msgstr "Lineal"
+
+msgctxt "PlayStation"
+msgid "Linear"
+msgstr "Lineal"
+
+msgctxt "Nintendo"
+msgid "Linear"
+msgstr "Lineal"
+
+msgid "Exponential"
+msgstr "Exponencial"
+
+msgctxt "PlayStation"
+msgid "Exponential"
+msgstr "Exponencial"
+
+msgctxt "Nintendo"
+msgid "Exponential"
+msgstr "Exponencial"
+
+msgid "Controller Acceleration"
+msgstr "Aceleración del control"
+
+msgctxt "PlayStation"
+msgid "Controller Acceleration"
+msgstr "Aceleración del control"
+
+msgctxt "Nintendo"
+msgid "Controller Acceleration"
+msgstr "Aceleración del control"
+
+msgid "Stick Deadzone"
+msgstr "Zona muerta del stick"
+
+msgctxt "PlayStation"
+msgid "Stick Deadzone"
+msgstr "Zona muerta del joystick"
+
+msgctxt "Nintendo"
+msgid "Stick Deadzone"
+msgstr "Zona muerta de la palanca"
+
+msgid "Touch Camera Sensitivity"
+msgstr "Sensibilidad de la cámara táctil"
+
+msgid "Joy-Con 2 Mouse Controls"
+msgstr "Control por mouse (Joy-Con 2)"
+
+msgid "Joy-Con 2 (R)"
+msgstr "Joy-Con 2 (R)"
+
+msgid "Joy-Con 2 (L)"
+msgstr "Joy-Con 2 (L)"
+
+msgid "Joy-Con 2 Mouse Sensitivity"
+msgstr "Sensibilidad del mouse (Joy-Con 2)"
+
+msgid "Invert X Axis"
+msgstr "Invertir eje X"
+
+msgid "Invert Y Axis"
+msgstr "Invertir eje Y"
+
+msgid "Auto Open Packages"
+msgstr "Abrir cajas de forma automática"
+
+msgid "Custom Layout"
+msgstr "Disposición personalizada"
+
+msgid "Scale"
+msgstr "Escala"
+
+msgid "Opacity"
+msgstr "Opacidad"
+
+msgid "Visible"
+msgstr "Visible"
+
+msgid "Double Tap Mode"
+msgstr "Modo de dos toques"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint"
+msgstr "Correr"
+
+#. TRANSLATORS: Input Action
+msgid "Jump"
+msgstr "Saltar"
+
+#. TRANSLATORS: Input Action
+msgid "Throw Glowstick"
+msgstr "Lanzar palito luminoso"
+
+msgid "Dab"
+msgstr "Hacer un dab"
+
+msgid "Cry"
+msgstr "Llorar"
+
+msgid "Dance"
+msgstr "Bailar"
+
+msgid "Rude"
+msgstr "Grosería"
+
+msgid "Party"
+msgstr "Fiesta"
+
+msgid "No"
+msgstr "No"
+
+msgid "Yes"
+msgstr "Sí"
+
+msgid "Greet"
+msgstr "Saludo"
+
+msgid "Sit"
+msgstr "Sentarse"
+
+#. TRANSLATORS: Megaphone.tres
+msgid "Megaphone"
+msgstr "Megáfono"
+
+#. TRANSLATORS: Squeakers.tres
+msgid "Squeakers"
+msgstr "Gomichillonas"
+
+#. TRANSLATORS: Deep Dish Pizza.tres
+msgid "Deep Dish Pizza"
+msgstr "Pizza de masa gruesa"
+
+#. TRANSLATORS: Standard.tres
+msgid "Standard"
+msgstr "Normal"
+
+#. TRANSLATORS: Weekly Challenge.tres
+msgid "Weekly Challenge"
+msgstr "Desafío semanal"
+
+msgid "Steam Workshop"
+msgstr "Steam Workshop"
+
+msgid ""
+"[p]Pratfall is a game where you fall, dig, explode and rescue your dog! "
+"Navigate deadly caves solo or with friends in this chaotic co-op adventure. "
+"Team up with friends and watch your step on this journey full of traps, "
+"hazards, and the most deadly force of all: gravity. Will you jump into the "
+"unknown to rescue your dog?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]RESCUE YOUR DOG[\\/b]"
+"[\\/p][p]Wait, why is there even a construction site in this dog park? Your "
+"best friend fell down a hole and needs your help! Grab a helmet, a pickaxe, "
+"and some friends to head after your buddy.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]DON'T FALL (TOO MUCH)[\\/b][\\/p][p]There’s a huge system of caves "
+"down there, and this rescue mission might be tougher than expected! "
+"Luckily, [i]someone[\\/i] ordered a bunch of items that are scattered and "
+"buried all over the place. Find food to recover from injuries, use ziplines "
+"to cross crevasses, or create your own path with your pickaxe, drill, and "
+"magic beans. Don't forget to light the way with flares, it's dark down there!"
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]GO DOWN TOGETHER[\\/b][\\/p][p]Turns out, it's "
+"not only you who is missing their best bud! All the dogs are gone! Watch out "
+"for your friends, catch them if they fall. Too clumsy to catch? Revive them "
+"if they're down. Or don't. Feed them weird stuff, toss them a bomb, and see "
+"what happens.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]FEATURES[\\/b][\\/p]"
+"[list][*][p]Online co-op for up to 4 friends or offline singleplayer (4 "
+"players tested, but more is possible, try it out!)[\\/p][\\/*][*][p]Voice "
+"proximity chat[\\/p][\\/*][*][p]Dogs[\\/p][\\/*][*][p]Every run is different "
+"with 3 procedurally generated biomes[\\/p][\\/*][*][p]Destructible terrain, "
+"interactive items, and explosive chaos[\\/p][\\/*][*][p]Cosmetics[\\/p][\\/*]"
+"[*][p]Full key remapping and gamepad support[\\/p][\\/*][*][p]Fall damage is "
+"included[\\/p][\\/*][*][p]Mistakenly spelled as &quot;Prattfall&quot;[\\/p]"
+"[\\/*][\\/list]"
+msgstr ""
+"[p]En Pratfall, descenderás, excavarás y explotarás objetos para rescatar a "
+"tu perro. Explora cuevas letales en solitario o con amigos y disfruta de "
+"esta caótica aventura cooperativa. Forma un equipo con tus amigos y ten "
+"mucho cuidado en este viaje repleto de trampas, peligros y la fuerza más "
+"letal de todas: la gravedad. ¿Te adentrarás en lo desconocido para rescatar "
+"a tu perro?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_01&quot;][\\/img][\\/p][p][b]RESCATA A TU PERRO[\\/b][\\/p]"
+"[p]Este... ¿por qué diantres están haciendo obras en este parque para "
+"perros? Tu mejor amigo se cayó por un agujero y necesita ayuda. Toma un "
+"casco, una piqueta y reúne a unos cuantos amigos para ir a buscarlo.[\\/p][p]"
+"[img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img]"
+"[\\/p][p][\\/p][p][b]NO CAIGAS (DEMASIADO)[\\/b][\\/p][p]Ahí abajo hay un "
+"enorme entramado de cuevas, así que es posible que esta misión de rescate "
+"sea más compleja de lo que pensabas. Por suerte, [i]alguien[\\/i] pidió "
+"varios objetos que están repartidos y enterrados por toda la zona. Encuentra "
+"comida para curarte, usa tirolesas para cruzar grietas, o bien usa la "
+"piqueta, el taladro y los frijoles mágicos para abrirte paso como puedas. No "
+"olvides usar las bengalas para iluminar el camino: ¡ahí abajo todo está muy "
+"oscuro![\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_02&quot;][\\/img][\\/p][p][\\/p][p][b]DESCIENDAN JUNTOS[\\/b]"
+"[\\/p][p]Por lo visto, no eres la única persona que perdió a su mejor amigo. "
+"¡Todos los perros han desaparecido! Cuida de tus amigos y agárralos si se "
+"caen. ¿Eres demasiado torpe y no lo consigues? Pues reanímalos. O no. Dales "
+"de comer cosas raras, lánzales una bomba y observa lo que pasa.[\\/p][p][img "
+"src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_03&quot;][\\/img][\\/p]"
+"[p][\\/p][p][b]CARACTERÍSTICAS[\\/b][\\/p][list][*][p]Juego en línea "
+"cooperativo para 4 jugadores o modo local individual. (Probamos con "
+"4 jugadores, pero pueden jugar más. ¡Inténtenlo!).[\\/p][\\/*][*][p]Chat de "
+"voz por proximidad.[\\/p][\\/*][*][p]Perros.[\\/p][\\/*][*][p]Cada partida "
+"es distinta, y hay tres biomas que se generan de forma procedimental.[\\/p]"
+"[\\/*][*][p]Terreno destruible, objetos interactivos y caos explosivo.[\\/p]"
+"[\\/*][*][p]Elementos estéticos.[\\/p][\\/*][*][p]Reasignación completa de "
+"teclas y compatibilidad con control.[\\/p][\\/*][*][p]Las caídas infligen "
+"daño.[\\/p][\\/*][*][p]\"Prattfall\" es un error de ortografía.[\\/p][\\/*]"
+"[\\/list]"
+
+msgid ""
+"A co-op game where you fall, dig, and explode your way down a dangerous cave "
+"system to find your lost dog.\\r\\nCatch your friends and watch your step on "
+"this journey full of traps, hazards, and the most deadly force of all: "
+"gravity.\\r\\nWill you jump into the unknown to rescue your dog?"
+msgstr ""
+"Un juego cooperativo en el que deberás descender, excavar y explotar objetos "
+"en un sistema de cuevas peligrosísimo para encontrar a tu perro.\\r\\nAtrapa "
+"a tus amigos y ve con cuidado en esta aventura repleta de trampas, peligros "
+"y la fuerza más letal de todas: la gravedad.\\r\\n¿Te adentrarás en lo "
+"desconocido para rescatar a tu perro?"
+
+msgid ""
+"[p]The [b]Pratfall - Supporter Pack[\\/b] is for those who wish to "
+"[b]support us[\\/b] even more in developing our games and also show it off "
+"to their friends.\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"timeline_1&quot;][\\/img][\\/p][p]It includes:[\\/p][p]- Fan #1 Hat (jiggly)"
+"[\\/p][p]- Fan #1 Shirt[\\/p][p]- Tracker Hat (Players Caught)[\\/p][p]- "
+"Tracker Hat (Deaths)[\\/p][p]- Tracker Hat (Dog Rescues)[\\/p][p]- This Is "
+"Fine Shirt\\r\\n[\\/p][p][\\/p][p]These are purely cosmetic additions.[\\/p]"
+"[p][\\/p][p][b]Thank you very much! &lt;3[\\/b][\\/p]"
+msgstr ""
+"[p]El [b]paquete de apoyo de Pratfall[\\/b] es para quien desee "
+"[b]respaldar[\\/b] aún más el desarrollo de nuestros juegos y, además, "
+"presumir ante sus amigos.\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/timeline_1&quot;][\\/img][\\/p][p]Incluye lo siguiente:[\\/p][p]"
+"— Sombrero de fan n.º 1 (se bambolea).[\\/p][p]— Camiseta de fan n.º 1.[\\/p]"
+"[p]— Sombrero de recuento de jugadores atrapados.[\\/p][p]— Sombrero de "
+"recuento de muertes.[\\/p][p]— Sombrero de recuento de rescates.[\\/p][p]"
+"— Camiseta \"Todo va bien\".\\r\\n[\\/p][p][\\/p][p]Todos estos elementos "
+"son estéticos.[\\/p][p][\\/p][p][b]¡Muchas gracias! &lt;3[\\/b][\\/p]"
+
+msgid ""
+"The Pratfall - Supporter Pack is for those who wish to support us even more "
+"in developing our games and also show it off to their friends."
+msgstr ""
+"El paquete de apoyo de Pratfall es para quien desee respaldar aún más el "
+"desarrollo de nuestros juegos y, además, presumir ante sus amigos."
+
+msgid "Preset"
+msgstr "Modo predeterminado"
+
+#. TRANSLATORS: Custom.tres
+msgid "Custom"
+msgstr "Personalizado"
+
+#. TRANSLATORS: Default.tres
+msgid "Default"
+msgstr "Por defecto"
+
+#. TRANSLATORS: Moon.tres
+msgid "Moon"
+msgstr "Luna"
+
+#. TRANSLATORS: Hardcore.tres
+msgid "Hardcore"
+msgstr "Brutal"
+
+#. TRANSLATORS: Peaceful.tres
+msgid "Peaceful"
+msgstr "Pacífico"
+
+msgid "Easy"
+msgstr "Fácil"
+
+#. TRANSLATORS: Infinite.tres
+msgid "Infinite"
+msgstr "Infinito"
+
+#. TRANSLATORS: Survival.tres
+msgid "Survival"
+msgstr "Supervivencia"
+
+#. TRANSLATORS: Wild West.tres
+msgid "Wild West"
+msgstr "Salvaje Oeste"
+
+#. TRANSLATORS: Volcano.tres
+msgid "Volcano"
+msgstr "Volcán"
+
+#. TRANSLATORS: Bouncy Castle.tres
+msgid "Bouncy Castle"
+msgstr "Castillo inflable"
+
+msgid "Summit"
+msgstr "Cima"
+
+#. TRANSLATORS: General.tres
+msgid "General"
+msgstr "General"
+
+#. TRANSLATORS: Player.tres
+msgid "Player"
+msgstr "Jugador"
+
+#. TRANSLATORS: Items.tres
+msgid "Items"
+msgstr "Objetos"
+
+#. TRANSLATORS: Enemies.tres
+msgid "Enemies"
+msgstr "Enemigos"
+
+#. TRANSLATORS: Cave.tres
+msgid "Cave"
+msgstr "Cueva"
+
+msgid "Cave Generation"
+msgstr "Generación de cuevas"
+
+msgid "All Biomes"
+msgstr "Todos los biomas"
+
+msgid "Dirt Biome"
+msgstr "Bioma de tierra"
+
+msgid "Ice Biome"
+msgstr "Bioma de hielo"
+
+msgid "Lava Biome"
+msgstr "Bioma de lava"
+
+msgid "Biome Length"
+msgstr "Extensión de bioma"
+
+msgid "Very Short"
+msgstr "Muy corto"
+
+msgid "Short"
+msgstr "Corto"
+
+msgid "Long"
+msgstr "Largo"
+
+msgid "Very Long"
+msgstr "Muy largo"
+
+msgid "Fixed Seed"
+msgstr "Semilla fija"
+
+msgid "Seed"
+msgstr "Semilla"
+
+msgid "Inverted"
+msgstr "Invertido"
+
+msgid "Reverse"
+msgstr "Al revés"
+
+msgid "Bottom-Up"
+msgstr "Ascenso"
+
+msgid "Hydrant Retries"
+msgstr "Reanimaciones con boca de incendios"
+
+msgid "Disable Direct Revive"
+msgstr "Desactivar reanimación directa"
+
+msgid "Disable Hydrant Revive/Checkpoint"
+msgstr "Desactivar reanimación con boca de incendios o puntos de control"
+
+msgid "Explosion Radius"
+msgstr "Radio de explosión"
+
+msgid "Explosion Damage"
+msgstr "Daño de explosión"
+
+msgid "Low Gravity"
+msgstr "Gravedad baja"
+
+msgid "Fall Damage"
+msgstr "Daño al caer"
+
+msgid "Fall Ragdoll"
+msgstr "Cuerpo flácido al caer"
+
+msgid "Health Drain"
+msgstr "Pérdida de salud"
+
+msgid "Disable Ragdoll When Hit by Items"
+msgstr "Desactivar cuerpo flácido tras el impacto con objetos"
+
+msgid "Disable Jump"
+msgstr "Desactivar saltos"
+
+msgid "Disable Glowsticks"
+msgstr "Desactivar palitos luminosos"
+
+msgid "Disable Pickaxe"
+msgstr "Desactivar piqueta"
+
+msgid "High Speed Pickaxe"
+msgstr "Piqueta de alta velocidad"
+
+msgid "Pickaxe Strength"
+msgstr "Fuerza de la piqueta"
+
+msgid "Package Amount"
+msgstr "Cantidad de cajas"
+
+msgid "Snack Box Amount"
+msgstr "Cantidad de cajas de comida"
+
+msgid "Silly Beans Pack Amount"
+msgstr "Cantidad de cajas con frijoles absurdos"
+
+msgid "Revive/Checkpoint Idol Amount"
+msgstr "Cantidad de estatuillas de punto de control o reanimación"
+
+msgid "Infinite Ammo"
+msgstr "Munición infinita"
+
+msgid "Active Items"
+msgstr "Objetos activos"
+
+msgid "Disable All"
+msgstr "Desactivar todo"
+
+msgid "Enable All"
+msgstr "Activar todo"
+
+msgid "Active Food"
+msgstr "Comida activa"
+
+msgid "Enemy Amount"
+msgstr "Cantidad de enemigos"
+
+msgid "Worm"
+msgstr "Gusano"
+
+msgid "Bonk Bat"
+msgstr "Murciélago atizador"
+
+msgid "Boom Bat"
+msgstr "Murciélago explosivo"
+
+msgid "Bite Bat"
+msgstr "Murciélago mordedor"
+
+msgid "Swap Materials"
+msgstr "Cambiar materiales"
+
+#. TRANSLATORS: Dirt.tres
+msgid "Dirt"
+msgstr "Tierra"
+
+#. TRANSLATORS: Concrete.tres
+msgid "Concrete"
+msgstr "Cemento"
+
+#. TRANSLATORS: Hard Rock.tres
+msgid "Hard Rock"
+msgstr "Roca"
+
+#. TRANSLATORS: Ice.tres
+msgid "Ice"
+msgstr "Hielo"
+
+#. TRANSLATORS: Snow.tres
+msgid "Snow"
+msgstr "Nieve"
+
+#. TRANSLATORS: Hard Ice.tres
+msgid "Hard Ice"
+msgstr "Hielo duro"
+
+#. TRANSLATORS: Lava.tres
+msgid "Lava"
+msgstr "Lava"
+
+#. TRANSLATORS: Obsidian.tres
+msgid "Obsidian"
+msgstr "Obsidiana"
+
+#. TRANSLATORS: Crust.tres
+msgid "Crust"
+msgstr "Magma"
+
+#. TRANSLATORS: Ash Crust.tres
+msgid "Ash Crust"
+msgstr "Magma con ceniza"
+
+#. TRANSLATORS: Vine.tres
+msgid "Vine"
+msgstr "Enredadera"
+
+#. TRANSLATORS: Foam.tres
+msgid "Foam"
+msgstr "Gomaespuma"
+
+#. TRANSLATORS: Cheese.tres
+msgid "Cheese"
+msgstr "Queso"
+
+#. TRANSLATORS: Pop.tres
+msgid "Pop"
+msgstr "Piedra explosiva"
+
+#. TRANSLATORS: Cloud.tres
+msgid "Cloud"
+msgstr "Nube"
+
+#. TRANSLATORS: Carpet.tres
+msgid "Carpet"
+msgstr "Alfombra"
+
+msgid "Active Hazards"
+msgstr "Peligros activos"
+
+#. TRANSLATORS: Bonk Shroom.tres
+msgid "Bonk Shroom"
+msgstr "Hongo atizador"
+
+#. TRANSLATORS: Mine Trap.tres
+msgid "Mine Trap"
+msgstr "Mina"
+
+#. TRANSLATORS: Drill Trap.tres
+msgid "Drill Trap"
+msgstr "Trampa con taladro"
+
+#. TRANSLATORS: Lava Bubble.tres
+msgid "Lava Bubble"
+msgstr "Burbuja de lava"
+
+msgid "Active Plants"
+msgstr "Plantas activas"
+
+#. TRANSLATORS: Cucumber.tres
+msgid "Cucumber"
+msgstr "Pepino"
+
+#. TRANSLATORS: Wild Mint.tres
+msgid "Wild Mint"
+msgstr "Menta silvestre"
+
+#. TRANSLATORS: Splash Berry.tres
+msgid "Splash Berry"
+msgstr "Arándano refrescante"
+
+msgid "Clod Chance"
+msgstr "Probabilidad de terrón"
+
+msgid "Customize"
+msgstr "Personalizar"
+
+msgid "View"
+msgstr "Ver"
+
+msgid "Only the host can customize"
+msgstr "Solo el anfitrión puede personalizar la partida."
+
+msgid ""
+"Play how you like.\n"
+"Achievements are disabled."
+msgstr ""
+"Juega a tu gusto.\n"
+"Los logros se desactivan."
+
+msgid ""
+"Play how you like.\n"
+"Trophies are disabled."
+msgstr ""
+"Juega a tu manera.\n"
+"Los trofeos están desactivados."
+
+msgid "Trophies"
+msgstr "Trofeos"
+
+msgid "Quality Preset"
+msgstr "Preajuste de calidad"
+
+msgid "Auto-detect"
+msgstr "Detección automática"
+
+msgid "Uncapped Framerate"
+msgstr "Tasa de fotogramas ilimitada"
+
+msgid "Performance Overlay"
+msgstr "Interfaz superpuesta de rendimiento"
+
+msgid "Detailed"
+msgstr "Con detalle"
+
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"La sesión de juego terminó. El anfitrión abandonó la sesión de juego o se "
+"perdió la conexión con él."
+
+msgctxt "PlayStation"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"La sesión de juego terminó. El anfitrión abandonó la sesión de juego o se "
+"perdió la conexión con él."
+
+msgctxt "Nintendo"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"La sesión de juego terminó. El anfitrión abandonó la sesión de juego o se "
+"perdió la conexión con él."
+
+msgid "You have been removed from the session by the host."
+msgstr "El anfitrión te expulsó de la sesión de juego."
+
+msgctxt "PlayStation"
+msgid "You have been removed from the session by the host."
+msgstr "El anfitrión te expulsó de la sesión de juego."
+
+msgctxt "Nintendo"
+msgid "You have been removed from the session by the host."
+msgstr "El anfitrión te expulsó de la sesión de juego."
+
+msgid "Top Dog"
+msgstr "Can-peón"
+
+msgid "Your dog is your everything."
+msgstr "Tu perro es tu vida."
+
+msgid "Show Timer"
+msgstr "Mostrar temporizador"
+
+msgid "Remove all ragdolling"
+msgstr "Eliminar cuerpo flácido"
+
+msgid "Disable camera movement on ragdoll"
+msgstr "Desactivar el movimiento de la cámara con el cuerpo flácido"
+
+msgid "Permanent Freeze Pop Effect"
+msgstr "Efecto permanente de helado"
+
+msgid "Swap Material Around Player"
+msgstr "Cambiar material en torno al jugador"
+
+msgid "Starting Health"
+msgstr "Salud inicial"
+
+msgid "Disable Damage From Lava"
+msgstr "Desactivar daño de lava"
+
+msgid "Disable Damage From Enemies"
+msgstr "Desactivar daño de enemigos"
+
+msgid "Disable All Damage"
+msgstr "Desactivar todo el daño"
+
+msgid "Player Light Intensity"
+msgstr "Intensidad de luz del jugador"
+
+msgid "Double Jump"
+msgstr "Salto doble"
+
+msgid "Pickaxe Range"
+msgstr "Alcance de la piqueta"
+
+msgid "Glowstick Light Intensity"
+msgstr "Intensidad de luz de palitos luminosos"
+
+msgid "Disable Ragdoll On Fall"
+msgstr "Desactivar cuerpo flácido al caer"
+
+msgid "Disable Ragdoll On Item Hit"
+msgstr "Desactivar cuerpo flácido al impactar con objetos"
+
+msgid "Disable Ragdoll On Explosion"
+msgstr "Desactivar cuerpo flácido con explosiones"
+
+msgid "Disable All Ragdoll"
+msgstr "Desactivar cuerpo flácido en todo"
+
+msgid "Music"
+msgstr "Música"
+
+msgid "Room Code"
+msgstr "Código de sala"
+
+msgid "Moderate"
+msgstr "Moderada"
+
+msgid "Strict"
+msgstr "Estricta"
+
+msgid "Max Players"
+msgstr "Máximo de jugadores"
+
+msgid "Show Room Code"
+msgstr "Mostrar código de la sala"
+
+msgid "Lobby is full"
+msgstr "La sala está llena."
+
+msgid "Server unreachable"
+msgstr "No se puede conectar con el servidor."
+
+msgid "Done"
+msgstr "Todo listo"
+
+msgid "A player wants to join the game."
+msgstr "Un jugador quiere unirse a la partida."
+
+#. TRANSLATORS: Accept.tres
+msgid "Accept"
+msgstr "Aceptar"
+
+msgid "Decline"
+msgstr "Rechazar"
+
+msgid "Accept join"
+msgstr "Aceptar invitado"
+
+msgid "This will reload the cave at the last hydrant."
+msgstr "Se volverá a cargar la cueva en la última boca de incendios."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Singleplayer Bonus"
+msgstr "Bonificación individual"
+
+msgid "- Fan #1 Pickaxe"
+msgstr "- Piqueta de fan n.º 1"
+
+msgid "Only the host can start the game"
+msgstr "Solo el anfitrión puede iniciar la partida."
+
+msgid ""
+"Input a country code to change the flag\n"
+"(e.g. USA = US, Brazil = BR, Germany = DE)"
+msgstr ""
+"Introduce un código de país para cambiar la bandera.\n"
+"Ejemplos: EE. UU. = US, Brasil = BR, Alemania = DE."
+
+msgid "Play only with Steam players"
+msgstr "Jugar solo con jugadores de Steam"
+
+msgid "Play with players on Steam and other platforms"
+msgstr "Jugar con jugadores de Steam y otras plataformas"
+
+msgid "Walking their dog"
+msgstr "Paseando al perro"
+
+msgid "In menu"
+msgstr "En el menú"
+
+msgid "Rescuing their dog"
+msgstr "Rescatando al perro"
+
+msgid "Rescuing their dog depth: %depth%"
+msgstr "Profundidad a la que está rescatando al perro: %depth%"
+
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+"Pratfall usa el micrófono para hablar en el chat de voz con otros jugadores."
+
+msgctxt "PlayStation"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+"Pratfall usa el micrófono para hablar en el chat de voz con otros jugadores."
+
+msgctxt "Nintendo"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+"Pratfall usa el micrófono para hablar en el chat de voz con otros jugadores."
+
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr "No hay permiso para acceder al micrófono. Ve a los ajustes del dispositivo y concede permiso para usar el micrófono en el chat de voz."
+
+msgctxt "PlayStation"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"No hay permiso para acceder al micrófono. Ve a los ajustes de la consola y "
+"concede permiso para usar el micrófono en el chat de voz."
+
+msgctxt "Nintendo"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr "No hay permiso para acceder al micrófono. Ve a la configuración del dispositivo y concede permiso para usar el micrófono en el chat de voz."
+
+msgid "Sign in to {0} to see the leaderboard."
+msgstr "Inicia sesión en {0} para ver la clasificación."
+
+msgid "Sign in"
+msgstr "Iniciar sesión"
+
+msgid ""
+"Couldn't sign in to {0}. Achievements and the leaderboard are unavailable."
+msgstr ""
+"No se pudo iniciar sesión en {0}. Los logros y la clasificación no están "
+"disponibles."
+
+msgid "Your progress was restored from the cloud."
+msgstr "Se recuperó tu progreso de la nube."
+
+msgctxt "PlayStation"
+msgid "Your progress was restored from the cloud."
+msgstr "Se recuperó tu progreso de la nube."
+
+msgctxt "Nintendo"
+msgid "Your progress was restored from the cloud."
+msgstr "Se recuperó tu progreso de la nube."
+
+msgid "Buy"
+msgstr "Comprar"
+
+msgctxt "PlayStation"
+msgid "Buy"
+msgstr "Comprar"
+
+msgctxt "Nintendo"
+msgid "Buy"
+msgstr "Comprar"
+
+msgid "Restore Purchases"
+msgstr "Restaurar compras"
+
+msgctxt "PlayStation"
+msgid "Restore Purchases"
+msgstr "Restaurar compras"
+
+msgctxt "Nintendo"
+msgid "Restore Purchases"
+msgstr "Restaurar compras"
+
+msgid "Purchase failed. Please try again."
+msgstr "No se pudo efectuar la compra. Inténtalo de nuevo."
+
+msgctxt "PlayStation"
+msgid "Purchase failed. Please try again."
+msgstr "No se pudo efectuar la compra. Inténtalo de nuevo."
+
+msgctxt "Nintendo"
+msgid "Purchase failed. Please try again."
+msgstr "No se pudo efectuar la compra. Inténtalo de nuevo."
+
+msgid "Purchase pending"
+msgstr "Compra pendiente"
+
+msgctxt "PlayStation"
+msgid "Purchase pending"
+msgstr "Compra pendiente"
+
+msgctxt "Nintendo"
+msgid "Purchase pending"
+msgstr "Compra pendiente"
+
+msgid "Thank you for your support!"
+msgstr "¡Gracias por apoyarnos!"
+
+msgid "Touch Controls"
+msgstr "Controles táctiles"
+
+msgctxt "PlayStation"
+msgid "Touch Controls"
+msgstr "Controles táctiles"
+
+msgctxt "Nintendo"
+msgid "Touch Controls"
+msgstr "Controles táctiles"
+
+msgid "Button Size"
+msgstr "Tamaño de los botones"
+
+msgctxt "PlayStation"
+msgid "Button Size"
+msgstr "Tamaño de los botones"
+
+msgctxt "Nintendo"
+msgid "Button Size"
+msgstr "Tamaño de los botones"
+
+msgid "Button Opacity"
+msgstr "Opacidad de los botones"
+
+msgctxt "PlayStation"
+msgid "Button Opacity"
+msgstr "Opacidad de los botones"
+
+msgctxt "Nintendo"
+msgid "Button Opacity"
+msgstr "Opacidad de los botones"
+
+msgid "Edit Layout"
+msgstr "Editar disposición"
+
+msgid "Reset Layout"
+msgstr "Restablecer disposición"
+
+msgid "Pickaxe"
+msgstr "Piqueta"
+
+msgid "Pause"
+msgstr "Pausar"
+
+#. TRANSLATORS: Flare2.tres
+msgid "Flare"
+msgstr "Bengala"
+
+#. TRANSLATORS: Input Action
+msgid "Interact"
+msgstr "Interactuar"
+
+#. TRANSLATORS: Use.tres
+msgid "Use"
+msgstr "Usar"
+
+#. TRANSLATORS: Input Action
+msgid "Emote"
+msgstr "Gestos"
+
+msgid "Next Item"
+msgstr "Siguiente objeto"
+
+msgid "Hide Button"
+msgstr "Ocultar botón"
+
+msgctxt "PlayStation"
+msgid "Hide Button"
+msgstr "Ocultar botón"
+
+msgctxt "Nintendo"
+msgid "Hide Button"
+msgstr "Ocultar botón"
+
+msgid "Discard Changes?"
+msgstr "¿Descartar los cambios?"
+
+msgid "Your changes to the layout will be lost."
+msgstr "Los cambios de disposición se perderán."
+
+msgid "Higher settings can make your device warm and drain the battery faster."
+msgstr ""
+"Los ajustes altos pueden hacer que el dispositivo se caliente y la batería "
+"se agote más rápido."
+
+msgid "Network Error"
+msgstr "Error de conexión"
+
+msgid "Failed to create lobby"
+msgstr "No se pudo crear la sala."
+
+msgid "Failed to find lobby"
+msgstr "No se encontró la sala."
+
+msgid "Failed to join lobby"
+msgstr "No pudiste unirte a la sala."
+
+msgid "Connection failed"
+msgstr "No se pudo conectar."
+
+msgid ""
+"You don't have permission to communicate with other players. This may be "
+"restricted by your account or family settings."
+msgstr ""
+"No tienes permiso para comunicarte con otros jugadores. Es posible que se "
+"deba a una restricción de la cuenta o a los ajustes de familia."
+
+msgid "Game version mismatch"
+msgstr "La versión del juego no coincide."
+
+msgid "Game version mismatch. Please restart Steam and update the game."
+msgstr "La versión del juego no coincide."
+
+msgid "Game already in progress"
+msgstr "La partida está en curso."
+
+msgid ""
+"Your connection to the lobby was lost. This can happen due to temporary "
+"network issues."
+msgstr ""
+"No se pudo conectar con la sala. Es posible que se deba a problemas de "
+"conexión temporales."
+
+msgid "Voice Chat Enabled"
+msgstr "Chat de voz activado"
+
+msgid "Noise Reduction"
+msgstr "Reducción de ruido"
+
+msgid "Always Use Relay Server"
+msgstr "Usar siempre un servidor de retransmisión"
+
+msgid "OK"
+msgstr "ACEPTAR"
+
+msgid "CANCEL"
+msgstr "CANCELAR"
+
+msgid "YES"
+msgstr "SÍ"
+
+msgid "NO"
+msgstr "NO"
+
+msgid "ACCEPT"
+msgstr "ACEPTAR"
+
+msgid "CONFIRM"
+msgstr "CONFIRMAR"
+
+msgid "DECLINE"
+msgstr "RECHAZAR"
+
+msgid "Quit"
+msgstr "Salir"
+
+msgid "Do you really want to quit the game?"
+msgstr "¿De verdad quieres salir del juego?"
+
+msgid ""
+"We collect anonymous gameplay data and crash reports.\n"
+"\n"
+"Analytics help us improve gameplay.\n"
+"Crash reports help us fix technical issues.\n"
+"\n"
+"All data is processed on our own servers.\n"
+"No personal data is collected or shared.\n"
+"\n"
+"You can change this setting at any time."
+msgstr ""
+"Recopilamos datos de juego anónimos e informes de errores.\n"
+"\n"
+"Los datos analíticos nos ayudan a mejorar la experiencia de juego.\n"
+"Los informes de errores nos permiten solucionar problemas técnicos.\n"
+"\n"
+"Todos los datos se procesan en nuestros servidores.\n"
+"No recopilamos ni compartimos datos personales.\n"
+"\n"
+"Puedes cambiar este ajuste en cualquier momento."
+
+#. TRANSLATORS: Air Horn.tres
+msgid "Air Horn"
+msgstr "Bocina de aire"
+
+#. TRANSLATORS: American Football.tres
+msgid "American Football"
+msgstr "Pelota de fútbol americano"
+
+#. TRANSLATORS: Arch Bean.tres
+msgid "Arch Bean"
+msgstr "Frijol de arcos"
+
+#. TRANSLATORS: Audio.tres
+msgid "Audio"
+msgstr "Sonido"
+
+#. TRANSLATORS: Ball.tres
+msgid "Ball"
+msgstr "Pelota"
+
+#. TRANSLATORS: Basketball.tres
+msgid "Basketball"
+msgstr "Pelota de básquetbol"
+
+#. TRANSLATORS: Beach Ball.tres
+msgid "Beach Ball"
+msgstr "Pelota de playa"
+
+#. TRANSLATORS: Beam Blaster.tres
+msgid "Beam Blaster"
+msgstr "Pistola láser"
+
+#. TRANSLATORS: Blow Bubble Once.tres
+msgid "Blow Bubble (Hold)"
+msgstr "Soplar burbuja (mantener)"
+
+#. TRANSLATORS: Bomb.tres
+msgid "Bomb"
+msgstr "Bomba"
+
+#. TRANSLATORS: Boom Stick.tres
+msgid "Boom Stick"
+msgstr "Desatascador explosivo"
+
+#. TRANSLATORS: Bouncy Ball.tres
+msgid "Bouncy Ball"
+msgstr "Pelota saltarina"
+
+#. TRANSLATORS: Cabbage.tres
+msgid "Cabbage"
+msgstr "Col"
+
+#. TRANSLATORS: Camera.tres
+msgid "Camera"
+msgstr "Cámara"
+
+#. TRANSLATORS: Canned Tuna.tres
+msgid "Canned Tuna"
+msgstr "Lata de atún"
+
+#. TRANSLATORS: Capsule.tres
+msgid "Capsule"
+msgstr "Bola"
+
+#. TRANSLATORS: Catch Player.tres
+msgid "Catch Player"
+msgstr "Atrapar jugador"
+
+#. TRANSLATORS: Character Editor.tres
+msgid "Character Editor"
+msgstr "Editor de personaje"
+
+#. TRANSLATORS: Checkpoint.tres
+msgid "Checkpoint"
+msgstr "Punto de control"
+
+#. TRANSLATORS: Cheese Piece.tres
+msgid "Cheese Piece"
+msgstr "Trozo de queso"
+
+#. TRANSLATORS: Clod.tres
+msgid "Clod"
+msgstr "Terrón"
+
+#. TRANSLATORS: Cloud Bit.tres
+msgid "Cloud Bit"
+msgstr "Trozo de nube"
+
+#. TRANSLATORS: Cloud Bomb.tres
+msgid "Cloud Bomb"
+msgstr "Bomba de nube"
+
+#. TRANSLATORS: Cluster Bomb.tres
+msgid "Cluster Bomb"
+msgstr "Bomba de racimo"
+
+#. TRANSLATORS: Color Balloon.tres
+msgid "Color Balloon"
+msgstr "Globo de pintura"
+
+#. TRANSLATORS: Coming Soon.tres
+msgid "Coming Soon"
+msgstr "Próximamente"
+
+#. TRANSLATORS: Continous Bomb.tres
+msgid "Pop Frog"
+msgstr "Petardo saltarín"
+
+#. TRANSLATORS: Controls.tres
+msgid "Controls"
+msgstr "Controles"
+
+#. TRANSLATORS: Crown.tres
+msgid "Crown"
+msgstr "Corona"
+
+#. TRANSLATORS: Custom Mode (Locked).tres
+msgid "Custom Mode (Locked)"
+msgstr "Modo personalizado (bloqueado)"
+
+#. TRANSLATORS: Custom Mode.tres
+msgid "Custom Mode"
+msgstr "Modo personalizado"
+
+#. TRANSLATORS: Dingus.tres
+msgid "Dingus"
+msgstr "Disco esporífero"
+
+#. TRANSLATORS: Dinosaur.tres
+msgid "Dinosaur"
+msgstr "Dinosaurio"
+
+#. TRANSLATORS: Drill Launcher.tres
+#. Drill Launcher2.tres
+msgid "Drill Launcher"
+msgstr "Lanzataladros"
+
+#. TRANSLATORS: Drill.tres
+msgid "Drill"
+msgstr "Taladro"
+
+#. TRANSLATORS: Eat (hold).tres
+#. Eat (Hold)2.tres
+msgid "Eat (hold)"
+msgstr "Comer (mantener)"
+
+#. TRANSLATORS: Extractor.tres
+msgid "Extractor"
+msgstr "Extractor"
+
+#. TRANSLATORS: Feed.tres
+msgid "Feed"
+msgstr "Dar de comer"
+
+#. TRANSLATORS: Finish Dirt Cave To Unlock.tres
+msgid "Finish Dirt Cave To Unlock"
+msgstr "Completa la cueva de tierra para desbloquear."
+
+#. TRANSLATORS: Finish Ice Cave To Unlock.tres
+msgid "Finish Ice Cave To Unlock"
+msgstr "Completa la cueva de hielo para desbloquear."
+
+#. TRANSLATORS: Fireworks.tres
+msgid "Fireworks"
+msgstr "Fuegos artificiales"
+
+#. TRANSLATORS: Flag.tres
+msgid "Flag"
+msgstr "Bandera"
+
+#. TRANSLATORS: Flare Gun.tres
+msgid "Flare Gun"
+msgstr "Pistola de bengalas"
+
+#. TRANSLATORS: Flare.tres
+msgid "Glowstick"
+msgstr "Palito luminoso"
+
+#. TRANSLATORS: Flashlight.tres
+msgid "Flashlight"
+msgstr "Linterna"
+
+#. TRANSLATORS: Foam Berry.tres
+msgid "Foam Jar"
+msgstr "Tarro de gomaespuma"
+
+#. TRANSLATORS: Foam Cannon.tres
+msgid "Foam Cannon"
+msgstr "Cañón de gomaespuma"
+
+#. TRANSLATORS: Football.tres
+msgid "Football"
+msgstr "Pelota de fútbol"
+
+#. TRANSLATORS: Freeze Pop.tres
+msgid "Freeze Pop"
+msgstr "Helado"
+
+#. TRANSLATORS: Friends.tres
+msgid "Friends"
+msgstr "Amigos"
+
+#. TRANSLATORS: Frisbee.tres
+msgid "Frisbee"
+msgstr "Disco volador"
+
+#. TRANSLATORS: Game.tres
+msgid "Game"
+msgstr "Partida"
+
+#. TRANSLATORS: Get Rewards.tres
+msgid "Get Rewards"
+msgstr "Obtener recompensas"
+
+#. TRANSLATORS: Gold Bean.tres
+msgid "Gold Bean"
+msgstr "Frijol de oro"
+
+#. TRANSLATORS: Gold Rock.tres
+msgid "Gold Rock"
+msgstr "Roca de oro"
+
+#. TRANSLATORS: Gold.tres
+msgid "Gold"
+msgstr "Oro"
+
+#. TRANSLATORS: Gomb.tres
+msgid "Beach Bomb"
+msgstr "Bomba de playa"
+
+#. TRANSLATORS: Grape Juice.tres
+msgid "Grape Juice"
+msgstr "Jugo de uva"
+
+#. TRANSLATORS: Graphics.tres
+msgid "Graphics"
+msgstr "Gráficos"
+
+#. TRANSLATORS: Grapple Hook.tres
+msgid "Grapple Hook"
+msgstr "Gancho de agarre"
+
+#. TRANSLATORS: Grenade.tres
+msgid "Grenade"
+msgstr "Granada"
+
+#. TRANSLATORS: Gumball Machine (Locked).tres
+msgid "Gumball Machine (Locked)"
+msgstr "Máquina expendedora (bloqueada)"
+
+#. TRANSLATORS: Gumball Machine.tres
+msgid "Gumball Machine"
+msgstr "Máquina expendedora"
+
+#. TRANSLATORS: Gumball.tres
+msgid "Gumball"
+msgstr "Chicle"
+
+#. TRANSLATORS: Ham.tres
+msgid "Ham"
+msgstr "Jamón"
+
+#. TRANSLATORS: Hydrant.tres
+msgid "Hydrant"
+msgstr "Boca de incendios"
+
+#. TRANSLATORS: Idol of the Ninth.tres
+msgid "Idol of the Ninth"
+msgstr "Estatuilla del Noveno"
+
+#. TRANSLATORS: Ignite.tres
+msgid "Ignite"
+msgstr "Encender"
+
+#. TRANSLATORS: Insert Coins (100).tres
+msgid "Insert Coins (100)"
+msgstr "Insertar monedas (100)"
+
+#. TRANSLATORS: Insert Coins (300).tres
+msgid "Insert Coins (300)"
+msgstr "Insertar monedas (300)"
+
+#. TRANSLATORS: Insert Coins (500).tres
+msgid "Insert Coins (500)"
+msgstr "Insertar monedas (500)"
+
+#. TRANSLATORS: Invite Friends.tres
+msgid "Invite Friends"
+msgstr "Invitar amigos"
+
+#. TRANSLATORS: Lantern.tres
+msgid "Lantern"
+msgstr "Farol"
+
+#. TRANSLATORS: Launch.tres
+msgid "Launch"
+msgstr "Lanzar"
+
+#. TRANSLATORS: loc_interactable_dog_park_hole.tres
+msgid "Hole"
+msgstr "Agujero"
+
+#. TRANSLATORS: loc_reset.tres
+msgid "Reset Selected Setting"
+msgstr "Restablecer el ajuste seleccionado"
+
+#. TRANSLATORS: Long Range Warp.tres
+msgid "Long Range Warp"
+msgstr "Teletransporte de larga distancia"
+
+#. TRANSLATORS: Milk.tres
+msgid "Milk"
+msgstr "Leche"
+
+#. TRANSLATORS: Nail Gun.tres
+msgid "Nail Gun"
+msgstr "Pistola de clavos"
+
+#. TRANSLATORS: new_resource.tres
+msgid "Skip"
+msgstr "Omitir"
+
+#. TRANSLATORS: Next.tres
+msgid "Next"
+msgstr "Siguiente"
+
+#. TRANSLATORS: Normal Description.tres
+msgid ""
+"{dot} [b]Basic[/b]\n"
+"The normal Pratfall experience"
+msgstr ""
+"{dot} [b]Simplicidad[/b]\n"
+"Una partida normal de Pratfall."
+
+#. TRANSLATORS: Normal.tres
+msgid "Normal"
+msgstr "Normal"
+
+#. TRANSLATORS: Package (Rare).tres
+msgid "Package (Rare)"
+msgstr "Caja (inusual)"
+
+#. TRANSLATORS: Package.tres
+msgid "Package"
+msgstr "Caja"
+
+#. TRANSLATORS: Peaceful Description.tres
+msgid ""
+"{dot} [b]Carefree[/b]\n"
+"Worm does not appear\n"
+"Bats do not appear\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]Sin preocupaciones[/b]\n"
+"El gusano no aparece.\n"
+"Los murciélagos no aparecen.\n"
+"\n"
+"{dot} [b]Penalización de un 50 % menos de oro.[/b]"
+
+#. TRANSLATORS: Peaceful Mode Penalty.tres
+msgid "Peaceful Mode Penalty"
+msgstr "Penalización del modo pacífico"
+
+#. TRANSLATORS: Pet.tres
+msgid "Pet"
+msgstr "Mascota"
+
+#. TRANSLATORS: Pickup Cucumber.tres
+msgid "Pickup Cucumber"
+msgstr "Recoger pepino"
+
+#. TRANSLATORS: Pickup Wild Mint.tres
+msgid "Pickup Wild Mint"
+msgstr "Recoger menta silvestre"
+
+#. TRANSLATORS: Plunger.tres
+msgid "Plunger"
+msgstr "Desatascador"
+
+#. TRANSLATORS: Pocket Bubble.tres
+msgid "Pocket Bubble"
+msgstr "Burbuja portátil"
+
+#. TRANSLATORS: Points Counter.tres
+msgid "Points Counter"
+msgstr "Marcador"
+
+#. TRANSLATORS: Poop Bag.tres
+msgid "Poop Bag"
+msgstr "Bolsita de caca"
+
+#. TRANSLATORS: Pop Rock.tres
+msgid "Pop Rock"
+msgstr "Bomba pétrea"
+
+#. TRANSLATORS: Previous Week.tres
+msgid "Previous Week"
+msgstr "Semana anterior"
+
+#. TRANSLATORS: Previous.tres
+msgid "Previous"
+msgstr "Anterior"
+
+#. TRANSLATORS: Puppy Description.tres
+msgid ""
+"{dot} [b]Pampered[/b]\n"
+"Worm attacks less often\n"
+"Bats appear less often\n"
+"Explosion damage is 25% lower\n"
+"Retry run 3 times from last hydrant\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]Mimitos[/b]\n"
+"El gusano ataca con menos frecuencia.\n"
+"Los murciélagos aparecen con menos frecuencia.\n"
+"Las explosiones infligen un 25 % menos de daño.\n"
+"Tres reintentos desde el último hidrante.\n"
+"\n"
+"{dot} [b]Penalización de un 50 % menos de oro.[/b]"
+
+#. TRANSLATORS: Puppy Mode Penalty.tres
+msgid "Puppy Mode Penalty"
+msgstr "Penalización del modo cachorro"
+
+#. TRANSLATORS: Puppy.tres
+msgid "Puppy"
+msgstr "Cachorro"
+
+#. TRANSLATORS: Rescue 1 Description.tres
+msgid ""
+"{dot} [b]Hungry[/b]\n"
+"Health is draining constantly\n"
+"Increased amount of snack boxes"
+msgstr ""
+"{dot} [b]Hambre[/b]\n"
+"Pierdes salud de forma constante.\n"
+"La cantidad de cajas de comida aumenta."
+
+#. TRANSLATORS: Rescue 1.tres
+msgid "Rescue 1"
+msgstr "Rescate 1"
+
+#. TRANSLATORS: Rescue 2 Description.tres
+msgid ""
+"{dot} [b]Fragile[/b]\n"
+"Fall damage is 50% higher"
+msgstr ""
+"{dot} [b]Fragilidad[/b]\n"
+"El daño por caída aumenta un 50 %."
+
+#. TRANSLATORS: Rescue 2.tres
+msgid "Rescue 2"
+msgstr "Rescate 2"
+
+#. TRANSLATORS: Rescue 3 Description.tres
+msgid ""
+"{dot} [b]Abysmal[/b]\n"
+"Cave is 50% deeper"
+msgstr ""
+"{dot} [b]Abismo[/b]\n"
+"La cueva es un 50 % más profunda."
+
+#. TRANSLATORS: Rescue 3.tres
+msgid "Rescue 3"
+msgstr "Rescate 3"
+
+#. TRANSLATORS: Rescue 4 Description.tres
+msgid ""
+"{dot} [b]Obsessed[/b]\n"
+"Worm attacks more often"
+msgstr ""
+"{dot} [b]Obsesión[/b]\n"
+"El gusano ataca con más frecuencia."
+
+#. TRANSLATORS: Rescue 4.tres
+msgid "Rescue 4"
+msgstr "Rescate 4"
+
+#. TRANSLATORS: Rescue 5 Description.tres
+msgid ""
+"{dot} [b]Stoked[/b]\n"
+"Concrete is Lava\n"
+"Hard Ice is Lava\n"
+"Ash Crust is Lava"
+msgstr ""
+"{dot} [b]Entusiasmo[/b]\n"
+"El cemento es lava.\n"
+"El hielo duro es lava.\n"
+"El magma con ceniza es lava."
+
+#. TRANSLATORS: Rescue 5.tres
+msgid "Rescue 5"
+msgstr "Rescate 5"
+
+#. TRANSLATORS: Rescue 6 Description.tres
+msgid ""
+"{dot} [b]Hardened[/b]\n"
+"Foam is Concrete"
+msgstr ""
+"{dot} [b]Endurecimiento[/b]\n"
+"La gomaespuma es cemento."
+
+#. TRANSLATORS: Rescue 6.tres
+msgid "Rescue 6"
+msgstr "Rescate 6"
+
+#. TRANSLATORS: Rescue 7 Description.tres
+msgid ""
+"{dot} [b]Relentless[/b]\n"
+"No revive idols or direct revives"
+msgstr ""
+"{dot} [b]Perseverancia[/b]\n"
+"No hay estatuillas de reanimación ni reanimaciones directas."
+
+#. TRANSLATORS: Rescue 7.tres
+msgid "Rescue 7"
+msgstr "Rescate 7"
+
+#. TRANSLATORS: Rescue Mode (Locked).tres
+msgid "Rescue Mode (Locked)"
+msgstr "Modo de rescate (bloqueado)"
+
+#. TRANSLATORS: Rescue Mode.tres
+msgid "Rescue Mode"
+msgstr "Modo de rescate"
+
+#. TRANSLATORS: Rescue The Dog Once.tres
+msgid "Rescue The Dog in Normal Mode"
+msgstr "Rescata al perro en el modo normal."
+
+#. TRANSLATORS: Rescue.tres
+msgid "Rescue"
+msgstr "Rescate"
+
+#. TRANSLATORS: Revive (Hold).tres
+msgid "Revive (Hold)"
+msgstr "Reanimar (mantener)"
+
+#. TRANSLATORS: Revive All Players.tres
+msgid "Revive All Players"
+msgstr "Reanimar a todos los jugadores"
+
+#. TRANSLATORS: Revive Random Player.tres
+msgid "Revive Random Player"
+msgstr "Reanimar a un jugador aleatorio"
+
+#. TRANSLATORS: Revive.tres
+msgid "Revive"
+msgstr "Reanimar"
+
+#. TRANSLATORS: Rotate.tres
+msgid "Rotate"
+msgstr "Rotar"
+
+#. TRANSLATORS: Select Game Mode.tres
+msgid "Select Game Mode"
+msgstr "Selecciona el modo de juego"
+
+#. TRANSLATORS: Set Checkpoint.tres
+msgid "Set Checkpoint"
+msgstr "Establece un punto de control"
+
+#. TRANSLATORS: Shoot.tres
+msgid "Shoot"
+msgstr "Disparar"
+
+#. TRANSLATORS: Silly Bean.tres
+msgid "Silly Bean"
+msgstr "Frijol absurdo"
+
+#. TRANSLATORS: Silly Beans Pack.tres
+msgid "Silly Beans Pack"
+msgstr "Paquete de frijoles absurdos"
+
+#. TRANSLATORS: Snack Box (Rare).tres
+msgid "Snack Box (Rare)"
+msgstr "Caja de comida (inusual)"
+
+#. TRANSLATORS: Snack Box.tres
+msgid "Snack Box"
+msgstr "Caja de comida"
+
+#. TRANSLATORS: Soda Can.tres
+msgid "Soda Can"
+msgstr "Lata de refresco"
+
+#. TRANSLATORS: Sprout Pod.tres
+msgid "Sprout Pod"
+msgstr "Cápsula germinadora"
+
+#. TRANSLATORS: Start Game.tres
+msgid "Start Game"
+msgstr "Empezar partida"
+
+#. TRANSLATORS: Start Timer.tres
+msgid "Start Timer"
+msgstr "Iniciar el temporizador"
+
+#. TRANSLATORS: Start.tres
+#. Start2.tres
+msgid "Start"
+msgstr "Empezar"
+
+#. TRANSLATORS: Tasty Bomb.tres
+msgid "Cheese Bomb"
+msgstr "Bomba de queso"
+
+#. TRANSLATORS: Tennis Ball.tres
+msgid "Tennis Ball"
+msgstr "Tennis Ball"
+
+#. TRANSLATORS: Thumper.tres
+msgid "Thumper"
+msgstr "Percutor"
+
+#. TRANSLATORS: Time Bomb.tres
+msgid "Time Bomb"
+msgstr "Bomba de relojería"
+
+#. TRANSLATORS: Toggle.tres
+msgid "Toggle"
+msgstr "Encender/Apagar"
+
+#. TRANSLATORS: Top.tres
+msgid "Top"
+msgstr "Mejores"
+
+#. TRANSLATORS: Toy Car.tres
+msgid "Toy Car"
+msgstr "Auto de juguete"
+
+#. TRANSLATORS: Trashcan.tres
+msgid "Trashcan"
+msgstr "Papelera"
+
+#. TRANSLATORS: Treasure.tres
+msgid "Treasure"
+msgstr "Tesoro"
+
+#. TRANSLATORS: Trine Bean.tres
+msgid "Trine Bean"
+msgstr "Trifrijol"
+
+#. TRANSLATORS: UI Back.tres
+msgid "Back"
+msgstr "Atrás"
+
+#. TRANSLATORS: Weekly Challenge Mode (Locked).tres
+msgid "Weekly Challenge Mode (Locked)"
+msgstr "Modo de desafío semanal (bloqueado)"
+
+#. TRANSLATORS: Weekly Challenge Mode.tres
+msgid "Weekly Challenge Mode"
+msgstr "Modo de desafío semanal"
+
+#. TRANSLATORS: Whistle.tres
+msgid "Whistle"
+msgstr "Silbato"
+
+#. TRANSLATORS: Your Best Friend.tres
+msgid "Your Best Friend"
+msgstr "Tu mejor amigo"
+
+#. TRANSLATORS: Your Rank.tres
+msgid "Your Rank"
+msgstr "Tu puesto"
+
+#. TRANSLATORS: Zipline Launcher.tres
+msgid "Zipline Launcher"
+msgstr "Lanzatirolesas"
+
+#. TRANSLATORS: Zipline.tres
+msgid "Zipline"
+msgstr "Tirolesa"
+
+#. TRANSLATORS: cosmetic_default_ears.tres
+msgid "Default Ears"
+msgstr "Orejas por defecto"
+
+#. TRANSLATORS: cosmetic_default_eyebrows.tres
+msgid "Default Eyebrows"
+msgstr "Cejas por defecto"
+
+#. TRANSLATORS: cosmetic_default_eyelids.tres
+msgid "Default Eyelids"
+msgstr "Párpados por defecto"
+
+#. TRANSLATORS: cosmetic_default_eyes.tres
+msgid "Default Eyes"
+msgstr "Ojos por defecto"
+
+#. TRANSLATORS: cosmetic_default_hat.tres
+msgid "Default Hat"
+msgstr "Sombrero por defecto"
+
+#. TRANSLATORS: cosmetic_default_nose.tres
+msgid "Default Nose"
+msgstr "Nariz por defecto"
+
+#. TRANSLATORS: cosmetic_default_pickaxe.tres
+msgid "Default Pickaxe"
+msgstr "Piqueta por defecto"
+
+#. TRANSLATORS: cosmetic_default_shirt.tres
+msgid "Default Shirt"
+msgstr "Camiseta por defecto"
+
+#. TRANSLATORS: cosmetic_default_teeth.tres
+msgid "Default Teeth"
+msgstr "Dientes por defecto"
+
+#. TRANSLATORS: cosmetic_ears_02.tres
+#. cosmetic_ears_03.tres
+#. cosmetic_ears_04.tres
+#. cosmetic_ears_05.tres
+#. cosmetic_ears_06.tres
+#. cosmetic_ears_07.tres
+#. cosmetic_ears_08.tres
+#. cosmetic_ears_09.tres
+#. cosmetic_ears_10.tres
+#. cosmetic_ears_11.tres
+#. cosmetic_ears_12.tres
+#. cosmetic_ears_13.tres
+#. cosmetic_ears_14.tres
+#. cosmetic_ears_15.tres
+msgid "Ears {0}"
+msgstr "Orejas {0}"
+
+#. TRANSLATORS: cosmetic_eyebrows_02.tres
+#. cosmetic_eyebrows_03.tres
+#. cosmetic_eyebrows_04.tres
+#. cosmetic_eyebrows_05.tres
+#. cosmetic_eyebrows_06.tres
+#. cosmetic_eyebrows_07.tres
+#. cosmetic_eyebrows_08.tres
+#. cosmetic_eyebrows_09.tres
+#. cosmetic_eyebrows_10.tres
+#. cosmetic_eyebrows_11.tres
+#. cosmetic_eyebrows_12.tres
+#. cosmetic_eyebrows_13.tres
+#. cosmetic_eyebrows_14.tres
+msgid "Eyebrows {0}"
+msgstr "Cejas {0}"
+
+#. TRANSLATORS: cosmetic_eyelids_02.tres
+#. cosmetic_eyelids_03.tres
+#. cosmetic_eyelids_04.tres
+#. cosmetic_eyelids_05.tres
+#. cosmetic_eyelids_06.tres
+#. cosmetic_eyelids_07.tres
+#. cosmetic_eyelids_08.tres
+#. cosmetic_eyelids_09.tres
+#. cosmetic_eyelids_10.tres
+#. cosmetic_eyelids_11.tres
+#. cosmetic_eyelids_12.tres
+#. cosmetic_eyelids_13.tres
+#. cosmetic_eyelids_14.tres
+#. cosmetic_eyelids_15.tres
+#. cosmetic_eyelids_16.tres
+msgid "Eyelids {0}"
+msgstr "Párpados {0}"
+
+#. TRANSLATORS: cosmetic_eyes_02.tres
+#. cosmetic_eyes_03.tres
+#. cosmetic_eyes_04.tres
+#. cosmetic_eyes_05.tres
+#. cosmetic_eyes_06.tres
+#. cosmetic_eyes_07.tres
+#. cosmetic_eyes_08.tres
+#. cosmetic_eyes_09.tres
+#. cosmetic_eyes_10.tres
+#. cosmetic_eyes_11.tres
+#. cosmetic_eyes_12.tres
+#. cosmetic_eyes_13.tres
+#. cosmetic_eyes_14.tres
+#. cosmetic_eyes_15.tres
+#. cosmetic_eyes_16.tres
+#. cosmetic_eyes_17.tres
+#. cosmetic_eyes_18.tres
+#. cosmetic_eyes_19.tres
+#. cosmetic_eyes_20.tres
+#. cosmetic_eyes_21.tres
+msgid "Eyes {0}"
+msgstr "Ojos {0}"
+
+#. TRANSLATORS: cosmetic_hat_02.tres
+#. cosmetic_hat_03.tres
+#. cosmetic_hat_04.tres
+#. cosmetic_hat_05.tres
+#. cosmetic_hat_06.tres
+#. cosmetic_hat_07.tres
+#. cosmetic_hat_08.tres
+#. cosmetic_hat_09.tres
+#. cosmetic_hat_10.tres
+#. cosmetic_hat_11_clown.tres
+#. cosmetic_hat_12_lumber.tres
+#. cosmetic_hat_13_pixel.tres
+#. cosmetic_hat_14_king.tres
+#. cosmetic_hat_15_skater.tres
+#. cosmetic_hat_16_magic.tres
+#. cosmetic_hat_17_pirate.tres
+#. cosmetic_hat_18_reaper.tres
+#. cosmetic_hat_19_hair01.tres
+#. cosmetic_hat_20_jester.tres
+#. cosmetic_hat_21_bowler.tres
+#. cosmetic_hat_22_sprout.tres
+#. cosmetic_hat_23_halo.tres
+#. cosmetic_hat_24_bunny.tres
+#. cosmetic_hat_25_horns.tres
+#. cosmetic_hat_26_referee.tres
+#. cosmetic_hat_27_hair_homer.tres
+#. cosmetic_hat_28_hair_pigtails.tres
+#. cosmetic_hat_29_hair_ponytail.tres
+#. cosmetic_hat_30_hair_spacebuns.tres
+#. cosmetic_hat_31_hair_mohawk.tres
+#. cosmetic_hat_32_franken.tres
+msgid "Hat {0}"
+msgstr "Sombrero {0}"
+
+#. TRANSLATORS: cosmetic_hat_demo.tres
+msgid "DEMOlition Crew Hat"
+msgstr "Casco de DEMOlición"
+
+#. TRANSLATORS: cosmetic_hat_headphones_nin.tres
+#. cosmetic_hat_headphones_ps.tres
+#. cosmetic_hat_headphones_xbox.tres
+msgid "Pre-Order Headset"
+msgstr "Auriculares de preventa"
+
+#. TRANSLATORS: cosmetic_hat_supporter.tres
+msgid "Fan #1 Hat"
+msgstr "Sombrero de fan n.º 1"
+
+#. TRANSLATORS: cosmetic_hat_supporter_dog.tres
+msgid "Dog Plushie Hat"
+msgstr "Sombrero de perro de peluche"
+
+#. TRANSLATORS: cosmetic_hat_tracker_caught.tres
+msgid "Tracker Hat (Players Caught)"
+msgstr "Sombrero de recuento de jugadores atrapados"
+
+#. TRANSLATORS: cosmetic_hat_tracker_deaths.tres
+msgid "Tracker Hat (Deaths)"
+msgstr "Sombrero de recuento de muertes"
+
+#. TRANSLATORS: cosmetic_hat_tracker_wins.tres
+msgid "Tracker Hat (Dog Rescues)"
+msgstr "Sombrero de recuento de rescates"
+
+#. TRANSLATORS: cosmetic_nose_02.tres
+#. cosmetic_nose_03.tres
+#. cosmetic_nose_04.tres
+#. cosmetic_nose_05.tres
+#. cosmetic_nose_06.tres
+#. cosmetic_nose_07.tres
+#. cosmetic_nose_08.tres
+#. cosmetic_nose_09.tres
+#. cosmetic_nose_10.tres
+#. cosmetic_nose_11.tres
+#. cosmetic_nose_12.tres
+#. cosmetic_nose_13.tres
+#. cosmetic_nose_14.tres
+#. cosmetic_nose_15.tres
+#. cosmetic_nose_16.tres
+#. cosmetic_nose_17.tres
+#. cosmetic_nose_18.tres
+#. cosmetic_nose_19.tres
+msgid "Nose {0}"
+msgstr "Nariz {0}"
+
+#. TRANSLATORS: cosmetic_pickaxe_02_balloon.tres
+#. cosmetic_pickaxe_03_axe.tres
+#. cosmetic_pickaxe_04_pixel.tres
+#. cosmetic_pickaxe_05_king.tres
+#. cosmetic_pickaxe_06_squeakyhammer.tres
+#. cosmetic_pickaxe_07_magical.tres
+#. cosmetic_pickaxe_08_anker.tres
+#. cosmetic_pickaxe_09_scythe.tres
+#. cosmetic_pickaxe_10.tres
+#. cosmetic_pickaxe_11_mjolnir.tres
+#. cosmetic_pickaxe_12_tennis.tres
+#. cosmetic_pickaxe_13_duster.tres
+#. cosmetic_pickaxe_14_laser.tres
+#. cosmetic_pickaxe_15_ice.tres
+#. cosmetic_pickaxe_16_cardboard.tres
+#. cosmetic_pickaxe_17_marshmallow.tres
+#. cosmetic_pickaxe_18_sword.tres
+#. cosmetic_pickaxe_19_pan.tres
+#. cosmetic_pickaxe_20_crowbar.tres
+#. cosmetic_pickaxe_21_lolly.tres
+#. cosmetic_pickaxe_22_scifi.tres
+#. cosmetic_pickaxe_23_cleaver.tres
+#. cosmetic_pickaxe_supporter.tres
+msgid "Pickaxe {0}"
+msgstr "Piqueta {0}"
+
+#. TRANSLATORS: cosmetic_shirt_02.tres
+#. cosmetic_shirt_03.tres
+#. cosmetic_shirt_04.tres
+#. cosmetic_shirt_05.tres
+#. cosmetic_shirt_06.tres
+#. cosmetic_shirt_07.tres
+#. cosmetic_shirt_08.tres
+#. cosmetic_shirt_10.tres
+#. cosmetic_shirt_11.tres
+#. cosmetic_shirt_12.tres
+#. cosmetic_shirt_13.tres
+#. cosmetic_shirt_14.tres
+#. cosmetic_shirt_15_clown.tres
+#. cosmetic_shirt_16_lumber.tres
+#. cosmetic_shirt_17_pixel.tres
+#. cosmetic_shirt_18_king.tres
+#. cosmetic_shirt_19_flames.tres
+#. cosmetic_shirt_20_magic.tres
+#. cosmetic_shirt_21_pirate.tres
+#. cosmetic_shirt_22_reaper.tres
+#. cosmetic_shirt_23.tres
+#. cosmetic_shirt_24.tres
+#. cosmetic_shirt_25.tres
+#. cosmetic_shirt_26.tres
+#. cosmetic_shirt_27.tres
+#. cosmetic_shirt_28.tres
+#. cosmetic_shirt_29.tres
+#. cosmetic_shirt_30.tres
+#. cosmetic_shirt_32.tres
+#. cosmetic_shirt_33_franken.tres
+#. cosmetic_shirt_34_pumpkin.tres
+msgid "Shirt {0}"
+msgstr "Camiseta {0}"
+
+#. TRANSLATORS: cosmetic_shirt_09.tres
+msgid "Avatar Shirt"
+msgstr "Camiseta de avatar"
+
+#. TRANSLATORS: cosmetic_shirt_31.tres
+msgid "Flag Shirt"
+msgstr "Camiseta de bandera"
+
+#. TRANSLATORS: cosmetic_shirt_creator_badger.tres
+msgid "Badger Pride Shirt"
+msgstr "Badger Pride Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_be_kinder.tres
+msgid "Be Kinder Shirt"
+msgstr "Be Kinder Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_moogle.tres
+msgid "Alaric Shirt"
+msgstr "Camiseta de Alaric"
+
+#. TRANSLATORS: cosmetic_shirt_creator_ourda.tres
+msgid "Ourda Shirt"
+msgstr "Ourda Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_demo.tres
+msgid "DEMOlition Crew Shirt"
+msgstr "Camiseta de DEMOlición"
+
+#. TRANSLATORS: cosmetic_shirt_supporter.tres
+msgid "Fan #1 Shirt"
+msgstr "Camiseta de fan n.º 1"
+
+#. TRANSLATORS: cosmetic_shirt_supporter_fine.tres
+msgid "This Is Fine Shirt"
+msgstr "Camiseta \"Todo va bien\""
+
+#. TRANSLATORS: cosmetic_teeth_02.tres
+#. cosmetic_teeth_03.tres
+#. cosmetic_teeth_04.tres
+#. cosmetic_teeth_05.tres
+#. cosmetic_teeth_06.tres
+#. cosmetic_teeth_07.tres
+#. cosmetic_teeth_08.tres
+#. cosmetic_teeth_09.tres
+#. cosmetic_teeth_10.tres
+#. cosmetic_teeth_11.tres
+#. cosmetic_teeth_12.tres
+#. cosmetic_teeth_13.tres
+#. cosmetic_teeth_14.tres
+#. cosmetic_teeth_15.tres
+msgid "Teeth {0}"
+msgstr "Dientes {0}"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "A ball for a friend"
+msgstr "Una pelota para un amigo"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "Bring your dog a ball"
+msgstr "Dale una pelota a tu perro."
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Good aim"
+msgstr "Buena puntería"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Hit a bat with something"
+msgstr "Aciértale a un murciélago con algo."
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Fetch!"
+msgstr "¡Busca!"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Catch another player 50 times"
+msgstr "Atrapa a otro jugador 50 veces."
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Good job!"
+msgstr "¡Bien hecho!"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Finish a challenge run"
+msgstr "Termina una partida de desafío."
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Cheese Strings"
+msgstr "Tiras de queso"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Use a Sprout Pod on cheese"
+msgstr "Usa una cápsula germinadora con queso."
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Golden Retriever"
+msgstr "Golden retriever"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Collect 20000 gold coins"
+msgstr "Consigue 20 000 monedas de oro."
+
+#. TRANSLATORS: stats_demo_win_fast.tres
+msgid "Complete the demo within 25mins"
+msgstr "Completa la demo en 25 minutos."
+
+#. TRANSLATORS: stats_demo_win_no_eating.tres
+msgid "Complete the demo without eating anything"
+msgstr "Completa la demo sin comer nada."
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Hobbyist shoveler"
+msgstr "Afición por la excavación"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Descend 2000m in total"
+msgstr "Desciende 2000 m."
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Professional digger"
+msgstr "Profesional de la excavación"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Descend 5000m in total"
+msgstr "Desciende 5000 m."
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Master caver"
+msgstr "Eminencia de la excavación"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Descend 10000m in total"
+msgstr "Desciende 10 000 m."
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Boom"
+msgstr "¡Bum!"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Die from an explosion 50 times"
+msgstr "Muere por culpa de una explosión 50 veces."
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Pupsicle"
+msgstr "Helado perruno"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Eat 5 Freeze Pops in a single run"
+msgstr "Cómete 5 helados en una partida."
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Hair of the dog"
+msgstr "Pelo de perro"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Drink 5 Grape Juices in a single run"
+msgstr "Bébete 5 jugos de uva en una partida."
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Parkour"
+msgstr "Parkour"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Save a bad fall with foam"
+msgstr "Usa la gomaespuma para evitar una mala caída."
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Walk (under) the park"
+msgstr "Bajo tierra"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Finish Dirt Cave"
+msgstr "Completa la cueva de tierra."
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Cold nose"
+msgstr "Nariz fría"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Finish Ice Cave"
+msgstr "Completa la cueva de hielo."
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Hot Dog"
+msgstr "Perrito caliente"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Finish Lava Cave"
+msgstr "Completa la cueva de lava."
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Ruff day"
+msgstr "Un día de perros"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Reach the end of the last cave with less than 5% health"
+msgstr "Llega al final de la última cueva con menos de un 5 % de salud."
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Underdog"
+msgstr "Perro feliz"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Rescue the dog in normal mode"
+msgstr "Rescata al perro en el modo normal."
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Digging for treasure"
+msgstr "Búsqueda del tesoro"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Finish a run with treasure"
+msgstr "Termina una partida con un tesoro."
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Flump"
+msgstr "¡Plop!"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Stick a Boom Stick to a player"
+msgstr "Pégale un desatascador explosivo a un jugador."
+
+#. TRANSLATORS: stats_heal.tres
+msgid "All the treats"
+msgstr "Muchos bocadillos"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "Heal yourself by 500HP in one session"
+msgstr "Recupera 500 PS en una sesión."
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Who ordered all of this?"
+msgstr "¿Quién pidió todo esto?"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Open 50 packages in a single run"
+msgstr "Abre 50 cajas en una partida."
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Hungry Rescue"
+msgstr "Rescate con hambre"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Finish Rescue 1"
+msgstr "Completa el rescate 1."
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Fragile Rescue"
+msgstr "Rescate frágil"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Finish Rescue 2"
+msgstr "Completa el rescate 2."
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Abysmal Rescue"
+msgstr "Rescate abismal"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Finish Rescue 3"
+msgstr "Completa el rescate 3."
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Obsessed Rescue"
+msgstr "Rescate obsesivo"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Finish Rescue 4"
+msgstr "Completa el rescate 4."
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Stoked Rescue"
+msgstr "Rescate entusiasta"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Finish Rescue 5"
+msgstr "Completa el rescate 5."
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Hardened Rescue"
+msgstr "Rescate endurecido"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Finish Rescue 6"
+msgstr "Completa el rescate 6."
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Relentless Rescue"
+msgstr "Rescate implacable"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Finish Rescue 7"
+msgstr "Completa el rescate 7."
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Retriever"
+msgstr "Perro cobrador"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Revive other players directly 25 times"
+msgstr "Reanima de forma directa a otros jugadores 25 veces."
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "A dog's life"
+msgstr "Una vida de perros"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "Get revived by an idol 5 times"
+msgstr "Usa una estatuilla de reanimación 5 veces."
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "It's dark down there"
+msgstr "Ahí abajo todo está muy oscuro"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "Throw 1000 Glowsticks"
+msgstr "Lanza 1000 palitos luminosos."
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Zoomies"
+msgstr "Hiperactividad"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Finish the game within 1 hour"
+msgstr "Termina el juego en 1 hora o menos."
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Deworming"
+msgstr "Desparasitación"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Chase off the worm 10 times"
+msgstr "Ahuyenta al gusano 10 veces."
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Nice try"
+msgstr "Buen intento"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Try to damage the worm"
+msgstr "Intenta hacerle daño al gusano."
+
+#. TRANSLATORS: Input Action
+msgid "Move Left"
+msgstr "Desplazarse a la izquierda"
+
+#. TRANSLATORS: Input Action
+msgid "Move Right"
+msgstr "Desplazarse a la derecha"
+
+#. TRANSLATORS: Input Action
+msgid "Move Forward"
+msgstr "Desplazarse hacia delante"
+
+#. TRANSLATORS: Input Action
+msgid "Move Backward"
+msgstr "Desplazarse hacia atrás"
+
+#. TRANSLATORS: Input Action
+msgid "Use / Eat (hold)"
+msgstr "Usar/Comer (mantener)"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint Toggle"
+msgstr "Alternar correr/caminar"
+
+#. TRANSLATORS: Input Action
+msgid "Drop / Throw (hold)"
+msgstr "Soltar/Lanzar (mantener)"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Previous Player"
+msgstr "Ver al jugador anterior"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Next Player"
+msgstr "Ver al siguiente jugador"
+
+#. TRANSLATORS: Input Action
+msgid "Look Left"
+msgstr "Mirar a la izquierda"
+
+#. TRANSLATORS: Input Action
+msgid "Look Right"
+msgstr "Mirar a la derecha"
+
+#. TRANSLATORS: Input Action
+msgid "Look Up"
+msgstr "Mirar hacia arriba"
+
+#. TRANSLATORS: Input Action
+msgid "Look Down"
+msgstr "Mirar hacia abajo"
+
+#. TRANSLATORS: Input Action
+msgid "Catch (hold)"
+msgstr "Atrapar jugador (mantener)"
+
+#. TRANSLATORS: Input Action
+msgid "Catch Toggle"
+msgstr "Modo de atrapar jugadores"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Next"
+msgstr "Objeto siguiente"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Previous"
+msgstr "Objeto anterior"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 1"
+msgstr "Elegir objeto 1"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 2"
+msgstr "Elegir objeto 2"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 3"
+msgstr "Elegir objeto 3"
+
+#. TRANSLATORS: Input Action
+msgid "Item Stash"
+msgstr "Guardar objetos"
+
+#. TRANSLATORS: Input Action
+msgid "Use Pickaxe"
+msgstr "Usar piqueta"
+
+#. TRANSLATORS: Input Action
+msgid "Ping A Point"
+msgstr "Señalar"
+
+#. TRANSLATORS: Input Action
+msgid "Squeeze Dog Toy"
+msgstr "Juguete de goma"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom In"
+msgstr "Acercar la cámara al observar"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom Out"
+msgstr "Alejar la cámara al observar"
+
+#. TRANSLATORS: Input Action
+msgid "Hide Hud"
+msgstr "Ocultar interfaz"
+
+msgid "Host Game"
+msgstr "Organizar partida"
+
+msgid "Join Game"
+msgstr "Unirse a la partida"
+
+msgid "Play Offline"
+msgstr "Jugar en modo local"
+
+msgid "Options"
+msgstr "Opciones"
+
+msgid "Mods"
+msgstr "Mods"
+
+msgid "Credits"
+msgstr "Créditos"
+
+msgid "Quit Game"
+msgstr "Salir del juego"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid ""
+"Ideally, the player with the best PC and internet connection should host"
+msgstr "El anfitrión debe ser el jugador con la mejor PC y la mejor conexión."
+
+msgid ""
+"[font_size=92][b][color=EFE69C]Beans & Gadgets[/color][/b][/font_size]\n"
+"[b]Update[/b]\n"
+"[font_size=48]\n"
+"Silly Beans!\n"
+"Taste all 12  [b][color=EFE69C]Silly Bean[/color][/b] flavors! Every flavor "
+"comes with its own silly effect!\n"
+"\n"
+"Go Go Gadgets!\n"
+"Introducing 3 brand new high tech items: The [b][color=EFE69C]Grapple Hook, "
+"Nail Gun [/color][/b]and the [b][color=EFE69C]Pocket Bubble![/color][/b]\n"
+"\n"
+"Choose Your Weapon!\n"
+"The third [b][color=EFE69C]gumball machine[/color][/b] just got a refill of "
+"all new [b][color=EFE69C]pickaxes![/color][/b] \n"
+"[/font_size]"
+msgstr ""
+"[font_size=92][b][color=EFE69C]Frijoles y cachivaches[/color][/b][/"
+"font_size]\n"
+"[b]Actualización[/b]\n"
+"[font_size=48]\n"
+"¡Frijoles absurdos!\n"
+"Prueba los 12 sabores de [b][color=EFE69C]frijoles absurdos[/color][/b]. "
+"Cada uno aporta un efecto distinto y muy loco.\n"
+"\n"
+"¡Cachivaches a montones!\n"
+"Agregamos tres dispositivos de alta tecnología: [b][color=EFE69C]el gancho "
+"de agarre, la pistola de clavos[/color][/b] y [b][color=EFE69C]la burbuja "
+"portátil[/color][/b].\n"
+"\n"
+"¡Elige tu arma!\n"
+"La tercera [b][color=EFE69C]máquina expendedora[/color][/b] está llena de [b]"
+"[color=EFE69C]piquetas[/color][/b] nuevas.\n"
+"[/font_size]"
+
+msgid "Save Current"
+msgstr "Guardar"
+
+msgid "§Cosmetic Name"
+msgstr "§Cosmetic Name"
+
+msgid "§Achievement Name"
+msgstr "§Achievement Name"
+
+msgid "§Achievement text goes here. This tells you how to unlock something."
+msgstr "§Achievement text goes here. This tells you how to unlock something."
+
+msgid "§10/50"
+msgstr "§10/50"
+
+msgid "Not In Demo!"
+msgstr "¡No está disponible en la demo!"
+
+msgid "Enter Code"
+msgstr "Introducir código"
+
+msgid "CODE"
+msgstr "CÓDIGO"
+
+msgid "Apply"
+msgstr "Aplicar"
+
+msgid "Good Luck Next Time"
+msgstr "Buena suerte la próxima vez."
+
+msgid "Congratulations"
+msgstr "¡Felicidades!"
+
+msgid "You Reached"
+msgstr "Descendiste"
+
+msgid "§123 m"
+msgstr "§123 m"
+
+msgid "§404 ft"
+msgstr "§404 ft"
+
+msgid "Mode"
+msgstr "Modo"
+
+msgid "§Standard"
+msgstr "§Standard"
+
+msgid "Time"
+msgstr "Tiempo"
+
+msgid "§00:24:33.000"
+msgstr "§00:24:33.000"
+
+msgid "Weekly Rank"
+msgstr "Puesto semanal"
+
+msgid "§1212"
+msgstr "§1212"
+
+msgid "Weekly Best"
+msgstr "Mejor de la semana"
+
+msgid "Numbers"
+msgstr "Estadísticas"
+
+msgid "Deaths"
+msgstr "Muertes"
+
+msgid "Players Caught"
+msgstr "Jugadores atrapados"
+
+msgid "Players Revived Directly"
+msgstr "Jugadores reanimados de forma directa"
+
+msgid "Total Damage Taken"
+msgstr "Total de daño sufrido"
+
+msgid "Total Amount Healed"
+msgstr "Total de salud recuperada"
+
+msgid "Packages Opened"
+msgstr "Cajas abiertas"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Gold Collected"
+msgstr "Oro obtenido"
+
+msgid "Treasures Collected"
+msgstr "Tesoros conseguidos"
+
+msgid "Rescue Bonus"
+msgstr "Bonificación de rescate"
+
+msgid "Gold Coins"
+msgstr "Monedas de oro"
+
+msgid "§100"
+msgstr "§100"
+
+msgid "Achievements"
+msgstr "Logros"
+
+msgid "Quick Restart"
+msgstr "Reinicio rápido"
+
+msgid "Main Menu"
+msgstr "Menú principal"
+
+msgid "Login Twitch"
+msgstr "Iniciar sesión en Twitch"
+
+msgid "Login Youtube"
+msgstr "Iniciar sesión en YouTube"
+
+msgid "Login Discord"
+msgstr "Iniciar sesión en Discord"
+
+msgid "Players"
+msgstr "Jugadores"
+
+msgid "§3/16"
+msgstr "§3/16"
+
+msgid "Voice Input Device"
+msgstr "Dispositivo de voz"
+
+msgid "Lobby Code"
+msgstr "Código de la sala"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "$LOBBY"
+msgstr "$LOBBY"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Wishlist!"
+msgstr "¡Agrégalo a la lista de deseados!"
+
+msgid "Unstuck"
+msgstr "Liberar"
+
+msgid "100"
+msgstr "100"
+
+msgid "Now Watching"
+msgstr "Viendo"
+
+msgid "Point"
+msgstr "Señalar"
+
+msgid "Think"
+msgstr "Pensar"
+
+msgid "PARK RULES"
+msgstr "NORMAS DEL PARQUE"
+
+msgid ""
+"Keep your friends close!\n"
+"Use your squeaky toy to call \n"
+"for your dog and other players"
+msgstr ""
+"¡No te alejes de tus amigos!\n"
+"Usa el juguete de goma para llamar\n"
+"al perro y a los demás jugadores."
+
+msgid ""
+"Keep the park clean!\n"
+"Dig through the ground and destroy\n"
+"obstacles with your pickaxe"
+msgstr ""
+"¡No ensucies el parque!\n"
+"Excava la tierra y destruye\n"
+"los obstáculos con la piqueta."
+
+msgid ""
+"Lookout for other visitors!\n"
+"Talk to each other and find the best way down.\n"
+"Catch your friends when they fall"
+msgstr ""
+"¡Presta atención al resto de los visitantes!\n"
+"Hablen y encuentren la mejor forma de descender.\n"
+"Si tus amigos se caen, ¡atrápalos!"
+
+msgid ""
+"Safety First!\n"
+"Beware of sudden drops and\n"
+"use glowsticks to light your way"
+msgstr ""
+"¡La seguridad es lo primero!\n"
+"Ten cuidado con las caídas repentinas.\n"
+"Usa palitos luminosos para alumbrar el camino."
+
+msgid "Thanks for playing!"
+msgstr "¡Gracias por jugar!"
+
+msgid ""
+"At launch, the full game will include\n"
+"\n"
+"[ul]\n"
+"More biomes\n"
+"[ul]Ice Cave and Lava Cave for now[/ul]\n"
+"More materials & hazards\n"
+"[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+"More items\n"
+"Achievements & Cosmetics\n"
+"[/ul]"
+msgstr ""
+"En el momento del lanzamiento, el juego incluirá:\n"
+"\n"
+"[ul]\n"
+"Más biomas\n"
+"[ul]Por ahora, la cueva de hielo y la de lava.[/ul]\n"
+"Más materiales y peligros\n"
+"[ul]Hielo, lava, minas, explosivos, obsidiana y mucho más.[/ul]\n"
+"Más objetos\n"
+"Logros y elementos estéticos.\n"
+"[/ul]"
+
+msgid "Wishlist Pratfall on Steam!"
+msgstr "¡Agrega Pratfall a la lista de deseados de Steam!"
+
+msgid "Exporting"
+msgstr "Exportando"
+
+msgid ""
+"[color=yellow]Warning: Mods can run custom code on your computer. Only "
+"install mods from creators you trust. The developers of this game are not "
+"responsible for mods or their behavior.[/color]"
+msgstr ""
+"[color=yellow]Advertencia: Los mods pueden usar código personalizado en tu "
+"computadora. Instala solo mods de creadores de confianza. Los "
+"desarrolladores del juego no se hacen responsables de los mods ni de lo que "
+"hagan.[/color]"
+
+msgid "Open Steam Workshop"
+msgstr "Abrir Steam Workshop"
+
+msgid ""
+"[color=orange][b]Health and Safety Warning[/b][/color]\n"
+"\n"
+"This game includes flashing lights, visual effects, or patterns that may "
+"trigger seizures in individuals with photosensitive epilepsy.\n"
+"\n"
+"If you experience any discomfort while playing, please stop immediately and "
+"seek medical advice."
+msgstr ""
+"[color=orange][b]Advertencia de salud y seguridad[/b][/color]\n"
+"\n"
+"Este juego incluye luces parpadeantes, efectos visuales o patrones que "
+"pueden provocar convulsiones a personas que padecen epilepsia fotosensible.\n"
+"\n"
+"Si sientes alguna molestia mientras juegas, para de inmediato y acude al "
+"médico."
+
+msgid "§Binding"
+msgstr "§Binding"
+
+msgid "Restore"
+msgstr "Restablecer"
+
+msgid "Successful!"
+msgstr "¡Conseguido!"
+
+msgid "Unlocked"
+msgstr "Desbloqueado"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid ""
+"Multiple biomes.\n"
+"Generates a new\n"
+"cave every run."
+msgstr ""
+"Varios biomas.\n"
+"En cada partida se\n"
+"genera una cueva\n"
+"nueva."
+
+msgid "Rescue Effects:"
+msgstr "Efectos de rescate:"
+
+msgid ""
+"[b]Persistent[/b]\n"
+"Previous rescue effects remain"
+msgstr ""
+"[b]Persistencia[/b]\n"
+"Los efectos del rescate anterior perduran."
+
+msgid "Rewards"
+msgstr "Premios"
+
+msgid "§This is a notification"
+msgstr "§This is a notification"
+
+msgid "Cosmetic Unlocked"
+msgstr "Elemento estético desbloqueado"
+
+msgid ""
+"Beans & Gadgets\n"
+"Update"
+msgstr ""
+"Frijoles y cachivaches\n"
+"Actualización"
+
+msgid "Network Selection"
+msgstr "Elegir conexión"
+
+msgid "Choose how the game connects to other players."
+msgstr "Elige cómo se conectará el juego con otros jugadores."
+
+msgid "Steam"
+msgstr "Steam"
+
+msgid "Recommended"
+msgstr "Recomendada"
+
+msgid "Best choice for most players."
+msgstr "La mejor opción para la mayoría de jugadores."
+
+msgid "EOS"
+msgstr "EOS"
+
+msgid "Alternative"
+msgstr "Alternativa"
+
+msgid "Try this if Steam connections aren't working."
+msgstr "Prueba esta opción si la conexión de Steam no funciona."
+
+msgid "Failed to Connect to Servers"
+msgstr "No se pudo conectar con el servidor"
+
+msgid "Join A Game"
+msgstr "Únete a una partida"
+
+msgid "How do you want to join?"
+msgstr "¿Cómo quieres unirte?"
+
+msgid "Join a Steam friend"
+msgstr "Unirme a un amigo de Steam"
+
+msgid "Open Friends List"
+msgstr "Abrir lista de amigos"
+
+msgid "Join anyone with a lobby code"
+msgstr "Unirme a alguien con un código de sala"
+
+msgid "Join"
+msgstr "Unirse a una partida"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "§Button Options"
+msgstr "§Button Options"
+
+msgid "Unblock"
+msgstr "Desbloquear"
+
+msgid "Report Player"
+msgstr "Denunciar jugador"
+
+msgid "Description"
+msgstr "Descripción"
+
+msgid "Send Report"
+msgstr "Enviar denuncia"
+
+msgid "Pratfall"
+msgstr "Pratfall"
+
+#~ msgid ""
+#~ "Parks & Recreation\n"
+#~ "Update"
+#~ msgstr ""
+#~ "Actualización\n"
+#~ "Parques y ocio"
+
+#~ msgid ""
+#~ "Your feedback helps us a lot! Please share it via the survey or Discord <3"
+#~ msgstr ""
+#~ "Tus comentarios nos ayudan mucho. Para enviárnoslos, completa la encuesta "
+#~ "o cuéntanos qué opinas por Discord. <3"
+
+#~ msgid "OPEN SURVEY"
+#~ msgstr "ABRIR ENCUESTA"
+
+#~ msgid "Steam Voice"
+#~ msgstr "Voz (Steam)"
+
+#~ msgid "Experimental"
+#~ msgstr "Experimental"
+
+#~ msgid "Native"
+#~ msgstr "Integrado en la PC"
+
+#~ msgid "Voice Activity Detection"
+#~ msgstr "Detección de voz"
+
+#~ msgid ""
+#~ "a game by\n"
+#~ "Quad Head"
+#~ msgstr ""
+#~ "Un juego de\n"
+#~ "Quad Head"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Parks & Recreation[/color][/b][/"
+#~ "font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "The park just got bigger!\n"
+#~ "Sneak into the [b][color=EFE69C]sports court[/color][/b] next to the dog "
+#~ "park and play a round of ball.\n"
+#~ "\n"
+#~ "New gumballs just dropped!\n"
+#~ "The second [b][color=EFE69C]gumball machine[/color][/b] got a refill of "
+#~ "[b][color=EFE69C]shirts, hats and toys.[/color][/b] \n"
+#~ "\n"
+#~ "There is also a way to [b][color=EFE69C]recycle toys[/color][/b] now!\n"
+#~ "\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[b]Actualización[/b]\n"
+#~ "[font_size=92][b][color=EFE69C]Parques y ocio[/color][/b][/font_size]\n"
+#~ "[font_size=48]\n"
+#~ "¡El parque crece!\n"
+#~ "Adéntrate en la [b][color=EFE69C]zona deportiva[/color][/b] que hay junto "
+#~ "al parque para perros y juega un partidito.\n"
+#~ "\n"
+#~ "¡Hay chicles nuevos!\n"
+#~ "La segunda [b][color=EFE69C]máquina expendedora[/color][/b] está llena de "
+#~ "[b][color=EFE69C]camisetas, sombreros y juguetes.[/color][/b]\n"
+#~ "\n"
+#~ "Además, también podrás [b][color=EFE69C]reciclar juguetes.[/color][/b]\n"
+#~ "\n"
+#~ "[/font_size]"
+
+#~ msgid "Insert Coins (1000)"
+#~ msgstr "Insertar monedas (1000)"
+
+#~ msgid "Player 1"
+#~ msgstr "Jugador 1"
+
+#~ msgid "Game Mode"
+#~ msgstr "Modo de juego"
+
+#~ msgid "§06:12:34:55"
+#~ msgstr "§06:12:34:55"
+
+#~ msgid ""
+#~ "Multiple biomes.\n"
+#~ "Generates a new cave every run."
+#~ msgstr ""
+#~ "Varios biomas.\n"
+#~ "En cada partida se\n"
+#~ "genera una cueva\n"
+#~ "nueva."
+
+#~ msgid ""
+#~ "One short biome.\n"
+#~ "Cave stays the same for one week."
+#~ msgstr ""
+#~ "Un bioma pequeño.\n"
+#~ "Durante una semana, la cueva es la misma."
+
+#~ msgid "Rank"
+#~ msgstr "Puesto"
+
+#~ msgid "Name"
+#~ msgstr "Nombre"
+
+#~ msgid "Give Us Feedback!"
+#~ msgstr "¡Danos tu opinión!"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Gumballs & Glory[/color][/b][/font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "Collect [b][color=EFE69C]gold and treasure[/color][/b] along your rescues "
+#~ "and spend it on the new [b][color=EFE69C]gumball machines[/color][/b] in "
+#~ "the park!\n"
+#~ "\n"
+#~ "Go on [b][color=EFE69C]increasingly difficult[/color][/b] rescue missions "
+#~ "to prove your love for your dog and to [b][color=EFE69C]unlock cool new "
+#~ "rewards![/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[b]Actualización[/b]\n"
+#~ "[font_size=92][b][color=EFE69C]Chicles y gloria[/color][/b][/font_size]\n"
+#~ "[font_size=48]\n"
+#~ "Consigue [b][color=EFE69C]oro y tesoros[/color][/b] en tus rescates y "
+#~ "gástatelos en las nuevas [b][color=EFE69C]máquinas expendedoras[/color][/"
+#~ "b] del parque.\n"
+#~ "\n"
+#~ "Participa en misiones de rescate [b][color=EFE69C]cada vez más complejas[/"
+#~ "color][/b] para demostrar cuánto quieres a tu perro y [b]"
+#~ "[color=EFE69C]desbloquear increíbles premios nuevos.[/color][/b]\n"
+#~ "[/font_size]"
+
+#~ msgid "Enter Creator Code"
+#~ msgstr "Introduce un código de creador"
+
+#~ msgid ""
+#~ "Gumballs & Glory\n"
+#~ "Update"
+#~ msgstr ""
+#~ "Actualización\n"
+#~ "Chicles y gloria"
+
+#~ msgid "Lobby Name"
+#~ msgstr "Nombre de la sala"
+
+#~ msgid ""
+#~ "[img=48]res://assets/sprites/eat_circle_full.svg[/img] [b]Persistent[/b]\n"
+#~ "Previous rescue effects remain"
+#~ msgstr ""
+#~ "[img=48]res://assets/sprites/eat_circle_full.svg[/img] [b]Persistencia[/"
+#~ "b]\n"
+#~ "Los efectos del rescate anterior perduran."
+
+#~ msgid "Bat Horn"
+#~ msgstr "Bocina antimurciélagos"
+
+#~ msgid "Finish the game"
+#~ msgstr "Termina el juego."
+
+#~ msgid ""
+#~ "[font_size=128][b][color=EFE69C]Update[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]New Game Mode[/b][/font_size]"
+#~ msgstr ""
+#~ "[font_size=128][b][color=EFE69C]Actualización[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]Nuevo modo de juego[/b][/font_size]"

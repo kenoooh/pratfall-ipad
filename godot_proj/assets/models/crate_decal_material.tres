@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bg12l1cfgxcvl"]
+
+[ext_resource type="Texture2D" uid="uid://ip3g1s2gw6cb" path="res://assets/textures/chest_decals_01.png" id="1"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_texture = ExtResource("1")
+emission_enabled = true
+emission_energy_multiplier = 0.3
+emission_texture = ExtResource("1")

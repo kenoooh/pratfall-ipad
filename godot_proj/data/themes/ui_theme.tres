@@ -1,0 +1,51 @@
+[gd_resource type="Theme" format=3 uid="uid://c46au82pabs6b"]
+
+[ext_resource type="FontFile" uid="uid://t8xr3vv0gkdg" path="res://data/fonts/Winky_Rough/WinkyRough-SemiBold.ttf" id="1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p8yx2"]
+bg_color = Color(0.56078434, 0.49803922, 0.93333334, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_offset = Vector2(0, 10)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7l8vg"]
+bg_color = Color(0.56078434, 0.49803922, 0.93333334, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_offset = Vector2(0, 10)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0fxsb"]
+bg_color = Color(0.56078434, 0.49803922, 0.93333334, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_30y04"]
+bg_color = Color(0.4, 0.19215687, 0.84313726, 1)
+border_color = Color(0, 0, 0, 0.5019608)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[resource]
+default_font = ExtResource("1")
+default_font_size = 60
+Button/styles/focus = SubResource("StyleBoxFlat_p8yx2")
+Button/styles/hover = SubResource("StyleBoxFlat_7l8vg")
+Button/styles/normal = SubResource("StyleBoxFlat_7l8vg")
+Button/styles/pressed = SubResource("StyleBoxFlat_0fxsb")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_30y04")

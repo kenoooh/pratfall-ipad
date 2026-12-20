@@ -1,0 +1,3448 @@
+# LANGUAGE translation for Pratfall for the following files:
+# res://scripts/localization/Localization.cs
+# res://addons/tdd_networking/helper/NetworkLocalization.cs
+# res://addons/tdd_shared_code/localization/Localization.cs
+# res://data/localization/pot_generation_config.tres
+# res://prefabs/ui/main_menu_ui.tscn
+# res://prefabs/ui/character_editor_ui.tscn
+# res://prefabs/ui/game_over_ui.tscn
+# res://prefabs/ui/options_ui.tscn
+# res://prefabs/ui/pause_ui.tscn
+# res://prefabs/ui/player_hud.tscn
+# res://prefabs/ui/story_panel_ui.tscn
+# res://prefabs/dogpark_sign.tscn
+# res://prefabs/ui/demo_endscreen_ui.tscn
+# res://prefabs/ui/game_customizer_ui.tscn
+# res://prefabs/ui/end_run_gif_capture_ui.tscn
+# res://scenes/intro.tscn
+# res://prefabs/ui_controls/input_remapping_control.tscn
+#
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Pratfall\n"
+"PO-Revision-Date: 2026-09-16 13:33+0000\n"
+"Last-Translator: Robert <robert@quadhead.games>\n"
+"Language-Team: Turkish <https://weblate.teamdomdom.de/projects/pratfall/game/"
+"tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+msgid "Go to Park"
+msgstr "Parka Git"
+
+msgid "This will abort the run and you will not get rewards or gold!"
+msgstr "Bu eylem, oyunu iptal eder. Altın ya da ödül alamazsın!"
+
+msgid "Back To Main Menu"
+msgstr "Ana Menüye Dön"
+
+#. TRANSLATORS: Finish Rescue.tres
+msgid "Finish Rescue"
+msgstr "Kurtarmayı Sonlandır"
+
+msgid "Finish rescue and go back to the park?"
+msgstr "Kurtarmayı sonlandırıp parka geri dönmek istediğinden emin misin?"
+
+msgid "Steam In-Game Voice"
+msgstr "Steam Oyun İçi Ses"
+
+msgid "Change settings here:"
+msgstr "Buradaki ayarları değiştir:"
+
+msgid "Kick Player \"{0}\"?"
+msgstr "\"{0}\" adlı oyuncuyu oyundan atmak istediğinden emin misin?"
+
+msgid ""
+"Return to the main menu?\n"
+"The run will end and all players will be disconnected."
+msgstr ""
+"Ana menüye dönmek istediğinden emin misin?\n"
+"Mevcut oyun sonlanacak ve tüm oyuncuların bağlantısı kesilecek."
+
+msgid "Lobby not public"
+msgstr "Lobi herkese açık değil."
+
+msgid "Search Party"
+msgstr "Arama Ekibi"
+
+msgid "Lobby codes require a public lobby. Make this lobby public?"
+msgstr ""
+"Lobi kodları herkese açık bir lobi gerektirir. Bu lobi herkese açık hale "
+"getirilsin mi?"
+
+msgid "Enter Lobby Code"
+msgstr "Lobi Kodu Gir"
+
+msgid "[color=red]{0}[/color] triggered [color=green]{1}[/color]"
+msgstr "[color=red]{0}[/color], [color=green]{1}[/color] etkisini tetikledi."
+
+msgid "Chaos Tricks connection lost or couldn't connect"
+msgstr "Chaos Tricks bağlantısı koptu veya bağlanılamadı."
+
+msgid "Unlocked achievement \"{0}\""
+msgstr "\"{0}\" başarımının kilidini açtın"
+
+msgid "Unlocked trophy \"{0}\""
+msgstr "\"{0}\" kupasının kilidi açıldı"
+
+msgid "Unlocked Creator Code [color=green]{0}[/color]"
+msgstr "[color=green]{0}[/color] İçerik Üreticisi Kodunun Kilidini Açtın"
+
+msgid "Block Player"
+msgstr "Oyuncuyu Engelle"
+
+msgid "Do you want to block this player?"
+msgstr "Bu oyuncuyu engellemek istiyor musun?"
+
+msgid "Unblock Player"
+msgstr "Oyuncunun Engelini Kaldır"
+
+msgid "Do you want to unblock this player?"
+msgstr "Bu oyuncunun engelini kaldırmak istiyor musun?"
+
+msgid "Listening for input"
+msgstr "Girdi bekleniyor"
+
+msgid "Press any key. Press Escape to cancel."
+msgstr "Bir tuşa bas. İptal etmek için ESC'ye bas."
+
+msgid "Press any button. Press Menu to cancel."
+msgstr "Bir düğmeye bas. İptal etmek için Menü'ye bas."
+
+msgid "Press any button. Press the OPTIONS button to cancel."
+msgstr "Bir düğmeye bas. İptal etmek için seçenekler düğmesine bas."
+
+msgid "Duplicates found"
+msgstr "Zaten kullanılıyor"
+
+msgid "This input is also mapped in the following actions: "
+msgstr "Bu girdi şu eylemlerde de tanımlı: "
+
+msgid "Going to the park"
+msgstr "Parka gidiliyor"
+
+msgid "Generating new cave"
+msgstr "Yeni mağara oluşturuluyor"
+
+msgid "Loading weekly challenge cave"
+msgstr "Haftalık mücadele mağarası yükleniyor"
+
+msgid "Heading Out. The pup will miss you!"
+msgstr "Çıkılıyor. Köpüşün seni özleyecek!"
+
+msgid "Creating search party"
+msgstr "Arama ekibi oluşturuluyor"
+
+msgid "Joining search party"
+msgstr "Arama ekibine katılınıyor"
+
+msgid "Compiling shaders"
+msgstr "Gölgelendiriciler derleniyor"
+
+#. TRANSLATORS: Pickup.tres
+msgid "Pick Up"
+msgstr "Al"
+
+msgid "Throw (hold)"
+msgstr "Fırlat (Basılı Tut)"
+
+msgid "Use (hold)"
+msgstr "Kullan (Basılı Tut)"
+
+msgid "Yourself"
+msgstr "Kendin"
+
+msgid "Bastet's Yarn of Binding"
+msgstr "Bastet'in Bağlayıcı İp Yumağı"
+
+msgid "Goblin"
+msgstr "Goblin"
+
+msgid "Nose Color"
+msgstr "Burun Rengi"
+
+msgid "Shirt Color"
+msgstr "Gömlek Rengi"
+
+msgid "Unlocked by \"{0}\""
+msgstr "Kilidini açmak için \"{0}\""
+
+msgid "Preset {0}"
+msgstr "Hazır Ayarlar {0}"
+
+msgid "Pulled from Gumball Machine"
+msgstr "Sakız Makinesinden alındı"
+
+msgid "Unlocked during the Halloween event"
+msgstr "Cadılar Bayramı etkinliğinde kilidi açılır"
+
+#. TRANSLATORS: UI Reset Category.tres
+msgid "Reset All Settings"
+msgstr "Tüm Ayarları Sıfırla"
+
+msgid "All settings in this category will be restored to their default values."
+msgstr "Bu kategorideki tüm ayarlar varsayılan değerlerine döndürülecek."
+
+msgid "Enabled"
+msgstr "Etkin"
+
+msgid "Disabled"
+msgstr "Devre Dışı"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "On"
+msgstr "Açık"
+
+msgid "Depth Units"
+msgstr "Derinlik Birimi"
+
+msgid "Feet"
+msgstr "Fit"
+
+msgid "Meters"
+msgstr "Metre"
+
+msgid "Small"
+msgstr "Küçük"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Big"
+msgstr "Büyük"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "LanguageName"
+msgstr "Türkçe"
+
+msgid "Field of View"
+msgstr "Görüş Alanı"
+
+msgid "Screenshake Intensity"
+msgstr "Ekran Sallanması Yoğunluğu"
+
+msgid "Vibration"
+msgstr "Titreşim"
+
+msgid "Name Tag Size"
+msgstr "İsim Etiketi Boyutu"
+
+msgid "Lobby Mode"
+msgstr "Lobi Modu"
+
+msgid "Crossplay"
+msgstr "Platformlar Arası Oyun"
+
+msgid "Invite Only"
+msgstr "Sadece Davetle"
+
+msgid "Open For Friends"
+msgstr "Arkadaşlara Açık"
+
+msgid "Public"
+msgstr "Herkese Açık"
+
+msgid "Data Collection"
+msgstr "Veri Toplama"
+
+msgid "Connect"
+msgstr "Bağlan"
+
+msgid "Connecting"
+msgstr "Bağlanılıyor"
+
+msgid "Disconnect"
+msgstr "Bağlantıyı Kes"
+
+msgid "Speedrun Timer (LiveSplit)"
+msgstr "Speedrun Zamanlayıcısı (LiveSplit)"
+
+msgid "Blocked Players"
+msgstr "Engellenen Oyuncular"
+
+msgid "Manage"
+msgstr "Yönet"
+
+msgid "Output Device"
+msgstr "Çıkış Cihazı"
+
+msgid "Master Volume"
+msgstr "Ana Ses Seviyesi"
+
+msgid "Music Volume"
+msgstr "Müzik Ses Seviyesi"
+
+msgid "Environment Volume"
+msgstr "Çevre Ses Seviyesi"
+
+msgid "Voice Volume"
+msgstr "Sesli Sohbet Ses Seviyesi"
+
+msgid "Effects Volume"
+msgstr "Efekt Ses Seviyesi"
+
+msgid "UI Volume"
+msgstr "Arayüz Ses Seviyesi"
+
+msgid "Voice Change Effects"
+msgstr "Ses Değiştirme Efektleri"
+
+#. TRANSLATORS: Open.tres
+#. Open2.tres
+#. Open3.tres
+msgid "Open"
+msgstr "Aç"
+
+#. TRANSLATORS: Input Action
+msgid "Push To Talk"
+msgstr "Bas-Konuş"
+
+msgid "Push To Mute"
+msgstr "Susturmak İçin Bas"
+
+msgid "Voice Chat"
+msgstr "Sesli Sohbet"
+
+msgid "Voice Settings"
+msgstr "Sesli Sohbet Ayarları"
+
+msgid "Open Steam Voice Settings"
+msgstr "Steam Sesli Sohbet Ayarlarını Aç"
+
+msgid "Window Mode"
+msgstr "Pencere Modu"
+
+msgid "Fullscreen"
+msgstr "Tam Ekran"
+
+msgid "Borderless"
+msgstr "Kenarlıksız"
+
+msgid "Window"
+msgstr "Pencere"
+
+msgid "VSync"
+msgstr "VSync"
+
+msgid "Max FPS"
+msgstr "Maksimum FPS"
+
+msgid "Resolution Scale"
+msgstr "Çözünürlük Ölçeği"
+
+msgid "UI Scale"
+msgstr "Arayüz Ölçeği"
+
+msgid "Brightness"
+msgstr "Parlaklık"
+
+msgid "Antialiasing"
+msgstr "Kenar Yumuşatma"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "Foliage Density"
+msgstr "Bitki Yoğunluğu"
+
+msgid "Package Lights"
+msgstr "Paket Işıkları"
+
+msgid "Low"
+msgstr "Düşük"
+
+msgid "High"
+msgstr "Yüksek"
+
+msgid "Very High"
+msgstr "Çok Yüksek"
+
+msgid "Shadow Quality"
+msgstr "Gölge Kalitesi"
+
+msgid "Ambient Occlusion"
+msgstr "Ortam Aydınlatması"
+
+msgid "Volumetric Fog"
+msgstr "Hacimsel Sis"
+
+msgid "Player Light Shadows"
+msgstr "Oyuncu Işığı Gölgeleri"
+
+msgid "Own Only"
+msgstr "Sahip Olunanlar"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Mesh Detail"
+msgstr "Mesh Ayrıntısı"
+
+msgid "Anisotropic Filtering"
+msgstr "Anizotropik Filtreleme"
+
+msgid "Dynamic Resolution"
+msgstr "Dinamik Çözünürlük"
+
+msgid "Mouse Sensitivity"
+msgstr "Fare Hassasiyeti"
+
+msgid "Controller Camera Sensitivity"
+msgstr "Kontrol Cihazı Kamera Hassasiyeti"
+
+msgid "Controller Vertical Sensitivity"
+msgstr "Kontrol Cihazı Dikey Hassasiyet"
+
+msgctxt "PlayStation"
+msgid "Controller Vertical Sensitivity"
+msgstr "Kontrol Cihazı Dikey Hassasiyet"
+
+msgctxt "Nintendo"
+msgid "Controller Vertical Sensitivity"
+msgstr "Kontrol Cihazı Dikey Hassasiyet"
+
+msgid "Controller Response Curve"
+msgstr "Kontrol Cihazı Tepki Eğrisi"
+
+msgctxt "PlayStation"
+msgid "Controller Response Curve"
+msgstr "Kontrol Cihazı Tepki Eğrisi"
+
+msgctxt "Nintendo"
+msgid "Controller Response Curve"
+msgstr "Kontrol Cihazı Tepki Eğrisi"
+
+msgid "Linear"
+msgstr "Doğrusal"
+
+msgctxt "PlayStation"
+msgid "Linear"
+msgstr "Doğrusal"
+
+msgctxt "Nintendo"
+msgid "Linear"
+msgstr "Doğrusal"
+
+msgid "Exponential"
+msgstr "Üstel"
+
+msgctxt "PlayStation"
+msgid "Exponential"
+msgstr "Üstel"
+
+msgctxt "Nintendo"
+msgid "Exponential"
+msgstr "Üstel"
+
+msgid "Controller Acceleration"
+msgstr "Kontrol Cihazı Hızlanması"
+
+msgctxt "PlayStation"
+msgid "Controller Acceleration"
+msgstr "Kontrol Cihazı Hızlanması"
+
+msgctxt "Nintendo"
+msgid "Controller Acceleration"
+msgstr "Kontrol Cihazı Hızlanması"
+
+msgid "Stick Deadzone"
+msgstr "Analog Çubuk Ölü Noktası"
+
+msgctxt "PlayStation"
+msgid "Stick Deadzone"
+msgstr "Analog Çubuk Ölü Noktası"
+
+msgctxt "Nintendo"
+msgid "Stick Deadzone"
+msgstr "Analog Çubuk Ölü Noktası"
+
+msgid "Touch Camera Sensitivity"
+msgstr "Dokunmatik Kamera Hassasiyeti"
+
+msgid "Joy-Con 2 Mouse Controls"
+msgstr "Fare Kontrolleri (Joy-Con 2)"
+
+msgid "Joy-Con 2 (R)"
+msgstr "Joy-Con 2 (R)"
+
+msgid "Joy-Con 2 (L)"
+msgstr "Joy-Con 2 (L)"
+
+msgid "Joy-Con 2 Mouse Sensitivity"
+msgstr "Fare Hassasiyeti (Joy-Con 2)"
+
+msgid "Invert X Axis"
+msgstr "X Eksenini Ters Çevir"
+
+msgid "Invert Y Axis"
+msgstr "Y Eksenini Ters Çevir"
+
+msgid "Auto Open Packages"
+msgstr "Paketleri Otomatik Aç"
+
+msgid "Custom Layout"
+msgstr "Özel Düzen"
+
+msgid "Scale"
+msgstr "Ölçek"
+
+msgid "Opacity"
+msgstr "Saydamlık"
+
+msgid "Visible"
+msgstr "Görünürlük"
+
+msgid "Double Tap Mode"
+msgstr "Çift Dokunma Modu"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint"
+msgstr "Depar"
+
+#. TRANSLATORS: Input Action
+msgid "Jump"
+msgstr "Zıpla"
+
+#. TRANSLATORS: Input Action
+msgid "Throw Glowstick"
+msgstr "Işıklı Çubuk Fırlat"
+
+msgid "Dab"
+msgstr "Dab Yap"
+
+msgid "Cry"
+msgstr "Ağla"
+
+msgid "Dance"
+msgstr "Dans Et"
+
+msgid "Rude"
+msgstr "Kabalaş"
+
+msgid "Party"
+msgstr "Partile"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "Greet"
+msgstr "Selamla"
+
+msgid "Sit"
+msgstr "Otur"
+
+#. TRANSLATORS: Megaphone.tres
+msgid "Megaphone"
+msgstr "Megafon"
+
+#. TRANSLATORS: Squeakers.tres
+msgid "Squeakers"
+msgstr "Gıcır Jelibon"
+
+#. TRANSLATORS: Deep Dish Pizza.tres
+msgid "Deep Dish Pizza"
+msgstr "Chicago Usulü Pizza"
+
+#. TRANSLATORS: Standard.tres
+msgid "Standard"
+msgstr "Standart"
+
+#. TRANSLATORS: Weekly Challenge.tres
+msgid "Weekly Challenge"
+msgstr "Haftalık Mücadele"
+
+msgid "Steam Workshop"
+msgstr "Steam Atölyesi"
+
+msgid ""
+"[p]Pratfall is a game where you fall, dig, explode and rescue your dog! "
+"Navigate deadly caves solo or with friends in this chaotic co-op adventure. "
+"Team up with friends and watch your step on this journey full of traps, "
+"hazards, and the most deadly force of all: gravity. Will you jump into the "
+"unknown to rescue your dog?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]RESCUE YOUR DOG[\\/b]"
+"[\\/p][p]Wait, why is there even a construction site in this dog park? Your "
+"best friend fell down a hole and needs your help! Grab a helmet, a pickaxe, "
+"and some friends to head after your buddy.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]DON'T FALL (TOO MUCH)[\\/b][\\/p][p]There’s a huge system of caves "
+"down there, and this rescue mission might be tougher than expected! "
+"Luckily, [i]someone[\\/i] ordered a bunch of items that are scattered and "
+"buried all over the place. Find food to recover from injuries, use ziplines "
+"to cross crevasses, or create your own path with your pickaxe, drill, and "
+"magic beans. Don't forget to light the way with flares, it's dark down there!"
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]GO DOWN TOGETHER[\\/b][\\/p][p]Turns out, it's "
+"not only you who is missing their best bud! All the dogs are gone! Watch out "
+"for your friends, catch them if they fall. Too clumsy to catch? Revive them "
+"if they're down. Or don't. Feed them weird stuff, toss them a bomb, and see "
+"what happens.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]FEATURES[\\/b][\\/p]"
+"[list][*][p]Online co-op for up to 4 friends or offline singleplayer (4 "
+"players tested, but more is possible, try it out!)[\\/p][\\/*][*][p]Voice "
+"proximity chat[\\/p][\\/*][*][p]Dogs[\\/p][\\/*][*][p]Every run is different "
+"with 3 procedurally generated biomes[\\/p][\\/*][*][p]Destructible terrain, "
+"interactive items, and explosive chaos[\\/p][\\/*][*][p]Cosmetics[\\/p][\\/*]"
+"[*][p]Full key remapping and gamepad support[\\/p][\\/*][*][p]Fall damage is "
+"included[\\/p][\\/*][*][p]Mistakenly spelled as &quot;Prattfall&quot;[\\/p]"
+"[\\/*][\\/list]"
+msgstr ""
+"[p]Pratfall; düştüğün, kazdığın, patladığın ve köpeğini kurtardığın bir "
+"oyun! Bu kaotik eşli macerada ister tek başına ister arkadaşlarınla ölümcül "
+"mağaralarda ilerle. Arkadaşlarınla takım kur ve tuzaklarla, tehlikelerle ve "
+"hepsinden daha da ölümcül bir güç olan yer çekimiyle dolu bu yolculukta "
+"adımlarına dikkat et. Köpeğini kurtarmak için bilinmeze atlayacak mısın?[\\/"
+"p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_01&quot;][\\/"
+"img][\\/p][p][b]KÖPEĞİNİ KURTAR[\\/b][\\/p][p]Bir saniye, bu köpek parkında "
+"neden bir inşaat alanı var ki? En iyi arkadaşın bir deliğe düştü ve "
+"yardımına ihtiyacı var! Kaskını, kazmanı ve arkadaşlarını kapıp dostunun "
+"peşinden git.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p][p][b](ÇOK FAZLA) DÜŞME[\\/b]"
+"[\\/p][p]Aşağıda devasa bir mağara sistemi var ve bu kurtarma görevi "
+"beklediğinden daha zor olabilir! Şanslısın ki, [i]birileri[\\/i] her yere "
+"dağılmış ve gömülmüş bir sürü eşya sipariş etmiş. Yaralarını iyileştirmek "
+"için yiyecek bul, yarıkları geçmek için zipline kullan veya kazman, matkabın "
+"ve sihirli fasulyelerinle kendi yolunu oluştur. Aşağısı çok karanlık, işaret "
+"fişekleriyle yolunu aydınlatmayı unutma![\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]BİRLİKTE AŞAĞI İNİN[\\/b][\\/p][p]Görünüşe göre en iyi dostunu "
+"kaybeden sadece sen değilsin! Tüm köpekler kayıp! Arkadaşlarına göz kulak ol "
+"ve düşerlerse onları yakala. Yakalayamayacak kadar sakar mısın? Yere "
+"serildiklerinde onları canlandır. Ya da boş ver. Onlara tuhaf şeyler yedir, "
+"üzerlerine bomba fırlat ve olacakları izle.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]ÖZELLİKLER[\\/b][\\/p][list][*][p]4 arkadaşa kadar çevrim içi eşli "
+"veya çevrim dışı tek oyunculu (4 oyuncuyla test edildi ama daha fazlası da "
+"mümkün, bir dene!)[\\/p][\\/*][*][p]Yakınlık tabanlı sesli sohbet[\\/p][\\/*]"
+"[*][p]Köpekler[\\/p][\\/*][*][p]Rastgele oluşturulan 3 farklı biyom ile her "
+"oyun bambaşka[\\/p][\\/*][*][p]Yok edilebilir arazi, etkileşimli eşyalar ve "
+"patlayıcı kaos[\\/p][\\/*][*][p]Kozmetikler[\\/p][\\/*][*][p]Tam tuş atama "
+"ve oyun kumandası desteği[\\/p][\\/*][*][p]Düşme hasarı dâhildir[\\/p][\\/*]"
+"[*][p]Yanlışlıkla &quot;Prattfall&quot; şeklinde yazılabilir[\\/p][\\/*][\\/"
+"list]"
+
+msgid ""
+"A co-op game where you fall, dig, and explode your way down a dangerous cave "
+"system to find your lost dog.\\r\\nCatch your friends and watch your step on "
+"this journey full of traps, hazards, and the most deadly force of all: "
+"gravity.\\r\\nWill you jump into the unknown to rescue your dog?"
+msgstr ""
+"Kayıp köpeğini bulmak için düşerek, kazarak ve patlatarak tehlikeli bir "
+"mağara sisteminde ilerlediğin eşli bir oyun.\\r\\nTuzaklarla, tehlikelerle "
+"ve en ölümcül güç olan yer çekimiyle dolu bu yolculukta arkadaşlarını yakala "
+"ve adımlarına dikkat et.\\r\\nKöpeğini kurtarmak için bilinmeze atılacak "
+"mısın?"
+
+msgid ""
+"[p]The [b]Pratfall - Supporter Pack[\\/b] is for those who wish to "
+"[b]support us[\\/b] even more in developing our games and also show it off "
+"to their friends.\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"timeline_1&quot;][\\/img][\\/p][p]It includes:[\\/p][p]- Fan #1 Hat (jiggly)"
+"[\\/p][p]- Fan #1 Shirt[\\/p][p]- Tracker Hat (Players Caught)[\\/p][p]- "
+"Tracker Hat (Deaths)[\\/p][p]- Tracker Hat (Dog Rescues)[\\/p][p]- This Is "
+"Fine Shirt\\r\\n[\\/p][p][\\/p][p]These are purely cosmetic additions.[\\/p]"
+"[p][\\/p][p][b]Thank you very much! &lt;3[\\/b][\\/p]"
+msgstr ""
+"[p][b]Pratfall - Destekçi Paketi[\\/b] oyunlarımızı geliştirirken bizi "
+"[b]desteklemek[\\/b] ve bunu arkadaşlarına göstermek isteyenler içindir."
+"\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/timeline_1&quot;]"
+"[\\/img][\\/p][p]İçindekiler:[\\/p][p]- 1 Numaralı Hayran Şapkası (hareketli)"
+"[\\/p][p]- 1 Numaralı Hayran Gömleği[\\/p][p]- Sayaç Şapka (Yakalanan "
+"Oyuncular)[\\/p][p]- Sayaç Şapka (Ölümler)[\\/p][p]- Sayaç Şapka (Kurtarılan "
+"Köpekler)[\\/p][p]- This Is Fine Gömleği\\r\\n[\\/p][p][\\/p][p]Bunlar "
+"tamamıyla kozmetik eklentilerdir.[\\/p][p][\\/p][p][b]Çok teşekkür ederiz! "
+"&lt;3[\\/b][\\/p]"
+
+msgid ""
+"The Pratfall - Supporter Pack is for those who wish to support us even more "
+"in developing our games and also show it off to their friends."
+msgstr ""
+"Pratfall - Destekçi Paketi, oyunlarımızı geliştirirken bizi desteklemek ve "
+"bunu arkadaşlarına göstermek isteyenler içindir."
+
+msgid "Preset"
+msgstr "Hazır Ayarlar"
+
+#. TRANSLATORS: Custom.tres
+msgid "Custom"
+msgstr "Özel"
+
+#. TRANSLATORS: Default.tres
+msgid "Default"
+msgstr "Varsayılan"
+
+#. TRANSLATORS: Moon.tres
+msgid "Moon"
+msgstr "Ay"
+
+#. TRANSLATORS: Hardcore.tres
+msgid "Hardcore"
+msgstr "Zorlu"
+
+#. TRANSLATORS: Peaceful.tres
+msgid "Peaceful"
+msgstr "Sakin"
+
+msgid "Easy"
+msgstr "Kolay"
+
+#. TRANSLATORS: Infinite.tres
+msgid "Infinite"
+msgstr "Sınırsız"
+
+#. TRANSLATORS: Survival.tres
+msgid "Survival"
+msgstr "Hayatta Kalma"
+
+#. TRANSLATORS: Wild West.tres
+msgid "Wild West"
+msgstr "Vahşi Batı"
+
+#. TRANSLATORS: Volcano.tres
+msgid "Volcano"
+msgstr "Volkan"
+
+#. TRANSLATORS: Bouncy Castle.tres
+msgid "Bouncy Castle"
+msgstr "Zıp Zıp Kale"
+
+msgid "Summit"
+msgstr "Zirve"
+
+#. TRANSLATORS: General.tres
+msgid "General"
+msgstr "Genel"
+
+#. TRANSLATORS: Player.tres
+msgid "Player"
+msgstr "Oyuncu"
+
+#. TRANSLATORS: Items.tres
+msgid "Items"
+msgstr "Eşyalar"
+
+#. TRANSLATORS: Enemies.tres
+msgid "Enemies"
+msgstr "Düşmanlar"
+
+#. TRANSLATORS: Cave.tres
+msgid "Cave"
+msgstr "Mağara"
+
+msgid "Cave Generation"
+msgstr "Mağara Oluşumu"
+
+msgid "All Biomes"
+msgstr "Tüm Biyomlar"
+
+msgid "Dirt Biome"
+msgstr "Toprak Biyomu"
+
+msgid "Ice Biome"
+msgstr "Buz Biyomu"
+
+msgid "Lava Biome"
+msgstr "Lav Biyomu"
+
+msgid "Biome Length"
+msgstr "Biyom Uzunluğu"
+
+msgid "Very Short"
+msgstr "Çok Kısa"
+
+msgid "Short"
+msgstr "Kısa"
+
+msgid "Long"
+msgstr "Uzun"
+
+msgid "Very Long"
+msgstr "Çok Uzun"
+
+msgid "Fixed Seed"
+msgstr "Belirli Mağara Kodu"
+
+msgid "Seed"
+msgstr "Mağara Kodu"
+
+msgid "Inverted"
+msgstr "Ters Çevrilmiş"
+
+msgid "Reverse"
+msgstr "Sondan Başla"
+
+msgid "Bottom-Up"
+msgstr "Aşağıdan Yukarıya"
+
+msgid "Hydrant Retries"
+msgstr "Yangın Musluğu Hakkı Sayısı"
+
+msgid "Disable Direct Revive"
+msgstr "Doğrudan Canlandırmayı Devre Dışı Bırak"
+
+msgid "Disable Hydrant Revive/Checkpoint"
+msgstr "Yangın Musluğu Canlandırma/Kontrol Noktasını Devre Dışı Bırak"
+
+msgid "Explosion Radius"
+msgstr "Patlama Menzili"
+
+msgid "Explosion Damage"
+msgstr "Patlama Hasarı"
+
+msgid "Low Gravity"
+msgstr "Düşük Yer Çekimi"
+
+msgid "Fall Damage"
+msgstr "Düşme Hasarı"
+
+msgid "Fall Ragdoll"
+msgstr "Düşünce Yığılma"
+
+msgid "Health Drain"
+msgstr "Canın Sürekli Azalması"
+
+msgid "Disable Ragdoll When Hit by Items"
+msgstr "Eşyalar Tarafından Yığılmayı Devre Dışı Bırak"
+
+msgid "Disable Jump"
+msgstr "Zıplamayı Devre Dışı Bırak"
+
+msgid "Disable Glowsticks"
+msgstr "Işıklı Çubukları Devre Dışı Bırak"
+
+msgid "Disable Pickaxe"
+msgstr "Kazmayı Devre Dışı Bırak"
+
+msgid "High Speed Pickaxe"
+msgstr "Yüksek Hızlı Kazma"
+
+msgid "Pickaxe Strength"
+msgstr "Kazma Gücü"
+
+msgid "Package Amount"
+msgstr "Paket Sayısı"
+
+msgid "Snack Box Amount"
+msgstr "Atıştırmalık Kutusu Sayısı"
+
+msgid "Silly Beans Pack Amount"
+msgstr "Şapşal Fasulyeler Paketi Miktarı"
+
+msgid "Revive/Checkpoint Idol Amount"
+msgstr "Canlandırma/Kontrol Noktası Totemi Sayısı"
+
+msgid "Infinite Ammo"
+msgstr "Sınırsız Cephane"
+
+msgid "Active Items"
+msgstr "Etkin Eşyalar"
+
+msgid "Disable All"
+msgstr "Hepsini Devre Dışı Bırak"
+
+msgid "Enable All"
+msgstr "Hepsini Etkinleştir"
+
+msgid "Active Food"
+msgstr "Etkin Yiyecekler"
+
+msgid "Enemy Amount"
+msgstr "Düşman Sayısı"
+
+msgid "Worm"
+msgstr "Solucan"
+
+msgid "Bonk Bat"
+msgstr "Vuran Yarasa"
+
+msgid "Boom Bat"
+msgstr "Bomba Yarasa"
+
+msgid "Bite Bat"
+msgstr "Isıran Yarasa"
+
+msgid "Swap Materials"
+msgstr "Malzemeleri Değiştir"
+
+#. TRANSLATORS: Dirt.tres
+msgid "Dirt"
+msgstr "Toprak"
+
+#. TRANSLATORS: Concrete.tres
+msgid "Concrete"
+msgstr "Beton"
+
+#. TRANSLATORS: Hard Rock.tres
+msgid "Hard Rock"
+msgstr "Sert Kaya"
+
+#. TRANSLATORS: Ice.tres
+msgid "Ice"
+msgstr "Buz"
+
+#. TRANSLATORS: Snow.tres
+msgid "Snow"
+msgstr "Kar"
+
+#. TRANSLATORS: Hard Ice.tres
+msgid "Hard Ice"
+msgstr "Sert Buz"
+
+#. TRANSLATORS: Lava.tres
+msgid "Lava"
+msgstr "Lav"
+
+#. TRANSLATORS: Obsidian.tres
+msgid "Obsidian"
+msgstr "Obsidiyen"
+
+#. TRANSLATORS: Crust.tres
+msgid "Crust"
+msgstr "Yer Kabuğu"
+
+#. TRANSLATORS: Ash Crust.tres
+msgid "Ash Crust"
+msgstr "Küllü Yer Kabuğu"
+
+#. TRANSLATORS: Vine.tres
+msgid "Vine"
+msgstr "Sarmaşık"
+
+#. TRANSLATORS: Foam.tres
+msgid "Foam"
+msgstr "Köpük"
+
+#. TRANSLATORS: Cheese.tres
+msgid "Cheese"
+msgstr "Peynir"
+
+#. TRANSLATORS: Pop.tres
+msgid "Pop"
+msgstr "Patlangaç"
+
+#. TRANSLATORS: Cloud.tres
+msgid "Cloud"
+msgstr "Bulut"
+
+#. TRANSLATORS: Carpet.tres
+msgid "Carpet"
+msgstr "Halı"
+
+msgid "Active Hazards"
+msgstr "Etkin Tehlikeler"
+
+#. TRANSLATORS: Bonk Shroom.tres
+msgid "Bonk Shroom"
+msgstr "Darbe Mantarı"
+
+#. TRANSLATORS: Mine Trap.tres
+msgid "Mine Trap"
+msgstr "Mayın Tuzağı"
+
+#. TRANSLATORS: Drill Trap.tres
+msgid "Drill Trap"
+msgstr "Matkap Tuzağı"
+
+#. TRANSLATORS: Lava Bubble.tres
+msgid "Lava Bubble"
+msgstr "Lav Balonu"
+
+msgid "Active Plants"
+msgstr "Etkin Bitkiler"
+
+#. TRANSLATORS: Cucumber.tres
+msgid "Cucumber"
+msgstr "Salatalık"
+
+#. TRANSLATORS: Wild Mint.tres
+msgid "Wild Mint"
+msgstr "Yabani Nane"
+
+#. TRANSLATORS: Splash Berry.tres
+msgid "Splash Berry"
+msgstr "Sulu Böğürtlen"
+
+msgid "Clod Chance"
+msgstr "Topak İhtimali"
+
+msgid "Customize"
+msgstr "Kişiselleştir"
+
+msgid "View"
+msgstr "Görüntüle"
+
+msgid "Only the host can customize"
+msgstr "Sadece kurucu kişiselleştirebilir"
+
+msgid ""
+"Play how you like.\n"
+"Achievements are disabled."
+msgstr ""
+"İstediğin gibi oyna.\n"
+"Başarımlar devre dışı bırakılır."
+
+msgid ""
+"Play how you like.\n"
+"Trophies are disabled."
+msgstr ""
+"İstediğin gibi oyna.\n"
+"Kupalar devre dışı bırakılır."
+
+msgid "Trophies"
+msgstr "Kupalar"
+
+msgid "Quality Preset"
+msgstr "Hazır Kalite Ayarı"
+
+msgid "Auto-detect"
+msgstr "Otomatik Algıla"
+
+msgid "Uncapped Framerate"
+msgstr "Sınırsız Kare Hızı"
+
+msgid "Performance Overlay"
+msgstr "Performans Göstergesi"
+
+msgid "Detailed"
+msgstr "Ayrıntılı"
+
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "Oturum sona erdi. Kurucu ayrıldı veya kurucu bağlantısı kesildi."
+
+msgctxt "PlayStation"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "Oturum sona erdi. Kurucu ayrıldı veya kurucu bağlantısı kesildi."
+
+msgctxt "Nintendo"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "Oturum sona erdi. Kurucu ayrıldı veya kurucu bağlantısı kesildi."
+
+msgid "You have been removed from the session by the host."
+msgstr "Kurucu tarafından oturumdan çıkarıldın."
+
+msgctxt "PlayStation"
+msgid "You have been removed from the session by the host."
+msgstr "Kurucu tarafından oturumdan çıkarıldın."
+
+msgctxt "Nintendo"
+msgid "You have been removed from the session by the host."
+msgstr "Kurucu tarafından oturumdan çıkarıldın."
+
+msgid "Top Dog"
+msgstr "Zirvenin Hâkimi"
+
+msgid "Your dog is your everything."
+msgstr "Köpeğin senin her şeyin."
+
+msgid "Show Timer"
+msgstr "Zamanlayıcıyı Göster"
+
+msgid "Remove all ragdolling"
+msgstr "Tüm yığılma etkilerini kaldır"
+
+msgid "Disable camera movement on ragdoll"
+msgstr "Yığılma sırasında kamera hareketini devre dışı bırak"
+
+msgid "Permanent Freeze Pop Effect"
+msgstr "Kalıcı Buzlu Dondurma Etkisi"
+
+msgid "Swap Material Around Player"
+msgstr "Oyuncu Etrafındaki Malzemeleri Değiştir"
+
+msgid "Starting Health"
+msgstr "Başlangıç Canı"
+
+msgid "Disable Damage From Lava"
+msgstr "Lav Hasarını Devre Dışı Bırak"
+
+msgid "Disable Damage From Enemies"
+msgstr "Düşman Hasarını Devre Dışı Bırak"
+
+msgid "Disable All Damage"
+msgstr "Tüm Hasarı Devre Dışı Bırak"
+
+msgid "Player Light Intensity"
+msgstr "Oyuncu Işık Yoğunluğu"
+
+msgid "Double Jump"
+msgstr "Çift Zıplama"
+
+msgid "Pickaxe Range"
+msgstr "Kazma Menzili"
+
+msgid "Glowstick Light Intensity"
+msgstr "Işıklı Çubuk Işık Yoğunluğu"
+
+msgid "Disable Ragdoll On Fall"
+msgstr "Düşünce Yığılmayı Devre Dışı Bırak"
+
+msgid "Disable Ragdoll On Item Hit"
+msgstr "Eşyalar Tarafından Yığılmayı Devre Dışı Bırak"
+
+msgid "Disable Ragdoll On Explosion"
+msgstr "Patlamayla Yığılmayı Devre Dışı Bırak"
+
+msgid "Disable All Ragdoll"
+msgstr "Tüm Yığılma Etkilerini Devre Dışı Bırak"
+
+msgid "Music"
+msgstr "Müzik"
+
+msgid "Room Code"
+msgstr "Oda Kodu"
+
+msgid "Moderate"
+msgstr "Orta"
+
+msgid "Strict"
+msgstr "Katı"
+
+msgid "Max Players"
+msgstr "Maksimum Oyuncu"
+
+msgid "Show Room Code"
+msgstr "Oda Kodunu Göster"
+
+msgid "Lobby is full"
+msgstr "Lobi dolu"
+
+msgid "Server unreachable"
+msgstr "Sunucuya Erişilemiyor"
+
+msgid "Done"
+msgstr "Tamamlandı"
+
+msgid "A player wants to join the game."
+msgstr "Bir oyuncu oyuna katılmak istiyor."
+
+#. TRANSLATORS: Accept.tres
+msgid "Accept"
+msgstr "Kabul et"
+
+msgid "Decline"
+msgstr "Reddet"
+
+msgid "Accept join"
+msgstr "Katılım isteğini kabul et"
+
+msgid "This will reload the cave at the last hydrant."
+msgstr "Bu işlem, mağarayı son yangın musluğundan yeniden yükler."
+
+msgid "Cancel"
+msgstr "İptal et"
+
+msgid "Singleplayer Bonus"
+msgstr "Tek Oyuncu Bonusu"
+
+msgid "- Fan #1 Pickaxe"
+msgstr "- 1 Numaralı Hayran Kazması"
+
+msgid "Only the host can start the game"
+msgstr "Sadece kurucu oyunu başlatabilir."
+
+msgid ""
+"Input a country code to change the flag\n"
+"(e.g. USA = US, Brazil = BR, Germany = DE)"
+msgstr ""
+"Bayrağı değiştirmek için bir ülke kodu gir.\n"
+"(örn. ABD = US, Brezilya = BR, Almanya = DE)"
+
+msgid "Play only with Steam players"
+msgstr "Yalnızca Steam oyuncularıyla oyna"
+
+msgid "Play with players on Steam and other platforms"
+msgstr "Steam'deki ve diğer platformlardaki oyuncularla oyna"
+
+msgid "Walking their dog"
+msgstr "Köpeğini yürütme"
+
+msgid "In menu"
+msgstr "Menüde"
+
+msgid "Rescuing their dog"
+msgstr "Köpeğini kurtarma"
+
+msgid "Rescuing their dog depth: %depth%"
+msgstr "Köpeğini kurtarma derinliği: %depth%"
+
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "Pratfall, diğer oyuncularla sesli sohbet için mikrofonu kullanır."
+
+msgctxt "PlayStation"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "Pratfall, diğer oyuncularla sesli sohbet için mikrofonu kullanır."
+
+msgctxt "Nintendo"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "Pratfall, diğer oyuncularla sesli sohbet için mikrofonu kullanır."
+
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"Mikrofon erişimi reddedildi. Sesli sohbeti kullanmak için cihaz ayarlarından "
+"izin verebilirsin."
+
+msgctxt "PlayStation"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"Mikrofon erişimi reddedildi. Sesli sohbeti kullanmak için cihaz ayarlarından "
+"izin verebilirsin."
+
+msgctxt "Nintendo"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"Mikrofon erişimi reddedildi. Sesli sohbeti kullanmak için cihaz ayarlarından "
+"izin verebilirsin."
+
+msgid "Sign in to {0} to see the leaderboard."
+msgstr "Skor tablosuna görmek için {0} platformuna giriş yap."
+
+msgid "Sign in"
+msgstr "Giriş yap"
+
+msgid ""
+"Couldn't sign in to {0}. Achievements and the leaderboard are unavailable."
+msgstr ""
+"{0} platformuna giriş yapılamadı. Başarımlar ve skor tablosu kullanılamıyor."
+
+msgid "Your progress was restored from the cloud."
+msgstr "İlerlemen buluttan geri yüklendi."
+
+msgctxt "PlayStation"
+msgid "Your progress was restored from the cloud."
+msgstr "İlerlemen buluttan geri yüklendi."
+
+msgctxt "Nintendo"
+msgid "Your progress was restored from the cloud."
+msgstr "İlerlemen buluttan geri yüklendi."
+
+msgid "Buy"
+msgstr "Satın Al"
+
+msgctxt "PlayStation"
+msgid "Buy"
+msgstr "Satın Al"
+
+msgctxt "Nintendo"
+msgid "Buy"
+msgstr "Satın Al"
+
+msgid "Restore Purchases"
+msgstr "Satın Alınanları Geri Yükle"
+
+msgctxt "PlayStation"
+msgid "Restore Purchases"
+msgstr "Satın Alınanları Geri Yükle"
+
+msgctxt "Nintendo"
+msgid "Restore Purchases"
+msgstr "Satın Alınanları Geri Yükle"
+
+msgid "Purchase failed. Please try again."
+msgstr "Satın alma başarısız oldu. Lütfen tekrar dene."
+
+msgctxt "PlayStation"
+msgid "Purchase failed. Please try again."
+msgstr "Satın alma başarısız oldu. Lütfen tekrar dene."
+
+msgctxt "Nintendo"
+msgid "Purchase failed. Please try again."
+msgstr "Satın alma başarısız oldu. Lütfen tekrar dene."
+
+msgid "Purchase pending"
+msgstr "Satın alma bekleniyor"
+
+msgctxt "PlayStation"
+msgid "Purchase pending"
+msgstr "Satın alma bekleniyor"
+
+msgctxt "Nintendo"
+msgid "Purchase pending"
+msgstr "Satın alma bekleniyor"
+
+msgid "Thank you for your support!"
+msgstr "Desteğin için teşekkürler!"
+
+msgid "Touch Controls"
+msgstr "Dokunmatik Kontroller"
+
+msgctxt "PlayStation"
+msgid "Touch Controls"
+msgstr "Dokunmatik Kontroller"
+
+msgctxt "Nintendo"
+msgid "Touch Controls"
+msgstr "Dokunmatik Kontroller"
+
+msgid "Button Size"
+msgstr "Düğme Boyutu"
+
+msgctxt "PlayStation"
+msgid "Button Size"
+msgstr "Düğme Boyutu"
+
+msgctxt "Nintendo"
+msgid "Button Size"
+msgstr "Düğme Boyutu"
+
+msgid "Button Opacity"
+msgstr "Düğme Saydamlığı"
+
+msgctxt "PlayStation"
+msgid "Button Opacity"
+msgstr "Düğme Saydamlığı"
+
+msgctxt "Nintendo"
+msgid "Button Opacity"
+msgstr "Düğme Saydamlığı"
+
+msgid "Edit Layout"
+msgstr "Düzeni Değiştir"
+
+msgid "Reset Layout"
+msgstr "Düzeni Sıfırla"
+
+msgid "Pickaxe"
+msgstr "Kazma"
+
+msgid "Pause"
+msgstr "Durdur"
+
+#. TRANSLATORS: Flare2.tres
+msgid "Flare"
+msgstr "İşaret Fişeği"
+
+#. TRANSLATORS: Input Action
+msgid "Interact"
+msgstr "Etkileşime Gir"
+
+#. TRANSLATORS: Use.tres
+msgid "Use"
+msgstr "Kullan"
+
+#. TRANSLATORS: Input Action
+msgid "Emote"
+msgstr "İfade"
+
+msgid "Next Item"
+msgstr "Sonraki Eşya"
+
+msgid "Hide Button"
+msgstr "Düğmeyi Sakla"
+
+msgctxt "PlayStation"
+msgid "Hide Button"
+msgstr "Düğmeyi Sakla"
+
+msgctxt "Nintendo"
+msgid "Hide Button"
+msgstr "Düğmeyi Sakla"
+
+msgid "Discard Changes?"
+msgstr "Değişiklikler yok sayılsın mı?"
+
+msgid "Your changes to the layout will be lost."
+msgstr "Düzene dair değişiklikler kaybedilecek."
+
+msgid "Higher settings can make your device warm and drain the battery faster."
+msgstr ""
+"Yüksek ayarlar cihazınızı ısınmasına neden olup pilini çabuk tüketebilir."
+
+msgid "Network Error"
+msgstr "Ağ Hatası"
+
+msgid "Failed to create lobby"
+msgstr "Lobi oluşturulamadı"
+
+msgid "Failed to find lobby"
+msgstr "Lobi bulunamadı"
+
+msgid "Failed to join lobby"
+msgstr "Lobiye katılma başarısız"
+
+msgid "Connection failed"
+msgstr "Bağlantı başarısız"
+
+msgid ""
+"You don't have permission to communicate with other players. This may be "
+"restricted by your account or family settings."
+msgstr ""
+"Diğer oyuncularla iletişim kurma iznin yok. Bu ayar, hesap ya da aile "
+"seçenekleri nedeniyle kısıtlanmış olabilir."
+
+msgid "Game version mismatch"
+msgstr "Oyun sürümü uyuşmuyor"
+
+msgid "Game version mismatch. Please restart Steam and update the game."
+msgstr "Oyun sürümü uyuşmuyor"
+
+msgid "Game already in progress"
+msgstr "Oyun zaten devam ediyor"
+
+msgid ""
+"Your connection to the lobby was lost. This can happen due to temporary "
+"network issues."
+msgstr ""
+"Lobiyle bağlantın koptu. Bu durum geçici ağ sorunlarından kaynaklanabilir."
+
+msgid "Voice Chat Enabled"
+msgstr "Sesli Sohbet Etkin"
+
+msgid "Noise Reduction"
+msgstr "Gürültü Azaltma"
+
+msgid "Always Use Relay Server"
+msgstr "Her Zaman Röle Sunucu Kullan"
+
+msgid "OK"
+msgstr "TAMAM"
+
+msgid "CANCEL"
+msgstr "İPTAL ET"
+
+msgid "YES"
+msgstr "EVET"
+
+msgid "NO"
+msgstr "HAYIR"
+
+msgid "ACCEPT"
+msgstr "KABUL ET"
+
+msgid "CONFIRM"
+msgstr "ONAYLA"
+
+msgid "DECLINE"
+msgstr "REDDET"
+
+msgid "Quit"
+msgstr "Çık"
+
+msgid "Do you really want to quit the game?"
+msgstr "Oyundan çıkmak istediğinden emin misin?"
+
+msgid ""
+"We collect anonymous gameplay data and crash reports.\n"
+"\n"
+"Analytics help us improve gameplay.\n"
+"Crash reports help us fix technical issues.\n"
+"\n"
+"All data is processed on our own servers.\n"
+"No personal data is collected or shared.\n"
+"\n"
+"You can change this setting at any time."
+msgstr ""
+"Anonim oynanış verileri ve hata raporları topluyoruz.\n"
+"\n"
+"Analizler, oynanışı iyileştirmemize yardımcı olur.\n"
+"Hata raporları, teknik sorunları çözmemize yardımcı olur.\n"
+"\n"
+"Tüm veriler kendi sunucularımızda işlenir.\n"
+"Hiçbir kişisel veri toplanmaz veya paylaşılmaz.\n"
+"\n"
+"Bu ayarı istediğin zaman değiştirebilirsin."
+
+#. TRANSLATORS: Air Horn.tres
+msgid "Air Horn"
+msgstr "Havalı korna"
+
+#. TRANSLATORS: American Football.tres
+msgid "American Football"
+msgstr "Amerikan Futbolu"
+
+#. TRANSLATORS: Arch Bean.tres
+msgid "Arch Bean"
+msgstr "Kemer Fasulyesi"
+
+#. TRANSLATORS: Audio.tres
+msgid "Audio"
+msgstr "Ses"
+
+#. TRANSLATORS: Ball.tres
+msgid "Ball"
+msgstr "Top"
+
+#. TRANSLATORS: Basketball.tres
+msgid "Basketball"
+msgstr "Basketbol"
+
+#. TRANSLATORS: Beach Ball.tres
+msgid "Beach Ball"
+msgstr "Plaj Voleybolu"
+
+#. TRANSLATORS: Beam Blaster.tres
+msgid "Beam Blaster"
+msgstr "Işın Silahı"
+
+#. TRANSLATORS: Blow Bubble Once.tres
+msgid "Blow Bubble (Hold)"
+msgstr "Balon Üfle (Basılı Tut)"
+
+#. TRANSLATORS: Bomb.tres
+msgid "Bomb"
+msgstr "Bomba"
+
+#. TRANSLATORS: Boom Stick.tres
+msgid "Boom Stick"
+msgstr "Patlar Sopa"
+
+#. TRANSLATORS: Bouncy Ball.tres
+msgid "Bouncy Ball"
+msgstr "Zıp Zıp Top"
+
+#. TRANSLATORS: Cabbage.tres
+msgid "Cabbage"
+msgstr "Lahana"
+
+#. TRANSLATORS: Camera.tres
+msgid "Camera"
+msgstr "Kamera"
+
+#. TRANSLATORS: Canned Tuna.tres
+msgid "Canned Tuna"
+msgstr "Konserve Ton Balığı"
+
+#. TRANSLATORS: Capsule.tres
+msgid "Capsule"
+msgstr "Kapsül"
+
+#. TRANSLATORS: Catch Player.tres
+msgid "Catch Player"
+msgstr "Oyuncuyu Yakala"
+
+#. TRANSLATORS: Character Editor.tres
+msgid "Character Editor"
+msgstr "Karakter Düzenleyici"
+
+#. TRANSLATORS: Checkpoint.tres
+msgid "Checkpoint"
+msgstr "Kontrol Noktası"
+
+#. TRANSLATORS: Cheese Piece.tres
+msgid "Cheese Piece"
+msgstr "Peynir Parçası"
+
+#. TRANSLATORS: Clod.tres
+msgid "Clod"
+msgstr "Topak"
+
+#. TRANSLATORS: Cloud Bit.tres
+msgid "Cloud Bit"
+msgstr "Bulut Parçası"
+
+#. TRANSLATORS: Cloud Bomb.tres
+msgid "Cloud Bomb"
+msgstr "Bulut Bombası"
+
+#. TRANSLATORS: Cluster Bomb.tres
+msgid "Cluster Bomb"
+msgstr "Misket Bombası"
+
+#. TRANSLATORS: Color Balloon.tres
+msgid "Color Balloon"
+msgstr "Renkli Balon"
+
+#. TRANSLATORS: Coming Soon.tres
+msgid "Coming Soon"
+msgstr "Çok Yakında"
+
+#. TRANSLATORS: Continous Bomb.tres
+msgid "Pop Frog"
+msgstr "Patlangaç Kurbağa"
+
+#. TRANSLATORS: Controls.tres
+msgid "Controls"
+msgstr "Kontroller"
+
+#. TRANSLATORS: Crown.tres
+msgid "Crown"
+msgstr "Taç"
+
+#. TRANSLATORS: Custom Mode (Locked).tres
+msgid "Custom Mode (Locked)"
+msgstr "Özel Mod (Kilitli)"
+
+#. TRANSLATORS: Custom Mode.tres
+msgid "Custom Mode"
+msgstr "Özel Mod"
+
+#. TRANSLATORS: Dingus.tres
+msgid "Dingus"
+msgstr "Zımbırtı"
+
+#. TRANSLATORS: Dinosaur.tres
+msgid "Dinosaur"
+msgstr "Dinozor"
+
+#. TRANSLATORS: Drill Launcher.tres
+#. Drill Launcher2.tres
+msgid "Drill Launcher"
+msgstr "Matkap Fırlatıcı"
+
+#. TRANSLATORS: Drill.tres
+msgid "Drill"
+msgstr "Matkap"
+
+#. TRANSLATORS: Eat (hold).tres
+#. Eat (Hold)2.tres
+msgid "Eat (hold)"
+msgstr "Ye (Basılı Tut)"
+
+#. TRANSLATORS: Extractor.tres
+msgid "Extractor"
+msgstr "Kaynak Çıkarıcı"
+
+#. TRANSLATORS: Feed.tres
+msgid "Feed"
+msgstr "Besle"
+
+#. TRANSLATORS: Finish Dirt Cave To Unlock.tres
+msgid "Finish Dirt Cave To Unlock"
+msgstr "Kilidini Açmak İçin Toprak Mağarasını Bitir"
+
+#. TRANSLATORS: Finish Ice Cave To Unlock.tres
+msgid "Finish Ice Cave To Unlock"
+msgstr "Kilidini Açmak İçin Buz Mağarasını Bitir"
+
+#. TRANSLATORS: Fireworks.tres
+msgid "Fireworks"
+msgstr "Havai Fişek"
+
+#. TRANSLATORS: Flag.tres
+msgid "Flag"
+msgstr "Bayrak"
+
+#. TRANSLATORS: Flare Gun.tres
+msgid "Flare Gun"
+msgstr "İşaret Fişeği Tabancası"
+
+#. TRANSLATORS: Flare.tres
+msgid "Glowstick"
+msgstr "Işıklı Çubuk"
+
+#. TRANSLATORS: Flashlight.tres
+msgid "Flashlight"
+msgstr "El Feneri"
+
+#. TRANSLATORS: Foam Berry.tres
+msgid "Foam Jar"
+msgstr "Köpük Kavanozu"
+
+#. TRANSLATORS: Foam Cannon.tres
+msgid "Foam Cannon"
+msgstr "Köpük Silahı"
+
+#. TRANSLATORS: Football.tres
+msgid "Football"
+msgstr "Futbol"
+
+#. TRANSLATORS: Freeze Pop.tres
+msgid "Freeze Pop"
+msgstr "Buzlu Dondurma"
+
+#. TRANSLATORS: Friends.tres
+msgid "Friends"
+msgstr "Arkadaşlar"
+
+#. TRANSLATORS: Frisbee.tres
+msgid "Frisbee"
+msgstr "Frizbi"
+
+#. TRANSLATORS: Game.tres
+msgid "Game"
+msgstr "Oyun"
+
+#. TRANSLATORS: Get Rewards.tres
+msgid "Get Rewards"
+msgstr "Ödülleri Al"
+
+#. TRANSLATORS: Gold Bean.tres
+msgid "Gold Bean"
+msgstr "Altın Fasulye"
+
+#. TRANSLATORS: Gold Rock.tres
+msgid "Gold Rock"
+msgstr "Altın Kaya"
+
+#. TRANSLATORS: Gold.tres
+msgid "Gold"
+msgstr "Altın"
+
+#. TRANSLATORS: Gomb.tres
+msgid "Beach Bomb"
+msgstr "Plaj Bombası"
+
+#. TRANSLATORS: Grape Juice.tres
+msgid "Grape Juice"
+msgstr "Üzüm Suyu"
+
+#. TRANSLATORS: Graphics.tres
+msgid "Graphics"
+msgstr "Grafikler"
+
+#. TRANSLATORS: Grapple Hook.tres
+msgid "Grapple Hook"
+msgstr "Kanca"
+
+#. TRANSLATORS: Grenade.tres
+msgid "Grenade"
+msgstr "El Bombası"
+
+#. TRANSLATORS: Gumball Machine (Locked).tres
+msgid "Gumball Machine (Locked)"
+msgstr "Sakız Makinesi (Kilitli)"
+
+#. TRANSLATORS: Gumball Machine.tres
+msgid "Gumball Machine"
+msgstr "Sakız Makinesi"
+
+#. TRANSLATORS: Gumball.tres
+msgid "Gumball"
+msgstr "Sakız"
+
+#. TRANSLATORS: Ham.tres
+msgid "Ham"
+msgstr "Et"
+
+#. TRANSLATORS: Hydrant.tres
+msgid "Hydrant"
+msgstr "Yangın Musluğu"
+
+#. TRANSLATORS: Idol of the Ninth.tres
+msgid "Idol of the Ninth"
+msgstr "Dokuzuncu Totem"
+
+#. TRANSLATORS: Ignite.tres
+msgid "Ignite"
+msgstr "Ateşle"
+
+#. TRANSLATORS: Insert Coins (100).tres
+msgid "Insert Coins (100)"
+msgstr "Para At (100)"
+
+#. TRANSLATORS: Insert Coins (300).tres
+msgid "Insert Coins (300)"
+msgstr "Para At (300)"
+
+#. TRANSLATORS: Insert Coins (500).tres
+msgid "Insert Coins (500)"
+msgstr "Para At (500)"
+
+#. TRANSLATORS: Invite Friends.tres
+msgid "Invite Friends"
+msgstr "Arkadaş Davet Et"
+
+#. TRANSLATORS: Lantern.tres
+msgid "Lantern"
+msgstr "Fener"
+
+#. TRANSLATORS: Launch.tres
+msgid "Launch"
+msgstr "Ateşle"
+
+#. TRANSLATORS: loc_interactable_dog_park_hole.tres
+msgid "Hole"
+msgstr "Delik"
+
+#. TRANSLATORS: loc_reset.tres
+msgid "Reset Selected Setting"
+msgstr "Seçili Ayarı Sıfırla"
+
+#. TRANSLATORS: Long Range Warp.tres
+msgid "Long Range Warp"
+msgstr "Uzun Menzilli Işınlanma"
+
+#. TRANSLATORS: Milk.tres
+msgid "Milk"
+msgstr "Süt"
+
+#. TRANSLATORS: Nail Gun.tres
+msgid "Nail Gun"
+msgstr "Çivi Tabancası"
+
+#. TRANSLATORS: new_resource.tres
+msgid "Skip"
+msgstr "Geç"
+
+#. TRANSLATORS: Next.tres
+msgid "Next"
+msgstr "Sonraki"
+
+#. TRANSLATORS: Normal Description.tres
+msgid ""
+"{dot} [b]Basic[/b]\n"
+"The normal Pratfall experience"
+msgstr ""
+"{dot} [b]Basit[/b]\n"
+"Normal Pratfall deneyimi"
+
+#. TRANSLATORS: Normal.tres
+msgid "Normal"
+msgstr "Normal"
+
+#. TRANSLATORS: Package (Rare).tres
+msgid "Package (Rare)"
+msgstr "Paket (Nadir)"
+
+#. TRANSLATORS: Package.tres
+msgid "Package"
+msgstr "Paket"
+
+#. TRANSLATORS: Peaceful Description.tres
+msgid ""
+"{dot} [b]Carefree[/b]\n"
+"Worm does not appear\n"
+"Bats do not appear\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]Rahat[/b]\n"
+"Solucan çıkmaz\n"
+"Yarasalar çıkmaz\n"
+"\n"
+"{dot} [b]-%50 Altın Kaybı[/b]"
+
+#. TRANSLATORS: Peaceful Mode Penalty.tres
+msgid "Peaceful Mode Penalty"
+msgstr "Sakin Mod Kaybı"
+
+#. TRANSLATORS: Pet.tres
+msgid "Pet"
+msgstr "Evcil Hayvan"
+
+#. TRANSLATORS: Pickup Cucumber.tres
+msgid "Pickup Cucumber"
+msgstr "Salatalığı Al"
+
+#. TRANSLATORS: Pickup Wild Mint.tres
+msgid "Pickup Wild Mint"
+msgstr "Yabani Naneyi Al"
+
+#. TRANSLATORS: Plunger.tres
+msgid "Plunger"
+msgstr "Pompa"
+
+#. TRANSLATORS: Pocket Bubble.tres
+msgid "Pocket Bubble"
+msgstr "Mini Balon"
+
+#. TRANSLATORS: Points Counter.tres
+msgid "Points Counter"
+msgstr "Puan Sayıcı"
+
+#. TRANSLATORS: Poop Bag.tres
+msgid "Poop Bag"
+msgstr "Kaka Torbası"
+
+#. TRANSLATORS: Pop Rock.tres
+msgid "Pop Rock"
+msgstr "Patlangaç Kaya"
+
+#. TRANSLATORS: Previous Week.tres
+msgid "Previous Week"
+msgstr "Geçen Hafta"
+
+#. TRANSLATORS: Previous.tres
+msgid "Previous"
+msgstr "Önceki"
+
+#. TRANSLATORS: Puppy Description.tres
+msgid ""
+"{dot} [b]Pampered[/b]\n"
+"Worm attacks less often\n"
+"Bats appear less often\n"
+"Explosion damage is 25% lower\n"
+"Retry run 3 times from last hydrant\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]Şımarık[/b]\n"
+"Solucan daha nadir saldırır\n"
+"Yarasalar daha nadir çıkar\n"
+"Patlama hasarı %25 daha azdır\n"
+"Son musluktan 3 kere yeniden denenebilir\n"
+"\n"
+"{dot} [b]-%50 Altın Kaybı[/b]"
+
+#. TRANSLATORS: Puppy Mode Penalty.tres
+msgid "Puppy Mode Penalty"
+msgstr "Yavru Köpek Modu Kaybı"
+
+#. TRANSLATORS: Puppy.tres
+msgid "Puppy"
+msgstr "Yavru Köpek"
+
+#. TRANSLATORS: Rescue 1 Description.tres
+msgid ""
+"{dot} [b]Hungry[/b]\n"
+"Health is draining constantly\n"
+"Increased amount of snack boxes"
+msgstr ""
+"{dot} [b]Aç[/b]\n"
+"Can sürekli olarak azalır\n"
+"Atıştırma kutusu sayısı daha fazladır"
+
+#. TRANSLATORS: Rescue 1.tres
+msgid "Rescue 1"
+msgstr "Kurtarma 1"
+
+#. TRANSLATORS: Rescue 2 Description.tres
+msgid ""
+"{dot} [b]Fragile[/b]\n"
+"Fall damage is 50% higher"
+msgstr ""
+"{dot} [b]Kırılgan[/b]\n"
+"Düşme hasarı %50 daha fazladır"
+
+#. TRANSLATORS: Rescue 2.tres
+msgid "Rescue 2"
+msgstr "Kurtarma 2"
+
+#. TRANSLATORS: Rescue 3 Description.tres
+msgid ""
+"{dot} [b]Abysmal[/b]\n"
+"Cave is 50% deeper"
+msgstr ""
+"{dot} [b]Dipsiz[/b]\n"
+"Mağara %50 daha derindir"
+
+#. TRANSLATORS: Rescue 3.tres
+msgid "Rescue 3"
+msgstr "Kurtarma 3"
+
+#. TRANSLATORS: Rescue 4 Description.tres
+msgid ""
+"{dot} [b]Obsessed[/b]\n"
+"Worm attacks more often"
+msgstr ""
+"{dot} [b]Takıntılı[/b]\n"
+"Solucan daha sık saldırır"
+
+#. TRANSLATORS: Rescue 4.tres
+msgid "Rescue 4"
+msgstr "Kurtarma 4"
+
+#. TRANSLATORS: Rescue 5 Description.tres
+msgid ""
+"{dot} [b]Stoked[/b]\n"
+"Concrete is Lava\n"
+"Hard Ice is Lava\n"
+"Ash Crust is Lava"
+msgstr ""
+"{dot} [b]Alev Alev[/b]\n"
+"Beton Lava dönüşür\n"
+"Sert Buz Lava dönüşür\n"
+"Küllü Yer Kabuğu Lava dönüşür"
+
+#. TRANSLATORS: Rescue 5.tres
+msgid "Rescue 5"
+msgstr "Kurtarma 5"
+
+#. TRANSLATORS: Rescue 6 Description.tres
+msgid ""
+"{dot} [b]Hardened[/b]\n"
+"Foam is Concrete"
+msgstr ""
+"{dot} [b]Katılaşmış[/b]\n"
+"Köpük Betona dönüşür"
+
+#. TRANSLATORS: Rescue 6.tres
+msgid "Rescue 6"
+msgstr "Kurtarma 6"
+
+#. TRANSLATORS: Rescue 7 Description.tres
+msgid ""
+"{dot} [b]Relentless[/b]\n"
+"No revive idols or direct revives"
+msgstr ""
+"{dot} [b]Amansız[/b]\n"
+"Canlandırma heykelciği veya doğrudan canlandırma olmaz"
+
+#. TRANSLATORS: Rescue 7.tres
+msgid "Rescue 7"
+msgstr "Kurtarma 7"
+
+#. TRANSLATORS: Rescue Mode (Locked).tres
+msgid "Rescue Mode (Locked)"
+msgstr "Kurtarma Modu (Kilitli)"
+
+#. TRANSLATORS: Rescue Mode.tres
+msgid "Rescue Mode"
+msgstr "Kurtarma Modu"
+
+#. TRANSLATORS: Rescue The Dog Once.tres
+msgid "Rescue The Dog in Normal Mode"
+msgstr "Normal Modda Köpeği Kurtar"
+
+#. TRANSLATORS: Rescue.tres
+msgid "Rescue"
+msgstr "Kurtarma"
+
+#. TRANSLATORS: Revive (Hold).tres
+msgid "Revive (Hold)"
+msgstr "Canlandır (Basılı Tut)"
+
+#. TRANSLATORS: Revive All Players.tres
+msgid "Revive All Players"
+msgstr "Tüm Oyuncuları Canlandır"
+
+#. TRANSLATORS: Revive Random Player.tres
+msgid "Revive Random Player"
+msgstr "Rastgele Bir Oyuncuyu Canlandır"
+
+#. TRANSLATORS: Revive.tres
+msgid "Revive"
+msgstr "Canlandır"
+
+#. TRANSLATORS: Rotate.tres
+msgid "Rotate"
+msgstr "Döndür"
+
+#. TRANSLATORS: Select Game Mode.tres
+msgid "Select Game Mode"
+msgstr "Oyun Modu Seç"
+
+#. TRANSLATORS: Set Checkpoint.tres
+msgid "Set Checkpoint"
+msgstr "Kontrol Noktası Seç"
+
+#. TRANSLATORS: Shoot.tres
+msgid "Shoot"
+msgstr "Ateş Et"
+
+#. TRANSLATORS: Silly Bean.tres
+msgid "Silly Bean"
+msgstr "Şapşal Fasulye"
+
+#. TRANSLATORS: Silly Beans Pack.tres
+msgid "Silly Beans Pack"
+msgstr "Şapşal Fasulyeler Paketi"
+
+#. TRANSLATORS: Snack Box (Rare).tres
+msgid "Snack Box (Rare)"
+msgstr "Atıştırmalık Kutusu (Nadir)"
+
+#. TRANSLATORS: Snack Box.tres
+msgid "Snack Box"
+msgstr "Atıştırmalık Kutusu"
+
+#. TRANSLATORS: Soda Can.tres
+msgid "Soda Can"
+msgstr "Gazoz Kutusu"
+
+#. TRANSLATORS: Sprout Pod.tres
+msgid "Sprout Pod"
+msgstr "Filiz Kapsülü"
+
+#. TRANSLATORS: Start Game.tres
+msgid "Start Game"
+msgstr "Oyunu Başlat"
+
+#. TRANSLATORS: Start Timer.tres
+msgid "Start Timer"
+msgstr "Zamanlayıcıyı Başlat"
+
+#. TRANSLATORS: Start.tres
+#. Start2.tres
+msgid "Start"
+msgstr "Başlat"
+
+#. TRANSLATORS: Tasty Bomb.tres
+msgid "Cheese Bomb"
+msgstr "Peynir Bombası"
+
+#. TRANSLATORS: Tennis Ball.tres
+msgid "Tennis Ball"
+msgstr "Tennis Ball"
+
+#. TRANSLATORS: Thumper.tres
+msgid "Thumper"
+msgstr "Vurucu"
+
+#. TRANSLATORS: Time Bomb.tres
+msgid "Time Bomb"
+msgstr "Saatli Bomba"
+
+#. TRANSLATORS: Toggle.tres
+msgid "Toggle"
+msgstr "Aç/Kapat"
+
+#. TRANSLATORS: Top.tres
+msgid "Top"
+msgstr "En İyi"
+
+#. TRANSLATORS: Toy Car.tres
+msgid "Toy Car"
+msgstr "Oyuncak Araba"
+
+#. TRANSLATORS: Trashcan.tres
+msgid "Trashcan"
+msgstr "Çöp Kutusu"
+
+#. TRANSLATORS: Treasure.tres
+msgid "Treasure"
+msgstr "Hazine"
+
+#. TRANSLATORS: Trine Bean.tres
+msgid "Trine Bean"
+msgstr "Üçlü Fasulye"
+
+#. TRANSLATORS: UI Back.tres
+msgid "Back"
+msgstr "Geri"
+
+#. TRANSLATORS: Weekly Challenge Mode (Locked).tres
+msgid "Weekly Challenge Mode (Locked)"
+msgstr "Haftalık Mücadele Modu (Kilitli)"
+
+#. TRANSLATORS: Weekly Challenge Mode.tres
+msgid "Weekly Challenge Mode"
+msgstr "Haftalık Mücadele Modu"
+
+#. TRANSLATORS: Whistle.tres
+msgid "Whistle"
+msgstr "Düdük"
+
+#. TRANSLATORS: Your Best Friend.tres
+msgid "Your Best Friend"
+msgstr "En İyi Arkadaşın"
+
+#. TRANSLATORS: Your Rank.tres
+msgid "Your Rank"
+msgstr "Sıralaman"
+
+#. TRANSLATORS: Zipline Launcher.tres
+msgid "Zipline Launcher"
+msgstr "Zipline Fırlatıcı"
+
+#. TRANSLATORS: Zipline.tres
+msgid "Zipline"
+msgstr "Zipline"
+
+#. TRANSLATORS: cosmetic_default_ears.tres
+msgid "Default Ears"
+msgstr "Varsayılan Kulak"
+
+#. TRANSLATORS: cosmetic_default_eyebrows.tres
+msgid "Default Eyebrows"
+msgstr "Varsayılan Kaş"
+
+#. TRANSLATORS: cosmetic_default_eyelids.tres
+msgid "Default Eyelids"
+msgstr "Varsayılan Göz Kapağı"
+
+#. TRANSLATORS: cosmetic_default_eyes.tres
+msgid "Default Eyes"
+msgstr "Varsayılan Göz"
+
+#. TRANSLATORS: cosmetic_default_hat.tres
+msgid "Default Hat"
+msgstr "Varsayılan Şapka"
+
+#. TRANSLATORS: cosmetic_default_nose.tres
+msgid "Default Nose"
+msgstr "Varsayılan Burun"
+
+#. TRANSLATORS: cosmetic_default_pickaxe.tres
+msgid "Default Pickaxe"
+msgstr "Varsayılan Kazma"
+
+#. TRANSLATORS: cosmetic_default_shirt.tres
+msgid "Default Shirt"
+msgstr "Varsayılan Gömlek"
+
+#. TRANSLATORS: cosmetic_default_teeth.tres
+msgid "Default Teeth"
+msgstr "Varsayılan Diş"
+
+#. TRANSLATORS: cosmetic_ears_02.tres
+#. cosmetic_ears_03.tres
+#. cosmetic_ears_04.tres
+#. cosmetic_ears_05.tres
+#. cosmetic_ears_06.tres
+#. cosmetic_ears_07.tres
+#. cosmetic_ears_08.tres
+#. cosmetic_ears_09.tres
+#. cosmetic_ears_10.tres
+#. cosmetic_ears_11.tres
+#. cosmetic_ears_12.tres
+#. cosmetic_ears_13.tres
+#. cosmetic_ears_14.tres
+#. cosmetic_ears_15.tres
+msgid "Ears {0}"
+msgstr "Kulak {0}"
+
+#. TRANSLATORS: cosmetic_eyebrows_02.tres
+#. cosmetic_eyebrows_03.tres
+#. cosmetic_eyebrows_04.tres
+#. cosmetic_eyebrows_05.tres
+#. cosmetic_eyebrows_06.tres
+#. cosmetic_eyebrows_07.tres
+#. cosmetic_eyebrows_08.tres
+#. cosmetic_eyebrows_09.tres
+#. cosmetic_eyebrows_10.tres
+#. cosmetic_eyebrows_11.tres
+#. cosmetic_eyebrows_12.tres
+#. cosmetic_eyebrows_13.tres
+#. cosmetic_eyebrows_14.tres
+msgid "Eyebrows {0}"
+msgstr "Kaş {0}"
+
+#. TRANSLATORS: cosmetic_eyelids_02.tres
+#. cosmetic_eyelids_03.tres
+#. cosmetic_eyelids_04.tres
+#. cosmetic_eyelids_05.tres
+#. cosmetic_eyelids_06.tres
+#. cosmetic_eyelids_07.tres
+#. cosmetic_eyelids_08.tres
+#. cosmetic_eyelids_09.tres
+#. cosmetic_eyelids_10.tres
+#. cosmetic_eyelids_11.tres
+#. cosmetic_eyelids_12.tres
+#. cosmetic_eyelids_13.tres
+#. cosmetic_eyelids_14.tres
+#. cosmetic_eyelids_15.tres
+#. cosmetic_eyelids_16.tres
+msgid "Eyelids {0}"
+msgstr "Göz Kapağı {0}"
+
+#. TRANSLATORS: cosmetic_eyes_02.tres
+#. cosmetic_eyes_03.tres
+#. cosmetic_eyes_04.tres
+#. cosmetic_eyes_05.tres
+#. cosmetic_eyes_06.tres
+#. cosmetic_eyes_07.tres
+#. cosmetic_eyes_08.tres
+#. cosmetic_eyes_09.tres
+#. cosmetic_eyes_10.tres
+#. cosmetic_eyes_11.tres
+#. cosmetic_eyes_12.tres
+#. cosmetic_eyes_13.tres
+#. cosmetic_eyes_14.tres
+#. cosmetic_eyes_15.tres
+#. cosmetic_eyes_16.tres
+#. cosmetic_eyes_17.tres
+#. cosmetic_eyes_18.tres
+#. cosmetic_eyes_19.tres
+#. cosmetic_eyes_20.tres
+#. cosmetic_eyes_21.tres
+msgid "Eyes {0}"
+msgstr "Göz {0}"
+
+#. TRANSLATORS: cosmetic_hat_02.tres
+#. cosmetic_hat_03.tres
+#. cosmetic_hat_04.tres
+#. cosmetic_hat_05.tres
+#. cosmetic_hat_06.tres
+#. cosmetic_hat_07.tres
+#. cosmetic_hat_08.tres
+#. cosmetic_hat_09.tres
+#. cosmetic_hat_10.tres
+#. cosmetic_hat_11_clown.tres
+#. cosmetic_hat_12_lumber.tres
+#. cosmetic_hat_13_pixel.tres
+#. cosmetic_hat_14_king.tres
+#. cosmetic_hat_15_skater.tres
+#. cosmetic_hat_16_magic.tres
+#. cosmetic_hat_17_pirate.tres
+#. cosmetic_hat_18_reaper.tres
+#. cosmetic_hat_19_hair01.tres
+#. cosmetic_hat_20_jester.tres
+#. cosmetic_hat_21_bowler.tres
+#. cosmetic_hat_22_sprout.tres
+#. cosmetic_hat_23_halo.tres
+#. cosmetic_hat_24_bunny.tres
+#. cosmetic_hat_25_horns.tres
+#. cosmetic_hat_26_referee.tres
+#. cosmetic_hat_27_hair_homer.tres
+#. cosmetic_hat_28_hair_pigtails.tres
+#. cosmetic_hat_29_hair_ponytail.tres
+#. cosmetic_hat_30_hair_spacebuns.tres
+#. cosmetic_hat_31_hair_mohawk.tres
+#. cosmetic_hat_32_franken.tres
+msgid "Hat {0}"
+msgstr "Şapka {0}"
+
+#. TRANSLATORS: cosmetic_hat_demo.tres
+msgid "DEMOlition Crew Hat"
+msgstr "DEMOcu Tayfa Şapkası"
+
+#. TRANSLATORS: cosmetic_hat_headphones_nin.tres
+#. cosmetic_hat_headphones_ps.tres
+#. cosmetic_hat_headphones_xbox.tres
+msgid "Pre-Order Headset"
+msgstr "Ön Sipariş Kulaklığı"
+
+#. TRANSLATORS: cosmetic_hat_supporter.tres
+msgid "Fan #1 Hat"
+msgstr "1 Numaralı Hayran Şapkası"
+
+#. TRANSLATORS: cosmetic_hat_supporter_dog.tres
+msgid "Dog Plushie Hat"
+msgstr "Peluş Köpek Şapkası"
+
+#. TRANSLATORS: cosmetic_hat_tracker_caught.tres
+msgid "Tracker Hat (Players Caught)"
+msgstr "Sayaç Şapka (Yakalanan Oyuncular)"
+
+#. TRANSLATORS: cosmetic_hat_tracker_deaths.tres
+msgid "Tracker Hat (Deaths)"
+msgstr "Sayaç Şapka (Ölümler)"
+
+#. TRANSLATORS: cosmetic_hat_tracker_wins.tres
+msgid "Tracker Hat (Dog Rescues)"
+msgstr "Sayaç Şapka (Kurtarılan Köpekler)"
+
+#. TRANSLATORS: cosmetic_nose_02.tres
+#. cosmetic_nose_03.tres
+#. cosmetic_nose_04.tres
+#. cosmetic_nose_05.tres
+#. cosmetic_nose_06.tres
+#. cosmetic_nose_07.tres
+#. cosmetic_nose_08.tres
+#. cosmetic_nose_09.tres
+#. cosmetic_nose_10.tres
+#. cosmetic_nose_11.tres
+#. cosmetic_nose_12.tres
+#. cosmetic_nose_13.tres
+#. cosmetic_nose_14.tres
+#. cosmetic_nose_15.tres
+#. cosmetic_nose_16.tres
+#. cosmetic_nose_17.tres
+#. cosmetic_nose_18.tres
+#. cosmetic_nose_19.tres
+msgid "Nose {0}"
+msgstr "Burun {0}"
+
+#. TRANSLATORS: cosmetic_pickaxe_02_balloon.tres
+#. cosmetic_pickaxe_03_axe.tres
+#. cosmetic_pickaxe_04_pixel.tres
+#. cosmetic_pickaxe_05_king.tres
+#. cosmetic_pickaxe_06_squeakyhammer.tres
+#. cosmetic_pickaxe_07_magical.tres
+#. cosmetic_pickaxe_08_anker.tres
+#. cosmetic_pickaxe_09_scythe.tres
+#. cosmetic_pickaxe_10.tres
+#. cosmetic_pickaxe_11_mjolnir.tres
+#. cosmetic_pickaxe_12_tennis.tres
+#. cosmetic_pickaxe_13_duster.tres
+#. cosmetic_pickaxe_14_laser.tres
+#. cosmetic_pickaxe_15_ice.tres
+#. cosmetic_pickaxe_16_cardboard.tres
+#. cosmetic_pickaxe_17_marshmallow.tres
+#. cosmetic_pickaxe_18_sword.tres
+#. cosmetic_pickaxe_19_pan.tres
+#. cosmetic_pickaxe_20_crowbar.tres
+#. cosmetic_pickaxe_21_lolly.tres
+#. cosmetic_pickaxe_22_scifi.tres
+#. cosmetic_pickaxe_23_cleaver.tres
+#. cosmetic_pickaxe_supporter.tres
+msgid "Pickaxe {0}"
+msgstr "Kazma {0}"
+
+#. TRANSLATORS: cosmetic_shirt_02.tres
+#. cosmetic_shirt_03.tres
+#. cosmetic_shirt_04.tres
+#. cosmetic_shirt_05.tres
+#. cosmetic_shirt_06.tres
+#. cosmetic_shirt_07.tres
+#. cosmetic_shirt_08.tres
+#. cosmetic_shirt_10.tres
+#. cosmetic_shirt_11.tres
+#. cosmetic_shirt_12.tres
+#. cosmetic_shirt_13.tres
+#. cosmetic_shirt_14.tres
+#. cosmetic_shirt_15_clown.tres
+#. cosmetic_shirt_16_lumber.tres
+#. cosmetic_shirt_17_pixel.tres
+#. cosmetic_shirt_18_king.tres
+#. cosmetic_shirt_19_flames.tres
+#. cosmetic_shirt_20_magic.tres
+#. cosmetic_shirt_21_pirate.tres
+#. cosmetic_shirt_22_reaper.tres
+#. cosmetic_shirt_23.tres
+#. cosmetic_shirt_24.tres
+#. cosmetic_shirt_25.tres
+#. cosmetic_shirt_26.tres
+#. cosmetic_shirt_27.tres
+#. cosmetic_shirt_28.tres
+#. cosmetic_shirt_29.tres
+#. cosmetic_shirt_30.tres
+#. cosmetic_shirt_32.tres
+#. cosmetic_shirt_33_franken.tres
+#. cosmetic_shirt_34_pumpkin.tres
+msgid "Shirt {0}"
+msgstr "Gömlek {0}"
+
+#. TRANSLATORS: cosmetic_shirt_09.tres
+msgid "Avatar Shirt"
+msgstr "Avatar Gömleği"
+
+#. TRANSLATORS: cosmetic_shirt_31.tres
+msgid "Flag Shirt"
+msgstr "Bayrak Tişörtü"
+
+#. TRANSLATORS: cosmetic_shirt_creator_badger.tres
+msgid "Badger Pride Shirt"
+msgstr "Badger Pride Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_be_kinder.tres
+msgid "Be Kinder Shirt"
+msgstr "Be Kinder Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_moogle.tres
+msgid "Alaric Shirt"
+msgstr "Alaric'in Gömleği"
+
+#. TRANSLATORS: cosmetic_shirt_creator_ourda.tres
+msgid "Ourda Shirt"
+msgstr "Ourda Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_demo.tres
+msgid "DEMOlition Crew Shirt"
+msgstr "DEMOcu Tayfa Gömleği"
+
+#. TRANSLATORS: cosmetic_shirt_supporter.tres
+msgid "Fan #1 Shirt"
+msgstr "1 Numaralı Hayran Gömleği"
+
+#. TRANSLATORS: cosmetic_shirt_supporter_fine.tres
+msgid "This Is Fine Shirt"
+msgstr "This Is Fine Gömleği"
+
+#. TRANSLATORS: cosmetic_teeth_02.tres
+#. cosmetic_teeth_03.tres
+#. cosmetic_teeth_04.tres
+#. cosmetic_teeth_05.tres
+#. cosmetic_teeth_06.tres
+#. cosmetic_teeth_07.tres
+#. cosmetic_teeth_08.tres
+#. cosmetic_teeth_09.tres
+#. cosmetic_teeth_10.tres
+#. cosmetic_teeth_11.tres
+#. cosmetic_teeth_12.tres
+#. cosmetic_teeth_13.tres
+#. cosmetic_teeth_14.tres
+#. cosmetic_teeth_15.tres
+msgid "Teeth {0}"
+msgstr "Diş {0}"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "A ball for a friend"
+msgstr "Arkadaşın için bir top"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "Bring your dog a ball"
+msgstr "Köpeğine bir top getir"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Good aim"
+msgstr "Tam isabet"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Hit a bat with something"
+msgstr "Yarasaya bir şeyle vur"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Fetch!"
+msgstr "Yakala!"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Catch another player 50 times"
+msgstr "Başka bir oyuncuyu 50 kez yakala"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Good job!"
+msgstr "Aferin!"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Finish a challenge run"
+msgstr "Bir mücadele oyununu tamamla"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Cheese Strings"
+msgstr "Tel peynir"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Use a Sprout Pod on cheese"
+msgstr "Peynir üzerinde Filiz Kapsülü kullan"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Golden Retriever"
+msgstr "Altın Kurdu"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Collect 20000 gold coins"
+msgstr "20000 altın para topla"
+
+#. TRANSLATORS: stats_demo_win_fast.tres
+msgid "Complete the demo within 25mins"
+msgstr "Demoyu 25 dakika içinde tamamla"
+
+#. TRANSLATORS: stats_demo_win_no_eating.tres
+msgid "Complete the demo without eating anything"
+msgstr "Demoyu hiçbir şey yemeden tamamla"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Hobbyist shoveler"
+msgstr "Amatör kürekçi"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Descend 2000m in total"
+msgstr "Toplamda 2000 metre derine in"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Professional digger"
+msgstr "Profesyonel kazıcı"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Descend 5000m in total"
+msgstr "Toplamda 5000 metre derine in"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Master caver"
+msgstr "Usta mağaracı"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Descend 10000m in total"
+msgstr "Toplamda 10000 metre derine in"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Boom"
+msgstr "Bom"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Die from an explosion 50 times"
+msgstr "50 kez patlama nedeniyle öl"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Pupsicle"
+msgstr "Köpüş dondurması"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Eat 5 Freeze Pops in a single run"
+msgstr "Bir oyunda 5 Buzlu Dondurma ye"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Hair of the dog"
+msgstr "Üzüm üzüme baka baka kararır"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Drink 5 Grape Juices in a single run"
+msgstr "Bir oyunda 5 Üzüm Suyu iç"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Parkour"
+msgstr "Parkur"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Save a bad fall with foam"
+msgstr "Sert bir düşüşü köpükle kurtar"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Walk (under) the park"
+msgstr "Parkta (altında) gezintiye çık"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Finish Dirt Cave"
+msgstr "Toprak Mağarasını bitir"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Cold nose"
+msgstr "Soğuk burun"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Finish Ice Cave"
+msgstr "Buz Mağarasını bitir"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Hot Dog"
+msgstr "Terli terli"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Finish Lava Cave"
+msgstr "Lav Mağarasını bitir"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Ruff day"
+msgstr "Havat zor"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Reach the end of the last cave with less than 5% health"
+msgstr "Son mağaranın sonuna %5'ten az canla ulaş"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Underdog"
+msgstr "Mazlum köpek"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Rescue the dog in normal mode"
+msgstr "Normal modda köpeği kurtar"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Digging for treasure"
+msgstr "Hazine Avcısı"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Finish a run with treasure"
+msgstr "Bir oyunu hazineyle bitir"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Flump"
+msgstr "Şlops"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Stick a Boom Stick to a player"
+msgstr "Bir oyuncuya Patlar Sopa yapıştır"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "All the treats"
+msgstr "Gelsin mamalar"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "Heal yourself by 500HP in one session"
+msgstr "Tek oturuşta 500 can yenile"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Who ordered all of this?"
+msgstr "Tüm bunları kim sipariş etti?"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Open 50 packages in a single run"
+msgstr "Bir oyunda 50 paket aç"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Hungry Rescue"
+msgstr "Aç Kurtarma"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Finish Rescue 1"
+msgstr "Kurtarma 1'i bitir"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Fragile Rescue"
+msgstr "Kırılgan Kurtarma"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Finish Rescue 2"
+msgstr "Kurtarma 2'yi bitir"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Abysmal Rescue"
+msgstr "Dipsiz Kurtarma"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Finish Rescue 3"
+msgstr "Kurtarma 3'ü bitir"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Obsessed Rescue"
+msgstr "Takıntılı Kurtarma"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Finish Rescue 4"
+msgstr "Kurtarma 4'ü bitir"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Stoked Rescue"
+msgstr "Alev Alev Kurtarma"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Finish Rescue 5"
+msgstr "Kurtarma 5'i bitir"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Hardened Rescue"
+msgstr "Katılaşmış Kurtarma"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Finish Rescue 6"
+msgstr "Kurtarma 6'yı bitir"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Relentless Rescue"
+msgstr "Amansız Kurtarma"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Finish Rescue 7"
+msgstr "Kurtarma 7'yi bitir"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Retriever"
+msgstr "Canlandırıcı"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Revive other players directly 25 times"
+msgstr "Diğer oyuncuları 25 kez doğrudan canlandır"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "A dog's life"
+msgstr "Bir köpeğin hayatı"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "Get revived by an idol 5 times"
+msgstr "Bir totem aracılığıyla 5 kez canlan"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "It's dark down there"
+msgstr "Aşağısı çok karanlık"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "Throw 1000 Glowsticks"
+msgstr "1000 Işıklı Çubuk fırlat"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Zoomies"
+msgstr "Enerji patlaması"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Finish the game within 1 hour"
+msgstr "Oyunu 1 saat içinde bitir"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Deworming"
+msgstr "Kurtlarını Dök"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Chase off the worm 10 times"
+msgstr "Solucanı 10 kez kaçır"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Nice try"
+msgstr "İyi deneme"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Try to damage the worm"
+msgstr "Solucana hasar vermeye çalış"
+
+#. TRANSLATORS: Input Action
+msgid "Move Left"
+msgstr "Sola Hareket Et"
+
+#. TRANSLATORS: Input Action
+msgid "Move Right"
+msgstr "Sağa Hareket Et"
+
+#. TRANSLATORS: Input Action
+msgid "Move Forward"
+msgstr "İleri Hareket Et"
+
+#. TRANSLATORS: Input Action
+msgid "Move Backward"
+msgstr "Geri Hareket Et"
+
+#. TRANSLATORS: Input Action
+msgid "Use / Eat (hold)"
+msgstr "Kullan / Ye (Basılı Tut)"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint Toggle"
+msgstr "Depar (Aç/Kapat)"
+
+#. TRANSLATORS: Input Action
+msgid "Drop / Throw (hold)"
+msgstr "Bırak / Fırlat (Basılı Tut)"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Previous Player"
+msgstr "Önceki Oyuncuyu İzle"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Next Player"
+msgstr "Sonraki Oyuncuyu İzle"
+
+#. TRANSLATORS: Input Action
+msgid "Look Left"
+msgstr "Sola Bak"
+
+#. TRANSLATORS: Input Action
+msgid "Look Right"
+msgstr "Sağa Bak"
+
+#. TRANSLATORS: Input Action
+msgid "Look Up"
+msgstr "Yukarı Bak"
+
+#. TRANSLATORS: Input Action
+msgid "Look Down"
+msgstr "Aşağı Bak"
+
+#. TRANSLATORS: Input Action
+msgid "Catch (hold)"
+msgstr "Yakala (Basılı Tut)"
+
+#. TRANSLATORS: Input Action
+msgid "Catch Toggle"
+msgstr "Yakala (Aç/Kapat)"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Next"
+msgstr "Sonraki Eşyayı Seç"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Previous"
+msgstr "Önceki Eşyayı Seç"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 1"
+msgstr "1. Eşyayı Seç"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 2"
+msgstr "2. Eşyayı Seç"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 3"
+msgstr "3. Eşyayı Seç"
+
+#. TRANSLATORS: Input Action
+msgid "Item Stash"
+msgstr "Eşyayı Kaldır"
+
+#. TRANSLATORS: Input Action
+msgid "Use Pickaxe"
+msgstr "Kazma Kullan"
+
+#. TRANSLATORS: Input Action
+msgid "Ping A Point"
+msgstr "Konum İşaretle"
+
+#. TRANSLATORS: Input Action
+msgid "Squeeze Dog Toy"
+msgstr "Köpek Oyuncağını Sık"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom In"
+msgstr "İzlerken Yakınlaştır"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom Out"
+msgstr "İzlerken Uzaklaştır"
+
+#. TRANSLATORS: Input Action
+msgid "Hide Hud"
+msgstr "Arayüzü Gizle"
+
+msgid "Host Game"
+msgstr "Oyun Kur"
+
+msgid "Join Game"
+msgstr "Oyuna Katıl"
+
+msgid "Play Offline"
+msgstr "Çevrim Dışı Oyna"
+
+msgid "Options"
+msgstr "Seçenekler"
+
+msgid "Mods"
+msgstr "Modlar"
+
+msgid "Credits"
+msgstr "Emeği Geçenler"
+
+msgid "Quit Game"
+msgstr "Oyundan Çık"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid ""
+"Ideally, the player with the best PC and internet connection should host"
+msgstr ""
+"En iyi bilgisayara ve internet bağlantısına sahip olan oyuncunun kurucu "
+"olması önerilir."
+
+msgid ""
+"[font_size=92][b][color=EFE69C]Beans & Gadgets[/color][/b][/font_size]\n"
+"[b]Update[/b]\n"
+"[font_size=48]\n"
+"Silly Beans!\n"
+"Taste all 12  [b][color=EFE69C]Silly Bean[/color][/b] flavors! Every flavor "
+"comes with its own silly effect!\n"
+"\n"
+"Go Go Gadgets!\n"
+"Introducing 3 brand new high tech items: The [b][color=EFE69C]Grapple Hook, "
+"Nail Gun [/color][/b]and the [b][color=EFE69C]Pocket Bubble![/color][/b]\n"
+"\n"
+"Choose Your Weapon!\n"
+"The third [b][color=EFE69C]gumball machine[/color][/b] just got a refill of "
+"all new [b][color=EFE69C]pickaxes![/color][/b] \n"
+"[/font_size]"
+msgstr ""
+"[font_size=92][b][color=EFE69C]Fasulyeler ve Cihazlar[/color][/b][/"
+"font_size]\n"
+"[b]Güncelleme[/b]\n"
+"[font_size=48]\n"
+"Şapşal Fasulyeler!\n"
+"12 [b][color=EFE69C]Şapşal Fasulye[/color][/b] aromasının tamamını dene! Her "
+"aromanın kendine has şapşal bir etkisi var!\n"
+"\n"
+"Cihazlar tam gaz!\n"
+"Yepyeni 3 yüksek teknoloji eşyası geliyor: [b][color=EFE69C]Kanca, Çivi "
+"Tabancası [/color][/b]ve [b][color=EFE69C]Mini Balon![/color][/b]\n"
+"\n"
+"Silahını seç!\n"
+"Üçüncü [b][color=EFE69C]sakız makinesi[/color][/b], yepyeni [b]"
+"[color=EFE69C]kazmalarla[/color] doldu![/b] \n"
+"[/font_size]"
+
+msgid "Save Current"
+msgstr "Şimdikini Kaydet"
+
+msgid "§Cosmetic Name"
+msgstr "§Cosmetic Name"
+
+msgid "§Achievement Name"
+msgstr "§Achievement Name"
+
+msgid "§Achievement text goes here. This tells you how to unlock something."
+msgstr "§Achievement text goes here. This tells you how to unlock something."
+
+msgid "§10/50"
+msgstr "§10/50"
+
+msgid "Not In Demo!"
+msgstr "Demoda Mevcut Değil!"
+
+msgid "Enter Code"
+msgstr "Kod Gir"
+
+msgid "CODE"
+msgstr "KOD"
+
+msgid "Apply"
+msgstr "Uygula"
+
+msgid "Good Luck Next Time"
+msgstr "Bir Sonraki Sefere Bol Şans"
+
+msgid "Congratulations"
+msgstr "Tebrikler"
+
+msgid "You Reached"
+msgstr "Ulaşılan Derinlik"
+
+msgid "§123 m"
+msgstr "§123 m"
+
+msgid "§404 ft"
+msgstr "§404 ft"
+
+msgid "Mode"
+msgstr "Mod"
+
+msgid "§Standard"
+msgstr "§Standard"
+
+msgid "Time"
+msgstr "Süre"
+
+msgid "§00:24:33.000"
+msgstr "§00:24:33.000"
+
+msgid "Weekly Rank"
+msgstr "Haftalık Sıralama"
+
+msgid "§1212"
+msgstr "§1212"
+
+msgid "Weekly Best"
+msgstr "Haftalık En İyi"
+
+msgid "Numbers"
+msgstr "İstatistikler"
+
+msgid "Deaths"
+msgstr "Ölümler"
+
+msgid "Players Caught"
+msgstr "Yakalanan Oyuncular"
+
+msgid "Players Revived Directly"
+msgstr "Doğrudan Canlandırılan Oyuncular"
+
+msgid "Total Damage Taken"
+msgstr "Alınan Toplam Hasar"
+
+msgid "Total Amount Healed"
+msgstr "Yapılan Toplam İyileştirme"
+
+msgid "Packages Opened"
+msgstr "Açılan Paketler"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Gold Collected"
+msgstr "Toplanan Altın"
+
+msgid "Treasures Collected"
+msgstr "Toplanan Hazineler"
+
+msgid "Rescue Bonus"
+msgstr "Kurtarma Bonusu"
+
+msgid "Gold Coins"
+msgstr "Altın Paralar"
+
+msgid "§100"
+msgstr "§100"
+
+msgid "Achievements"
+msgstr "Başarımlar"
+
+msgid "Quick Restart"
+msgstr "Hızlı Yeniden Başlat"
+
+msgid "Main Menu"
+msgstr "Ana Menü"
+
+msgid "Login Twitch"
+msgstr "Twitch ile Giriş Yap"
+
+msgid "Login Youtube"
+msgstr "Youtube ile Giriş Yap"
+
+msgid "Login Discord"
+msgstr "Discord ile Giriş Yap"
+
+msgid "Players"
+msgstr "Oyuncular"
+
+msgid "§3/16"
+msgstr "§3/16"
+
+msgid "Voice Input Device"
+msgstr "Ses Girişi Cihazı"
+
+msgid "Lobby Code"
+msgstr "Lobi Kodu"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "$LOBBY"
+msgstr "$LOBBY"
+
+msgid "Continue"
+msgstr "Devam Et"
+
+msgid "Wishlist!"
+msgstr "İstek Listene Ekle!"
+
+msgid "Unstuck"
+msgstr "Kurtul"
+
+msgid "100"
+msgstr "100"
+
+msgid "Now Watching"
+msgstr "İzleniyor:"
+
+msgid "Point"
+msgstr "İşaret Et"
+
+msgid "Think"
+msgstr "Düşün"
+
+msgid "PARK RULES"
+msgstr "PARK KURALLARI"
+
+msgid ""
+"Keep your friends close!\n"
+"Use your squeaky toy to call \n"
+"for your dog and other players"
+msgstr ""
+"Arkadaşlarını yakınında tut!\n"
+"Köpeğini ve oyuncuları çağırmak için \n"
+"gıcırdayan oyuncağını kullan."
+
+msgid ""
+"Keep the park clean!\n"
+"Dig through the ground and destroy\n"
+"obstacles with your pickaxe"
+msgstr ""
+"Parkı temiz tut!\n"
+"Kazmanla yeri kaz ve\n"
+"engelleri yok et."
+
+msgid ""
+"Lookout for other visitors!\n"
+"Talk to each other and find the best way down.\n"
+"Catch your friends when they fall"
+msgstr ""
+"Diğer ziyaretçilere dikkat et!\n"
+"Birbirinizle konuşup aşağı inmenin en iyi yolunu bulun.\n"
+"Düşerken arkadaşlarını yakala."
+
+msgid ""
+"Safety First!\n"
+"Beware of sudden drops and\n"
+"use glowsticks to light your way"
+msgstr ""
+"Önce Güvenlik!\n"
+"Ani düşüşlere dikkat ederken\n"
+"ışıklı çubuklarla önünü aydınlat."
+
+msgid "Thanks for playing!"
+msgstr "Oynadığın için teşekkürler!"
+
+msgid ""
+"At launch, the full game will include\n"
+"\n"
+"[ul]\n"
+"More biomes\n"
+"[ul]Ice Cave and Lava Cave for now[/ul]\n"
+"More materials & hazards\n"
+"[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+"More items\n"
+"Achievements & Cosmetics\n"
+"[/ul]"
+msgstr ""
+"Tam sürüm çıkışta şunları içerecek::\n"
+"\n"
+"[ul]\n"
+"Daha fazla biyom\n"
+"[ul]Şimdilik Buz Mağarası ve Lav Mağarası[/ul]\n"
+"Daha çok malzeme ve tehlike\n"
+"[ul]Buz, Lav, Kazı Mayınları, Patlayıcılar, Obsidiyen vb.[/ul]\n"
+"Daha fazla eşya\n"
+"Başarımlar ve Kozmetikler\n"
+"[/ul]"
+
+msgid "Wishlist Pratfall on Steam!"
+msgstr "Pratfall'u Steam'de İstek Listene Ekle!"
+
+msgid "Exporting"
+msgstr "Dışa aktarılıyor"
+
+msgid ""
+"[color=yellow]Warning: Mods can run custom code on your computer. Only "
+"install mods from creators you trust. The developers of this game are not "
+"responsible for mods or their behavior.[/color]"
+msgstr ""
+"[color=yellow]Dikkat: Modlar bilgisayarında özel kod çalıştırabilir. "
+"Yalnızca güvendiğin yaratıcıların modlarını indir. Bu oyunun geliştiricileri "
+"modlardan veya etkilerinden sorumlu değildir.[/color]"
+
+msgid "Open Steam Workshop"
+msgstr "Steam Atölyesi'ni Aç"
+
+msgid ""
+"[color=orange][b]Health and Safety Warning[/b][/color]\n"
+"\n"
+"This game includes flashing lights, visual effects, or patterns that may "
+"trigger seizures in individuals with photosensitive epilepsy.\n"
+"\n"
+"If you experience any discomfort while playing, please stop immediately and "
+"seek medical advice."
+msgstr ""
+"[color=orange][b]Sağlık ve Güvenlik Uyarısı[/b][/color]\n"
+"\n"
+"Bu oyun; ışığa duyarlı epilepsisi olan kişilerde nöbetleri tetikleyebilecek "
+"yanıp sönen ışıklar, görsel efektler ve desenler içermektedir.\n"
+"\n"
+"Oynarken herhangi bir rahatsızlık hissedersen lütfen derhâl oynamayı bırak "
+"ve tıbbi yardım al."
+
+msgid "§Binding"
+msgstr "§Binding"
+
+msgid "Restore"
+msgstr "Geri Al"
+
+msgid "Successful!"
+msgstr "Başarılı!"
+
+msgid "Unlocked"
+msgstr "Kilidi Açıldı"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid ""
+"Multiple biomes.\n"
+"Generates a new\n"
+"cave every run."
+msgstr ""
+"Çoklu biyomlar.\n"
+"Her oyunda yeni bir\n"
+"mağara oluşturur."
+
+msgid "Rescue Effects:"
+msgstr "Kurtarma Etkileri:"
+
+msgid ""
+"[b]Persistent[/b]\n"
+"Previous rescue effects remain"
+msgstr ""
+"[b]Sürekli[/b]\n"
+"Önceki kurtarma etkileri sürer"
+
+msgid "Rewards"
+msgstr "Ödüller"
+
+msgid "§This is a notification"
+msgstr "§This is a notification"
+
+msgid "Cosmetic Unlocked"
+msgstr "Kozmetik Kilidi Açıldı"
+
+msgid ""
+"Beans & Gadgets\n"
+"Update"
+msgstr ""
+"Fasulyeler ve Cihazlar\n"
+"Güncelleme"
+
+msgid "Network Selection"
+msgstr "Ağ Seçimi"
+
+msgid "Choose how the game connects to other players."
+msgstr "Oyunun diğer oyunculara nasıl bağlanacağını seç."
+
+msgid "Steam"
+msgstr "Steam"
+
+msgid "Recommended"
+msgstr "Önerilen"
+
+msgid "Best choice for most players."
+msgstr "Çoğu oyuncu için en iyi seçenek."
+
+msgid "EOS"
+msgstr "EOS"
+
+msgid "Alternative"
+msgstr "Alternatif"
+
+msgid "Try this if Steam connections aren't working."
+msgstr "Steam bağlantıları çalışmıyorsa bunu dene."
+
+msgid "Failed to Connect to Servers"
+msgstr "Sunucu Bağlantısı Başarısız"
+
+msgid "Join A Game"
+msgstr "Bir Oyuna Katıl"
+
+msgid "How do you want to join?"
+msgstr "Nasıl katılmak istiyorsun?"
+
+msgid "Join a Steam friend"
+msgstr "Bir Steam arkadaşına katıl."
+
+msgid "Open Friends List"
+msgstr "Arkadaş Listesini Aç"
+
+msgid "Join anyone with a lobby code"
+msgstr "Lobi kodu olan herhangi birine katıl."
+
+msgid "Join"
+msgstr "Katıl"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "§Button Options"
+msgstr "§Button Options"
+
+msgid "Unblock"
+msgstr "Engeli Kaldır"
+
+msgid "Report Player"
+msgstr "Oyuncuyu Raporla"
+
+msgid "Description"
+msgstr "Açıklama"
+
+msgid "Send Report"
+msgstr "Rapor Gönder"
+
+msgid "Pratfall"
+msgstr "Pratfall"
+
+#~ msgid ""
+#~ "Parks & Recreation\n"
+#~ "Update"
+#~ msgstr ""
+#~ "Parks & Recreation\n"
+#~ "Güncellemesi"
+
+#~ msgid ""
+#~ "Your feedback helps us a lot! Please share it via the survey or Discord <3"
+#~ msgstr ""
+#~ "Geri bildirimlerin bize çok yardımcı oluyor! Lütfen anket veya Discord "
+#~ "aracılığıyla paylaş <3"
+
+#~ msgid "OPEN SURVEY"
+#~ msgstr "ANKETİ AÇ"
+
+#~ msgid "Steam Voice"
+#~ msgstr "Steam Sesli Sohbet"
+
+#~ msgid "Experimental"
+#~ msgstr "Deneysel"
+
+#~ msgid "Native"
+#~ msgstr "Dahili"
+
+#~ msgid "Voice Activity Detection"
+#~ msgstr "Ses Tespiti"
+
+#~ msgid ""
+#~ "a game by\n"
+#~ "Quad Head"
+#~ msgstr ""
+#~ "bir\n"
+#~ "Quad Head\n"
+#~ "oyunu"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Parks & Recreation[/color][/b][/"
+#~ "font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "The park just got bigger!\n"
+#~ "Sneak into the [b][color=EFE69C]sports court[/color][/b] next to the dog "
+#~ "park and play a round of ball.\n"
+#~ "\n"
+#~ "New gumballs just dropped!\n"
+#~ "The second [b][color=EFE69C]gumball machine[/color][/b] got a refill of "
+#~ "[b][color=EFE69C]shirts, hats and toys.[/color][/b] \n"
+#~ "\n"
+#~ "There is also a way to [b][color=EFE69C]recycle toys[/color][/b] now!\n"
+#~ "\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[font_size=92][b][color=EFE69C]Parks & Recreation[/color][/b][/"
+#~ "font_size]\n"
+#~ "[b]Güncellemesi[/b]\n"
+#~ "[font_size=48]\n"
+#~ "Park daha da genişledi!\n"
+#~ "Köpek parkının yanındaki [b][color=EFE69C]spor sahasına[/color][/b] "
+#~ "çaktırmadan gir ve top oyna.\n"
+#~ "\n"
+#~ "Yeni sakızlar geldi!\n"
+#~ "İkinci [b][color=EFE69C]sakız makinesi[/color][/b] yeniden [b]"
+#~ "[color=EFE69C]tişörtler, şapkalar ve oyuncaklarla[/color][/b] doldu. \n"
+#~ "\n"
+#~ "Ayrıca şimdi [b][color=EFE69C]oyuncak geri dönüştürmenin[/color][/b] yeni "
+#~ "bir yolu var!\n"
+#~ "\n"
+#~ "[/font_size]"
+
+#~ msgid "Insert Coins (1000)"
+#~ msgstr "Para At (1000)"
+
+#~ msgid "Player 1"
+#~ msgstr "1. Oyuncu"
+
+#~ msgid "Game Mode"
+#~ msgstr "Oyun Modu"
+
+#~ msgid "§06:12:34:55"
+#~ msgstr "§06:12:34:55"
+
+#~ msgid ""
+#~ "Multiple biomes.\n"
+#~ "Generates a new cave every run."
+#~ msgstr ""
+#~ "Çoklu biyomlar.\n"
+#~ "Her oyunda yeni bir\n"
+#~ "mağara oluşturur."
+
+#~ msgid ""
+#~ "One short biome.\n"
+#~ "Cave stays the same for one week."
+#~ msgstr ""
+#~ "Kısa bir biyom.\n"
+#~ "Mağara bir hafta boyunca aynı kalır."
+
+#~ msgid "Rank"
+#~ msgstr "Sıralama"
+
+#~ msgid "Name"
+#~ msgstr "İsim"
+
+#~ msgid "Give Us Feedback!"
+#~ msgstr "Bize Geri Bildirim Ver!"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Gumballs & Glory[/color][/b][/font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "Collect [b][color=EFE69C]gold and treasure[/color][/b] along your rescues "
+#~ "and spend it on the new [b][color=EFE69C]gumball machines[/color][/b] in "
+#~ "the park!\n"
+#~ "\n"
+#~ "Go on [b][color=EFE69C]increasingly difficult[/color][/b] rescue missions "
+#~ "to prove your love for your dog and to [b][color=EFE69C]unlock cool new "
+#~ "rewards![/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[font_size=92][b][color=EFE69C]Sakız ve İhtişam[/color][/b][/font_size]\n"
+#~ "[b]Güncelleme[/b]\n"
+#~ "[font_size=48]\n"
+#~ "Kurtarmaların sırasında [b][color=EFE69C]altın ve hazine[/color][/b] "
+#~ "topla ve parktaki yeni [b][color=EFE69C]sakız makinelerinde[/color][/b] "
+#~ "harca!\n"
+#~ "\n"
+#~ "Giderek [b][color=EFE69C]daha da zorlaşan[/color][/b] kurtarma "
+#~ "görevlerine çıkarak köpeğine olan sevgini kanıtla ve [b]"
+#~ "[color=EFE69C]havalı yeni ödüllerin kilidini aç![/color][/b]\n"
+#~ "[/font_size]"
+
+#~ msgid "Enter Creator Code"
+#~ msgstr "İçerik Üreticisi Kodu Gir"
+
+#~ msgid ""
+#~ "Gumballs & Glory\n"
+#~ "Update"
+#~ msgstr ""
+#~ "Sakız ve İhtişam\n"
+#~ "Güncelleme"
+
+#~ msgid "Lobby Name"
+#~ msgstr "Lobi İsmi"
+
+#~ msgid ""
+#~ "[img=48]res://assets/sprites/eat_circle_full.svg[/img] [b]Persistent[/b]\n"
+#~ "Previous rescue effects remain"
+#~ msgstr ""
+#~ "[img=48]res://assets/sprites/eat_circle_full.svg[/img] [b]Sürekli[/b]\n"
+#~ "Önceki kurtarma etkileri sürer"
+
+#~ msgid "Bat Horn"
+#~ msgstr "Yarasa Kornosu"
+
+#~ msgid "Finish the game"
+#~ msgstr "Oyunu bitir"
+
+#~ msgid ""
+#~ "[font_size=128][b][color=EFE69C]Update[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]New Game Mode[/b][/font_size]"
+#~ msgstr ""
+#~ "[font_size=128][b][color=EFE69C]Güncelleme[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]Yeni Oyun Modu[/b][/font_size]"

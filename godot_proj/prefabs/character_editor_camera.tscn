@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dfsbcs1rh61cr"]
+
+[ext_resource type="Script" uid="uid://csd5qakabwiu2" path="res://scripts/gameplay/components/CharacterEditorCamera.cs" id="1"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_2l3ov"]
+radius = 0.8
+
+[node name="CharacterEditorCamera" type="CharacterBody3D" unique_id=1798817512 node_paths=PackedStringArray("Camera")]
+physics_interpolation_mode = 1
+motion_mode = 1
+script = ExtResource("1")
+Camera = NodePath("Camera3D")
+MouseSensitivity = 0.004
+CameraDistance = 1.7
+Offset = Vector3(0, 0.9, 0)
+PostRotationOffset = Vector3(-1, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1359724241]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, -2.75)
+cull_mask = 786431
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1052504617]
+shape = SubResource("SphereShape3D_2l3ov")
+disabled = true

@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://dhovqohle5mpt"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://bqq3y8kry2vjr" path="res://data/localization/localized_strings/Weekly Challenge Mode.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dkc11osop2y5o" path="res://data/button_prompts/Open.tres" id="5"]
+[ext_resource type="Resource" uid="uid://ds25lvor0md1g" path="res://data/localization/localized_strings/Weekly Challenge Mode (Locked).tres" id="6"]
+[ext_resource type="Resource" uid="uid://c3gjtc3m0701e" path="res://data/button_prompts/Finish Dirt Cave To Unlock.tres" id="7"]
+[ext_resource type="Script" uid="uid://cph5po5tvr4mi" path="res://scripts/gameplay/interaction/interactables/InteractableDogHoleComponent.cs" id="8"]
+[ext_resource type="PackedScene" uid="uid://bft2n20wmh0hx" path="res://assets/models/dogpark/hole_challenge.glb" id="9"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pj02e"]
+top_radius = 0.9
+bottom_radius = 1.8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rc11q"]
+top_radius = 0.7
+bottom_radius = 0.7
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_wqcxr"]
+radius = 0.89489245
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_4rdrf"]
+height = 0.9069824
+radius = 0.64941406
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_xq3u1"]
+height = 0.17041016
+radius = 0.6074219
+
+[node name="InteractableDogParkHole" type="StaticBody3D" unique_id=1100534106]
+collision_layer = 256
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1105036710]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=398833047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.24353957, 0)
+visible = false
+mesh = SubResource("CylinderMesh_pj02e")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1330860545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14754438, 0)
+visible = false
+mesh = SubResource("CylinderMesh_rc11q")
+
+[node name="InteractableComponentUnlocked" type="Node3D" parent="." unique_id=828167214 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+script = ExtResource("3")
+LocalizedInteractableName = ExtResource("4")
+IsInteractable = false
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("5")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponentUnlocked" unique_id=484973524]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponentUnlocked/Area3D" unique_id=1804655820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17612493, 0)
+shape = SubResource("SphereShape3D_wqcxr")
+
+[node name="InteractableComponentLocked" type="Node3D" parent="." unique_id=1984204005 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+script = ExtResource("3")
+LocalizedInteractableName = ExtResource("6")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("7")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponentLocked" unique_id=1423734992]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponentLocked/Area3D" unique_id=1201818158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17612493, 0)
+shape = SubResource("SphereShape3D_wqcxr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1075939121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24279785, 0)
+shape = SubResource("CylinderShape3D_4rdrf")
+
+[node name="InteractableDogHoleComponent" type="Node" parent="." unique_id=1127642170 node_paths=PackedStringArray("InteractableLocked", "InteractableUnlocked", "Lid", "Chains", "ShowOnLocked", "ShowOnUnLocked")]
+script = ExtResource("8")
+ProgressionMode = 1
+TargetGameModeIndex = 1
+InteractableLocked = NodePath("../InteractableComponentLocked")
+InteractableUnlocked = NodePath("../InteractableComponentUnlocked")
+Lid = NodePath("../hole_challenge2/hole_challenge_lid")
+LidRotationOpen = Vector3(-1.5961734, 0, 0)
+Chains = NodePath("../hole_challenge2/chains_challenge")
+ShowOnLocked = []
+ShowOnUnLocked = []
+
+[node name="hole_challenge2" parent="." unique_id=1352475610 instance=ExtResource("9")]
+
+[node name="hole_challenge_lid" parent="hole_challenge2" index="1" unique_id=1455545076]
+transform = Transform3D(1, 0, 0, 0, -0.025374316, 0.99967813, 0, -0.99967813, -0.025374316, 0, 0.7215658, -0.60890526)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="hole_challenge2/hole_challenge_lid" index="0" unique_id=561376702]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hole_challenge2/hole_challenge_lid/StaticBody3D" unique_id=1687509319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07104492, 0.60935146)
+shape = SubResource("CylinderShape3D_xq3u1")
+
+[editable path="hole_challenge2"]

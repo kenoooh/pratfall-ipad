@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="GameModeSpeedrunConfig" format=3 uid="uid://cxqop3qrmbufw"]
+
+[ext_resource type="Resource" uid="uid://dx4btxpgtu4ll" path="res://noise/gen_biome_speedrun_normal_cave.tres" id="1"]
+[ext_resource type="Resource" uid="uid://bylmdwugaqwbp" path="res://noise/gen_biome_speedrun_ice_cave.tres" id="2"]
+[ext_resource type="Resource" uid="uid://24e3uqiqjq86" path="res://noise/gen_biome_speedrun_lava_cave.tres" id="3"]
+[ext_resource type="Resource" uid="uid://x03nidy5u00" path="res://data/localization/localized_strings/Weekly Challenge.tres" id="4"]
+[ext_resource type="Script" uid="uid://cu1j77vh8mr64" path="res://scripts/gameplay/mode/GameModeSpeedrunConfig.cs" id="5"]
+
+[resource]
+script = ExtResource("5")
+BiomeGenerationConfigs = [ExtResource("1"), ExtResource("2"), ExtResource("3")]
+Name = ExtResource("4")
+ModeType = 1
+metadata/_custom_type_script = "uid://cu1j77vh8mr64"

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://cdo88jh7jykjf"]
+
+[ext_resource type="Texture2D" uid="uid://cco1f4ropldjj" path="res://assets/sprites/achievements/abysmal_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bflst5etj7orf" path="res://assets/icons/hat_kingcrown_glb.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://bcj6ueo0ketmp" path="res://assets/models/character/customisations/hat_kingcrown.glb" id="3"]
+[ext_resource type="Resource" uid="uid://dkojkoasqi63g" path="res://data/stats/stats_progression_3.tres" id="4"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="5"]
+
+[resource]
+script = ExtResource("5")
+PersistentId = "COSMETIC_HAT_14"
+SlotType = 1
+Requirement = ExtResource("4")
+MeshScene = ExtResource("3")
+Texture = null
+Icon = ExtResource("2")
+Mask = null
+Emission = null
+Normal = null
+Name = "Hat {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://g2roat2fojxy"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Resource" uid="uid://dnjliiq4acag5" path="res://data/gameplay_tags/stats_gameplay_worm_hit.tres" id="2"]
+[ext_resource type="Script" uid="uid://c3lay4le0pamr" path="res://scripts/stats/StatsRuntimeBehavior_WormChasedAwayCount.cs" id="3"]
+[ext_resource type="Texture2D" uid="uid://bub8hnlxl7rtl" path="res://assets/sprites/achievements/deworming.png" id="4"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_mjgt6"]
+script = ExtResource("1")
+SteamAchievementId = "WORM_CHASE_AWAY"
+Ps5TrophyId = 35
+GdkAchievementId = "35"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_dmc8q"]
+script = ExtResource("3")
+EventTag = ExtResource("2")
+MinValue = 10
+metadata/_custom_type_script = "uid://c3lay4le0pamr"
+
+[resource]
+script = ExtResource("5")
+PersistentId = "ID_STATS_WORM_CHASE_AWAY"
+Name = "Deworming"
+Description = "Chase off the worm 10 times"
+Icon = ExtResource("4")
+BehaviorType = SubResource("Resource_dmc8q")
+Achievement = SubResource("Resource_mjgt6")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

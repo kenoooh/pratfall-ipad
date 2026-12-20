@@ -1,0 +1,67 @@
+[gd_resource type="Resource" script_class="RandomWeightedDropPool" format=3 uid="uid://ck8pogosneuv6"]
+
+[ext_resource type="PackedScene" uid="uid://d0yw8vnpfxdqe" path="res://prefabs/food/interactable_food_ham.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dp7mcdempm6dd" path="res://scripts/gameplay/interaction/interactables/RandomWeightedScene.cs" id="2"]
+[ext_resource type="PackedScene" uid="uid://2q843n2blakl" path="res://prefabs/food/interactable_food_can.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bxb07g8bx0b87" path="res://prefabs/food/interactable_food_milk.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://lmgugiawg3tu" path="res://prefabs/food/interactable_food_lolly.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://bsxosig2rsrby" path="res://prefabs/food/interactable_food_wine.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://c1cuxre74cq6x" path="res://prefabs/food/interactable_food_squeakers.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://cwom3y3iwaxd6" path="res://prefabs/food/interactable_food_deepdishpizza.tscn" id="8"]
+[ext_resource type="Script" uid="uid://bunety1pb8lpb" path="res://scripts/gameplay/interaction/interactables/RandomWeightedDropPool.cs" id="9"]
+
+[sub_resource type="Resource" id="Resource_vsmrq"]
+script = ExtResource("2")
+Scene = ExtResource("1")
+SettingsType = 200
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_ie3yf"]
+script = ExtResource("2")
+Scene = ExtResource("3")
+SettingsType = 201
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_eo64w"]
+script = ExtResource("2")
+Scene = ExtResource("4")
+SettingsType = 202
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_s06lq"]
+script = ExtResource("2")
+Scene = ExtResource("5")
+Weight = 25
+WeightAdvantage = 25
+WeightDisadvantage = 25
+SettingsType = 203
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_umtck"]
+script = ExtResource("2")
+Scene = ExtResource("6")
+SettingsType = 204
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_fvy3m"]
+script = ExtResource("2")
+Scene = ExtResource("7")
+Weight = 25
+WeightAdvantage = 25
+WeightDisadvantage = 25
+SettingsType = 206
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_leif8"]
+script = ExtResource("2")
+Scene = ExtResource("8")
+Weight = 25
+WeightAdvantage = 25
+WeightDisadvantage = 25
+SettingsType = 205
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[resource]
+script = ExtResource("9")
+Pool = [SubResource("Resource_vsmrq"), SubResource("Resource_ie3yf"), SubResource("Resource_eo64w"), SubResource("Resource_s06lq"), SubResource("Resource_umtck"), SubResource("Resource_fvy3m"), SubResource("Resource_leif8")]
+metadata/_custom_type_script = "uid://bunety1pb8lpb"

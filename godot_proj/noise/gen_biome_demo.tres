@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="BiomeGenerationConfig" format=3 uid="uid://c2goj5ouiqyol"]
+
+[ext_resource type="Resource" uid="uid://s5a4svlke6tl" path="res://noise/biome_normal_cave.tres" id="1"]
+[ext_resource type="Script" uid="uid://dhm482i4417nd" path="res://scripts/gameplay/procedural/BiomeDepthMapping.cs" id="2"]
+[ext_resource type="Resource" uid="uid://ddvyjcjgt702a" path="res://noise/biome_solid.tres" id="3"]
+[ext_resource type="Script" uid="uid://b6k8kpewsrber" path="res://scripts/gameplay/procedural/BiomeGenerationConfig.cs" id="4"]
+
+[sub_resource type="Resource" id="Resource_jl3dd"]
+script = ExtResource("2")
+Depth = 600
+Biome = ExtResource("1")
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[sub_resource type="Resource" id="Resource_flh5f"]
+script = ExtResource("2")
+Depth = 5
+Biome = ExtResource("3")
+IsMarkedAsBiome = false
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[sub_resource type="Resource" id="Resource_5vysm"]
+script = ExtResource("2")
+Depth = 200
+Biome = ExtResource("3")
+IsMarkedAsBiome = false
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[resource]
+script = ExtResource("4")
+BiomeConfigDepths = [SubResource("Resource_jl3dd"), SubResource("Resource_flh5f"), SubResource("Resource_5vysm")]
+BottomDepth = 602.0
+metadata/_custom_type_script = "uid://b6k8kpewsrber"

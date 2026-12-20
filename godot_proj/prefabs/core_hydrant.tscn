@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://b1s057k3ppob"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="4"]
+[ext_resource type="Resource" uid="uid://y54mngy48qoo" path="res://data/localization/localized_strings/Revive All Players.tres" id="5"]
+[ext_resource type="Script" uid="uid://3vp21trs5lsn" path="res://scripts/gameplay/interaction/interactables/InteractableReviveAllComponent.cs" id="6"]
+[ext_resource type="PackedScene" uid="uid://dl5jwnokyxwoy" path="res://assets/models/hydrant.glb" id="7"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="8"]
+[ext_resource type="PackedScene" uid="uid://cxmvkxwqnyp3" path="res://prefabs/food/interactable_food_buff_glow.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="10"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mhnuh"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_cw22p"]
+radius = 0.05
+height = 0.1
+radial_segments = 12
+rings = 8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eyid4"]
+albedo_color = Color(0, 0, 0, 1)
+emission_enabled = true
+emission = Color(0, 1, 0, 1)
+emission_energy_multiplier = 11.25
+
+[sub_resource type="Curve" id="Curve_bgtiq"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -360), 0.0, 97.50168, 0, 1, Vector2(1, -262.49832), 97.50168, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_mees3"]
+curve = SubResource("Curve_bgtiq")
+
+[sub_resource type="Gradient" id="Gradient_0dlhl"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0.07538803, 0.18847007, 0.23946784, 0.3481153, 0.45676276, 0.57649666, 0.72727275, 0.83233535)
+colors = PackedColorArray(1.353256, 1.353256, 1.353256, 1, 0.37576327, 0.37576327, 0.37576327, 1, 1.25516, 1.25516, 1.25516, 1, 0.30084792, 0.30084792, 0.30084792, 1, 1.1638972, 1.1638972, 1.1638972, 1, 0.24091564, 0.24091564, 0.24091564, 1, 1.0789914, 1.0789914, 1.0789914, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ci5jf"]
+gradient = SubResource("Gradient_0dlhl")
+
+[sub_resource type="Curve" id="Curve_wuh35"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.029684603, 1), 0.0, 0.0, 0, 0, Vector2(0.10204081, 0.45110482), -0.10757377, -0.10757377, 0, 0, Vector2(1, 0), -1.2415938, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_8aole"]
+curve = SubResource("Curve_wuh35")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_icvi6"]
+lifetime_randomness = 0.47
+emission_shape = 2
+emission_sphere_radius = 1.8
+angle_min = -1.9999893
+angle_max = 2.0000107
+angle_curve = SubResource("CurveTexture_mees3")
+direction = Vector3(0, 0, 0)
+spread = 180.0
+initial_velocity_min = 0.19999999
+initial_velocity_max = 0.5
+gravity = Vector3(0, 0, 0)
+damping_min = 0.5
+damping_max = 0.8
+scale_min = 0.19999999
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_8aole")
+scale_over_velocity_max = 673.14
+color = Color(5.912981, 5.912981, 5.912981, 1)
+color_ramp = SubResource("GradientTexture1D_ci5jf")
+hue_variation_min = -0.050000023
+hue_variation_max = 0.049999975
+anim_offset_max = 1.0
+turbulence_noise_strength = 0.1
+turbulence_noise_scale = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m7287"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(0.16862746, 0.81960785, 0.62352943, 1)
+albedo_texture = ExtResource("10")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_84bjw"]
+material = SubResource("StandardMaterial3D_m7287")
+
+[node name="CoreHydrant" type="StaticBody3D" unique_id=1010440885]
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=415474265]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1127986563]
+script = ExtResource("3")
+SyncVelocities = false
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1611754638 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+script = ExtResource("4")
+InteractableName = "Revive Players"
+LocalizedInteractableName = ExtResource("5")
+OutlineOverrideMeshes = []
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=31073821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9305103, 0)
+collision_layer = 2
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=372113913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6042931, 0.73412776, 0.5548726)
+shape = SubResource("SphereShape3D_mhnuh")
+
+[node name="InteractableReviveAllComponent" type="Node" parent="." unique_id=47792087 node_paths=PackedStringArray("Interactable", "LightMesh", "RevivePoint")]
+script = ExtResource("6")
+Interactable = NodePath("../InteractableComponent")
+LightMesh = NodePath("../hydrant2/ValveRespawnLight")
+DisabledLightColor = Color(0.09019608, 0.09019608, 0.09019608, 1)
+RevivePoint = NodePath("../RevivePosition")
+OnlyOnce = false
+metadata/_custom_type_script = "uid://3vp21trs5lsn"
+
+[node name="RevivePosition" type="Node3D" parent="." unique_id=1105040024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.57267785, 0.6601726, -0.70444673)
+
+[node name="hydrant2" parent="." unique_id=1996095627 instance=ExtResource("7")]
+transform = Transform3D(1.0925744, 0, -1.0277556, 0, 1.4999999, 0, 1.0277556, 0, 1.0925744, -0.048153877, -0.21077871, -0.04544449)
+
+[node name="StaticBody3D" parent="hydrant2/hydrant_body" parent_id_path=PackedInt32Array(1996095627, 1112219947) index="0" unique_id=1588188428]
+script = ExtResource("1")
+
+[node name="ExtractableComponent" type="Node" parent="hydrant2/hydrant_body/StaticBody3D" index="1" unique_id=1563089121]
+script = ExtResource("8")
+Scene = ExtResource("9")
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[node name="ValveRespawnLight" type="MeshInstance3D" parent="hydrant2" unique_id=454356219]
+transform = Transform3D(0.9999994, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999994, 1.0674167, 1.2576407, -0.44728002)
+mesh = SubResource("SphereMesh_cw22p")
+surface_material_override/0 = SubResource("StandardMaterial3D_eyid4")
+
+[node name="Sparkles" type="GPUParticles3D" parent="." unique_id=864447766]
+transform = Transform3D(-0.38232908, 0, -0.8682511, 0, 0.948702, 0, 0.8682511, 0, -0.38232908, 1.7152414, 1.6735852, 0.6123757)
+lifetime = 1.5
+speed_scale = 0.8
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_icvi6")
+draw_pass_1 = SubResource("QuadMesh_84bjw")
+
+[editable path="hydrant2"]

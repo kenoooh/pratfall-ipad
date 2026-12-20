@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://n0s1ausktydh"]
+
+[ext_resource type="Texture2D" uid="uid://co02dj2mp50q1" path="res://assets/sprites/achievements/hardened_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b5ey3cljjsryh" path="res://assets/models/character/customisations/shirt_print22_mask.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://di6el46686ldg" path="res://assets/icons/screenshot_shirt_pirate.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c2qk8mjuk06ct" path="res://assets/models/character/customisations/shirt_print22.png" id="4"]
+[ext_resource type="Resource" uid="uid://bpa0alwsx8ynu" path="res://data/stats/stats_progression_6.tres" id="5"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="6"]
+
+[resource]
+script = ExtResource("6")
+PersistentId = "COSMETIC_SHIRT_21"
+ForceDisplayId = 21
+SlotType = 8
+Requirement = ExtResource("5")
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("2")
+Icon = ExtResource("3")
+Mask = ExtResource("4")
+Emission = ExtResource("2")
+Normal = null
+Name = "Shirt {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

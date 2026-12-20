@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b1rt06gp3yif3"]
+
+[ext_resource type="Script" uid="uid://bqmficomm1blf" path="res://scripts/gameplay/components/SpectatorCamera.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://kq86iqq2mo2i" path="res://scripts/gameplay/components/CameraShakeReceiverComponent.cs" id="3"]
+
+[node name="SpectatorCamera" type="Node3D" unique_id=418534348 node_paths=PackedStringArray("Camera", "CameraParent")]
+physics_interpolation_mode = 1
+script = ExtResource("1")
+Camera = NodePath("CameraParent/Camera3D")
+CameraParent = NodePath("CameraParent")
+CameraDistance = 3.0
+CameraCollisionOffset = 1.0
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=385679606]
+script = ExtResource("2")
+PlayerMigrationMode = 1
+
+[node name="CameraParent" type="Node3D" parent="." unique_id=1927300829]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0, -2.75)
+
+[node name="Camera3D" type="Camera3D" parent="CameraParent" unique_id=1649647183]
+transform = Transform3D(1, 0, -6.3573005e-08, 0, 1, 0, 6.3573005e-08, 0, 1, 0, 0, 0)
+cull_mask = 786431
+far = 50.0
+
+[node name="CameraShakeReceiverComponent" type="Node" parent="." unique_id=1249311000 node_paths=PackedStringArray("CameraNode")]
+script = ExtResource("3")
+CameraNode = NodePath("../CameraParent/Camera3D")

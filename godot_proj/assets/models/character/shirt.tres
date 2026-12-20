@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dy84k4ufpwith"]
+
+[ext_resource type="Texture2D" uid="uid://bksq6v7en1w1x" path="res://assets/models/character/shirt_diff.png" id="1"]
+
+[resource]
+resource_name = "shirt"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+roughness = 0.8863636
+backlight_enabled = true
+backlight = Color(0.25490198, 0.25490198, 0.25490198, 1)

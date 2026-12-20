@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://b6awo8hlix6e2"]
+
+[ext_resource type="Texture2D" uid="uid://dvkrpurf0hlrg" path="res://assets/textures/smoke_cartoon_atlas.png" id="1"]
+
+[sub_resource type="Curve" id="Curve_0fu43"]
+_data = [Vector2(0.0016260184, 0), 0.0, 31.036747, 0, 0, Vector2(0.071544714, 1), 0.0, 0.0, 0, 0, Vector2(0.18536586, 0.6635585), -0.05157309, -0.05157309, 0, 0, Vector2(1, 0), -1.5734221, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_5x205"]
+curve = SubResource("Curve_0fu43")
+
+[sub_resource type="Curve" id="Curve_8ddjm"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0.0016260184, 0), 0.0, 31.036747, 0, 0, Vector2(0.07317073, 1.8119886), 0.0, 0.0, 0, 0, Vector2(0.17560977, 1.5547098), -0.68201095, -0.68201095, 0, 0, Vector2(1, 1.2133207), -0.7063669, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_2ylxo"]
+width = 512
+curve = SubResource("Curve_8ddjm")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ucor1"]
+lifetime_randomness = 0.67
+emission_shape = 1
+emission_sphere_radius = 0.31
+angle_min = -229.5
+angle_max = 213.60002
+direction = Vector3(0, 1, 0)
+spread = 83.889
+initial_velocity_min = 0.19999999
+initial_velocity_max = 0.35999998
+angular_velocity_min = -5.000016
+angular_velocity_max = 4.999984
+gravity = Vector3(0, 0.2, 0)
+damping_min = 0.3
+damping_max = 0.5
+scale_min = 0.5
+scale_curve = SubResource("CurveTexture_2ylxo")
+alpha_curve = SubResource("CurveTexture_5x205")
+anim_offset_max = 1.0
+collision_mode = 1
+collision_friction = 0.5
+collision_bounce = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_she3l"]
+transparency = 1
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.6169642, 0.47243088, 0.59942627, 1)
+albedo_texture = ExtResource("1")
+texture_repeat = false
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_wryp4"]
+material = SubResource("StandardMaterial3D_she3l")
+
+[node name="DeathParticles" type="GPUParticles3D" unique_id=812679286]
+emitting = false
+amount = 12
+lifetime = 2.0
+one_shot = true
+explosiveness = 1.0
+randomness = 0.29
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_ucor1")
+draw_pass_1 = SubResource("QuadMesh_wryp4")

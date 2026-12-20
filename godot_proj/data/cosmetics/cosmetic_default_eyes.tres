@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://doq5fnjwyj2tq"]
+
+[ext_resource type="Texture2D" uid="uid://b80hpd3wbga77" path="res://assets/models/character/diggahChar02_eyes_diff01.png" id="1"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+PersistentId = "COSMETIC_DEFAULT_EYES"
+SlotType = 7
+Requirement = null
+IsDefault = true
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("1")
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Default Eyes"
+LockedInDemo = false
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://f0s5gdducaok"]
+
+[ext_resource type="Script" uid="uid://c87rn5jakipca" path="res://scripts/ui/controls/CharacterEditorPresetControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://dpeqs0dxuqx8d" path="res://assets/sprites/quit.svg" id="2"]
+
+[node name="CharacterEditorPresetControl" type="HBoxContainer" unique_id=551563904 node_paths=PackedStringArray("Button", "DeleteButton")]
+script = ExtResource("1")
+Button = NodePath("Button")
+DeleteButton = NodePath("Delete")
+
+[node name="Button" type="Button" parent="." unique_id=570005110]
+custom_minimum_size = Vector2(500, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"button_mode_select"
+text = "§Preset 1"
+
+[node name="Delete" type="Button" parent="." unique_id=1413415811]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+icon = ExtResource("2")

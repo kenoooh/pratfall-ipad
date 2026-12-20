@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://dkevqj8eo7j18"]
+
+[ext_resource type="PackedScene" uid="uid://devjfwtxs6i5n" path="res://assets/models/character/customisations/eyebrows_shavedbit.glb" id="1"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+PersistentId = "COSMETIC_EYEBROWS_11"
+SlotType = 5
+Requirement = null
+MeshScene = ExtResource("1")
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Eyebrows {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = null
+IsVendingMachineCosmetic = true
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

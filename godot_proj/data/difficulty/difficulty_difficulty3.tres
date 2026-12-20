@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="DifficultyMode" format=3 uid="uid://duekcbgewk2rb"]
+
+[ext_resource type="Resource" uid="uid://b48k0fwrr3dd3" path="res://data/localization/localized_strings/Rescue 3 Description.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://b13yr2f3jeneo" path="res://assets/sprites/rescue_03.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cco1f4ropldjj" path="res://assets/sprites/achievements/abysmal_ingame.png" id="3"]
+[ext_resource type="Resource" uid="uid://dv4asrvgqk76e" path="res://data/localization/localized_strings/Rescue 3.tres" id="4"]
+[ext_resource type="Resource" uid="uid://co40m4okm4c7k" path="res://data/cosmetics/cosmetic_pickaxe_05_king.tres" id="5"]
+[ext_resource type="Resource" uid="uid://cdo88jh7jykjf" path="res://data/cosmetics/cosmetic_hat_14_king.tres" id="6"]
+[ext_resource type="Resource" uid="uid://cx8nl7baa4l28" path="res://data/cosmetics/cosmetic_shirt_18_king.tres" id="7"]
+[ext_resource type="Script" uid="uid://bivxn6cg8e7ed" path="res://scripts/gameplay/manager/CustomGamePresetEntry.cs" id="8"]
+[ext_resource type="Script" uid="uid://ciuwfqa3iphn8" path="res://scripts/gameplay/manager/DifficultyMode.cs" id="9"]
+
+[sub_resource type="Resource" id="Resource_0pfl8"]
+script = ExtResource("8")
+Setting = 1
+Value = 3
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[resource]
+script = ExtResource("9")
+Difficulty = 5
+Name = ExtResource("4")
+Description = ExtResource("1")
+IsConsecutive = true
+Icon = ExtResource("3")
+HudIcon = ExtResource("2")
+Rewards = [ExtResource("5"), ExtResource("6"), ExtResource("7")]
+Settings = [SubResource("Resource_0pfl8")]
+GoldPercentageDescription = null
+GoldBonus = 1500
+metadata/_custom_type_script = "uid://ciuwfqa3iphn8"

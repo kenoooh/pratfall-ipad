@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://ci24qkut82liv"]
+
+[ext_resource type="Script" uid="uid://baf3cch3bt531" path="res://addons/tdd_shared_code/ecs/Node3DEntity.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://c2bw1melwvt0m" path="res://assets/textures/splat19.png" id="2"]
+[ext_resource type="Script" uid="uid://pc1q0oce2o2i" path="res://scripts/gameplay/components/LifetimeComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://ctaw0rhfejfp4" path="res://scripts/gameplay/components/DeathComponent.cs" id="4"]
+[ext_resource type="Script" uid="uid://muvwpxh0dcwi" path="res://scripts/gameplay/components/DestroyOnDeathComponent.cs" id="5"]
+
+[node name="PoopDecal" type="Node3D" unique_id=1973986993]
+script = ExtResource("1")
+
+[node name="Decal" type="Decal" parent="." unique_id=1174565042]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+size = Vector3(1, 1, 1)
+texture_albedo = ExtResource("2")
+modulate = Color(0.19796246, 0.11338415, 0.039341256, 1)
+
+[node name="LifetimeComponent" type="Node3D" parent="." unique_id=468084315]
+script = ExtResource("3")
+Duration = 60.0
+metadata/_custom_type_script = "uid://pc1q0oce2o2i"
+
+[node name="DeathComponent" type="Node" parent="." unique_id=1248267564]
+script = ExtResource("4")
+CanResurrect = false
+IsNetworked = false
+metadata/_custom_type_script = "uid://ctaw0rhfejfp4"
+
+[node name="DestroyOnDeathComponent" type="Node" parent="." unique_id=1773439036 node_paths=PackedStringArray("DisableNodesOnDeath")]
+script = ExtResource("5")
+Delay = 0.0
+DisableNodesOnDeath = []
+SetInvisible = false
+metadata/_custom_type_script = "uid://muvwpxh0dcwi"

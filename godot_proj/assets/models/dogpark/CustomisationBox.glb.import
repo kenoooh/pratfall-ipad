@@ -1,0 +1,89 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://bwi1t6ql3u2on"
+path="res://.godot/imported/CustomisationBox.glb-0f4ed8c7c77d41d196c9da5717a73abc.scn"
+
+[deps]
+
+source_file="res://assets/models/dogpark/CustomisationBox.glb"
+dest_files=["res://.godot/imported/CustomisationBox.glb-0f4ed8c7c77d41d196c9da5717a73abc.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="CustomisationBox"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"CustomisationBox": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/dogpark/CustomisationBox.tres",
+"use_external/path": "uid://bvqjnqgk7o41y"
+}
+},
+"meshes": {
+"CustomisationBox_CB_BlackBoard": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"CustomisationBox_CB_MetalSupport": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"CustomisationBox_CB_RoofSupport": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+}
+},
+"nodes": {
+"PATH:CB_Helmet": {
+"physics/shape_type": 1
+},
+"PATH:CB_Shingles": {
+"physics/shape_type": 1
+},
+"PATH:CB_Shirt": {
+"physics/shape_type": 1
+},
+"PATH:CB_Waterbowl": {
+"physics/shape_type": 1
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

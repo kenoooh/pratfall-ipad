@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://cuwl7mffqneeg"]
+
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="1"]
+
+[sub_resource type="Curve" id="Curve_3qqp7"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -360), 0.0, 97.50168, 0, 1, Vector2(1, -262.49832), 97.50168, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_433oq"]
+curve = SubResource("Curve_3qqp7")
+
+[sub_resource type="Gradient" id="Gradient_xgtkm"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0.07538803, 0.18847007, 0.23946784, 0.3481153, 0.45676276, 0.57649666, 0.72727275, 0.83233535)
+colors = PackedColorArray(1.353256, 1.353256, 1.353256, 1, 0.37576327, 0.37576327, 0.37576327, 1, 1.25516, 1.25516, 1.25516, 1, 0.30084792, 0.30084792, 0.30084792, 1, 1.1638972, 1.1638972, 1.1638972, 1, 0.24091564, 0.24091564, 0.24091564, 1, 1.0789914, 1.0789914, 1.0789914, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_eehlu"]
+gradient = SubResource("Gradient_xgtkm")
+
+[sub_resource type="Curve" id="Curve_fg5ig"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.029684603, 1), 0.0, 0.0, 0, 0, Vector2(0.10204081, 0.45110482), -0.10757377, -0.10757377, 0, 0, Vector2(1, 0), -1.2415938, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_jmugs"]
+curve = SubResource("Curve_fg5ig")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_i02m1"]
+lifetime_randomness = 0.47
+emission_shape = 2
+emission_sphere_radius = 1.2
+angle_min = -1.9999893
+angle_max = 2.0000107
+angle_curve = SubResource("CurveTexture_433oq")
+direction = Vector3(0, 0, 0)
+spread = 180.0
+initial_velocity_min = 0.19999999
+initial_velocity_max = 0.5
+gravity = Vector3(0, 0, 0)
+damping_min = 0.5
+damping_max = 0.8
+scale_min = 0.19999999
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_jmugs")
+scale_over_velocity_max = 673.14
+color = Color(5.912981, 5.912981, 5.912981, 1)
+color_ramp = SubResource("GradientTexture1D_eehlu")
+hue_variation_min = -0.050000023
+hue_variation_max = 0.049999975
+anim_offset_max = 1.0
+turbulence_noise_strength = 0.1
+turbulence_noise_scale = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5wosu"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(0.04000002, 0.536, 1, 1)
+albedo_texture = ExtResource("1")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_7lp8t"]
+material = SubResource("StandardMaterial3D_5wosu")
+
+[node name="Sparkles" type="GPUParticles3D" unique_id=920512212]
+lifetime = 4.0
+speed_scale = 0.8
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_i02m1")
+draw_pass_1 = SubResource("QuadMesh_7lp8t")

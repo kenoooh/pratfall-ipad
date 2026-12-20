@@ -1,0 +1,55 @@
+[gd_resource type="Resource" format=3 uid="uid://3olxself8lww"]
+
+[ext_resource type="Script" uid="uid://d3necwag68u7l" path="res://addons/tdd_noise_graph/NoiseNodeResource_Noise.cs" id="1"]
+[ext_resource type="Script" uid="uid://cilj04548s17u" path="res://addons/tdd_noise_graph/NoiseNodeResource_MasterSelect.cs" id="2"]
+[ext_resource type="Script" uid="uid://0u05h5rw020n" path="res://scripts/gameplay/procedural/NoiseGraphResource.cs" id="3"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_oa1ni"]
+seed = -1727657250
+frequency = 0.0588
+fractal_octaves = 1
+
+[sub_resource type="Resource" id="Resource_lllrt"]
+script = ExtResource("1")
+Noise = SubResource("FastNoiseLite_oa1ni")
+TypeName = "Noise"
+Position = Vector2(140, 1420)
+Id = "822f7d48-bb42-4fa9-a2e5-342693e42bd6"
+
+[sub_resource type="Resource" id="Resource_c8xcf"]
+script = ExtResource("2")
+ValidRange = Vector2(0.4, 1)
+TypeName = "Master Select"
+Position = Vector2(580, 1520)
+Id = "1715d7dd-b98b-4438-8c44-e65b29512251"
+
+[resource]
+script = ExtResource("3")
+Nodes = [SubResource("Resource_lllrt"), SubResource("Resource_c8xcf")]
+Connections = [{
+"from": "@GraphNode@22763",
+"from_slot": "0",
+"to": "@GraphNode@22769",
+"to_slot": "1"
+}, {
+"from": "@GraphNode@23064",
+"from_slot": "0",
+"to": "@GraphNode@23070",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@22950",
+"from_slot": "0",
+"to": "@GraphNode@22944",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@23515",
+"from_slot": "0",
+"to": "@GraphNode@23509",
+"to_slot": "0"
+}, {
+"from": "822f7d48-bb42-4fa9-a2e5-342693e42bd6",
+"from_slot": "0",
+"to": "1715d7dd-b98b-4438-8c44-e65b29512251",
+"to_slot": "0"
+}]
+metadata/_custom_type_script = "uid://0u05h5rw020n"

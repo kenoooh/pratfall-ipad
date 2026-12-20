@@ -1,0 +1,181 @@
+[gd_scene format=3 uid="uid://cxg5a2r2b5cw5"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://be1y5p81geg2j" path="res://data/localization/localized_strings/Soda Can.tres" id="4"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://djl3j0vl2g5g1" path="res://assets/icons/interactable_soda_can.png" id="7"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="8"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="9"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="10"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="14"]
+[ext_resource type="Script" uid="uid://bhim8ygxivgnn" path="res://scripts/gameplay/components/InteractableSpinComponent.cs" id="15"]
+[ext_resource type="Script" uid="uid://b0awgmohy288t" path="res://scripts/gameplay/components/InteractableBounceComponent.cs" id="16"]
+[ext_resource type="AudioStream" uid="uid://bodilmmnq50i8" path="res://assets/audio/vending_machine/can_drop_01.wav" id="17"]
+[ext_resource type="AudioStream" uid="uid://j7aamq5vm7sn" path="res://assets/audio/vending_machine/can_drop_02.wav" id="18"]
+[ext_resource type="AudioStream" uid="uid://cmslnh6f5m268" path="res://assets/audio/vending_machine/can_drop_03.wav" id="19"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="20"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="21"]
+[ext_resource type="PackedScene" uid="uid://o0emg1o880yc" path="res://assets/models/soda_can.glb" id="22"]
+[ext_resource type="Script" uid="uid://b1yi6tgwmcrq5" path="res://scripts/gameplay/components/TrashableComponent.cs" id="23"]
+[ext_resource type="Script" uid="uid://ca1f76gl1ojyh" path="res://scripts/gameplay/components/DestroyWhenOutOfBoundsComponent.cs" id="24"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="25"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_esc4i"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_0iswp"]
+points = PackedVector3Array(-0.0064292476, 0.16997358, 0.0989582, 0.036812015, 0.16260727, 0.08622157, 0.048863776, 0.22321577, 0.08050347, 0.0024979785, 0.23058209, 0.09274287, -0.043886412, 0.23683919, 0.07991063, -0.04968911, 0.17625912, 0.08560961, -0.04829423, 0.032800972, 0.07849545, -0.0018354431, 0.025747519, 0.09058186, 0.044623338, 0.020457428, 0.077615745, 0.08280585, 0.21673115, 0.04644353, 0.07125624, 0.26621908, 0.033458285, 0.045125492, 0.2711963, 0.05967737, 0.009453781, 0.27688462, 0.06910553, -0.07782848, 0.24036591, 0.04541082, -0.026236534, 0.2816912, 0.0592184, -0.08136217, 0.1797574, 0.04980936, -0.08231069, 0.039797544, 0.044607617, -0.04728992, 0.026344787, 0.074766256, -0.002690971, 0.019575747, 0.08635544, 0.041889377, 0.014513187, 0.07390567, 0.07454816, 0.012550734, 0.04074455, 0.0786398, 0.01840965, 0.043058567, 0.09524817, 0.21286313, -0.00031480938, 0.080815814, 0.2632612, -0.0024949536, 0.018213622, 0.2858436, -0.044185404, 0.005064562, 0.2878061, -0.044281024, -0.090252206, 0.24013838, -0.0015005022, -0.05234868, 0.28439313, 0.0326742, -0.061908256, 0.28422248, -0.0034129098, -0.09294897, 0.17952988, 0.0011003688, -0.09475302, 0.04480322, -0.0020359755, -0.09188887, 0.03786353, -0.0025331974, -0.0799301, 0.033056945, 0.0422171, -0.06927322, 0.014285656, 0.03328616, -0.042119566, 0.008711153, 0.060346715, -0.005034372, 0.003079766, 0.06998525, 0.032050826, -0.001129553, 0.05963912, 0.08648833, 0.014171891, -0.004235238, 0.059185885, -0.0027507097, 0.032062225, 0.06911742, -0.0014139664, -0.0053444356, 0.09108213, 0.020116132, -0.003814511, 0.08280585, 0.21266404, -0.04722613, 0.07125624, 0.26309055, -0.03860118, 0.025820367, 0.28282887, -0.041431542, 0.045125492, 0.2657925, -0.06514537, 0.009453781, 0.27059907, -0.07501339, -0.026236534, 0.27628732, -0.06560436, -0.05234868, 0.28126454, -0.039385267, -0.07782848, 0.23627035, -0.04825883, -0.08136217, 0.1756903, -0.047417372, -0.08231069, 0.0465097, -0.04890905, -0.0799301, 0.03951313, -0.047512993, -0.06927322, 0.01966107, -0.041355044, -0.07920476, 0.018295886, -0.0039292574, -0.005034372, 0.013802154, -0.07927806, -0.042119566, 0.018011473, -0.06891282, 0.030321173, 0.008170767, -0.06661793, 0.06569532, -0.00095890486, -0.00532531, 0.059185885, 0.0025962633, -0.042578984, 0.07454816, 0.01900692, -0.048985545, 0.0786398, 0.02515025, -0.050438974, 0.048863776, 0.21616232, -0.08172594, 0.0024979785, 0.22244786, -0.09455819, -0.043886412, 0.22981417, -0.08231878, -0.04968911, 0.16920567, -0.08277776, -0.04829423, 0.044461925, -0.083447106, -0.04728992, 0.037522234, -0.08067411, -0.002690971, 0.032459676, -0.093123876, 0.041889377, 0.025690636, -0.0815347, 0.032050826, 0.008170767, -0.06962041, 0.044623338, 0.03211838, -0.08434594, -0.0018354431, 0.039171834, -0.09641322, -0.0064292476, 0.16183935, -0.09549526)
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("10")
+Tags = [ExtResource("9")]
+
+[sub_resource type="Resource" id="Resource_okku2"]
+script = ExtResource("14")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_h0vwr"]
+script = ExtResource("14")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_qm1ie"]
+script = ExtResource("14")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_ovh2e"]
+script = ExtResource("20")
+AudioStreams = [ExtResource("17"), ExtResource("18"), ExtResource("19")]
+UnitSize = 3.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_8l87n"]
+script = ExtResource("14")
+OnDrop = true
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_n08iw"]
+script = ExtResource("14")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_0ksti"]
+script = ExtResource("14")
+OnReady = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="SodaCan" type="RigidBody3D" unique_id=1731127400]
+collision_layer = 8
+collision_mask = 45
+physics_material_override = SubResource("PhysicsMaterial_esc4i")
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1562912546]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1025293333 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform2")
+SlotType = 1
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=78338050]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1284286170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13486794, 0)
+shape = SubResource("ConvexPolygonShape3D_0iswp")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=1749410437]
+
+[node name="SocketTransform2" type="Node3D" parent="InteractableComponent/Node3D" unique_id=1164570831]
+transform = Transform3D(-0.67412835, 0.12150553, -0.7285515, -0.16514924, 0.9366078, 0.30901697, 0.7199144, 0.32863683, -0.61132735, 0.037, -0.011, -0.013)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=12012095]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=1041615204]
+script = ExtResource("6")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=990216172]
+script = ExtResource("8")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=479448455]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=497944924]
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=1916050516 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("13")
+InteractableComponent = NodePath("../InteractableComponent")
+ActivationStrategy = SubResource("Resource_okku2")
+ResetStrategy = SubResource("Resource_h0vwr")
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="InteractableSpinComponent" type="Node" parent="." unique_id=1156281018 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("15")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+SpinVelocity = Vector3(10, 10, 10)
+Randomize = 3.0
+SpinActivation = SubResource("Resource_qm1ie")
+metadata/_custom_type_script = "uid://bhim8ygxivgnn"
+
+[node name="InteractableBounceComponent" type="Node" parent="." unique_id=675960481 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("16")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+BounceSound = SubResource("Resource_ovh2e")
+TargetBounce = 0.2
+ChangeBounceActivation = SubResource("Resource_8l87n")
+ResetBounceActivation = SubResource("Resource_n08iw")
+EnableBounceSoundActivation = SubResource("Resource_0ksti")
+metadata/_custom_type_script = "uid://b0awgmohy288t"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=809952848]
+script = ExtResource("21")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="soda_can2" parent="." unique_id=1986797643 instance=ExtResource("22")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13486794, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=98672317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13486794, 0)
+shape = SubResource("ConvexPolygonShape3D_0iswp")
+
+[node name="TrashableComponent" type="Node" parent="." unique_id=1102894284]
+script = ExtResource("23")
+metadata/_custom_type_script = "uid://b1yi6tgwmcrq5"
+
+[node name="DestroyWhenOutOfBoundsComponent" type="Node" parent="." unique_id=919290586]
+script = ExtResource("24")
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=1265352832]
+script = ExtResource("25")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="soda_can2"]

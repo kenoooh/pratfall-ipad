@@ -1,0 +1,259 @@
+[gd_scene format=3 uid="uid://dolqqm22ymu80"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://dpfprv1swupyd" path="res://data/localization/localized_strings/Dingus.tres" id="4"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://bkq3psiqtra05" path="res://assets/icons/interactable_bounce_spikes.png" id="7"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="8"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="9"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="10"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://c64ixumdoq0ma" path="res://scripts/gameplay/interaction/interactables/SpawnMeshOnBounceComponent.cs" id="14"]
+[ext_resource type="PackedScene" uid="uid://cs5jolg8yotul" path="res://prefabs/mushroom_platform.tscn" id="15"]
+[ext_resource type="AudioStream" uid="uid://cv8jelwqbb8tb" path="res://assets/audio/generic_tap.mp3" id="16"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="17"]
+[ext_resource type="PackedScene" uid="uid://cueoajimf6klv" path="res://assets/models/dingus.glb" id="18"]
+[ext_resource type="Script" uid="uid://cwtse8enef2c3" path="res://scripts/gameplay/components/AlignWithVelocityComponent.cs" id="19"]
+[ext_resource type="Script" uid="uid://dv6kio3bkvc2w" path="res://scripts/gameplay/components/InteractableGravityComponent.cs" id="20"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="21"]
+[ext_resource type="Script" uid="uid://b0awgmohy288t" path="res://scripts/gameplay/components/InteractableBounceComponent.cs" id="22"]
+[ext_resource type="AudioStream" uid="uid://ddj64quowdalq" path="res://assets/audio/items/dingus_hit.wav" id="23"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="24"]
+[ext_resource type="Script" uid="uid://dc7kj1g2u08ji" path="res://scripts/gameplay/components/InteractableNodeVisibilityComponent.cs" id="25"]
+[ext_resource type="Script" uid="uid://dklr027uycmcw" path="res://scripts/gameplay/components/ChangeLightOverTimeComponent.cs" id="26"]
+[ext_resource type="Script" uid="uid://dvmyfus68iw1e" path="res://scripts/gameplay/components/RotateComponent.cs" id="27"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="28"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_qk820"]
+height = 0.06640625
+radius = 0.21875
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("10")
+Tags = [ExtResource("9")]
+
+[sub_resource type="Resource" id="Resource_qk820"]
+script = ExtResource("17")
+AudioStreams = [ExtResource("16")]
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_ci0mv"]
+script = ExtResource("21")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_3hg8l"]
+script = ExtResource("21")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_3iogl"]
+script = ExtResource("17")
+AudioStreams = [ExtResource("23")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_od62s"]
+script = ExtResource("21")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_twn06"]
+script = ExtResource("21")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_5hs6u"]
+script = ExtResource("21")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_uimda"]
+script = ExtResource("21")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_l7cfy"]
+script = ExtResource("21")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_4h2ua"]
+script = ExtResource("21")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_kohkq"]
+script = ExtResource("21")
+OnDeath = true
+OnDestroy = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_gwp6f"]
+script = ExtResource("21")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Curve" id="Curve_4h2ua"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.022809122, 1), 0.0, 0.0, 0, 0, Vector2(0.97659063, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Resource" id="Resource_3d8ox"]
+script = ExtResource("21")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="Dingus" type="RigidBody3D" unique_id=408994908]
+collision_layer = 8
+collision_mask = 45
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=951974451]
+shape = SubResource("CylinderShape3D_qk820")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=458452250]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1045664587 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+IsGun = true
+InteractableName = "Dingus"
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=402060117]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1493282364]
+shape = SubResource("CylinderShape3D_qk820")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=2006815548]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=1349806857]
+transform = Transform3D(0.6963453, 0.35395503, 0.6243548, -0.062696695, 0.89660466, -0.43837112, -0.7149631, 0.26611277, 0.64653826, -0.114, -0.032, -0.054)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1223629850]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=522609715]
+script = ExtResource("6")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=900775614]
+script = ExtResource("8")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=561174912]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=1314460070]
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1104705925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.137197, 0)
+visible = false
+light_color = Color(0, 0.435294, 0, 1)
+light_size = 0.077
+light_specular = 5.5
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=1131265752]
+script = ExtResource("13")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="SpawnMeshOnBounceComponent" type="Node" parent="." unique_id=248123195 node_paths=PackedStringArray("Interactable")]
+script = ExtResource("14")
+Interactable = NodePath("../InteractableComponent")
+MeshScene = ExtResource("15")
+BounceSound = SubResource("Resource_qk820")
+SpawnDelay = 0.4
+metadata/_custom_type_script = "uid://c64ixumdoq0ma"
+
+[node name="dingus2" parent="." unique_id=407305547 instance=ExtResource("18")]
+
+[node name="AlignWithVelocityComponent" type="Node" parent="." unique_id=1810153185 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("19")
+InteractableComponent = NodePath("../InteractableComponent")
+StopAligningOnContact = false
+metadata/_custom_type_script = "uid://cwtse8enef2c3"
+
+[node name="InteractableGravityComponent" type="Node" parent="." unique_id=1226516095 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("20")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+TargetGravityScale = 0.25
+ChangeGravityActivation = SubResource("Resource_ci0mv")
+ResetGravityActivation = SubResource("Resource_3hg8l")
+metadata/_custom_type_script = "uid://dv6kio3bkvc2w"
+
+[node name="InteractableBounceComponent" type="Node" parent="." unique_id=1179170900 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("22")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+BounceSound = SubResource("Resource_3iogl")
+TargetBounce = 2.0
+ChangeBounceActivation = SubResource("Resource_od62s")
+ResetBounceActivation = SubResource("Resource_twn06")
+EnableBounceSoundActivation = SubResource("Resource_5hs6u")
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=876999309 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("24")
+InteractableComponent = NodePath("../InteractableComponent")
+ActivationStrategy = SubResource("Resource_uimda")
+ResetStrategy = SubResource("Resource_l7cfy")
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="InteractableNodeVisibilityComponent" type="Node" parent="." unique_id=1302363135 node_paths=PackedStringArray("InteractableComponent", "Node3D")]
+script = ExtResource("25")
+InteractableComponent = NodePath("../InteractableComponent")
+Node3D = NodePath("../OmniLight3D2")
+VisibleActivation = SubResource("Resource_4h2ua")
+InvisibleActivation = SubResource("Resource_kohkq")
+metadata/_custom_type_script = "uid://dc7kj1g2u08ji"
+
+[node name="ChangeLightOverTimeComponent" type="Node" parent="." unique_id=267616983 node_paths=PackedStringArray("InteractableComponent", "Light")]
+script = ExtResource("26")
+InteractableComponent = NodePath("../InteractableComponent")
+Light = NodePath("../OmniLight3D2")
+StartLightChangeActivation = SubResource("Resource_gwp6f")
+TotalTime = 5.0
+EnergyMultiCurve = SubResource("Curve_4h2ua")
+metadata/_custom_type_script = "uid://dklr027uycmcw"
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1258684640]
+visible = false
+light_color = Color(0.6577794, 0.45516324, 0.7595649, 1)
+light_energy = 0.5
+omni_range = 3.0
+
+[node name="RotateComponent" type="Node" parent="." unique_id=93979084 node_paths=PackedStringArray("InteractableComponent", "NodeToRotate")]
+script = ExtResource("27")
+InteractableComponent = NodePath("../InteractableComponent")
+AxisSpeed = Vector3(0, -720, 0)
+NodeToRotate = NodePath("../dingus2")
+ActivationStrategy = SubResource("Resource_3d8ox")
+metadata/_custom_type_script = "uid://dvmyfus68iw1e"
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=969325411]
+script = ExtResource("28")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="dingus2"]

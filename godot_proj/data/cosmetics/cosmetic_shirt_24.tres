@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://cf0m5sf5rgvnj"]
+
+[ext_resource type="Texture2D" uid="uid://csa5fpk2re0u0" path="res://assets/models/character/customisations/shirt_print20_mask.png" id="1"]
+[ext_resource type="Resource" uid="uid://cw7bsu5g4ch1m" path="res://data/stats/stats_finish_treasure.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://b5es4lsceldxr" path="res://assets/models/character/customisations/shirt_print20.png" id="3"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="4"]
+
+[resource]
+script = ExtResource("4")
+PersistentId = "COSMETIC_SHIRT_24"
+ForceDisplayId = 24
+SlotType = 8
+Requirement = ExtResource("2")
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("3")
+Icon = null
+Mask = ExtResource("1")
+Emission = null
+Normal = null
+Name = "Shirt {0}"
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

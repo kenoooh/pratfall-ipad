@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dkntg857x7or1"]
+
+[ext_resource type="PackedScene" uid="uid://c3ere8yocueso" path="res://assets/models/tree.glb" id="1"]
+
+[node name="Node3D" type="Node3D" unique_id=1370437139]
+
+[node name="tree2" parent="." unique_id=436320119 instance=ExtResource("1")]
+transform = Transform3D(0.125, 0, 0, 0, 0.125, 0, 0, 0, 0.125, 0, 0, 0)

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ResourceGroup" format=3 uid="uid://cfy8ok16gyydv"]
+
+[ext_resource type="Script" uid="uid://rops8ej4p5ug" path="res://addons/tdd_shared_code/resources/ResourceGroup.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Paths = PackedStringArray("res://assets/images/intro_story_panels/Comic_1_white.png", "res://assets/images/intro_story_panels/Comic_2_white.png", "res://assets/images/intro_story_panels/Comic_3_white.png", "res://assets/images/intro_story_panels/Comic_4_white.png", "res://assets/images/intro_story_panels/Comic_5_white.png")
+metadata/_custom_type_script = "uid://rops8ej4p5ug"

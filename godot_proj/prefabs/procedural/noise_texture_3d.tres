@@ -1,0 +1,13 @@
+[gd_resource type="NoiseTexture3D" format=3 uid="uid://cu3uuhft5p0sg"]
+
+[sub_resource type="Gradient" id="Gradient_8psge"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ykyp2"]
+frequency = 0.061
+fractal_type = 2
+fractal_octaves = 1
+
+[resource]
+noise = SubResource("FastNoiseLite_ykyp2")
+color_ramp = SubResource("Gradient_8psge")
+seamless = true

@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bko0gns3x7kct"]
+
+[ext_resource type="Texture2D" uid="uid://c0mi8fsbocaqy" path="res://assets/models/foamgun_brushed_metal_rough.png" id="1"]
+
+[resource]
+resource_name = "PaintedMetal"
+cull_mode = 2
+albedo_color = Color(0.13654007, 0.10966787, 0.09800417, 1)
+metallic = 0.5
+metallic_texture = ExtResource("1")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("1")
+roughness_texture_channel = 1

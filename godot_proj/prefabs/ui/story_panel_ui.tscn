@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://dkclcon0d360q"]
+
+[ext_resource type="Script" uid="uid://bfqp0itlqr6sj" path="res://scripts/ui/hud/StoryPanelUIController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://dwmivvhxjksjr" path="res://data/localization/localized_strings/Previous.tres" id="5"]
+[ext_resource type="Resource" uid="uid://c31wap8kh5bgb" path="res://data/localization/localized_strings/Next.tres" id="6"]
+[ext_resource type="Resource" uid="uid://breld0bgb8mfb" path="res://data/localization/localized_strings/new_resource.tres" id="7"]
+
+[node name="StoryPanelUI" type="Node" unique_id=540159503 node_paths=PackedStringArray("Panel", "Controls", "ShowGamepadControl", "ShowKeyboardControl", "RootLayer", "RootControl")]
+script = ExtResource("1")
+Panel = NodePath("RootCanvasLayer/Root/Panel")
+Controls = NodePath("RootCanvasLayer/Root/Controls")
+ShowGamepadControl = NodePath("RootCanvasLayer/Root/Controls/Prompts")
+ShowKeyboardControl = NodePath("RootCanvasLayer/Root/Controls/Buttons")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=487340784]
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=999782614]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=446001436]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.043137256, 0.09411765, 0.10980392, 0.5019608)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1065162746]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=57985493]
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 3
+flip_h = true
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1644176282]
+custom_minimum_size = Vector2(1600, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(1, 1, 1, 0)
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1254368142]
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 3
+flip_h = true
+
+[node name="Panel" type="TextureRect" parent="RootCanvasLayer/Root" unique_id=175699875]
+texture_filter = 6
+custom_minimum_size = Vector2(2000, 2000)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1000.0
+offset_top = -1080.0
+offset_right = 1000.0
+offset_bottom = 920.0006
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.036651913
+pivot_offset = Vector2(1000, 1000)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Controls" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=355444518]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -128.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_bottom = 64
+
+[node name="Prompts" type="HBoxContainer" parent="RootCanvasLayer/Root/Controls" unique_id=2011345220]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="PrevButtonPrompt" parent="RootCanvasLayer/Root/Controls/Prompts" unique_id=1422320100 instance=ExtResource("4")]
+layout_mode = 2
+ActionName = "ui_left"
+LocalizedDescription = ExtResource("5")
+ShowOnKeyboard = false
+
+[node name="NextButtonPrompt" parent="RootCanvasLayer/Root/Controls/Prompts" unique_id=1206360380 instance=ExtResource("4")]
+layout_mode = 2
+ActionName = "ui_right"
+LocalizedDescription = ExtResource("6")
+ShowOnKeyboard = false
+
+[node name="SkipButtonPrompt" parent="RootCanvasLayer/Root/Controls/Prompts" unique_id=1044190811 instance=ExtResource("4")]
+layout_mode = 2
+ActionName = "ui_cancel"
+LocalizedDescription = ExtResource("7")
+ShowOnKeyboard = false
+
+[node name="Buttons" type="HBoxContainer" parent="RootCanvasLayer/Root/Controls" unique_id=2118389769]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/separation = 64
+alignment = 1
+
+[node name="VBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Controls/Buttons" unique_id=857735266]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Previous" type="Button" parent="RootCanvasLayer/Root/Controls/Buttons/VBoxContainer" unique_id=1025356023]
+custom_minimum_size = Vector2(400, 128)
+layout_mode = 2
+focus_mode = 1
+mouse_behavior_recursive = 2
+text = "Previous"
+
+[node name="Next" type="Button" parent="RootCanvasLayer/Root/Controls/Buttons/VBoxContainer" unique_id=1967554215]
+custom_minimum_size = Vector2(400, 128)
+layout_mode = 2
+focus_mode = 1
+mouse_behavior_recursive = 2
+text = "Next"
+
+[node name="Skip" type="Button" parent="RootCanvasLayer/Root/Controls/Buttons" unique_id=845695484]
+custom_minimum_size = Vector2(200, 128)
+layout_mode = 2
+focus_mode = 1
+mouse_behavior_recursive = 2
+text = "Skip"
+
+[connection signal="pressed" from="RootCanvasLayer/Root/Controls/Buttons/VBoxContainer/Previous" to="." method="PreviousPanel"]
+[connection signal="pressed" from="RootCanvasLayer/Root/Controls/Buttons/VBoxContainer/Next" to="." method="NextPanel"]
+[connection signal="pressed" from="RootCanvasLayer/Root/Controls/Buttons/Skip" to="." method="Skip"]

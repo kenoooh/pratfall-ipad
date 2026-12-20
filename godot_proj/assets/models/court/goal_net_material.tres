@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://btuf1bgknir1u"]
+
+[ext_resource type="Texture2D" uid="uid://x8tp1m7l1spa" path="res://assets/models/court/fence_grid.png" id="1"]
+
+[resource]
+resource_name = "goal_net_material"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1")
+metallic_specular = 0.79

@@ -1,0 +1,122 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://q7ulpuw1xiv7"
+path="res://.godot/imported/dog_halloween.glb-07d1da59a4721c52734a6b51f67f9df6.scn"
+
+[deps]
+
+source_file="res://assets/models/dog_halloween.glb"
+dest_files=["res://.godot/imported/dog_halloween.glb-07d1da59a4721c52734a6b51f67f9df6.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="dog_halloween"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=false
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=true
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"animations": {
+"idle": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"menu_happy": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"menu_idle": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"menu_pet": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"menu_sad": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"stuck_in_hole": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+}
+},
+"materials": {
+"dog": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/dog.tres",
+"use_external/path": "uid://ckf8yqocjupa3"
+},
+"plastic_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/plastic_material.tres",
+"use_external/path": "uid://dmjhsw54ln2tp"
+},
+"rough_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/rough_material.tres",
+"use_external/path": "uid://v8c0x5pjs864"
+},
+"satin_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/satin_material.tres",
+"use_external/path": "uid://b7bf43hbrpa28"
+}
+},
+"meshes": {
+"dog_halloween_dog_mesh": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/dog_halloween_dog_mesh.res",
+"save_to_file/path": "uid://1j2ban07qjt5"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

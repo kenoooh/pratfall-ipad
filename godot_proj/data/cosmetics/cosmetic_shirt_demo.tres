@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://cuqm6ptsj40mt"]
+
+[ext_resource type="Texture2D" uid="uid://i81a40unhi3o" path="res://assets/models/character/customisations/shirt_print_demo_mask.png" id="1"]
+[ext_resource type="Resource" uid="uid://bc70urp1pp3f5" path="res://data/stats/stats_demo_win_fast.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://dxdqfngn7tfyx" path="res://assets/models/character/customisations/shirt_print_demo.png" id="3"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="4"]
+
+[resource]
+script = ExtResource("4")
+PersistentId = "COSMETIC_SHIRT_DEMO"
+SlotType = 8
+Requirement = ExtResource("2")
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("3")
+Icon = null
+Mask = ExtResource("1")
+Emission = null
+Normal = null
+Name = "DEMOlition Crew Shirt"
+LockedInDemo = false
+HideInNonDemoIfNotUnlocked = true
+IsSpecialCosmetic = true
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

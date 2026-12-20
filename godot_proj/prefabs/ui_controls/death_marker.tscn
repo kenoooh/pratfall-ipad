@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c6c7elnnn0op2"]
+
+[ext_resource type="Script" uid="uid://dtje2xw6cax45" path="res://scripts/ui/controls/PlayerFaceControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cgtdcn8qk7xeo" path="res://assets/sprites/skull.svg" id="3"]
+
+[node name="DeathMarker" type="Control" unique_id=940877320 node_paths=PackedStringArray("Icon")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 48.0
+offset_bottom = 48.0
+pivot_offset = Vector2(24, 24)
+script = ExtResource("1")
+Icon = NodePath("Icon")
+
+[node name="Background" type="TextureRect" parent="." unique_id=958654194]
+self_modulate = Color(0.03137255, 0.09019608, 0.09803922, 1)
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(24, 24)
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="Icon" type="TextureRect" parent="." unique_id=1573576135]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(16, 16)
+texture = ExtResource("3")
+expand_mode = 1

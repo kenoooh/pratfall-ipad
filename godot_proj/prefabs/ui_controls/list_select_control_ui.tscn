@@ -1,0 +1,131 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cag51i87ih2b" path="res://scripts/ui/controls/ListSelectUIControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cgq2vy3pofvs4" path="res://assets/sprites/refresh.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="4"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="5"]
+
+[node name="ListSelectControlUI" type="MarginContainer" unique_id=1227965788 node_paths=PackedStringArray("Title", "Value", "OpenButton", "BackgroundRect", "ChangeControl", "ShowGamepadControl", "ShowKeyboardControl", "OpenIcon", "OpenPrompt")]
+texture_filter = 4
+custom_minimum_size = Vector2(0, 112)
+offset_right = 2893.0
+offset_bottom = 112.0
+size_flags_horizontal = 3
+focus_mode = 2
+script = ExtResource("1")
+Title = NodePath("MarginContainer/MarginContainer/HBoxContainer/TitleLabel")
+Value = NodePath("MarginContainer/MarginContainer/HBoxContainer/ValueField/HBoxContainer/ValueLabel")
+OpenButton = NodePath("MarginContainer/MarginContainer/HBoxContainer/ValueField/OpenButton")
+BackgroundRect = NodePath("MarginContainer/Panel")
+ChangeControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer")
+ShowGamepadControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeMarker")
+ShowKeyboardControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton")
+OpenIcon = NodePath("MarginContainer/MarginContainer/HBoxContainer/ValueField/HBoxContainer/IconContainer/Chevron")
+OpenPrompt = NodePath("MarginContainer/MarginContainer/HBoxContainer/ValueField/HBoxContainer/IconContainer/ButtonPrompt")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=948573276]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=1813063170]
+visible = false
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"options_focus"
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer" unique_id=1877115573]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer" unique_id=1738463738]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ChangeContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=193446953]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+
+[node name="ChangeMarker" type="TextureRect" parent="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer" unique_id=469655425]
+visible = false
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="ChangeResetButton" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer" unique_id=1302219839]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+focus_mode = 0
+focus_behavior_recursive = 1
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("3")
+icon_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=839063504]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "§List Options"
+vertical_alignment = 1
+
+[node name="ValueField" type="PanelContainer" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=184274683]
+custom_minimum_size = Vector2(650, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_type_variation = &"dropdown_field"
+
+[node name="OpenButton" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/ValueField" unique_id=1896870783]
+layout_mode = 2
+focus_mode = 0
+flat = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer/HBoxContainer/ValueField" unique_id=889964077]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+
+[node name="ValueLabel" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer/ValueField/HBoxContainer" unique_id=1369928968]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.54509807, 0.69803923, 0.7411765, 1)
+vertical_alignment = 1
+text_overrun_behavior = 3
+
+[node name="IconContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/HBoxContainer/ValueField/HBoxContainer" unique_id=662723846]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="Chevron" type="TextureRect" parent="MarginContainer/MarginContainer/HBoxContainer/ValueField/HBoxContainer/IconContainer" unique_id=1512824536]
+self_modulate = Color(0.54509807, 0.69803923, 0.7411765, 1)
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ButtonPrompt" parent="MarginContainer/MarginContainer/HBoxContainer/ValueField/HBoxContainer/IconContainer" unique_id=1881122825 instance=ExtResource("5")]
+visible = false
+layout_mode = 2
+ActionName = "ui_accept"
+ShowOnKeyboard = false
+
+[connection signal="pressed" from="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton" to="." method="ApplyDefaultValue"]
+[connection signal="pressed" from="MarginContainer/MarginContainer/HBoxContainer/ValueField/OpenButton" to="." method="OnOpenPressed"]

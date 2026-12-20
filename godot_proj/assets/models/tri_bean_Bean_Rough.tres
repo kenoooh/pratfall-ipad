@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dobi8t20t0uj2"]
+
+[ext_resource type="Texture2D" uid="uid://dsn567abn56n2" path="res://assets/models/dogpark/dogpark_ground_colormap_02.png" id="1"]
+
+[resource]
+resource_name = "Bean_Rough"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+roughness = 0.8727273

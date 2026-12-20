@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="DifficultyMode" format=3 uid="uid://cp1o3tkulu3c6"]
+
+[ext_resource type="Resource" uid="uid://cvm7vccrc2s0l" path="res://data/localization/localized_strings/Rescue 5 Description.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdlhj4jx06pey" path="res://assets/sprites/rescue_05.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://dcxobcay8lrys" path="res://assets/sprites/achievements/stoked_ingame.png" id="3"]
+[ext_resource type="Resource" uid="uid://dop1drisfosli" path="res://data/localization/localized_strings/Rescue 5.tres" id="4"]
+[ext_resource type="Resource" uid="uid://djib4e8wse1v" path="res://data/cosmetics/cosmetic_pickaxe_07_magical.tres" id="5"]
+[ext_resource type="Resource" uid="uid://b5okij8nsfrst" path="res://data/cosmetics/cosmetic_hat_16_magic.tres" id="6"]
+[ext_resource type="Resource" uid="uid://c4f0oq51at5dp" path="res://data/cosmetics/cosmetic_shirt_20_magic.tres" id="7"]
+[ext_resource type="Script" uid="uid://bivxn6cg8e7ed" path="res://scripts/gameplay/manager/CustomGamePresetEntry.cs" id="8"]
+[ext_resource type="Script" uid="uid://ciuwfqa3iphn8" path="res://scripts/gameplay/manager/DifficultyMode.cs" id="9"]
+
+[sub_resource type="Resource" id="Resource_2feds"]
+script = ExtResource("8")
+Setting = 401
+Value = 8
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_p0i5a"]
+script = ExtResource("8")
+Setting = 415
+Value = 8
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_of7d3"]
+script = ExtResource("8")
+Setting = 416
+Value = 8
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[resource]
+script = ExtResource("9")
+Difficulty = 7
+Name = ExtResource("4")
+Description = ExtResource("1")
+IsConsecutive = true
+Icon = ExtResource("3")
+HudIcon = ExtResource("2")
+Rewards = [ExtResource("5"), ExtResource("6"), ExtResource("7")]
+Settings = [SubResource("Resource_2feds"), SubResource("Resource_p0i5a"), SubResource("Resource_of7d3")]
+GoldPercentageDescription = null
+GoldBonus = 2500
+metadata/_custom_type_script = "uid://ciuwfqa3iphn8"

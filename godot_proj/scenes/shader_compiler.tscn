@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://ds8d4qu3qvc4m"]
+
+[ext_resource type="Script" uid="uid://d21f0w31h0xvr" path="res://scripts/rendering/ShaderCompiler.cs" id="1"]
+[ext_resource type="Environment" uid="uid://b6el4mmbv610a" path="res://environments/environment_normal_cave.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="3"]
+[ext_resource type="Shader" uid="uid://cqgiwky5lkau5" path="res://shaders/loading_dots.gdshader" id="4"]
+[ext_resource type="Texture2D" uid="uid://cxphc4f6u5afq" path="res://assets/sprites/marker_dog.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="6"]
+
+[sub_resource type="World3D" id="World3D_icxb1"]
+environment = ExtResource("2")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_v44el"]
+shader = ExtResource("4")
+shader_parameter/radius = 0.07000000262648
+shader_parameter/ring_radius = 0.60000002524012
+shader_parameter/speed = 1.0
+shader_parameter/count = 12
+shader_parameter/fade_power = 1.400000019
+shader_parameter/circle_color = Color(1, 1, 1, 1)
+
+[node name="ShaderCompiler" type="Node" unique_id=28383428 node_paths=PackedStringArray("PrefabParent", "LoadingLabel")]
+script = ExtResource("1")
+PrefabParent = NodePath("SubViewport/PrefabParent")
+LoadingLabel = NodePath("CanvasLayer/Root/HBoxContainerBorders/VBoxContainer/Label")
+metadata/_custom_type_script = "uid://d21f0w31h0xvr"
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1770885728]
+own_world_3d = true
+world_3d = SubResource("World3D_icxb1")
+render_target_update_mode = 4
+
+[node name="PrefabParent" type="Node3D" parent="SubViewport" unique_id=211497803]
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport/PrefabParent" unique_id=1382449234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1000)
+fov = 179.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1693253687]
+layer = 127
+
+[node name="Root" type="Control" parent="CanvasLayer" unique_id=322890192]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background2" type="ColorRect" parent="CanvasLayer/Root" unique_id=1618087668]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03137255, 0.09019608, 0.09803922, 1)
+
+[node name="HBoxContainerBorders" type="HBoxContainer" parent="CanvasLayer/Root" unique_id=1630261931]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="CanvasLayer/Root/HBoxContainerBorders" unique_id=695042618]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Root/HBoxContainerBorders" unique_id=884098142]
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 3
+flip_h = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Root/HBoxContainerBorders" unique_id=488051038]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="MarginContainer3" type="MarginContainer" parent="CanvasLayer/Root/HBoxContainerBorders/VBoxContainer" unique_id=1176635949]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Loading" type="ColorRect" parent="CanvasLayer/Root/HBoxContainerBorders/VBoxContainer/MarginContainer3" unique_id=442145781]
+material = SubResource("ShaderMaterial_v44el")
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Root/HBoxContainerBorders/VBoxContainer/MarginContainer3" unique_id=1614925252]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Root/HBoxContainerBorders/VBoxContainer/MarginContainer3/MarginContainer" unique_id=871483532]
+layout_mode = 2
+size_flags_horizontal = 8
+texture = ExtResource("5")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/Root/HBoxContainerBorders/VBoxContainer" unique_id=847395114]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/Root/HBoxContainerBorders" unique_id=1616230647]
+layout_mode = 2
+texture = ExtResource("6")
+expand_mode = 3
+flip_h = true
+flip_v = true
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Root/HBoxContainerBorders" unique_id=255661658]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)

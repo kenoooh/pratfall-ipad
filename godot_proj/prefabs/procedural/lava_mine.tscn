@@ -1,0 +1,182 @@
+[gd_scene format=3 uid="uid://dkmgn6sxudekm"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://dkf26iss4chgw" path="res://scripts/gameplay/procedural/ChunkEntityComponent.cs" id="4"]
+[ext_resource type="Script" uid="uid://h041kwfo1hoe" path="res://scripts/gameplay/components/DiggingMineComponent.cs" id="5"]
+[ext_resource type="Resource" uid="uid://ckdl2ccbvv32" path="res://materials/8_material_lava.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://cqh8a3ye5pclf" path="res://prefabs/lava_light.tscn" id="7"]
+[ext_resource type="AudioStream" uid="uid://dhaqdmoaofl5c" path="res://assets/audio/items/lava_bubble_burst_01.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://daxk6d2kgu6j5" path="res://assets/audio/items/lava_bubble_burst_02.wav" id="9"]
+[ext_resource type="AudioStream" uid="uid://x5wmh1uqx01o" path="res://assets/audio/items/lava_bubble_burst_03.wav" id="10"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="11"]
+[ext_resource type="PackedScene" uid="uid://n27q38b5mtkw" path="res://prefabs/procedural/lava_bubble.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://cibe5q3x0gisj" path="res://prefabs/particles/gpu_particles_pulse_lava_mine.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://b0bub5uoeus0r" path="res://assets/textures/lava_02_e_bubble.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://bl3cq1ps5wieb" path="res://assets/textures/lava_01_n_bubble.png" id="15"]
+[ext_resource type="PackedScene" uid="uid://b7jiwj0uxwplp" path="res://prefabs/particles/gpu_particles_pop_lava_mine.tscn" id="16"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="17"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_nxrrk"]
+points = PackedVector3Array(0.0839973, 0.136741, 0.148259, -0.0882928, 0.09, -0.144251, -0.145441, 0.09, -0.0455233, -0.112754, 0.182864, -0.00902212, 0.0618135, 0.177944, -0.106996, 0.166204, 0.09, -0.00915902, -0.0830857, 0.09, 0.146663, 0.0613116, 0.182724, 0.0983044, 0.0882928, 0.09, -0.144251, -0.0839973, 0.136741, 0.148259, 0.163076, 0.141832, -0.00387879, -0.0824395, 0.141881, -0.143119, -0.165914, 0.136741, -0.00914092, 0.0830857, 0.09, 0.146663, -0.0613116, 0.182724, 0.0983045, 0.0880968, 0.136741, -0.143928, 0.112754, 0.182864, -0.00902212, -0.0607631, 0.182312, -0.100076, -0.166204, 0.09, 0.00638904, -0.155529, 0.136741, 0.0271279, 0.155529, 0.136741, 0.0271279, 0.155822, 0.09, 0.0271767, -0.123135, 0.17778, 0.00120635, 0.123135, 0.17778, 0.00120635, 0.0607631, 0.182312, -0.100076, -0.0880968, 0.136741, -0.143928, 0.165914, 0.136741, -0.00914092, -0.0986745, 0.09, 0.125876, 0.0824395, 0.141881, -0.143119, 0.0889361, 0.136741, 0.142474, -0.0889361, 0.136741, 0.142474, 0.0986745, 0.09, 0.125876)
+
+[sub_resource type="Resource" id="Resource_etlj1"]
+script = ExtResource("11")
+AudioStreams = [ExtResource("8"), ExtResource("9"), ExtResource("10")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xiv5c"]
+radius = 5.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_nslxl"]
+radial_segments = 8
+rings = 4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_83jq8"]
+albedo_color = Color(2.137626, 0, 0.75208056, 1)
+emission_enabled = true
+emission = Color(0.06985454, 0.03165461, 0.094958015, 1)
+detail_enabled = true
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("14")
+detail_normal = ExtResource("15")
+uv2_scale = Vector3(0.253, 0.253, 0.253)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 150.0
+
+[sub_resource type="Animation" id="Animation_s4cod"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_hu62y"]
+resource_name = "lava_mine_pulse"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.13333334, 0.26666668, 0.30000004, 0.4666667, 0.6333333, 0.6666667, 0.9666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(1.38, 1.38, 1.38), Vector3(1.535, 1.535, 1.535), Vector3(1.38, 1.38, 1.38), Vector3(1.38, 1.38, 1.38), Vector3(1.545, 1.545, 1.545), Vector3(1.38, 1.38, 1.38), Vector3(1.38, 1.38, 1.38), Vector3(1.595, 1.595, 1.595), Vector3(1.38, 1.38, 1.38)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.1, 0.6666667, 0.70000005, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.08726646, 0, 0.12217305), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(-0.05235988, 0, -0.10471976), Vector3(0, 0, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5oo2k"]
+_data = {
+&"RESET": SubResource("Animation_s4cod"),
+&"lava_mine_pulse": SubResource("Animation_hu62y")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_j2ey3"]
+animation = &"lava_mine_pulse"
+
+[node name="LavaMine" type="StaticBody3D" unique_id=2045672032]
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1307688993]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=146619549]
+script = ExtResource("3")
+SyncVelocities = false
+IsStatic = true
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="ChunkEntityComponent" type="Node" parent="." unique_id=773228344]
+script = ExtResource("4")
+metadata/_custom_type_script = "uid://dkf26iss4chgw"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2001221763]
+shape = SubResource("ConvexPolygonShape3D_nxrrk")
+
+[node name="DiggingMineComponent" type="Node" parent="." unique_id=984249795 node_paths=PackedStringArray("Trigger", "ParticlesOnTrigger")]
+script = ExtResource("5")
+Trigger = NodePath("../Area3D")
+BounceFromWalls = true
+StartDirIsNormal = true
+DetonateOnVoxelChange = true
+BranchLength = 40.0
+BranchRadius = 1.5
+DirectionModifier = Vector3(0, -0.1, 0)
+HorizontalAdjust = 0.9
+Cut = false
+BranchMaterial = ExtResource("6")
+SetMaterialAround = true
+SetMaterialAroundRadius = 3.0
+LightPointScene = ExtResource("7")
+TriggerAudio = SubResource("Resource_etlj1")
+BubbleScene = ExtResource("12")
+BubbleChance = 10.0
+ParticlesOnTrigger = NodePath("../GPUParticles_Pop")
+metadata/_custom_type_script = "uid://h041kwfo1hoe"
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1607057293]
+collision_layer = 0
+collision_mask = 32
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=20377625]
+shape = SubResource("SphereShape3D_xiv5c")
+
+[node name="GPUParticles_Pulse" parent="." unique_id=16719610 instance=ExtResource("13")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=714192884]
+mesh = SubResource("SphereMesh_nslxl")
+surface_material_override/0 = SubResource("StandardMaterial3D_83jq8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="MeshInstance3D" unique_id=942360689]
+reset_on_save = false
+libraries/ = SubResource("AnimationLibrary_5oo2k")
+
+[node name="AnimationTree" type="AnimationTree" parent="MeshInstance3D" unique_id=1415551667]
+tree_root = SubResource("AnimationNodeAnimation_j2ey3")
+anim_player = NodePath("../AnimationPlayer")
+
+[node name="GPUParticles_Pop" parent="." unique_id=1985496901 instance=ExtResource("16")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0, 0)
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=1046477924]
+script = ExtResource("17")
+MaterialOverride = ExtResource("6")
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"

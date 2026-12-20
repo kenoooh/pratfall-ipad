@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b4ao0d3wo08cj"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+
+[resource]
+resource_name = "glow_05_material"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+emission_enabled = true
+emission_energy_multiplier = 0.5
+emission_texture = ExtResource("1")

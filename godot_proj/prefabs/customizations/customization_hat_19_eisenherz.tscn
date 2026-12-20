@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://df0qgiuei04d2"]
+
+[ext_resource type="PackedScene" uid="uid://by5ucaomite74" path="res://assets/models/character/customisations/hair_eisenherz.glb" id="1"]
+[ext_resource type="Script" uid="uid://ptqngnvacrxs" path="res://scripts/gameplay/components/BoneAttachmentSyncComponent.cs" id="2"]
+
+[node name="CustomizationHatEisenherz" type="Node3D" unique_id=242519552]
+physics_interpolation_mode = 1
+
+[node name="hair_eisenherz" parent="." unique_id=318388103 instance=ExtResource("1")]
+
+[node name="Skeleton3D" parent="hair_eisenherz/armature_default_pc" parent_id_path=PackedInt32Array(318388103, 820996102) index="0" unique_id=892287215]
+bones/1/position = Vector3(-6.4231377e-15, 0.07516546, 1.1561862)
+bones/1/rotation = Quaternion(0.9932289, 4.154519e-08, -3.551904e-07, -0.11617382)
+bones/1/scale = Vector3(1, 1, 0.9999997)
+bones/3/position = Vector3(0, 0, 0)
+bones/3/rotation = Quaternion(7.450581e-09, -1.4210855e-14, -7.1054274e-15, 1)
+bones/4/position = Vector3(0, 0, 0)
+bones/4/rotation = Quaternion(7.450581e-09, -1.4210855e-14, -7.1054274e-15, 1)
+bones/4/scale = Vector3(1, 1, 1)
+
+[node name="BoneAttachmentSyncComponent" type="BoneAttachment3D" parent="hair_eisenherz/armature_default_pc/Skeleton3D" index="1" unique_id=462149289]
+transform = Transform3D(1, -1.4216089e-15, -7.152239e-07, -6.9591783e-07, -0.2307744, -0.97300696, -1.6505543e-07, 0.9730073, -0.23077449, -6.4231377e-15, 1.1561862, -0.07516546)
+bone_name = "head"
+bone_idx = 1
+override_pose = true
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://ptqngnvacrxs"
+
+[node name="BoneAttachmentSyncComponent2" type="BoneAttachment3D" parent="hair_eisenherz/armature_default_pc/Skeleton3D" index="2" unique_id=546465912]
+transform = Transform3D(1, -1.4216089e-15, -7.152239e-07, -6.9591783e-07, -0.2307744, -0.97300696, -1.6505543e-07, 0.9730073, -0.23077449, -6.4231377e-15, 1.1561862, -0.07516546)
+bone_name = "ORG_jaw_lower"
+bone_idx = 3
+override_pose = true
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://ptqngnvacrxs"
+
+[node name="BoneAttachmentSyncComponent3" type="BoneAttachment3D" parent="hair_eisenherz/armature_default_pc/Skeleton3D" index="3" unique_id=879520521]
+transform = Transform3D(1, -1.4216089e-15, -7.152239e-07, -6.9591783e-07, -0.2307744, -0.97300696, -1.6505543e-07, 0.9730073, -0.23077449, -6.4231377e-15, 1.1561862, -0.07516546)
+bone_name = "ORG_jaw_upper"
+bone_idx = 4
+override_pose = true
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://ptqngnvacrxs"
+
+[editable path="hair_eisenherz"]

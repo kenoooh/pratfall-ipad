@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bammdv2wqt83k"]
+
+[ext_resource type="Texture2D" uid="uid://ds2thbaeh6h01" path="res://assets/textures/coral_02_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://da6o6hxfv6h63" path="res://assets/textures/grunge_02_r.png" id="2"]
+
+[resource]
+resource_name = "fence_structure_material"
+albedo_color = Color(0.21242186, 0.30528572, 0.30528313, 1)
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("1")
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("2")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 4.924572
+uv2_triplanar = true
+uv2_triplanar_sharpness = 5.38452
+uv2_world_triplanar = true

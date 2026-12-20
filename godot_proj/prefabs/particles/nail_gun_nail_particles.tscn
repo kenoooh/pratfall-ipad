@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dyg4knpa4kkc6"]
+
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_a6vph"]
+offsets = PackedFloat32Array(0.14673913, 0.26630434, 0.7839674, 0.95108694)
+colors = PackedColorArray(1, 1, 1, 1, 0.6993975, 0.5869389, 0.29437962, 1, 0.66545254, 0.35183915, 9.62615e-08, 1, 0.15262055, 0.01312845, 6.016344e-09, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_l4kj4"]
+gradient = SubResource("Gradient_a6vph")
+
+[sub_resource type="Curve" id="Curve_hln8e"]
+_data = [Vector2(0.03229974, 1), 0.0, 0.0, 0, 0, Vector2(0.090439275, 0.4983548), 0.0, 0.0, 0, 0, Vector2(1, 0), -1.9567888, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_ehqan"]
+curve = SubResource("Curve_hln8e")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_8f051"]
+lifetime_randomness = 0.5
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 0, 1)
+spread = 35.797
+initial_velocity_min = 0.5
+initial_velocity_max = 1.5
+angular_velocity_min = -720.0
+angular_velocity_max = 719.99994
+gravity = Vector3(0, -2, 0)
+damping_min = 1.5000001
+damping_max = 2.0
+scale_min = 0.099999994
+scale_max = 0.29999998
+scale_curve = SubResource("CurveTexture_ehqan")
+color_ramp = SubResource("GradientTexture1D_l4kj4")
+anim_speed_min = 13.5
+anim_speed_max = 16.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ffupd"]
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(1.9927349, 1.4964969, 0.9293679, 1)
+albedo_texture = ExtResource("1")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_k55vm"]
+material = SubResource("StandardMaterial3D_ffupd")
+size = Vector2(0.1, 0.1)
+
+[node name="NailGunNailParticles" type="GPUParticles3D" unique_id=881626498]
+transform = Transform3D(0.9254106, 0.024082692, 0.37820005, -0.37894017, 0.047136698, 0.9242199, 0.004430598, -0.99859804, 0.0527467, 0, 0, 0)
+emitting = false
+one_shot = true
+speed_scale = 3.0
+explosiveness = 1.0
+randomness = 1.0
+trail_lifetime = 1.0
+process_material = SubResource("ParticleProcessMaterial_8f051")
+draw_pass_1 = SubResource("QuadMesh_k55vm")

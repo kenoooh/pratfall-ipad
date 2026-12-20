@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://13sq2dmosoqc"]
+
+[ext_resource type="Script" uid="uid://blbq0cdeedla3" path="res://scripts/ui/controls/CosmeticColorSlotGrid.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://b5rj4541uxmuh" path="res://prefabs/ui_controls/cosmetic_color_item_entry.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://dhw6ilhrojk4t" path="res://assets/sprites/head.svg" id="3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fm6ty"]
+content_margin_left = 16.0
+content_margin_right = 16.0
+bg_color = Color(0.047058824, 0.12156863, 0.14117648, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 2
+
+[node name="CosmeticColorSlotGrid" type="MarginContainer" unique_id=1430610746 node_paths=PackedStringArray("GridControl", "Label")]
+custom_minimum_size = Vector2(0, 112)
+offset_right = 210.0
+offset_bottom = 112.0
+size_flags_horizontal = 3
+mouse_filter = 0
+script = ExtResource("1")
+CosmeticItemEntryScene = ExtResource("2")
+GridControl = NodePath("MarginContainer2/HBoxContainer/PanelContainer/GridContainer")
+Label = NodePath("MarginContainer2/HBoxContainer/Label")
+metadata/_custom_type_script = "uid://blbq0cdeedla3"
+
+[node name="Panel" type="Panel" parent="." unique_id=1353536885]
+visible = false
+layout_mode = 2
+theme_type_variation = &"options_focus"
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=347697523]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer2" unique_id=1781612195]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer2/HBoxContainer" unique_id=1029077068]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="MarginContainer2/HBoxContainer" unique_id=1912395739]
+visible = false
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Cosmetic Color"
+
+[node name="Spacer" type="Control" parent="MarginContainer2/HBoxContainer" unique_id=1002453494]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer2/HBoxContainer" unique_id=1229514706]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_fm6ty")
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer2/HBoxContainer/PanelContainer" unique_id=601738123]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 15

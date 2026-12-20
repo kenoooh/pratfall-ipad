@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://b182g432kpndd"]
+
+[ext_resource type="Texture2D" uid="uid://duyqsj1g0fk12" path="res://assets/textures/ice_03_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://suqeeqgtcn6a" path="res://assets/textures/ice_03_aw.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://5mk7qjisiu0t" path="res://assets/textures/test_white.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0k7dn54vhhd3" path="res://prefabs/interactable_material_chunk_ice.tscn" id="4"]
+[ext_resource type="AudioStream" uid="uid://vyp853qhkrjm" path="res://assets/audio/pickaxe/hit_ice_01.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://dlp8xchupxxdf" path="res://assets/audio/pickaxe/hit_ice_02.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://cai4sntuc06u6" path="res://assets/audio/pickaxe/hit_ice_03.wav" id="7"]
+[ext_resource type="AudioStream" uid="uid://dykt8rmhnoxod" path="res://assets/audio/pickaxe/hit_ice_04.wav" id="8"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="9"]
+[ext_resource type="Texture2D" uid="uid://ca3ib7q8js21c" path="res://assets/icons/interactable_material_chunk_ice.png" id="10"]
+[ext_resource type="Resource" uid="uid://clvdheawes2bx" path="res://data/localization/localized_strings/Ice.tres" id="11"]
+[ext_resource type="Texture2D" uid="uid://ctyw6x66nyd68" path="res://assets/textures/ice_02_n.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://bgfryiq4t5egi" path="res://assets/textures/ice_02_r.png" id="13"]
+[ext_resource type="PackedScene" uid="uid://bdc8ek8vh68r6" path="res://prefabs/particles/sliding_effect_ice.tscn" id="14"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="15"]
+
+[sub_resource type="Resource" id="Resource_4mbf0"]
+script = ExtResource("9")
+AudioStreams = [ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("15")
+MaterialId = 4
+Name = ExtResource("11")
+Icon = ExtResource("10")
+Friction = 0.1
+MovementMultiplier = 0.4
+HitsNeededToBreak = 2
+HitClip = SubResource("Resource_4mbf0")
+DebugColor = Color(0, 1, 0.983333, 1)
+MaterialChunkScene = null
+ExtractorChunkScene = ExtResource("4")
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("14")
+ParticleColor = Color(7.123351e-06, 0.6797552, 0.9201833, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("2")
+AlbedoColor = Color(0, 0.7137255, 0.9647059, 1)
+AlbedoScale = 0.2
+EmissionTexture = ExtResource("3")
+NormalTexture = ExtResource("12")
+NormalDepth = 0.3
+NormalScale = 0.3
+RoughnessTexture = ExtResource("13")
+RoughnessScale = 0.4
+BacklightColor = Color(0.39746505, 0.64718074, 0.8087365, 1)
+NoiseScale = Vector4(0.05, 0.05, 0.05, 1)
+NoiseColor = Color(0.3764706, 0.3764706, 0.3764706, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

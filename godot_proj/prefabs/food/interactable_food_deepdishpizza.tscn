@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://cwom3y3iwaxd6"]
+
+[ext_resource type="PackedScene" uid="uid://bevayhvput8km" path="res://prefabs/food/interactable_food_base.tscn" id="1"]
+[ext_resource type="Script" uid="uid://ccn8kwyxsifh1" path="res://addons/tdd_shared_code/localization/LocalizedString.cs" id="2"]
+[ext_resource type="Texture2D" uid="uid://bptpl6nr548ay" path="res://assets/icons/interactable_food_deepdishpizza.png" id="3"]
+[ext_resource type="Script" uid="uid://bck1m75a2apc3" path="res://scripts/gameplay/interaction/interactables/InteractableFoodVoiceModifierComponent.cs" id="4"]
+[ext_resource type="PackedScene" uid="uid://d2v4cxcyd5ju0" path="res://assets/models/deep_dish_pizza.glb" id="5"]
+
+[sub_resource type="Resource" id="Resource_mon66"]
+script = ExtResource("2")
+Value = &"Deep Dish Pizza"
+metadata/_custom_type_script = "uid://ccn8kwyxsifh1"
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mon66"]
+points = PackedVector3Array(-0.11144769, 0.48671174, -1.0314541, 0, 0.3636585, -1.0141745, 0, -0.16490501, -0.95081556, -0.40315863, 0.4868045, -0.9735438, -0.10809082, 0.5773094, -0.9212377, 0.3251117, 0.56460536, -0.89570737, 0.35633045, 0.47910786, -0.9718314, 0.3564983, 0.36848044, -0.9718314, -0.46240717, -0.16490501, -0.8588129, 0.46223933, -0.16490501, -0.8588129, 0, -0.25828457, -0.91080767, -0.35129517, 0.5773094, -0.8728235, -0.6451881, 0.39973062, -0.86908734, -0.68782014, 0.49116284, -0.83016914, -0.32981128, 0.5804622, -0.8099317, -0.10372692, 0.5804622, -0.8549211, 0.57603675, 0.5633071, -0.7937417, 0.6069198, 0.4779951, -0.8695544, 0.606752, 0.368295, -0.8695544, -0.8227658, -0.16490501, -0.622813, -0.45065817, -0.25828457, -0.8211401, 0.4504903, -0.25828457, -0.8211401, 0.8225979, -0.16490501, -0.622813, 0.42514604, -0.31614834, -0.7395676, 0, -0.31614834, -0.8240979, -0.4253139, -0.31614834, -0.7395676, -0.64115983, 0.56154525, -0.74190265, -0.85734147, 0.3636585, -0.67589736, -0.85734147, 0.44906318, -0.67589736, -0.8227658, 0.51592183, -0.622813, -0.5943317, 0.56423444, -0.65908474, 0.5339082, 0.5623798, -0.69162035, 0.8225979, 0.51592183, -0.622813, 0.85734147, 0.44906318, -0.67589736, 0.85734147, 0.3636585, -0.67589736, -0.80178547, -0.25828457, -0.59105575, -0.5268588, -0.21414487, -0.07157552, -0.7682169, -0.14663711, -0.5202246, 0.80161756, -0.25828457, -0.59105575, 0.76435643, -0.14663711, -0.5247391, 0.09785235, -0.36427546, 0.5056592, -0.0020141602, -0.3668719, 0.523873, 0.7564679, -0.31614834, -0.522404, -0.7566357, -0.31614834, -0.522404, -0.7739236, 0.51592183, -0.5499581, 0.7737556, 0.51592183, -0.5499581, 0.09969866, -0.26115918, 0.5400629, 0.17388517, -0.24001665, 0.42439806, 0.771238, 0.21464068, -0.5350135, -0.51141727, -0.31911573, -0.06379193, -0.7267597, 0.48077703, -0.47928262, -0.10523754, -0.24001665, 0.47561443, -0.31604815, -0.22137783, 0.2020973, 0.1703605, -0.35092226, 0.41474628, -0.0023498535, -0.26115918, 0.5588993, -0.10255206, -0.35815522, 0.4642502, 0.72659177, 0.48077703, -0.47928262)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_gwxox"]
+points = PackedVector3Array(0.6510544, 0.18720359, -0.5526215, 0.5916846, 0.20926833, -0.45847386, 0.633034, 0.20385525, -0.3922487, 0.6773169, 0.1790066, -0.51317704, 0.7130785, 0.01501596, -0.52189636, 0.724254, -0.071851134, -0.5261522, -0.6700296, 0.1892657, -0.55137587, 0.13167298, 0.27077127, 0.306333, 0.5585772, -0.017978072, -0.20447242, 0.6940801, 0.09533581, -0.50393873, 0.17204452, 0.26540977, 0.37421894, 0.40519345, 0.116627276, 0.06250411, 0.17721313, -0.12577575, 0.45072043, 0.535388, -0.20011544, -0.26758355, 0.6787138, -0.14706722, -0.4995791, -0.68623406, -0.15129459, -0.5071566, -0.7028576, 0.09590289, -0.5002019, -0.6939172, 0.18117186, -0.5117238, -0.58551484, 0.19916391, -0.21952361, -0.5420701, 0.20607203, -0.2827385, -0.073257804, 0.26484263, 0.3528359, 0.001478374, 0.26417243, 0.40048063, -0.008579552, 0.2599451, 0.4918257, 0.09004426, 0.25989354, 0.47355664, 0.08627254, 0.043885738, 0.50500846, -0.009417713, -0.25589597, 0.48103034, 0.0844565, -0.25053445, 0.45466483, 0.35015404, -0.22852123, 0.043093324, -0.47571552, -0.21181801, -0.087696135, -0.617365, 0.10389364, -0.22440225, -0.6468404, 0.18746135, -0.362873, -0.53704107, 0.102398604, -0.09413183, -0.26952752, 0.15807602, 0.2973023, -0.45951104, 0.20107138, -0.032889128, -0.10748273, 0.25906873, 0.42881835, -0.12871623, 0.1441051, 0.43701863, -0.019615352, 0.047597587, 0.50781107, -0.115445316, -0.24728659, 0.430583, -0.41103733, -0.058911294, 0.11575413, -0.29104036, 0.06316662, 0.27270144)
+
+[node name="DeepDishPizza" unique_id=139524013 instance=ExtResource("1")]
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1308068775]
+InteractableName = ""
+LocalizedInteractableName = SubResource("Resource_mon66")
+
+[node name="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(1382165212) index="0" unique_id=1908849168]
+transform = Transform3D(0.268, 0, 0, 0, 0.268, 0, 0, 0, 0.268, 0.0033192965, 0.085039794, 0.119559094)
+shape = SubResource("ConvexPolygonShape3D_mon66")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(1382165212) index="1" unique_id=2019895741]
+transform = Transform3D(0.268, 0, 0, 0, 0.268, 0, 0, 0, 0.268, 0.0033192965, 0.085039794, 0.119559094)
+shape = SubResource("ConvexPolygonShape3D_gwxox")
+
+[node name="SocketTransform" parent="InteractableComponent/Node3D" parent_id_path=PackedInt32Array(1556327840) index="0" unique_id=1745849185]
+transform = Transform3D(0.34938335, -0.59067523, -0.72734725, 0.79426056, 0.59851825, -0.104528464, 0.49707296, -0.5411827, 0.67826235, -0.045, 0.054, 0.014)
+
+[node name="IconComponent" parent="." index="3" unique_id=91891281]
+Icon = ExtResource("3")
+
+[node name="InteractableFoodVoiceModifierComponent" type="Node" parent="." index="7" unique_id=1142141299]
+script = ExtResource("4")
+AudioBus = &"VoiceLowPitch"
+VoiceEffectType = 2
+metadata/_custom_type_script = "uid://bck1m75a2apc3"
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." index="8" unique_id=460585951]
+transform = Transform3D(0.2678533, 0, 0, 0, 0.2678533, 0, 0, 0, 0.2678533, 0.0033192965, 0.085039794, 0.119559094)
+shape = SubResource("ConvexPolygonShape3D_mon66")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." index="9" unique_id=1268687159]
+transform = Transform3D(0.2678533, 0, 0, 0, 0.2678533, 0, 0, 0, 0.2678533, 0.0033192965, 0.085039794, 0.119559094)
+shape = SubResource("ConvexPolygonShape3D_gwxox")
+
+[node name="deep_dish_pizza" parent="." index="10" unique_id=1002321847 instance=ExtResource("5")]
+
+[editable path="deep_dish_pizza"]

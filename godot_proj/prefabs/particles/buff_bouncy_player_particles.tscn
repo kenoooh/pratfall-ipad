@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://csc6pk2yxyypn"]
+
+[ext_resource type="Texture2D" uid="uid://cnhyqj2abbm26" path="res://assets/textures/bean_particle.png" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_xi6n1"]
+offsets = PackedFloat32Array(0.61229944, 0.9278075)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_cvwpg"]
+gradient = SubResource("Gradient_xi6n1")
+
+[sub_resource type="Curve" id="Curve_vbtou"]
+_data = [Vector2(0, 0), 0.0, -0.2309933, 0, 0, Vector2(0.63576156, 1), 8.27817, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_vc12f"]
+curve = SubResource("Curve_vbtou")
+
+[sub_resource type="Curve" id="Curve_cdx67"]
+_data = [Vector2(0, 0.50700116), 0.0, -0.0051556295, 0, 0, Vector2(0.2524272, 1), 0.0, 0.0, 0, 0, Vector2(0.99999, 0.49183196), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_5mhni"]
+curve = SubResource("Curve_cdx67")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_vbtou"]
+emission_shape = 6
+emission_ring_axis = Vector3(0, 1, 0)
+emission_ring_height = 0.28
+emission_ring_radius = 0.65
+emission_ring_inner_radius = 0.52
+emission_ring_cone_angle = 90.0
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 1, 0)
+spread = 0.0
+initial_velocity_min = 2.25
+initial_velocity_max = 2.95
+angular_velocity_min = -110.24001
+angular_velocity_max = 130.27998
+radial_velocity_curve = SubResource("CurveTexture_vc12f")
+gravity = Vector3(0, -7.095, 0)
+scale_min = 0.19999999
+scale_max = 0.5
+scale_curve = SubResource("CurveTexture_5mhni")
+color_ramp = SubResource("GradientTexture1D_cvwpg")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t7onm"]
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9843137, 0.8666667, 0, 1)
+albedo_texture = ExtResource("1")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_k8o7q"]
+material = SubResource("StandardMaterial3D_t7onm")
+size = Vector2(0.3, 0.3)
+
+[node name="BuffBouncyPlayerParticles" type="GPUParticles3D" unique_id=432688460]
+emitting = false
+amount = 12
+lifetime = 0.7
+explosiveness = 0.16
+process_material = SubResource("ParticleProcessMaterial_vbtou")
+draw_pass_1 = SubResource("QuadMesh_k8o7q")

@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="BiomeConfig" format=3 uid="uid://dhq3j6oxp01ej"]
+
+[ext_resource type="Texture2D" uid="uid://dtyihirxyx5ok" path="res://assets/textures/white.png" id="1"]
+[ext_resource type="Resource" uid="uid://bky8uc06uncgw" path="res://materials/2_material_rock_hard.tres" id="2"]
+[ext_resource type="Script" uid="uid://c8mx3hdu4xh7p" path="res://scripts/gameplay/procedural/Generators/Generator_VoxelMaterial.cs" id="3"]
+[ext_resource type="Resource" uid="uid://dtndrt3rhlelv" path="res://materials/16_material_rock_ash.tres" id="4"]
+[ext_resource type="Script" uid="uid://cenaxtlt2ey1g" path="res://scripts/gameplay/procedural/Generators/Generator_VoxelFloorRadius.cs" id="5"]
+[ext_resource type="Resource" uid="uid://b2jo0i7hqbgjd" path="res://noise/landscape_separator.tres" id="6"]
+[ext_resource type="Script" uid="uid://dr06y8ehvo8jg" path="res://scripts/gameplay/procedural/Generators/BiomeConfig.cs" id="7"]
+
+[sub_resource type="Resource" id="Resource_j4vyb"]
+script = ExtResource("3")
+Material = ExtResource("2")
+DepthRange = Vector2(-100, 100)
+NoiseGraph = null
+MaterialToPlaceAround = null
+RunForUninitializedChunks = true
+metadata/_custom_type_script = "uid://c8mx3hdu4xh7p"
+
+[sub_resource type="Resource" id="Resource_mynu6"]
+script = ExtResource("5")
+Material = ExtResource("4")
+Radius = 10.0
+DepthRange = Vector2(-1, 1)
+NoiseGraph = null
+MaterialToPlaceAround = null
+RunForUninitializedChunks = true
+metadata/_custom_type_script = "uid://cenaxtlt2ey1g"
+
+[resource]
+script = ExtResource("7")
+Generators = [SubResource("Resource_j4vyb"), SubResource("Resource_mynu6")]
+NoiseGraph = ExtResource("6")
+Environment = null
+BackgroundTexture = ExtResource("1")
+BackgroundTextureColor = Color(0.03137255, 0.09019608, 0.09803922, 1)
+AmbientParticlesScene = null
+DefaultBiomeMaterial = ExtResource("2")
+metadata/_custom_type_script = "uid://dr06y8ehvo8jg"

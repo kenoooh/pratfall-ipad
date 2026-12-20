@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="DifficultyMode" format=3 uid="uid://c8rpx7wb0y1rd"]
+
+[ext_resource type="Resource" uid="uid://dplealpec5m4b" path="res://data/localization/localized_strings/Rescue 4 Description.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://dnoo5rj2yk5s0" path="res://assets/sprites/rescue_04.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://djjwkulegyu43" path="res://assets/sprites/achievements/obsessed_ingame.png" id="3"]
+[ext_resource type="Resource" uid="uid://d4j2lmusp68x6" path="res://data/localization/localized_strings/Rescue 4.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bxva4jbfc4sl4" path="res://data/cosmetics/cosmetic_pickaxe_06_squeakyhammer.tres" id="5"]
+[ext_resource type="Resource" uid="uid://b137r04e7ngu0" path="res://data/cosmetics/cosmetic_hat_15_skater.tres" id="6"]
+[ext_resource type="Resource" uid="uid://dm8cno0bn5fhu" path="res://data/cosmetics/cosmetic_shirt_19_flames.tres" id="7"]
+[ext_resource type="Script" uid="uid://bivxn6cg8e7ed" path="res://scripts/gameplay/manager/CustomGamePresetEntry.cs" id="8"]
+[ext_resource type="Script" uid="uid://ciuwfqa3iphn8" path="res://scripts/gameplay/manager/DifficultyMode.cs" id="9"]
+
+[sub_resource type="Resource" id="Resource_pieqp"]
+script = ExtResource("8")
+Setting = 19
+Value = 3
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[resource]
+script = ExtResource("9")
+Difficulty = 6
+Name = ExtResource("4")
+Description = ExtResource("1")
+IsConsecutive = true
+Icon = ExtResource("3")
+HudIcon = ExtResource("2")
+Rewards = [ExtResource("5"), ExtResource("6"), ExtResource("7")]
+Settings = [SubResource("Resource_pieqp")]
+GoldPercentageDescription = null
+GoldBonus = 2000
+metadata/_custom_type_script = "uid://ciuwfqa3iphn8"

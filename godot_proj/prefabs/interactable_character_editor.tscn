@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://j3g6ab80app1"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://c5q5r2csp53fx" path="res://data/localization/localized_strings/Character Editor.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dkc11osop2y5o" path="res://data/button_prompts/Open.tres" id="5"]
+[ext_resource type="Script" uid="uid://b8kbbkli2s28a" path="res://scripts/gameplay/interaction/interactables/InteractableShowCharacterEditorComponent.cs" id="6"]
+[ext_resource type="PackedScene" uid="uid://bwi1t6ql3u2on" path="res://assets/models/dogpark/CustomisationBox.glb" id="7"]
+[ext_resource type="Script" uid="uid://ck3g7ipyu5kjk" path="res://scripts/gameplay/manager/HalloweenBoardManager.cs" id="8"]
+[ext_resource type="PackedScene" uid="uid://qhrvspmu84wk" path="res://assets/models/dogpark/poster.glb" id="9"]
+[ext_resource type="Script" uid="uid://dttdh0nl7xujb" path="res://scripts/gameplay/components/HudMarkerComponent.cs" id="10"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="11"]
+[ext_resource type="Texture2D" uid="uid://b7y1ypdub0ckp" path="res://assets/sprites/customization_icon.svg" id="12"]
+[ext_resource type="FontFile" uid="uid://t8xr3vv0gkdg" path="res://data/fonts/Winky_Rough/WinkyRough-SemiBold.ttf" id="13"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_am57t"]
+size = Vector3(1.2596741, 0.66467285, 0.26904297)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2j82m"]
+size = Vector3(2.8330078, 2.4664307, 0.2119751)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qnrqu"]
+size = Vector3(3.2060547, 0.105529785, 1.6748047)
+
+[node name="InteractableCharacterEditor" type="StaticBody3D" unique_id=1998476997]
+collision_layer = 8
+collision_mask = 45
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1393255156]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1881615203 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+script = ExtResource("3")
+InteractableName = "Character Editor"
+LocalizedInteractableName = ExtResource("4")
+OutlineOverrideMeshes = [NodePath("../CustomisationBox/CB_Shirt"), NodePath("../CustomisationBox/CB_Helmet")]
+OutlineThickness = 0.04
+LookAtButtonPrompt = ExtResource("5")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=1588119366]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1028218050]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.06264955, 1.3029515, 0.0024414063)
+shape = SubResource("BoxShape3D_am57t")
+
+[node name="InteractableShowCharacterEditorComponent" type="Node" parent="." unique_id=124985728 node_paths=PackedStringArray("Interactable", "NodesToHide")]
+script = ExtResource("6")
+Interactable = NodePath("../InteractableComponent")
+NodesToHide = [NodePath("../CustomisationBox/CB_Hooks"), NodePath("../CustomisationBox/CB_MetalSupport"), NodePath("../CustomisationBox/CB_WoodSupportSmall"), NodePath("../CustomisationBox/CB_BlackBoard"), NodePath("../CustomisationBox/CB_WoodSupport"), NodePath("../CustomisationBox/CB_RoofSupport"), NodePath("../CustomisationBox/CB_RoofFrame"), NodePath("../CustomisationBox/CB_Shirt"), NodePath("../CustomisationBox/CB_Helmet"), NodePath("../CustomisationBox/CB_Shingles"), NodePath("../poster"), NodePath("../Label3D")]
+metadata/_custom_type_script = "uid://b8kbbkli2s28a"
+
+[node name="CustomisationBox" parent="." unique_id=1995947091 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0025444627, -0.35872936)
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="CustomisationBox" unique_id=1137538182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2466378, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CustomisationBox/StaticBody3D2" unique_id=1063354692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019147724, 0.025939941, 0.200531)
+shape = SubResource("BoxShape3D_2j82m")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1238809141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2465456, 0.43568385)
+light_color = Color(0.9995379, 0.9999984, 0.78439265, 1)
+light_energy = 0.5
+light_specular = 0.0
+omni_attenuation = 0.0
+
+[node name="HalloweenBoardManager" type="Node3D" parent="." unique_id=1912451999 node_paths=PackedStringArray("Posters", "BoardText")]
+script = ExtResource("8")
+Posters = NodePath("../poster/posters")
+BoardText = NodePath("../Label3D")
+
+[node name="poster" parent="." unique_id=255084999 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04261419, -0.35729533)
+
+[node name="HudMarkerComponent" type="Node3D" parent="." unique_id=247063326 node_paths=PackedStringArray("Control")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7806989, 1.2737634, 0)
+script = ExtResource("10")
+Control = NodePath("MarkerControl")
+MinDistance = 4.0
+metadata/_custom_type_script = "uid://dttdh0nl7xujb"
+
+[node name="MarkerControl" type="Control" parent="HudMarkerComponent" unique_id=1796580876]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 3
+anchors_preset = 0
+offset_left = 200.0
+offset_top = 129.0
+offset_right = 264.0
+offset_bottom = 193.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="Circle" type="TextureRect" parent="HudMarkerComponent/MarkerControl" unique_id=941305224]
+self_modulate = Color(0, 0, 0, 0.627451)
+custom_minimum_size = Vector2(136, 136)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -34.0
+offset_top = -34.0
+offset_right = 34.0
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("11")
+expand_mode = 1
+
+[node name="Icon" type="TextureRect" parent="HudMarkerComponent/MarkerControl" unique_id=1259028071]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -19.0
+offset_top = -19.0
+offset_right = 19.0
+offset_bottom = 19.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("12")
+expand_mode = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1242222152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02255249, 0.49169922)
+shape = SubResource("BoxShape3D_qnrqu")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1623124951]
+transform = Transform3D(0.9952002, -0.09786082, 0, 0.09786082, 0.9952002, 0, 0, 0, 1, 0.54499805, 1.2141925, -0.09797749)
+pixel_size = 0.002
+text = "Beans & Gadgets
+Update"
+font = ExtResource("13")
+font_size = 65
+outline_size = 0
+autowrap_mode = 2
+width = 600.0
+
+[editable path="CustomisationBox"]
+[editable path="poster"]

@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://c16l8n3sf5lgw"]
+
+[ext_resource type="PackedScene" uid="uid://cjl4jsefy14h3" path="res://prefabs/procedural/enemy_bat.tscn" id="1"]
+[ext_resource type="Script" uid="uid://id3prxy1kfk1" path="res://scripts/gameplay/components/BatEatComponent.cs" id="2"]
+[ext_resource type="AudioStream" uid="uid://xcpcokce5xye" path="res://assets/audio/enemy/bat_chomp_01.wav" id="3"]
+[ext_resource type="AudioStream" uid="uid://dgg78sfh2fa56" path="res://assets/audio/enemy/bat_chomp_02.wav" id="4"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="5"]
+[ext_resource type="AudioStream" uid="uid://b4bxqvw4h0unt" path="res://assets/audio/pickaxe/hit_root_01.wav" id="6"]
+[ext_resource type="PackedScene" uid="uid://crudphjnmfkce" path="res://assets/models/bat_chomp.glb" id="7"]
+
+[sub_resource type="Resource" id="Resource_qitts"]
+script = ExtResource("5")
+AudioStreams = [ExtResource("3"), ExtResource("4")]
+Volume = 3.0
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_f5wwy"]
+script = ExtResource("5")
+AudioStreams = [ExtResource("6")]
+Volume = 3.0
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="EnemyBatEat" unique_id=895757789 instance=ExtResource("1")]
+
+[node name="BatFlyingMovementComponent" parent="." index="7" unique_id=303982229 node_paths=PackedStringArray("AnimationPlayer", "Meshes")]
+CanLooseTarget = false
+MaxSpeedAggro = 3.0
+AggroDistance = 8.0
+AnimationPlayer = NodePath("../bat_chomp/AnimationPlayer")
+Meshes = [NodePath("../bat_chomp/bat_chomp_armature/Skeleton3D/bat_chomp")]
+FlyingAnimationName = &"Flying_chomp"
+
+[node name="OmniLight3D" parent="." index="8" unique_id=91434518]
+light_color = Color(3.080368e-06, 0.72295606, 0.8741149, 1)
+
+[node name="BatEatComponent" type="Node" parent="." index="12" unique_id=253074588]
+script = ExtResource("2")
+EatSound = SubResource("Resource_qitts")
+BreakSound = SubResource("Resource_f5wwy")
+MinDistanceToTarget = 0.8
+EatCooldown = 1.0
+metadata/_custom_type_script = "uid://id3prxy1kfk1"
+
+[node name="bat_chomp" parent="." index="15" unique_id=1626597204 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 0.66046053, -0.75086075, 0, 0.75086075, 0.66046053, 0, -0.15467052, -0.13458726)
+
+[node name="Skeleton3D" parent="bat_chomp/bat_chomp_armature" parent_id_path=PackedInt32Array(1626597204, 857492424) index="0" unique_id=1533685788]
+bones/0/position = Vector3(7.120787e-15, 0.062785216, 0.12884045)
+bones/1/rotation = Quaternion(0.8604404, 1.2148634e-07, 4.1028986e-07, 0.50955117)
+bones/2/rotation = Quaternion(-0.4837229, 0.36012778, 0.15881519, 0.78172743)
+bones/3/rotation = Quaternion(-0.4837229, -0.36012807, -0.15881528, 0.7817274)
+
+[editable path="bat_chomp"]

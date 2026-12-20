@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://dimbek3edbdix"]
+
+[ext_resource type="Texture2D" uid="uid://dtfty6ca5tu07" path="res://assets/models/character/customisations/shirt_print30_mask.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://k5qeq870ua77" path="res://assets/models/character/customisations/shirt_print30.png" id="2"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="3"]
+
+[resource]
+script = ExtResource("3")
+PersistentId = "COSMETIC_SHIRT_27"
+ForceDisplayId = 27
+SlotType = 8
+Requirement = null
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("2")
+Icon = null
+Mask = ExtResource("1")
+Emission = null
+Normal = null
+Name = "Shirt {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = null
+IsVendingMachineCosmetic = true
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

@@ -1,0 +1,542 @@
+[gd_scene format=3 uid="uid://7ippxtde18i6"]
+
+[ext_resource type="Script" uid="uid://qpyorety5g0p" path="res://scripts/gameplay/components/CustomPhysicalBone3D.cs" id="1"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="2"]
+[ext_resource type="Resource" uid="uid://c0fbeqg2rec2y" path="res://data/button_prompts/Revive (Hold).tres" id="3"]
+[ext_resource type="Resource" uid="uid://dpvpqndavn5ys" path="res://data/button_prompts/Feed.tres" id="4"]
+[ext_resource type="AudioStream" uid="uid://dpxp83rd61tj7" path="res://assets/audio/player/eat_01.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://bxig8n5rk43oh" path="res://assets/audio/player/eat_02.wav" id="6"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_s6yi5"]
+radius = 0.20507813
+height = 0.6070645
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l03s2"]
+radius = 0.19042969
+height = 0.60681224
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fsd8y"]
+radius = 0.075683594
+height = 0.34094137
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lwli5"]
+radius = 0.087890625
+height = 0.30969137
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g4ktr"]
+radius = 0.048339844
+height = 0.11853203
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6f4bl"]
+radius = 0.048339844
+height = 0.17814659
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gljq5"]
+radius = 0.048339844
+height = 0.20770352
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_yfv0b"]
+radius = 0.038085938
+height = 0.11853203
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_engkl"]
+radius = 0.038085938
+height = 0.16732833
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_71ik6"]
+radius = 0.038085938
+height = 0.18954512
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jaj81"]
+radius = 0.10449219
+height = 0.20898438
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_oishk"]
+radius = 0.07128906
+height = 0.17154038
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h42pr"]
+radius = 0.07373047
+height = 0.17154038
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g11wk"]
+radius = 0.07861328
+height = 0.15722656
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_482bh"]
+radius = 0.8438078
+
+[sub_resource type="Resource" id="Resource_jaj81"]
+script = ExtResource("7")
+AudioStreams = [ExtResource("5"), ExtResource("6")]
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_u1ybi"]
+radius = 2.0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2jjfi"]
+radius = 0.07373047
+height = 0.1529335
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7t72r"]
+radius = 0.05029297
+height = 0.20800781
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_yvnj4"]
+radius = 0.05859375
+height = 0.24560547
+
+[node name="PhysicalBoneSimulator3D" type="PhysicalBoneSimulator3D" unique_id=566940474]
+
+[node name="Physical Bone ROOT_master" type="PhysicalBone3D" parent="." unique_id=1185860958]
+transform = Transform3D(-1, -2.7541438e-18, -4.0454803e-17, 4.0548447e-17, -0.0679223, -0.9976906, 0, -0.9976906, 0.0679223, 2.5196079e-17, 0.6213821, -0.042303413)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6543612e-24, -1.4901161e-08, 0.6228205)
+body_offset = Transform3D(-1, -2.7541438e-18, -4.0454803e-17, 0, 0.9976906, -0.0679223, 4.0548447e-17, -0.0679223, -0.9976906, 2.5196079e-17, 0.042303413, 0.6213821)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ROOT_master"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ROOT_master" unique_id=314746882]
+transform = Transform3D(1, 5.525707e-22, -6.907006e-23, 0, 0, 1, 0, -1, 0, 1.9855247e-23, 0, -0.2073408)
+shape = SubResource("CapsuleShape3D_s6yi5")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Physical Bone head" type="PhysicalBone3D" parent="." unique_id=2138828344]
+transform = Transform3D(1, -1.8534467e-05, -2.101918e-06, 2.101983e-06, 3.5143444e-06, 1, -1.853446e-05, -1, 3.5143833e-06, -0.000496828, 0.93456674, -0.06360552)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00049681996, -0.0001504452, -0.0024935598)
+body_offset = Transform3D(1, -1.8534467e-05, -2.101918e-06, 1.853446e-05, 1, -3.5143833e-06, 2.1019837e-06, 3.5143457e-06, 1.0000004, -0.000496828, 0.00015042722, 0.0024935603)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "head"
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone head" unique_id=979710321]
+transform = Transform3D(1, -1.0587916e-22, 0, 0, 0, 1, 1.0587916e-22, -1, 0, 0, 4.4703484e-08, 0.3468455)
+shape = SubResource("CapsuleShape3D_l03s2")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone head" unique_id=363465625]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone chest_FK")
+angular_limit_x/upper_angle = 0.22968534
+angular_limit_x/lower_angle = -0.9498082
+angular_limit_y/upper_angle = 0.7489208
+angular_limit_y/lower_angle = -0.5661848
+angular_limit_z/upper_angle = 0.48363075
+angular_limit_z/lower_angle = -1.0958922
+
+[node name="Physical Bone ORG_foot_L" type="PhysicalBone3D" parent="." unique_id=371087793]
+transform = Transform3D(0.0068546566, 0.9999755, -0.0014118273, 0.9303825, -0.0058600996, 0.36654347, 0.3665262, -0.0038260687, -0.9303999, 0.10734584, 0.08729665, 0.023534358)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0017001459, -0.0007995571, 0.07873942)
+body_offset = Transform3D(0.99999857, -0.0007118803, -0.0015299618, -0.0015310049, -0.0014013471, -0.99999785, 0.0007097383, 0.9999988, -0.0014024524, 0.0018200427, 0.07873553, 0.0009111911)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_foot.L"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_foot_L" unique_id=2146978734]
+transform = Transform3D(1, 2.9802322e-07, 2.3283064e-10, 1.7922139e-07, -6.9849193e-10, 1, 0, -0.9999991, 0, -6.7055225e-08, -1.0728836e-05, -0.029845653)
+shape = SubResource("CapsuleShape3D_fsd8y")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_foot_L" unique_id=2020981565]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_leg_L2")
+
+[node name="Physical Bone ORG_foot_R" type="PhysicalBone3D" parent="." unique_id=175327955]
+transform = Transform3D(0.006040708, -0.99998176, 0.00023290618, -0.9290362, -0.005525975, 0.3699476, -0.36993954, -0.002451124, -0.92905265, -0.108979434, 0.08649565, 0.021109305)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0003568856, -0.002535958, 0.07677537)
+body_offset = Transform3D(0.99999774, -0.00010474853, -0.002138257, -0.002138257, -0.00024580956, -0.99999774, 0.00010422047, 1, -0.0002460503, -0.00019298494, 0.07677534, 0.0025548115)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_foot.R"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_foot_R" unique_id=2140693094]
+transform = Transform3D(1, -2.9802322e-07, -2.3283064e-10, -8.3760824e-08, -6.9849193e-10, 1, 0, -0.9999991, 0, 4.4703484e-08, -5.237758e-06, -0.031677768)
+shape = SubResource("CapsuleShape3D_lwli5")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_foot_R" unique_id=1508555783]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_leg_R2")
+
+[node name="Physical Bone ORG_hand_L" type="PhysicalBone3D" parent="." unique_id=1317905990]
+transform = Transform3D(0.85864234, -0.18531507, -0.47790343, -0.48615497, -0.5899032, -0.64472294, -0.16243988, 0.78592145, -0.5966077, 0.40005958, 0.9670198, 0.29170626)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.442153e-05, -0.0033215825, 0.05629467)
+body_offset = Transform3D(-0.14479667, 0.7725822, 0.6181838, -0.0007259548, 0.62468475, -0.78087693, -0.98946124, -0.11351711, -0.08989143, -0.032232165, 0.046034157, 0.004697621)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_hand.L"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_hand_L" unique_id=1990364235]
+transform = Transform3D(0.99999905, 5.5879354e-07, -7.450581e-09, 1.4156103e-07, -4.7683716e-07, 1, -5.2154064e-08, -0.99999976, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_g4ktr")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_hand_L" unique_id=724330933]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_arm_L2")
+
+[node name="Physical Bone ORG_arm_L" type="PhysicalBone3D" parent="." unique_id=1514495377]
+transform = Transform3D(0.3345427, 0.884987, -0.3238507, 0.85349727, -0.4302301, -0.29401436, -0.39952922, -0.17804533, -0.8992643, 0.20874044, 0.9506051, 0.09885474)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007153082, 0.0025523014, 0.06046118)
+body_offset = Transform3D(-0.14501101, 0.7722957, 0.6184914, -0.000808537, 0.6250057, -0.7806196, -0.98943, -0.113698475, -0.09000826, -0.040403128, 0.045596197, -0.0013452768)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_arm.L"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_arm_L" unique_id=648080178]
+transform = Transform3D(0.99999887, 4.451722e-07, 8.940697e-08, 2.6077032e-07, 0.72609425, 0.68759453, -1.0430813e-07, -0.6875945, 0.7260947, -5.9604645e-08, -0.0075396895, 0.007139921)
+shape = SubResource("CapsuleShape3D_6f4bl")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_arm_L" unique_id=507402810]
+transform = Transform3D(1, 0, 0, 0, 0.5980589, 0.80145216, 0, -0.80145216, 0.5980589, 0, 0, 0)
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_shoulder_L")
+angular_limit_x/upper_angle = 0.89500487
+angular_limit_x/lower_angle = -0.8389798
+angular_limit_z/upper_angle = 0.6154031
+angular_limit_z/lower_angle = -0.59655356
+
+[node name="Physical Bone ORG_arm_L2" type="PhysicalBone3D" parent="." unique_id=1278257727]
+transform = Transform3D(0.89959025, 0.3967702, -0.18251257, 0.16115537, -0.6899837, -0.7056567, -0.40591425, 0.605389, -0.6846443, 0.3416015, 0.96213925, 0.18858036)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0029237135, 0.0007713967, 0.060139928)
+body_offset = Transform3D(-0.14443982, 0.77262235, 0.6182169, -0.00034075975, 0.62472963, -0.78084147, -0.9895134, -0.1129953, -0.08997251, -0.038197815, 0.04647684, 0.0026050508)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_forearm.L"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_arm_L2" unique_id=70327215]
+transform = Transform3D(0.99999905, 4.561104e-07, 6.348818e-08, 1.2665988e-07, 0.7815636, 0.6238251, -2.980232e-08, -0.62382525, 0.78156406, 1.1690898e-07, -0.022602482, 0.016267976)
+shape = SubResource("CapsuleShape3D_gljq5")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_arm_L2" unique_id=789786494]
+transform = Transform3D(1, 0, 0, 0, 0.78856915, 0.61494607, 0, -0.61494607, 0.78856915, 0, 0, 0)
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_arm_L")
+angular_limit_x/upper_angle = 0.63390356
+angular_limit_x/lower_angle = -0.6525786
+angular_limit_z/upper_angle = 1.9017107
+angular_limit_z/lower_angle = -0.19582595
+
+[node name="Physical Bone ORG_hand_R" type="PhysicalBone3D" parent="." unique_id=1376506087]
+transform = Transform3D(0.85910255, 0.18483251, 0.47726285, 0.4856152, -0.5888523, -0.64608896, 0.16161904, 0.78682274, -0.595642, -0.40287215, 0.9679423, 0.2926659)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0018591608, -0.0030949747, 0.05879972)
+body_offset = Transform3D(-0.14526385, -0.7717225, -0.61914694, -0.00025083125, 0.62581336, -0.7799729, 0.9893929, -0.11314658, -0.0911016, 0.034287274, 0.047799528, 0.0031671226)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_hand.R"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_hand_R" unique_id=1897712440]
+transform = Transform3D(0.99999905, -1.0281801e-06, 1.4901161e-08, -1.4156103e-07, -7.748604e-07, 1, 5.2154064e-08, -0.9999999, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_yfv0b")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_hand_R" unique_id=1346238262]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_arm_R2")
+
+[node name="Physical Bone ORG_arm_R" type="PhysicalBone3D" parent="." unique_id=1034046059]
+transform = Transform3D(0.33469924, -0.88528615, 0.3228698, -0.85376644, -0.42990178, -0.29371303, 0.39882237, -0.17734987, -0.89971536, -0.2111997, 0.9526665, 0.09399302)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011721659, 0.00034888828, 0.05748309)
+body_offset = Transform3D(-0.14556405, -0.77177393, -0.61901236, 0.000275895, 0.6256448, -0.780108, 0.9893487, -0.11372655, -0.09085846, 0.037558258, 0.044621497, -0.006334305)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_arm.R"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_arm_R" unique_id=1936026065]
+transform = Transform3D(0.9999993, -7.550698e-07, 7.4505806e-08, 2.2351742e-08, 0.54846805, 0.8361708, 1.4156103e-07, -0.8361718, 0.5484687, 0, 0.0008955933, -0.001365453)
+shape = SubResource("CapsuleShape3D_engkl")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_arm_R" unique_id=1882048101]
+transform = Transform3D(-1, -7.748591e-09, 8.70787e-08, -7.568364e-08, 0.5752909, -0.81794894, -4.3757634e-08, -0.81794906, -0.57529086, 0, 0, 0)
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_shoulder_R")
+angular_limit_x/upper_angle = 0.46617743
+angular_limit_x/lower_angle = -0.8389798
+angular_limit_z/upper_angle = 0.61522853
+angular_limit_z/lower_angle = -0.70842916
+
+[node name="Physical Bone ORG_arm_R2" type="PhysicalBone3D" parent="." unique_id=1810943608]
+transform = Transform3D(0.8995313, -0.3974754, 0.18126436, -0.1622294, -0.6891912, -0.70618486, 0.4056169, 0.605829, -0.68443125, -0.34416834, 0.9615796, 0.1871322)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0057869484, 0.00018167432, 0.05921682)
+body_offset = Transform3D(-0.14547926, -0.771926, -0.61884236, -3.6239624e-05, 0.6255013, -0.7802236, 0.9893612, -0.113483876, -0.09102535, 0.037627995, 0.046088934, -0.0003145337)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_forearm.R"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_arm_R2" unique_id=829615330]
+transform = Transform3D(0.999999, -1.5478581e-06, -7.4505806e-07, -1.4156103e-07, 0.7414348, 0.6710222, 6.7055225e-08, -0.67102116, 0.7414371, -1.1920929e-07, -0.004740469, 0.004290238)
+shape = SubResource("CapsuleShape3D_71ik6")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_arm_R2" unique_id=1683242567]
+transform = Transform3D(-1, -6.181724e-08, -6.181724e-08, 0, 0.70710677, -0.70710677, 8.742278e-08, -0.70710677, -0.70710677, 0, 0, 0)
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_arm_R")
+angular_limit_x/upper_angle = 0.8779006
+angular_limit_x/lower_angle = -0.559378
+angular_limit_z/upper_angle = 0.6712536
+angular_limit_z/lower_angle = -0.68992865
+
+[node name="Physical Bone hips" type="PhysicalBone3D" parent="." unique_id=957266861]
+transform = Transform3D(0.04148184, -0.8047144, -0.5922112, 0.12338382, -0.5840588, 0.8022792, -0.9914917, -0.106349304, 0.075060904, 0.031250007, 0.58567536, -0.02640378)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.577004e-05, -0.012767425, 0.07012102)
+body_offset = Transform3D(0.04148176, -0.8047144, -0.5922112, -0.00021768361, 0.59271413, -0.805413, 0.9991394, 0.03353887, 0.024411649, 0.031250007, 0.06404382, -0.0013392866)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "hips"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone hips" unique_id=1945591207]
+transform = Transform3D(1, -2.980015e-07, -1.302606e-14, 0, -4.371139e-08, 1, -2.980015e-07, -1, -4.371139e-08, 1.8924475e-06, -3.7372112e-05, -2.732873e-05)
+shape = SubResource("CapsuleShape3D_jaj81")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone hips" unique_id=501697095]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone spine_FK")
+
+[node name="Physical Bone ORG_leg_L" type="PhysicalBone3D" parent="." unique_id=14083018]
+transform = Transform3D(0.007861016, 0.9992436, -0.03808474, 0.03837212, 0.03775643, 0.99855, 0.9992326, -0.00931101, -0.038046297, 0.099636495, 0.5006261, -0.027799876)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003957194, -0.0015545933, 0.016228471)
+body_offset = Transform3D(0.9999614, -0.0057684137, -0.0066535994, -0.006672263, -0.003225109, -0.9999726, 0.005746789, 0.9999781, -0.0032634654, 0.0040560514, 0.016196609, 0.0016302615)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_leg.L"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_leg_L" unique_id=2089284950]
+transform = Transform3D(0.9999922, 4.8801303e-07, 0, 1.6065314e-08, -2.1827873e-11, 1, 2.0116568e-07, -1, -5.16593e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_oishk")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_leg_L" unique_id=524642672]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone hips")
+angular_limit_x/upper_angle = 1.0471976
+angular_limit_x/lower_angle = -0.11170107
+angular_limit_y/upper_angle = 0.8389798
+angular_limit_y/lower_angle = -0.9424778
+
+[node name="Physical Bone ORG_leg_L2" type="PhysicalBone3D" parent="." unique_id=941885258]
+transform = Transform3D(0.014010304, 0.9997659, -0.016493138, -0.093909554, 0.0177375, 0.9954227, 0.9954822, -0.012397312, 0.09413607, 0.10599539, 0.26085916, -0.035276033)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00030611272, -0.0011955508, 0.08484792)
+body_offset = Transform3D(0.9999615, -0.0056574433, -0.006725356, -0.006744601, -0.0033819461, -0.9999718, 0.005634529, 0.99997836, -0.0034199632, 0.00025776774, 0.084843546, 0.0014839768)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_shin.L"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_leg_L2" unique_id=622542662]
+transform = Transform3D(0.9999922, 4.8801303e-07, 0, 1.6065314e-08, -2.1827873e-11, 1, 2.0116568e-07, -1, -5.16593e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_oishk")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_leg_L2" unique_id=742459083]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_leg_L")
+angular_limit_y/upper_angle = 0.8576548
+angular_limit_y/lower_angle = -1.012291
+
+[node name="Physical Bone ORG_leg_R" type="PhysicalBone3D" parent="." unique_id=454413578]
+transform = Transform3D(0.007101422, -0.9993351, 0.03576345, -0.032420006, 0.035515465, 0.99884313, -0.99944913, -0.008252658, -0.032146238, -0.10265648, 0.43598187, -0.028665641)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0011120997, -0.0023247187, 0.08085079)
+body_offset = Transform3D(0.9999885, 0.004781012, 0.00074269995, 0.0007472299, -0.00095045066, -0.9999996, -0.004780314, 0.99998814, -0.00095402537, -0.0011610202, 0.08084771, 0.002407141)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_leg.R"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_leg_R" unique_id=1693363422]
+transform = Transform3D(1, -2.1606684e-07, -8.8475645e-09, 0, -1.1756856e-07, 1, 0, -1.0000042, 1.4260877e-09, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_h42pr")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_leg_R" unique_id=432233826]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone hips")
+angular_limit_x/upper_angle = 1.0625565
+angular_limit_x/lower_angle = -0.11170107
+angular_limit_y/upper_angle = 0.8389798
+angular_limit_y/lower_angle = -0.9508554
+
+[node name="Physical Bone ORG_leg_R2" type="PhysicalBone3D" parent="." unique_id=1664006391]
+transform = Transform3D(0.013123433, -0.9998153, 0.014040534, 0.100008465, 0.015283771, 0.99486923, -0.99490005, -0.011651927, 0.10019057, -0.10657917, 0.26093954, -0.036086194)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00059502164, -0.0019910124, 0.08485455)
+body_offset = Transform3D(0.99998903, 0.004668472, 0.00062469393, 0.0006293878, -0.0010152871, -0.9999994, -0.0046678465, 0.99998873, -0.0010182324, 0.000551302, 0.084852844, 0.0020746142)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_shin.R"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_leg_R2" unique_id=363384262]
+transform = Transform3D(1, -2.1606684e-07, -8.8475645e-09, 0, -1.1756856e-07, 1, 0, -1.0000042, 1.4260877e-09, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_h42pr")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_leg_R2" unique_id=640807617]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ORG_leg_R")
+angular_limit_y/upper_angle = 0.8576548
+angular_limit_y/lower_angle = -1.025381
+
+[node name="Physical Bone spine_FK" type="PhysicalBone3D" parent="." unique_id=1056505754]
+transform = Transform3D(-0.9999999, -0.00033141323, 0.00035943615, -0.00032011475, -0.11184311, -0.99372584, 0.00036953436, -0.99372584, 0.11184298, -0.0002441871, 0.70774114, -0.026255392)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0002231384, 0.00014827237, 0.058697116)
+body_offset = Transform3D(0.9999999, 0.00033227948, -0.00035943542, -0.00035971758, 0.000849843, -0.9999993, -0.00033197392, 0.9999995, 0.0008498505, 0.00024418693, 0.058696866, -0.00019823015)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "spine_FK"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone spine_FK" unique_id=1999448726]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 4.3129944e-12, 0, 0)
+shape = SubResource("CapsuleShape3D_g11wk")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone spine_FK" unique_id=1141432066]
+transform = Transform3D(1.0000001, 0, 1.4551915e-11, 0, 1.0000001, 0, -1.8189894e-11, 0, 1.0000001, 0, 0, 0)
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone ROOT_master")
+
+[node name="ReviveInteractable" type="Node3D" parent="Physical Bone spine_FK" unique_id=711754955 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(-1, -5.6441627e-06, 7.069511e-06, 5.506078e-06, -0.9998122, -0.01938241, 7.1775803e-06, -0.01938241, 0.9998122, -7.2036255e-07, -0.06203189, -0.046765983)
+script = ExtResource("2")
+HoldDuration = 1.0
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("3")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="Physical Bone spine_FK/ReviveInteractable" unique_id=1692150172]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone spine_FK/ReviveInteractable/Area3D" unique_id=130346217]
+shape = SubResource("SphereShape3D_482bh")
+
+[node name="FeedInteractable" type="Node3D" parent="Physical Bone spine_FK" unique_id=1252916930 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(-1, -5.6441627e-06, 7.069511e-06, 5.506078e-06, -0.9998122, -0.01938241, 7.1775803e-06, -0.01938241, 0.9998122, -7.2033504e-07, -0.06203189, -0.046765983)
+script = ExtResource("2")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("4")
+InteractSound = SubResource("Resource_jaj81")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="Physical Bone spine_FK/FeedInteractable" unique_id=437978268]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone spine_FK/FeedInteractable/Area3D" unique_id=1043870346]
+shape = SubResource("SphereShape3D_482bh")
+
+[node name="CatchOverlapArea" type="Area3D" parent="Physical Bone spine_FK" unique_id=165243079]
+collision_layer = 1024
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone spine_FK/CatchOverlapArea" unique_id=1555467243]
+shape = SubResource("SphereShape3D_u1ybi")
+
+[node name="Physical Bone chest_FK" type="PhysicalBone3D" parent="." unique_id=575524372]
+transform = Transform3D(-0.8287865, -0.48050562, -0.28675306, 0.0995415, 0.3776804, -0.92056996, 0.5506401, -0.7914997, -0.2651862, 0.021626417, 0.8460593, -0.012908608)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001296252, -0.0058273356, 0.08892949)
+body_offset = Transform3D(0.82878643, 0.48050576, 0.28675315, -0.0002951175, 0.5128323, -0.85848856, -0.55956507, 0.7114192, 0.42517018, -0.021626422, 0.07933301, -0.034389824)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "chest_FK"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone chest_FK" unique_id=1176690523]
+transform = Transform3D(0.9999999, 8.493662e-07, -3.2782555e-07, 8.6426735e-07, 1.1920929e-07, 1, -7.4505806e-08, -1.0000005, -2.0861626e-07, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_2jjfi")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone chest_FK" unique_id=1100387848]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone spine_FK")
+
+[node name="Physical Bone ORG_shoulder_L" type="PhysicalBone3D" parent="." unique_id=1495951415]
+transform = Transform3D(0.103199154, 0.15131414, -0.98308396, -0.9190841, -0.3633934, -0.15241349, -0.38030854, 0.9192657, 0.10156852, 0.10976459, 0.96393824, -0.063865975)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003017461, 0.010383798, 0.0578649)
+body_offset = Transform3D(0.9445293, -0.3069586, -0.11679376, -0.0004888773, 0.3543008, -0.9351317, 0.3284265, 0.88331616, 0.33449724, 0.0070955753, 0.050433796, -0.029518843)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_shoulder.L"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_shoulder_L" unique_id=1451048190]
+transform = Transform3D(1.0000005, 5.9604645e-07, -2.4177134e-06, -3.6731362e-06, 1.9725412e-06, 0.9999994, -4.6789646e-06, -1.0000005, 2.834946e-06, 8.940697e-08, -5.9604645e-08, -0.045410156)
+shape = SubResource("CapsuleShape3D_7t72r")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_shoulder_L" unique_id=2095346260]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone chest_FK")
+
+[node name="Physical Bone ORG_shoulder_R" type="PhysicalBone3D" parent="." unique_id=1792767792]
+transform = Transform3D(0.10442365, -0.150192, 0.9831267, 0.9188656, -0.36363557, -0.15315063, 0.3805018, 0.9193539, 0.100034125, -0.11140256, 0.96573746, -0.06297048)
+collision_layer = 0
+collision_mask = 5
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0047669453, 0.010035455, 0.059652966)
+body_offset = Transform3D(0.944697, 0.30702335, 0.11525411, -0.0006605387, 0.3532262, -0.9355375, -0.32794258, 0.88372356, 0.33389485, -0.00545305, 0.052259654, -0.030349672)
+mass = 0.2
+angular_damp = 10.0
+can_sleep = false
+bone_name = "ORG_shoulder.R"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Physical Bone ORG_shoulder_R" unique_id=225651488]
+transform = Transform3D(1.000005, 1.1920929e-06, -2.5369227e-06, 1.1585653e-06, 1.0449439e-06, 1.0000097, 2.0861626e-07, -1.0000014, -1.5459955e-07, 8.940697e-08, 1.1920929e-07, -0.0642091)
+shape = SubResource("CapsuleShape3D_yvnj4")
+debug_color = Color(0.96862745, 0, 0.46666667, 1)
+
+[node name="Generic6DOFJoint3D" type="Generic6DOFJoint3D" parent="Physical Bone ORG_shoulder_R" unique_id=1632730815]
+node_a = NodePath("..")
+node_b = NodePath("../../Physical Bone chest_FK")

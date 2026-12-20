@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://yydheqo2ygfe"]
+
+[ext_resource type="Texture2D" uid="uid://b1rtmnevixvrw" path="res://assets/models/court/points_counter.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://odnwhr6x0fp7" path="res://assets/models/court/points_counter_m.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dcv6i38hf6hku" path="res://assets/models/court/points_counter_r.png" id="3"]
+
+[resource]
+resource_name = "points_material"
+cull_mode = 2
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("2")
+roughness_texture = ExtResource("3")
+detail_blend_mode = 3
+detail_uv_layer = 1
+uv2_triplanar_sharpness = 4.2870927

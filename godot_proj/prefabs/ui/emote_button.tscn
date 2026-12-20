@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dpkclcj32xa6c"]
+
+[ext_resource type="Script" uid="uid://e4ckiehpksla" path="res://scripts/ui/controls/EmoteButton.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://dy2kw7d8jgtwb" path="res://assets/sprites/ui_border_pie_slice.svg" id="2"]
+
+[node name="EmoteButton" type="Control" unique_id=1839029650 node_paths=PackedStringArray("TextureRect", "Title")]
+texture_filter = 4
+texture_repeat = 1
+layout_mode = 3
+anchors_preset = 0
+offset_left = 700.0
+offset_top = 700.0
+offset_right = 1300.0
+offset_bottom = 1700.0
+pivot_offset = Vector2(300, 820)
+script = ExtResource("1")
+TextureRect = NodePath("Texture")
+NormalColor = Color(0.89, 0.89, 0.89, 0.7058824)
+DisabledColor = Color(0, 0, 0, 0.14117648)
+HoveredColor = Color(1, 1, 1, 1)
+Title = NodePath("Texture/Label")
+
+[node name="Texture" type="TextureRect" parent="." unique_id=207452252]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 50.0
+offset_right = 582.0
+offset_bottom = 503.0
+texture = ExtResource("2")
+
+[node name="Label" type="Label" parent="Texture" unique_id=4732161]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(290, 234)
+mouse_filter = 1
+theme_type_variation = &"label_headline"
+horizontal_alignment = 1
+vertical_alignment = 1

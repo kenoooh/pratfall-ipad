@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://n145qkfp7x5w"]
+
+[ext_resource type="PackedScene" uid="uid://bdbj6nwgx2uea" path="res://assets/models/character/customisations/eyelid_monocle.glb" id="1"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+PersistentId = "COSMETIC_EYELIDS_14"
+SlotType = 6
+Requirement = null
+MeshScene = ExtResource("1")
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Eyelids {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = null
+IsVendingMachineCosmetic = true
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

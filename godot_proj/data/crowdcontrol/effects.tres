@@ -1,0 +1,688 @@
+[gd_resource type="Resource" script_class="CrowdControlEffectMapping" format=3 uid="uid://c15nnxt4fdolv"]
+
+[ext_resource type="Script" uid="uid://c1lsmmcnytm1r" path="res://scripts/gameplay/crowdcontrol/CCGenericEffect.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://dolqqm22ymu80" path="res://prefabs/interactable_bounce_spikes.tscn" id="2"]
+[ext_resource type="Script" uid="uid://dmmjn6yed50nh" path="res://scripts/gameplay/crowdcontrol/CCGenericEffectGiveItem.cs" id="3"]
+[ext_resource type="PackedScene" uid="uid://cl8cj3b24g68u" path="res://prefabs/interactable_drill_launcher.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://cn4ykhk32iled" path="res://prefabs/interactable_generate_bridge.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://cljsnx1siqyhu" path="res://prefabs/interactable_grenade_bomb.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bvjmn10fkb3c0" path="res://prefabs/interactable_grenade_bouncy.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://b8qfn3uxyhxi0" path="res://prefabs/interactable_grenade_bouncy_continous.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://cxmxdmvvqqj0m" path="res://prefabs/interactable_grenade_branches.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://mhvqdl7t3qdm" path="res://prefabs/interactable_grenade_branch_chameleon.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://fysp1hx2yux6" path="res://prefabs/interactable_grenade_cloudy.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://d1v5hea5saqhc" path="res://prefabs/interactable_grenade_foam.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://c6bqxt4quivpv" path="res://prefabs/interactable_grenade_sticky.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://cp51a02yskfbo" path="res://prefabs/interactable_grenade_tasty.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://jtc2h4usplyr" path="res://prefabs/interactable_grenade_water.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://caacpyfmqv1l7" path="res://prefabs/interactable_gun_flare_sticky.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://b1c5xq0nvoibt" path="res://prefabs/interactable_gun_foam.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://o4k80owuqi22" path="res://prefabs/interactable_hot_grenade.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://bqtprobappfpt" path="res://prefabs/interactable_laser_gun.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://dlrtwg3hxt1qf" path="res://prefabs/interactable_material_chunk.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://c5mt2piccn51s" path="res://prefabs/interactable_cloud_bit.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://d340hvqqa8ggq" path="res://prefabs/interactable_cheese.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://cr7ljbcfec4n3" path="res://prefabs/interactable_explosives.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://d0yw8vnpfxdqe" path="res://prefabs/food/interactable_food_ham.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://bqsdppt3u24ef" path="res://prefabs/interactable_teleporter.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://c8211y5kdcj1t" path="res://prefabs/interactable_extractor.tscn" id="26"]
+[ext_resource type="Script" uid="uid://oiprx3rfy7h2" path="res://addons/crowdcontrol/CrowdControlEffectMapping.cs" id="27"]
+
+[sub_resource type="Resource" id="Resource_cu4bl"]
+script = ExtResource("1")
+AllowedInHub = true
+Id = "jump"
+TricksId = "jump"
+DisplayName = "Jump"
+Description = "Make the player jump"
+Price = 5
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_xxwt6"]
+script = ExtResource("1")
+AllowedInHub = true
+Id = "honk"
+TricksId = "honk"
+DisplayName = "Honk"
+Description = "Make the player honk"
+Price = 5
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_3y8or"]
+script = ExtResource("1")
+AllowedInHub = true
+Id = "bonk"
+TricksId = "bonk"
+Morality = 2
+DisplayName = "Bonk"
+Description = "Hit the player on the head"
+Price = 25
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_40naf"]
+script = ExtResource("1")
+Id = "freeze_pop"
+TricksId = "freeze_pop"
+Morality = 2
+DisplayName = "Freeze Pop"
+Description = "Apply freeze pop effect to player"
+Price = 25
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_hf53r"]
+script = ExtResource("1")
+Id = "drop_all"
+TricksId = "drop_all"
+Morality = 2
+DisplayName = "Drop All Items"
+Description = "Drops all items"
+Price = 50
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_t0js5"]
+script = ExtResource("1")
+Id = "throw_current"
+TricksId = "throw_current"
+DisplayName = "Throws Current Item"
+Description = "Throws currently held item"
+Price = 25
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_hoycg"]
+script = ExtResource("1")
+Id = "throw_random"
+TricksId = "throw_random"
+Morality = 2
+DisplayName = "Throw Random Item"
+Description = "Throws a random item"
+Price = 25
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_g6nv7"]
+script = ExtResource("1")
+Id = "dig_down"
+TricksId = "dig_down"
+Morality = 2
+DisplayName = "Dig Down"
+Description = "Digs down"
+Price = 25
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_5i7yk"]
+script = ExtResource("1")
+Id = "step_forwards"
+TricksId = "step_forwards"
+DisplayName = "Push forwards"
+Description = "Pushes the player forwards"
+Price = 25
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_clanv"]
+script = ExtResource("1")
+Id = "step_backwards"
+TricksId = "step_backwards"
+Morality = 2
+DisplayName = "Push Backwards"
+Description = "Pushes the player backwards"
+Price = 25
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_umygb"]
+script = ExtResource("1")
+AllowedInHub = true
+Id = "throw_flare"
+TricksId = "throw_flare"
+DisplayName = "Throw Flare"
+Description = "Throws a flare"
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_w3lil"]
+script = ExtResource("1")
+Id = "kill"
+TricksId = "kill"
+Morality = 2
+DisplayName = "Kill Player"
+Description = "Kills the player"
+Price = 250
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_l7i8k"]
+script = ExtResource("1")
+AllowedWhileUnconscious = true
+Id = "kill_random"
+TricksId = "kill_random"
+Morality = 2
+DisplayName = "Kill Random Player"
+Description = "Kills random player"
+Price = 250
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_iia2b"]
+script = ExtResource("1")
+AllowedWhileUnconscious = true
+Id = "revive"
+TricksId = "revive"
+Morality = 1
+DisplayName = "Revive Player"
+Description = "Revives player"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_hxmfe"]
+script = ExtResource("1")
+AllowedWhileUnconscious = true
+Id = "revive_random"
+TricksId = "revive_random"
+Morality = 1
+DisplayName = "Revive Random Player"
+Description = "Revives random player"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_0k6u5"]
+script = ExtResource("1")
+Id = "heal"
+TricksId = "heal"
+Morality = 1
+DisplayName = "Heal Player"
+Description = "Heals player"
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_0uye4"]
+script = ExtResource("1")
+Id = "give_food"
+TricksId = "give_food"
+Morality = 1
+DisplayName = "Give Random Food"
+Description = "Gives random food"
+Price = 15
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_sineg"]
+script = ExtResource("1")
+Id = "spawn_bomb"
+TricksId = "spawn_bomb"
+Morality = 2
+DisplayName = "Spawn Bomb"
+Description = "Spawns a bomb in front of player"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_xc5dj"]
+script = ExtResource("1")
+Id = "spawn_package"
+TricksId = "spawn_package"
+Morality = 1
+DisplayName = "Spawn Package"
+Description = "Spawns a package in front of player"
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_q0uqh"]
+script = ExtResource("1")
+Id = "spawn_rare_package"
+TricksId = "spawn_rare_package"
+Morality = 1
+DisplayName = "Spawn Rare Package"
+Description = "Spawns a rare package in front of player"
+Price = 25
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_c6wjt"]
+script = ExtResource("1")
+Id = "floor_lava"
+TricksId = "floor_lava"
+Morality = 2
+DisplayName = "The Floor Is Lava"
+Description = "Turns ground beneath player to lava"
+Price = 25
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_oltg0"]
+script = ExtResource("1")
+Id = "floor_ice"
+TricksId = "floor_ice"
+Morality = 2
+DisplayName = "The Floor Is Ice"
+Description = "Turns ground beneath player to ice"
+Price = 25
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_n2ccd"]
+script = ExtResource("1")
+Id = "floor_cheese"
+TricksId = "floor_cheese"
+Morality = 1
+DisplayName = "The Floor Is Cheese"
+Description = "Turns ground beneath player to cheese"
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_dauek"]
+script = ExtResource("1")
+Id = "floor_cloud"
+TricksId = "floor_cloud"
+Morality = 1
+DisplayName = "The Floor Is Cloud"
+Description = "Turns ground beneath player to cloud"
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_7wmas"]
+script = ExtResource("1")
+Id = "floor_foam"
+TricksId = "floor_foam"
+DisplayName = "The Floor Is Foam"
+Description = "Turns ground beneath player to foam"
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_m3oya"]
+script = ExtResource("1")
+Id = "spawn_digging_mine"
+TricksId = "spawn_digging_mine"
+Morality = 2
+DisplayName = "Spawn Drill Trap"
+Description = "Spawns Drill Trap under player"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_eokuu"]
+script = ExtResource("3")
+ItemScene = ExtResource("2")
+Id = "give_item_bounce_spikes"
+TricksId = "item_bounce_spikes"
+Morality = 1
+DisplayName = "Give Item (Dingus)"
+Description = "Gives the player an item (Dingus)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_nhnr2"]
+script = ExtResource("3")
+ItemScene = ExtResource("4")
+Id = "give_item_drill"
+TricksId = "item_drill"
+Morality = 1
+DisplayName = "Give Item (Drill Launcher)"
+Description = "Gives the player an item (Drill Launcher)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_n2i8u"]
+script = ExtResource("3")
+ItemScene = ExtResource("5")
+Id = "give_item_arch_bean"
+TricksId = "item_arch_bean"
+Morality = 1
+DisplayName = "Give Item (Arch Bean)"
+Description = "Gives the player an item (Arch Bean)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_byf0g"]
+script = ExtResource("3")
+ItemScene = ExtResource("6")
+Id = "give_item_bomb"
+TricksId = "item_bomb"
+Morality = 1
+DisplayName = "Give Item (Bomb)"
+Description = "Gives the player an item (Bomb)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_q1g1x"]
+script = ExtResource("3")
+ItemScene = ExtResource("7")
+Id = "give_item_bomb_bouncy"
+TricksId = "item_bomb_bouncy"
+Morality = 1
+DisplayName = "Give Item (Beach Bomb)"
+Description = "Gives the player an item (Beach Bomb)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_vdxcc"]
+script = ExtResource("3")
+ItemScene = ExtResource("8")
+Id = "give_item_bomb_cont"
+TricksId = "item_bomb_cont"
+Morality = 1
+DisplayName = "Give Item (Pop Frog)"
+Description = "Gives the player an item (Pop Frog)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_b65hp"]
+script = ExtResource("3")
+ItemScene = ExtResource("9")
+Id = "give_item_branches"
+TricksId = "item_branches"
+Morality = 1
+DisplayName = "Give Item (Trine Bean)"
+Description = "Gives the player an item (Trine Bean)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_so3nt"]
+script = ExtResource("3")
+ItemScene = ExtResource("10")
+Id = "give_item_branch_cham"
+TricksId = "item_branch_cham"
+Morality = 1
+DisplayName = "Give Item (Sprout Pod)"
+Description = "Gives the player an item (Sprout Pod)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_jrdgn"]
+script = ExtResource("3")
+ItemScene = ExtResource("11")
+Id = "give_item_bomb_cloudy"
+TricksId = "item_bomb_cloudy"
+Morality = 1
+DisplayName = "Give Item (Cloud Bomb)"
+Description = "Gives the player an item (Cloud Bomb)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_0fqud"]
+script = ExtResource("3")
+ItemScene = ExtResource("12")
+Id = "give_item_grenade_foam"
+TricksId = "item_grenade_foam"
+Morality = 1
+DisplayName = "Give Item (Foam Jar)"
+Description = "Gives the player an item (Foam Jar)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_f4yas"]
+script = ExtResource("3")
+ItemScene = ExtResource("13")
+Id = "give_item_grenade_sticky"
+TricksId = "item_grenade_sticky"
+Morality = 1
+DisplayName = "Give Item (Boom Stick)"
+Description = "Gives the player an item (Boom Stick)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_iqsow"]
+script = ExtResource("3")
+ItemScene = ExtResource("14")
+Id = "give_item_bomb_tasty"
+TricksId = "item_bomb_tasty"
+Morality = 1
+DisplayName = "Give Item (Cheese Bomb)"
+Description = "Gives the player an item (Cheese Bomb)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_bqya3"]
+script = ExtResource("3")
+ItemScene = ExtResource("15")
+Id = "give_item_splash"
+TricksId = "item_splash"
+Morality = 1
+DisplayName = "Give Item (Splash Berry)"
+Description = "Gives the player an item (Splash Berry)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_gn1hx"]
+script = ExtResource("3")
+ItemScene = ExtResource("16")
+Id = "give_item_gun_flare"
+TricksId = "item_gun_flare"
+Morality = 1
+DisplayName = "Give Item (Flare Gun)"
+Description = "Gives the player an item (Flare Gun)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_2bvq4"]
+script = ExtResource("3")
+ItemScene = ExtResource("17")
+Id = "give_item_gun_foam"
+TricksId = "item_gun_foam"
+Morality = 1
+DisplayName = "Give Item (Foam Gun)"
+Description = "Gives the player an item (Foam Gun)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_0plc3"]
+script = ExtResource("3")
+ItemScene = ExtResource("18")
+Id = "give_item_mine"
+TricksId = "item_mine"
+Morality = 2
+DisplayName = "Give Item (Mine)"
+Description = "Gives the player an item (Mine)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_aowpt"]
+script = ExtResource("3")
+ItemScene = ExtResource("19")
+Id = "give_item_gun_laser"
+TricksId = "item_gun_laser"
+Morality = 1
+DisplayName = "Give Item (Beam Blaster)"
+Description = "Gives the player an item (Beam Blaster)"
+Price = 25
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_7yt47"]
+script = ExtResource("3")
+ItemScene = ExtResource("20")
+Id = "give_item_chunk"
+TricksId = "item_chunk"
+Morality = 1
+DisplayName = "Give Item (Clod)"
+Description = "Gives the player an item (Clod)"
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_act8e"]
+script = ExtResource("3")
+ItemScene = ExtResource("21")
+Id = "give_item_chunk_cloud"
+TricksId = "item_chunk_cloud"
+Morality = 1
+DisplayName = "Give Item (Cloud Bit)"
+Description = "Gives the player an item (Cloud Bit)"
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_1d4o6"]
+script = ExtResource("3")
+ItemScene = ExtResource("22")
+Id = "give_item_chunk_cheese"
+TricksId = "item_chunk_cheese"
+Morality = 1
+DisplayName = "Give Item (Cheese Piece)"
+Description = "Gives the player an item (Cheese Piece)"
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_0v852"]
+script = ExtResource("3")
+ItemScene = ExtResource("23")
+Id = "give_item_chunk_explosive"
+TricksId = "item_chunk_explos"
+Morality = 1
+DisplayName = "Give Item (Pop Rock)"
+Description = "Gives the player an item (Pop Rock)"
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_s8kxp"]
+script = ExtResource("3")
+ItemScene = ExtResource("24")
+Id = "give_item_ham"
+TricksId = "item_ham"
+Morality = 1
+DisplayName = "Give Item (Ham)"
+Description = "Gives the player an item (Ham)"
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_dyrrv"]
+script = ExtResource("1")
+AllowedInHub = true
+AllowedWhileUnconscious = true
+Id = "bonk_random"
+TricksId = "bonk_random"
+Morality = 2
+DisplayName = "Bonk Random Player"
+Description = "Hits random player on the head"
+Price = 25
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_fw0sf"]
+script = ExtResource("1")
+AllowedWhileUnconscious = true
+Id = "dig_down_random"
+TricksId = "dig_down_random"
+Morality = 2
+DisplayName = "Dig Down At Random Player"
+Description = "Digs down at random player"
+Price = 25
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_a6wc4"]
+script = ExtResource("1")
+AllowedWhileUnconscious = true
+Id = "drop_all_random"
+TricksId = "drop_all_random"
+Morality = 2
+DisplayName = "Drop All Items Of Random Player"
+Description = "Drops all items of a random player"
+Price = 50
+Categories = PackedStringArray("Player Control")
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_xmkud"]
+script = ExtResource("1")
+AllowedWhileUnconscious = true
+Id = "spawn_bomb_random"
+TricksId = "spawn_bomb_random"
+Morality = 2
+DisplayName = "Spawn Bomb At Random Player"
+Description = "Spawns a bomb in front of a random player"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_nq5ma"]
+script = ExtResource("1")
+AllowedWhileUnconscious = true
+Id = "spawn_digging_mine_random"
+TricksId = "digging_mine_random"
+Morality = 2
+DisplayName = "Spawn Drill Trap At Random Player"
+Description = "Spawns drill trap under a random player"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_txm0o"]
+script = ExtResource("1")
+AllowedWhileUnconscious = true
+Id = "freeze_pop_random"
+TricksId = "freeze_pop_random"
+Morality = 2
+DisplayName = "Freeze Pop For Random Player"
+Description = "Apply freeze pop effect to a random player"
+Price = 25
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_cipyp"]
+script = ExtResource("3")
+ItemScene = ExtResource("25")
+Id = "give_item_teleporter"
+TricksId = "item_teleporter"
+Morality = 1
+DisplayName = "Give Item (Long Range Warp)"
+Description = "Gives the player an item (Long Range Warp)"
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_nuguh"]
+script = ExtResource("3")
+ItemScene = ExtResource("26")
+Id = "give_item_extractor"
+TricksId = "item_extractor"
+Morality = 1
+DisplayName = "Give Item (Extractor)"
+Description = "Gives the player an item (Extractor)"
+Categories = PackedStringArray("Items")
+metadata/_custom_type_script = "uid://dmmjn6yed50nh"
+
+[sub_resource type="Resource" id="Resource_2jukf"]
+script = ExtResource("1")
+Id = "trigger_worm"
+TricksId = "trigger_worm"
+Morality = 2
+DisplayName = "Trigger Worm"
+Description = "Triggers the worm"
+Price = 100
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_l812g"]
+script = ExtResource("1")
+Id = "spawn_bats_kick"
+TricksId = "bats_kick"
+Morality = 2
+DisplayName = "Spawn 3 Kick-Bats"
+Description = "Spawns 3 Kick-Bats"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_chwkv"]
+script = ExtResource("1")
+Id = "spawn_bats_bomb"
+TricksId = "bats_bomb"
+Morality = 2
+DisplayName = "Spawn 3 Bomb-Bats"
+Description = "Spawns 3 Bomb-Bats"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[sub_resource type="Resource" id="Resource_j6cjg"]
+script = ExtResource("1")
+Id = "spawn_bats_eat"
+TricksId = "bats_eat"
+Morality = 2
+DisplayName = "Spawn 3 Bite-Bats"
+Description = "Spawns 3 Bite-Bats"
+Price = 50
+metadata/_custom_type_script = "uid://c1lsmmcnytm1r"
+
+[resource]
+script = ExtResource("27")
+Effects = [SubResource("Resource_cu4bl"), SubResource("Resource_xxwt6"), SubResource("Resource_3y8or"), SubResource("Resource_40naf"), SubResource("Resource_hf53r"), SubResource("Resource_t0js5"), SubResource("Resource_hoycg"), SubResource("Resource_g6nv7"), SubResource("Resource_5i7yk"), SubResource("Resource_clanv"), SubResource("Resource_umygb"), SubResource("Resource_w3lil"), SubResource("Resource_l7i8k"), SubResource("Resource_iia2b"), SubResource("Resource_hxmfe"), SubResource("Resource_0k6u5"), SubResource("Resource_0uye4"), SubResource("Resource_sineg"), SubResource("Resource_xc5dj"), SubResource("Resource_q0uqh"), SubResource("Resource_c6wjt"), SubResource("Resource_oltg0"), SubResource("Resource_n2ccd"), SubResource("Resource_dauek"), SubResource("Resource_7wmas"), SubResource("Resource_m3oya"), SubResource("Resource_eokuu"), SubResource("Resource_nhnr2"), SubResource("Resource_n2i8u"), SubResource("Resource_byf0g"), SubResource("Resource_q1g1x"), SubResource("Resource_vdxcc"), SubResource("Resource_b65hp"), SubResource("Resource_so3nt"), SubResource("Resource_jrdgn"), SubResource("Resource_0fqud"), SubResource("Resource_f4yas"), SubResource("Resource_iqsow"), SubResource("Resource_bqya3"), SubResource("Resource_gn1hx"), SubResource("Resource_2bvq4"), SubResource("Resource_0plc3"), SubResource("Resource_aowpt"), SubResource("Resource_7yt47"), SubResource("Resource_act8e"), SubResource("Resource_1d4o6"), SubResource("Resource_0v852"), SubResource("Resource_s8kxp"), SubResource("Resource_dyrrv"), SubResource("Resource_fw0sf"), SubResource("Resource_a6wc4"), SubResource("Resource_xmkud"), SubResource("Resource_nq5ma"), SubResource("Resource_txm0o"), SubResource("Resource_cipyp"), SubResource("Resource_nuguh"), SubResource("Resource_2jukf"), SubResource("Resource_l812g"), SubResource("Resource_chwkv"), SubResource("Resource_j6cjg")]
+metadata/_custom_type_script = "uid://oiprx3rfy7h2"

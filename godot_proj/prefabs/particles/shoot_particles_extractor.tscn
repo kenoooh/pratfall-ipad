@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://dp87lxovqwkwj"]
+
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_cf0l5"]
+offsets = PackedFloat32Array(0.10650887, 0.8550296, 1)
+colors = PackedColorArray(0.9999996, 0.94882244, 0.85127586, 1, 0.8189053, 0.5034057, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_bgtiq"]
+gradient = SubResource("Gradient_cf0l5")
+
+[sub_resource type="Curve" id="Curve_3ei2a"]
+_limits = [0.0, 8.0, 0.0, 1.0]
+_data = [Vector2(0, 8), 0.0, -1.1225972, 0, 0, Vector2(0.17930841, 0.9984169), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_wuh35"]
+curve = SubResource("Curve_3ei2a")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_fmpxd"]
+emission_shape = 1
+emission_sphere_radius = 0.2
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 0, 0)
+spread = 62.967
+initial_velocity_min = 2.0
+initial_velocity_max = 4.0
+damping_min = 0.5
+damping_max = 0.8
+scale_min = 0.03
+scale_max = 0.06
+scale_curve = SubResource("CurveTexture_wuh35")
+color = Color(1.5720325, 1.4856685, 1.3252788, 1)
+color_ramp = SubResource("GradientTexture1D_bgtiq")
+anim_offset_max = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cf0l5"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1.8247963, 1.8247963, 1.8247963, 1)
+albedo_texture = ExtResource("1")
+emission_energy_multiplier = 0.0
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_3ei2a"]
+material = SubResource("StandardMaterial3D_cf0l5")
+
+[node name="ShootParticles" type="GPUParticles3D" unique_id=992360868]
+transform = Transform3D(1, 0, 0, 0, -1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0)
+emitting = false
+amount = 20
+amount_ratio = 0.7
+lifetime = 0.7
+one_shot = true
+speed_scale = 0.8
+explosiveness = 1.0
+randomness = 0.3
+process_material = SubResource("ParticleProcessMaterial_fmpxd")
+draw_pass_1 = SubResource("QuadMesh_3ei2a")

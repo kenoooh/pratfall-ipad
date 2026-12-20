@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dln1oo2ksx60f"]
+
+[ext_resource type="PackedScene" uid="uid://cj7sht3mcv8eq" path="res://assets/models/character/customisations/axes/marshmallow_axe.glb" id="1"]
+
+[node name="AxeMarshmallow" type="Node3D" unique_id=711102452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03458196, 0)
+
+[node name="marshmallow_axe2" parent="." unique_id=1191649884 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.30028728, 0)

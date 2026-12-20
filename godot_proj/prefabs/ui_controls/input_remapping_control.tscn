@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://b2vkoi2s7qjll"]
+
+[ext_resource type="Script" uid="uid://gle826se04xd" path="res://scripts/ui/controls/InputRemappingControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="2"]
+[ext_resource type="Script" uid="uid://5t5pfubmhdh3" path="res://scripts/ui/controls/InputRemappingButton.cs" id="3"]
+[ext_resource type="PackedScene" uid="uid://dbblvv6wkg7p" path="res://prefabs/ui_controls/button_prompt_static.tscn" id="4"]
+
+[node name="InputRemappingControl" type="MarginContainer" unique_id=353249850 node_paths=PackedStringArray("ActionTitle", "ButtonKeyboard", "ButtonResetKeyboard", "ButtonGamepad", "ButtonResetGamepad", "RestoreButton", "ChangedRect", "ButtonPromptKeyboard", "ButtonPromptGamepad")]
+custom_minimum_size = Vector2(2200, 224)
+offset_right = 2200.0
+offset_bottom = 224.0
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 0
+script = ExtResource("1")
+ActionTitle = NodePath("MarginContainer/HBoxContainer2/TitleLabel")
+ButtonKeyboard = NodePath("MarginContainer/HBoxContainer2/KeyboardButton")
+ButtonResetKeyboard = NodePath("MarginContainer/HBoxContainer2/ResetKeyboardButton")
+ButtonGamepad = NodePath("MarginContainer/HBoxContainer2/GamepadButton")
+ButtonResetGamepad = NodePath("MarginContainer/HBoxContainer2/ResetGamepadButton")
+RestoreButton = NodePath("MarginContainer/HBoxContainer2/Restore")
+ChangedRect = NodePath("Changed")
+ButtonPromptKeyboard = NodePath("MarginContainer/HBoxContainer2/KeyboardButton/ButtonPromptStatic")
+ButtonPromptGamepad = NodePath("MarginContainer/HBoxContainer2/GamepadButton/ButtonPromptStatic")
+metadata/_custom_type_script = "uid://gle826se04xd"
+
+[node name="Panel" type="Panel" parent="." unique_id=363035218]
+layout_mode = 2
+theme_type_variation = &"options_rebinds"
+
+[node name="Background" type="ColorRect" parent="." unique_id=1358459811]
+layout_mode = 2
+color = Color(1, 1, 1, 0)
+
+[node name="Changed" type="Control" parent="." unique_id=1578912173]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="TextureRect" type="TextureRect" parent="Changed" unique_id=459840517]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 24.0
+offset_bottom = 24.0
+grow_vertical = 2
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1006505972]
+layout_mode = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer" unique_id=937416482]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/HBoxContainer2" unique_id=1202539095]
+custom_minimum_size = Vector2(1103.905, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 1
+text = "§Binding"
+vertical_alignment = 1
+
+[node name="Spacer3" type="Control" parent="MarginContainer/HBoxContainer2" unique_id=1336949132]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="KeyboardButton" type="Button" parent="MarginContainer/HBoxContainer2" unique_id=1306077461]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_type_variation = &"button_cosmetic"
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://5t5pfubmhdh3"
+
+[node name="ButtonPromptStatic" parent="MarginContainer/HBoxContainer2/KeyboardButton" unique_id=490506609 instance=ExtResource("4")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResetKeyboardButton" type="Button" parent="MarginContainer/HBoxContainer2" unique_id=365737504]
+auto_translate_mode = 2
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_vertical = 4
+text = "X"
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://5t5pfubmhdh3"
+
+[node name="Spacer2" type="Control" parent="MarginContainer/HBoxContainer2" unique_id=509813002]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="GamepadButton" type="Button" parent="MarginContainer/HBoxContainer2" unique_id=716774213]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_type_variation = &"button_cosmetic"
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://5t5pfubmhdh3"
+
+[node name="ButtonPromptStatic" parent="MarginContainer/HBoxContainer2/GamepadButton" unique_id=1162669549 instance=ExtResource("4")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+InputType = 1
+
+[node name="ResetGamepadButton" type="Button" parent="MarginContainer/HBoxContainer2" unique_id=362362375]
+auto_translate_mode = 2
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_vertical = 4
+text = "X"
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://5t5pfubmhdh3"
+
+[node name="Spacer" type="Control" parent="MarginContainer/HBoxContainer2" unique_id=1742905430]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Restore" type="Button" parent="MarginContainer/HBoxContainer2" unique_id=97744089]
+custom_minimum_size = Vector2(100, 92)
+layout_mode = 2
+size_flags_vertical = 4
+disabled = true
+text = "Restore"
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://5t5pfubmhdh3"

@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://t6cdumfppg7p"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+
+[resource]
+resource_name = "lunchbox_paper_material"
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+emission_enabled = true
+emission = Color(0.7622482, 6.0644747e-06, 0.30443907, 1)
+emission_energy_multiplier = 0.25
+emission_texture = ExtResource("1")

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bd7udlcpmhtwi"]
+
+[ext_resource type="PackedScene" uid="uid://huafmoj76m3u" path="res://assets/models/character/customisations/hat_magicalgirl.glb" id="1"]
+[ext_resource type="Script" uid="uid://ptqngnvacrxs" path="res://scripts/gameplay/components/BoneAttachmentSyncComponent.cs" id="2"]
+
+[node name="CustomizationHatMagic" type="Node3D" unique_id=242519552]
+physics_interpolation_mode = 1
+
+[node name="hat_magicalgirl" parent="." unique_id=1780305514 instance=ExtResource("1")]
+
+[node name="Skeleton3D" parent="hat_magicalgirl/armature_default_pc" parent_id_path=PackedInt32Array(1780305514, 1110927041) index="0" unique_id=150585008]
+bones/1/position = Vector3(-6.4231377e-15, 0.07516546, 1.1561862)
+bones/1/rotation = Quaternion(0.99872863, -7.812851e-08, -1.5478864e-06, 0.050409406)
+bones/1/scale = Vector3(1, 0.99999994, 1.0000252)
+bones/2/position = Vector3(0, 0, 0)
+bones/2/rotation = Quaternion(1.009742e-27, 7.1054274e-15, 0, 1)
+bones/2/scale = Vector3(1, 1, 1)
+bones/3/position = Vector3(0, 0, 0)
+bones/3/rotation = Quaternion(0.16609032, 1.1756558e-06, -3.1681105e-07, 0.98611057)
+bones/3/scale = Vector3(1, 0.99999744, 0.99997723)
+bones/4/position = Vector3(0, 0, 0)
+bones/4/rotation = Quaternion(1.009742e-27, 7.1054274e-15, 0, 1)
+bones/4/scale = Vector3(1, 1, 1)
+
+[node name="BoneAttachmentSyncComponent" type="BoneAttachment3D" parent="hat_magicalgirl/armature_default_pc/Skeleton3D" index="1" unique_id=108088057]
+transform = Transform3D(1, -1.4216089e-15, -7.152239e-07, -6.9591783e-07, -0.2307744, -0.97300696, -1.6505543e-07, 0.9730073, -0.23077449, -6.4231377e-15, 1.1561862, -0.07516546)
+bone_name = "ORG_jaw_lower"
+bone_idx = 3
+override_pose = true
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://ptqngnvacrxs"
+
+[node name="BoneAttachmentSyncComponent2" type="BoneAttachment3D" parent="hat_magicalgirl/armature_default_pc/Skeleton3D" index="2" unique_id=1003735429]
+transform = Transform3D(1, -2.0245463e-12, -3.0997942e-06, -3.08396e-06, 0.10069063, -0.9949428, 3.1211442e-07, 0.99491775, 0.10069324, -6.4231377e-15, 1.1561862, -0.07516546)
+bone_name = "ORG_jaw_upper"
+bone_idx = 4
+override_pose = true
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://ptqngnvacrxs"
+
+[node name="BoneAttachmentSyncComponent4" type="BoneAttachment3D" parent="hat_magicalgirl/armature_default_pc/Skeleton3D" index="3" unique_id=105819767]
+transform = Transform3D(1, -2.0245463e-12, -3.0997942e-06, -3.08396e-06, 0.10069063, -0.9949428, 3.1211442e-07, 0.99491775, 0.10069324, -6.4231377e-15, 1.1561862, -0.07516546)
+bone_name = "head"
+bone_idx = 1
+override_pose = true
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://ptqngnvacrxs"
+
+[editable path="hat_magicalgirl"]

@@ -1,0 +1,292 @@
+[gd_scene format=3 uid="uid://dj714oh0bv0q5"]
+
+[ext_resource type="Script" uid="uid://ch50rcqnb2j8a" path="res://scripts/game/GameController.cs" id="1"]
+[ext_resource type="Resource" uid="uid://4hm62eemcyox" path="res://data/cosmetics/player_colors.tres" id="2"]
+[ext_resource type="Resource" uid="uid://dvt4j85pvm6qi" path="res://data/cosmetics/nose_colors.tres" id="3"]
+[ext_resource type="Resource" uid="uid://d3dqx62otrtty" path="res://data/cosmetics/shirt_colors.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bmfp8yp6q1aco" path="res://data/cosmetics/pants_colors.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dh7p7pmjbngql" path="res://data/cosmetics/shoe_colors.tres" id="6"]
+[ext_resource type="Material" uid="uid://d1vatfqfmikq6" path="res://assets/models/grenades/material_leaf_02.tres" id="7"]
+[ext_resource type="Material" uid="uid://ckyeduf4gtx0w" path="res://assets/materials/skull_trail_material.tres" id="8"]
+[ext_resource type="Material" uid="uid://dhurb75cwui48" path="res://assets/models/sea_weed_material.tres" id="9"]
+[ext_resource type="Script" uid="uid://bemv3gvrh36vw" path="res://scripts/helper/NodeInstanceRegistry.cs" id="10"]
+[ext_resource type="PackedScene" uid="uid://dcqkaw73fq4lk" path="res://prefabs/preloader.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://c5flleqqfmeqt" path="res://prefabs/particles/bat_aggro_particles.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://b6awo8hlix6e2" path="res://prefabs/particles/bat_death_particles.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://dxm8aomru2bxm" path="res://prefabs/particles/bat_hit_particle_effect.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://cehinscuwxbl" path="res://prefabs/particles/bean_particles_armor.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://f82e2gfflvdq" path="res://prefabs/particles/bean_particles_auto_walk.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://dx7ophtbm8ms2" path="res://prefabs/particles/bean_particles_base.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://brb3ltvvvsr52" path="res://prefabs/particles/bean_particles_bouncy_player.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://bpdycq8a7j480" path="res://prefabs/particles/bean_particles_double_jump.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://den6tjujf6t1n" path="res://prefabs/particles/bean_particles_fast_pickaxe.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://bie52dlgoevk6" path="res://prefabs/particles/bean_particles_glow.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://cdsyc6idd170t" path="res://prefabs/particles/bean_particles_heal_over_time.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://y7pw8mmm27ss" path="res://prefabs/particles/bean_particles_huge_flares.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://cqxwksyepdlmx" path="res://prefabs/particles/bean_particles_knockback_resistance.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://dkm8do8qjgbp4" path="res://prefabs/particles/bean_particles_low_gravity.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://xhggd4ul1kod" path="res://prefabs/particles/bean_particles_poop_gold.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://do43nm5k3pqsd" path="res://prefabs/particles/bean_particles_strong_pickaxe.tscn" id="27"]
+[ext_resource type="PackedScene" uid="uid://d2obptj0tinj2" path="res://prefabs/particles/buff_auto_walk_particles.tscn" id="28"]
+[ext_resource type="PackedScene" uid="uid://csc6pk2yxyypn" path="res://prefabs/particles/buff_bouncy_player_particles.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://cxbe4j8osa32u" path="res://prefabs/particles/buff_double_jump_particles.tscn" id="30"]
+[ext_resource type="PackedScene" uid="uid://dilbjpws6l2db" path="res://prefabs/particles/buff_heal_over_time_particles.tscn" id="31"]
+[ext_resource type="PackedScene" uid="uid://lkl17o05verh" path="res://prefabs/particles/buff_low_gravity_particles.tscn" id="32"]
+[ext_resource type="PackedScene" uid="uid://dsboxnaungnj6" path="res://prefabs/particles/clod_burst.tscn" id="33"]
+[ext_resource type="PackedScene" uid="uid://mpje7ub6w8wv" path="res://prefabs/particles/cloud_bit_particles.tscn" id="34"]
+[ext_resource type="PackedScene" uid="uid://dwxci1f4orm1y" path="res://prefabs/particles/death_particles_extractor.tscn" id="35"]
+[ext_resource type="PackedScene" uid="uid://blxwqw11spk8v" path="res://prefabs/particles/double_jump_particles.tscn" id="36"]
+[ext_resource type="PackedScene" uid="uid://b8b8bn4533nwo" path="res://prefabs/particles/fuse_sparks.tscn" id="37"]
+[ext_resource type="PackedScene" uid="uid://b6ce48kfdw35" path="res://prefabs/particles/gpu_particles_pop.tscn" id="38"]
+[ext_resource type="PackedScene" uid="uid://ckwj84hnsrvj5" path="res://prefabs/particles/gpu_particles_pop_lava_bubble.tscn" id="39"]
+[ext_resource type="PackedScene" uid="uid://b7jiwj0uxwplp" path="res://prefabs/particles/gpu_particles_pop_lava_mine.tscn" id="40"]
+[ext_resource type="PackedScene" uid="uid://cibe5q3x0gisj" path="res://prefabs/particles/gpu_particles_pulse_lava_mine.tscn" id="41"]
+[ext_resource type="PackedScene" uid="uid://dp87lxovqwkwj" path="res://prefabs/particles/shoot_particles_extractor.tscn" id="42"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="43"]
+[ext_resource type="PackedScene" uid="uid://bdc8ek8vh68r6" path="res://prefabs/particles/sliding_effect_ice.tscn" id="44"]
+[ext_resource type="PackedScene" uid="uid://dlc5bal3o3mci" path="res://prefabs/particles/trash_coin.tscn" id="45"]
+[ext_resource type="PackedScene" uid="uid://4kjvwrye4jh2" path="res://prefabs/particles/trash_dust.tscn" id="46"]
+[ext_resource type="PackedScene" uid="uid://bg065wlry2isd" path="res://prefabs/chests/effects/imposter_light.tscn" id="47"]
+[ext_resource type="PackedScene" uid="uid://cjst1mw43es2u" path="res://prefabs/chests/effects/light_base.tscn" id="48"]
+[ext_resource type="PackedScene" uid="uid://bftm3l3oaxcei" path="res://prefabs/chests/effects/light_food_base.tscn" id="49"]
+[ext_resource type="PackedScene" uid="uid://cuwl7mffqneeg" path="res://prefabs/chests/effects/sparkes_base.tscn" id="50"]
+[ext_resource type="PackedScene" uid="uid://daiksrsrak6co" path="res://prefabs/chests/effects/sparkes_food_base.tscn" id="51"]
+[ext_resource type="PackedScene" uid="uid://csjjwsw28xwp8" path="res://prefabs/chests/effects/sparkles_chest_base.tscn" id="52"]
+[ext_resource type="PackedScene" uid="uid://dkqcxuhy68ugj" path="res://prefabs/chests/effects/sparkles_food_chest_base.tscn" id="53"]
+[ext_resource type="PackedScene" uid="uid://q4vqd6fm0u8c" path="res://prefabs/chests/effects/sparkles_food_chest_rare.tscn" id="54"]
+[ext_resource type="Script" uid="uid://c4f5lxm0ss3wj" path="res://scripts/audio/AudioManager.cs" id="55"]
+[ext_resource type="PackedScene" uid="uid://bks7eh7vsab2n" path="res://prefabs/audio/audio_player3D.tscn" id="56"]
+[ext_resource type="PackedScene" uid="uid://ding5ogwk7rqv" path="res://prefabs/audio/audio_player.tscn" id="57"]
+[ext_resource type="Script" uid="uid://cnl5j1e15lmvv" path="res://addons/tdd_shared_code/input/InputButtonMappingManager.cs" id="58"]
+[ext_resource type="Resource" uid="uid://ckwgmdjr6r343" path="res://data/input/input_mouse_keyboard.tres" id="59"]
+[ext_resource type="Resource" uid="uid://bdptm3fv0dpor" path="res://data/input/input_xbox.tres" id="60"]
+[ext_resource type="Resource" uid="uid://drsahk5oopdoo" path="res://data/input/input_dualsense.tres" id="61"]
+[ext_resource type="Resource" uid="uid://dxmi7eklx2ig4" path="res://data/input/input_dualshock.tres" id="62"]
+[ext_resource type="Resource" uid="uid://b3jc1vcuges66" path="res://data/input/input_switch2.tres" id="63"]
+[ext_resource type="Resource" uid="uid://b0t8vrbd7jm00" path="res://data/input/input_steamdeck.tres" id="64"]
+[ext_resource type="Script" uid="uid://bp5rtojije3b4" path="res://addons/tdd_shared_code/input/InputSourceButtonMapping.cs" id="65"]
+[ext_resource type="Script" uid="uid://bjl3y3bms751s" path="res://scripts/input/RepeatingInputManager.cs" id="66"]
+[ext_resource type="Script" uid="uid://dukq67kreexi4" path="res://addons/tdd_networking/Network.cs" id="67"]
+[ext_resource type="Script" uid="uid://d3xpigj407q4j" path="res://scripts/scenes/SceneManager.cs" id="68"]
+[ext_resource type="Script" uid="uid://ch7kj3dtw4bgb" path="res://scripts/ui/sounds/UISoundManager.cs" id="69"]
+[ext_resource type="PackedScene" uid="uid://cmsjkc6is2grk" path="res://prefabs/ui/ui_audio_stream_player.tscn" id="70"]
+[ext_resource type="AudioStream" uid="uid://do77ryn25x8ot" path="res://assets/audio/ui_sounds/ui_navigate.wav" id="71"]
+[ext_resource type="Script" uid="uid://b28ah4fovsfo8" path="res://scripts/ui/sounds/UISoundTypeMapping.cs" id="72"]
+[ext_resource type="AudioStream" uid="uid://bd0mcwprol141" path="res://assets/audio/ui_sounds/ui_select.wav" id="73"]
+[ext_resource type="AudioStream" uid="uid://dm3ssij1n8w3b" path="res://assets/audio/ui_sounds/ui_back.wav" id="74"]
+[ext_resource type="Script" uid="uid://bt3bx8olkken7" path="res://scripts/ui/base/UIViewControllerManager.cs" id="75"]
+[ext_resource type="Script" uid="uid://ffjyduux2p03" path="res://scripts/gameplay/crowdcontrol/CrowdControlManager.cs" id="76"]
+[ext_resource type="AudioStream" uid="uid://ccbgpibeuoy0d" path="res://assets/audio/kenney_impact-sounds/impactTin_medium_000.ogg" id="77"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="78"]
+[ext_resource type="Script" uid="uid://ceeya6j5u6s5x" path="res://scripts/gameplay/crowdcontrol/ChaosTricksManager.cs" id="79"]
+[ext_resource type="Script" uid="uid://3xek3l2bfgvm" path="res://scripts/gameplay/crowdcontrol/CrowdControlEffects.cs" id="80"]
+[ext_resource type="Script" uid="uid://d0dh5gsdi73qs" path="res://scripts/gameplay/manager/LiveSplitManager.cs" id="81"]
+[ext_resource type="Script" uid="uid://diqldic57qi4l" path="res://scripts/gameplay/manager/PlatformIconManager.cs" id="82"]
+[ext_resource type="Texture2D" uid="uid://5486r7splma0" path="res://assets/sprites/generic_console.svg" id="83"]
+[ext_resource type="Texture2D" uid="uid://csmoq8po3ycl8" path="res://assets/sprites/generic_pc.svg" id="84"]
+[ext_resource type="Texture2D" uid="uid://dhqqfwyskvqa0" path="res://assets/sprites/playstation_platform_icon.svg" id="85"]
+[ext_resource type="Texture2D" uid="uid://bjeos01xn38x3" path="res://assets/sprites/xbox_platform_icon.svg" id="86"]
+[ext_resource type="Texture2D" uid="uid://b740ks2arutr6" path="res://assets/sprites/nintendoswitch_platform_icon.svg" id="87"]
+[ext_resource type="PackedScene" uid="uid://br6cf3y2k45t1" path="res://scenes/core/loading_screen.tscn" id="88"]
+[ext_resource type="PackedScene" uid="uid://bpwkdeftbrc0k" path="res://prefabs/ui/dialog_ui.tscn" id="89"]
+[ext_resource type="PackedScene" uid="uid://bbaxdm1nd8dta" path="res://prefabs/ui/manage_player_ui.tscn" id="90"]
+[ext_resource type="PackedScene" uid="uid://f04mfn2mramf" path="res://prefabs/ui/toast_ui.tscn" id="91"]
+[ext_resource type="PackedScene" uid="uid://bt40ebjka7juv" path="res://prefabs/ui/input_listen_ui.tscn" id="92"]
+[ext_resource type="Script" uid="uid://buiqh8w2rgbxp" path="res://scripts/scenes/main_menu/MainMenuAmbienceAudio.cs" id="93"]
+[ext_resource type="PackedScene" uid="uid://cofi8tbuxgro3" path="res://prefabs/hub_ambience_audio.tscn" id="94"]
+[ext_resource type="Script" uid="uid://d3pr0yv8r7l2h" path="res://scripts/gameplay/manager/MusicManager.cs" id="95"]
+[ext_resource type="AudioStream" uid="uid://yk0rqqh6imqd" path="res://assets/audio/music/quirky_dog_kevin_macleod_chosic.mp3" id="96"]
+[ext_resource type="AudioStream" uid="uid://b44mh51yrcu7l" path="res://assets/audio/music/hidden_agenda_kevin_macleod_chosic.mp3" id="97"]
+[ext_resource type="AudioStream" uid="uid://cs2hlki5yu2o3" path="res://assets/audio/music/crystal_caverns_darren_curtis_chosic.mp3" id="98"]
+[ext_resource type="AudioStream" uid="uid://cs7okilh8apdb" path="res://assets/audio/music/intuit256_kevin_macleod_chosic.mp3" id="99"]
+[ext_resource type="AudioStream" uid="uid://cdmqmdu37wdwy" path="res://assets/audio/music/holiday_weasel_kevin_macleod_chosic.mp3" id="100"]
+[ext_resource type="AudioStream" uid="uid://cf2qtnnf56o26" path="res://assets/audio/music/silly_fun_kevin_macleod_chosic.mp3" id="101"]
+[ext_resource type="Script" uid="uid://bqu1mnoblr5hj" path="res://scripts/helper/SteamVoiceSettingsHelper.cs" id="102"]
+
+[sub_resource type="Resource" id="Resource_8asgt"]
+script = ExtResource("65")
+Entries = []
+
+[sub_resource type="Resource" id="Resource_c2vcp"]
+script = ExtResource("72")
+AudioStream = ExtResource("71")
+metadata/_custom_type_script = "uid://b28ah4fovsfo8"
+
+[sub_resource type="Resource" id="Resource_qmxbv"]
+script = ExtResource("72")
+SoundType = 1
+AudioStream = ExtResource("73")
+metadata/_custom_type_script = "uid://b28ah4fovsfo8"
+
+[sub_resource type="Resource" id="Resource_8q58r"]
+script = ExtResource("72")
+SoundType = 2
+AudioStream = ExtResource("74")
+metadata/_custom_type_script = "uid://b28ah4fovsfo8"
+
+[sub_resource type="Resource" id="Resource_8qagq"]
+script = ExtResource("78")
+AudioStreams = [ExtResource("77")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="GameController" type="Node" unique_id=1246329092]
+script = ExtResource("1")
+PlayerColorsConfig = ExtResource("2")
+NoseColorsConfig = ExtResource("3")
+ShirtColorsConfig = ExtResource("4")
+PantsColorsConfig = ExtResource("5")
+ShoeColorsConfig = ExtResource("6")
+CompatibilityMaterialsWithAlphaHash = [ExtResource("7"), ExtResource("8"), ExtResource("9")]
+DemoUIControllerPath = "res://prefabs/ui/demo_endscreen_ui.tscn"
+
+[node name="NodeInstanceRegistry" type="Node" parent="." unique_id=734889950]
+script = ExtResource("10")
+metadata/_custom_type_script = "uid://bemv3gvrh36vw"
+
+[node name="Preloader" parent="." unique_id=1649854736 instance=ExtResource("11")]
+Prefabs = [ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15"), ExtResource("16"), ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20"), ExtResource("21"), ExtResource("22"), ExtResource("23"), ExtResource("24"), ExtResource("25"), ExtResource("26"), ExtResource("27"), ExtResource("28"), ExtResource("29"), ExtResource("30"), ExtResource("31"), ExtResource("32"), ExtResource("33"), ExtResource("34"), ExtResource("35"), ExtResource("36"), ExtResource("37"), ExtResource("38"), ExtResource("39"), ExtResource("40"), ExtResource("41"), ExtResource("42"), ExtResource("43"), ExtResource("44"), ExtResource("45"), ExtResource("46"), ExtResource("47"), ExtResource("48"), ExtResource("49"), ExtResource("50"), ExtResource("51"), ExtResource("52"), ExtResource("53"), ExtResource("54")]
+
+[node name="GlobalManager" type="Node" parent="." unique_id=152016468]
+
+[node name="AudioManager" type="Node" parent="GlobalManager" unique_id=517511030]
+script = ExtResource("55")
+AudioPlayer3D = ExtResource("56")
+AudioPlayer = ExtResource("57")
+
+[node name="InputButtonMappingManager" type="Node" parent="GlobalManager" unique_id=359906713]
+script = ExtResource("58")
+InputSourceButtonMappings = {
+1: ExtResource("59"),
+2: ExtResource("59"),
+3: ExtResource("60"),
+4: ExtResource("61"),
+5: ExtResource("62"),
+6: ExtResource("63"),
+7: ExtResource("64"),
+8: SubResource("Resource_8asgt")
+}
+metadata/_custom_type_script = "uid://cnl5j1e15lmvv"
+
+[node name="RepeatingInputManager" type="Node" parent="GlobalManager" unique_id=1033332036]
+script = ExtResource("66")
+metadata/_custom_type_script = "uid://bjl3y3bms751s"
+
+[node name="NetworkManager" type="Node" parent="GlobalManager" unique_id=1646262377 node_paths=PackedStringArray("GameRoot")]
+script = ExtResource("67")
+GameRoot = NodePath("../../World")
+
+[node name="SceneManager" type="Node" parent="GlobalManager" unique_id=701898806 node_paths=PackedStringArray("LoadingScreenManager", "World")]
+script = ExtResource("68")
+LoadingScreenManager = NodePath("../../LoadingScreen")
+World = NodePath("../../World")
+
+[node name="UISoundManager" type="Node" parent="GlobalManager" unique_id=2131747300]
+script = ExtResource("69")
+AudioPlayer = ExtResource("70")
+SoundMappings = [SubResource("Resource_c2vcp"), SubResource("Resource_qmxbv"), SubResource("Resource_8q58r")]
+metadata/_custom_type_script = "uid://ch7kj3dtw4bgb"
+
+[node name="UIViewControllerManager" type="Node" parent="GlobalManager" unique_id=331302215]
+script = ExtResource("75")
+
+[node name="CrowdControlManager" type="Node" parent="GlobalManager" unique_id=721100232]
+script = ExtResource("76")
+EffectTriggeredSound = SubResource("Resource_8qagq")
+CrowdControlEffectMappingPath = "res://data/crowdcontrol/effects.tres"
+metadata/_custom_type_script = "uid://ffjyduux2p03"
+
+[node name="ChaosTricksManager" type="Node" parent="GlobalManager" unique_id=1138529023]
+script = ExtResource("79")
+CrowdControlEffectMappingPath = "res://data/crowdcontrol/effects.tres"
+
+[node name="CrowdControlEffects" type="Node" parent="GlobalManager" unique_id=967789995]
+script = ExtResource("80")
+metadata/_custom_type_script = "uid://3xek3l2bfgvm"
+
+[node name="LiveSplitManager" type="Node" parent="GlobalManager" unique_id=590998313]
+script = ExtResource("81")
+metadata/_custom_type_script = "uid://d0dh5gsdi73qs"
+
+[node name="PlatformIconManager" type="Node" parent="GlobalManager" unique_id=1226747084]
+script = ExtResource("82")
+IconUnknown = ExtResource("83")
+IconDesktop = ExtResource("84")
+IconSteam = ExtResource("84")
+IconPlayStation5 = ExtResource("83")
+IconXbox = ExtResource("83")
+IconSwitch1 = ExtResource("83")
+IconSwitch2 = ExtResource("83")
+IconNativePlaystation5 = ExtResource("85")
+IconNativeXbox = ExtResource("86")
+IconNativeSwitch1 = ExtResource("87")
+IconNativeSwitch2 = ExtResource("87")
+
+[node name="World" type="Node3D" parent="." unique_id=1939237831]
+
+[node name="LoadingScreen" parent="." unique_id=1279030495 instance=ExtResource("88")]
+
+[node name="DialogUI" parent="." unique_id=1444934884 instance=ExtResource("89")]
+
+[node name="ManagePlayerUI" parent="." unique_id=866852308 instance=ExtResource("90")]
+
+[node name="ToastUI" parent="." unique_id=1877302029 instance=ExtResource("91")]
+
+[node name="InputListenUI" parent="." unique_id=1251593840 instance=ExtResource("92")]
+
+[node name="MainMenuAmbienceAudio" type="Node" parent="." unique_id=1431533269]
+script = ExtResource("93")
+MainMenuAudioPrefab = ExtResource("94")
+HalloweenAmbiencePath = "res://assets/audio/ambience/night_ambience.mp3"
+metadata/_custom_type_script = "uid://buiqh8w2rgbxp"
+
+[node name="MusicManager" type="Node" parent="." unique_id=262710044 node_paths=PackedStringArray("MusicPlayerArray")]
+script = ExtResource("95")
+MusicPlayerArray = [null, NodePath("MenuMusicPlayer"), NodePath("CaveMusicPlayerBiome1"), NodePath("CaveMusicPlayerBiome2"), NodePath("CaveMusicPlayerBiome3"), NodePath("CaveMusicPlayerBiome4"), NodePath("CaveMusicEndScreen")]
+SpookyMusicPath = "res://assets/audio/music/spook2_peri_tune_chosic.mp3"
+
+[node name="MenuMusicPlayer" type="AudioStreamPlayer" parent="MusicManager" unique_id=1282311030]
+stream = ExtResource("96")
+volume_db = -30.0
+bus = &"Music"
+
+[node name="CaveMusicPlayerBiome1" type="AudioStreamPlayer" parent="MusicManager" unique_id=1344225752]
+stream = ExtResource("97")
+volume_db = -12.0
+pitch_scale = 0.7
+bus = &"Music"
+
+[node name="CaveMusicPlayerBiome2" type="AudioStreamPlayer" parent="MusicManager" unique_id=1790195179]
+stream = ExtResource("98")
+volume_db = -22.0
+pitch_scale = 0.9
+bus = &"Music"
+
+[node name="CaveMusicPlayerBiome3" type="AudioStreamPlayer" parent="MusicManager" unique_id=2036527592]
+stream = ExtResource("99")
+volume_db = -10.0
+pitch_scale = 0.8
+bus = &"Music"
+
+[node name="CaveMusicPlayerBiome4" type="AudioStreamPlayer" parent="MusicManager" unique_id=1928909880]
+stream = ExtResource("100")
+volume_db = -12.0
+pitch_scale = 0.8
+bus = &"Music"
+
+[node name="CaveMusicEndScreen" type="AudioStreamPlayer" parent="MusicManager" unique_id=1794657251]
+stream = ExtResource("101")
+volume_db = -16.0
+bus = &"Music"
+
+[node name="SteamVoiceSettingsHelper" type="Node" parent="." unique_id=2096233408]
+script = ExtResource("102")
+SettingsTexturesPaths = {
+"de": "res://assets/sprites/settings_screenshots/settings_screenshot_de.png",
+"en": "res://assets/sprites/settings_screenshots/settings_screenshot_en.png",
+"ja": "res://assets/sprites/settings_screenshots/settings_screenshot_jp.png",
+"ko": "res://assets/sprites/settings_screenshots/settings_screenshot_kr.png",
+"pt_BR": "res://assets/sprites/settings_screenshots/settings_screenshot_pt-BR.png",
+"ru": "res://assets/sprites/settings_screenshots/settings_screenshot_ru.png",
+"zh_Hans": "res://assets/sprites/settings_screenshots/settings_screenshot_ch.png"
+}
+metadata/_custom_type_script = "uid://bqu1mnoblr5hj"

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://crby1j7ndbj2w"]
+
+[ext_resource type="Texture2D" uid="uid://4tpqrkgw4ncb" path="res://assets/sprites/achievements/fragile_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bq0u3nu8nhdgw" path="res://assets/icons/axe_pixel.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://ydbfyt2d42fo" path="res://assets/models/character/customisations/axes/axe_pixel.tscn" id="3"]
+[ext_resource type="Resource" uid="uid://bpt1avrn4d04i" path="res://data/stats/stats_progression_2.tres" id="4"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="5"]
+
+[resource]
+script = ExtResource("5")
+PersistentId = "COSMETIC_PICKAXE_PIXEL"
+ForceDisplayId = 4
+SlotType = 9
+Requirement = ExtResource("4")
+MeshScene = ExtResource("3")
+Texture = null
+Icon = ExtResource("2")
+Mask = null
+Emission = null
+Normal = null
+Name = "Pickaxe {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

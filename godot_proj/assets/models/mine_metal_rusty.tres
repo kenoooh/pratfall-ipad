@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://catwa5t05qcx8"]
+
+[ext_resource type="Texture2D" uid="uid://d1l5r0cav3wov" path="res://assets/models/grenades_painted_metal_rough.png" id="1"]
+
+[resource]
+resource_name = "metal_rusty"
+cull_mode = 2
+albedo_color = Color(0.36078337, 0.16470595, 0.039215773, 1)
+metallic = 0.5377644
+metallic_texture = ExtResource("1")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("1")
+roughness_texture_channel = 1

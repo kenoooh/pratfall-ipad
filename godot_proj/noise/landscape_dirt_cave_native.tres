@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="NoiseGraphResource_DirtCave" format=3 uid="uid://bdqtljiu77bsw"]
+
+[ext_resource type="Script" uid="uid://2t8jbgsctetd" path="res://scripts/gameplay/procedural/NoiseNodeResource_Master_DirtCave.cs" id="1"]
+[ext_resource type="Script" uid="uid://xek7iun20idx" path="res://scripts/gameplay/procedural/NoiseGraphResource_DirtCave.cs" id="2"]
+
+[sub_resource type="Curve" id="Curve_5p8pp"]
+_limits = [0.0, 1.0, 0.0, 300.0]
+_data = [Vector2(1e-05, 0), 0.0, 0.0, 0, 0, Vector2(243.84618, 0), 0.0, 0.0, 0, 0, Vector2(280.00003, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Curve" id="Curve_pln8q"]
+_limits = [0.0, 1.0, 0.0, 300.0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(106.538475, 0), 0.0, 0.0, 0, 0, Vector2(160.38463, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_p7rto"]
+seed = -435982391
+frequency = 0.0507
+fractal_octaves = 1
+fractal_lacunarity = 1.0
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_7f06f"]
+seed = -435982388
+frequency = 0.0405
+fractal_octaves = 1
+domain_warp_type = 2
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_he4nj"]
+seed = -435978266
+fractal_octaves = 1
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_16x8h"]
+seed = -435982377
+frequency = 0.0395
+fractal_octaves = 1
+
+[sub_resource type="Resource" id="Resource_bqe08"]
+script = ExtResource("1")
+NoiseA = SubResource("FastNoiseLite_p7rto")
+NoiseB = SubResource("FastNoiseLite_7f06f")
+NoiseC = SubResource("FastNoiseLite_he4nj")
+NoiseD = SubResource("FastNoiseLite_16x8h")
+CoordCurveY1 = SubResource("Curve_5p8pp")
+CoordCurveY2 = SubResource("Curve_pln8q")
+Id = "16b0229e-6c67-4950-bfdb-cd46e0b7487d"
+metadata/_custom_type_script = "uid://2t8jbgsctetd"
+
+[resource]
+script = ExtResource("2")
+Master = SubResource("Resource_bqe08")
+metadata/_custom_type_script = "uid://xek7iun20idx"

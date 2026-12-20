@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://cw7bsu5g4ch1m"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Resource" uid="uid://b0g0lja5s2qwq" path="res://data/gameplay_tags/stats_gameplay_win_treasure.tres" id="2"]
+[ext_resource type="Script" uid="uid://73ajxf8fq154" path="res://scripts/stats/StatsRuntimeBehavior_Bool.cs" id="3"]
+[ext_resource type="Texture2D" uid="uid://2tbqo0hdmo8p" path="res://assets/sprites/achievements/digging_for_treasures.png" id="4"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_mjgt6"]
+script = ExtResource("1")
+SteamAchievementId = "FINISH_TREASURE"
+Ps5TrophyId = 34
+GdkAchievementId = "34"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_onf0q"]
+script = ExtResource("3")
+EventTag = ExtResource("2")
+ToDisqualify = []
+IsSpecificEntity = false
+metadata/_custom_type_script = "uid://73ajxf8fq154"
+
+[resource]
+script = ExtResource("5")
+PersistentId = "ID_STATS_FINISH_TREASURE"
+Name = "Digging for treasure"
+Description = "Finish a run with treasure"
+Icon = ExtResource("4")
+BehaviorType = SubResource("Resource_onf0q")
+Achievement = SubResource("Resource_mjgt6")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

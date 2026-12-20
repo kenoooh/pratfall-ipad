@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://duuokn8dvwc24"]
+
+[ext_resource type="PackedScene" uid="uid://dvf41gduclksm" path="res://assets/models/character/customisations/axes/mjolnir_axe.glb" id="1"]
+
+[node name="AxeMjolnir" type="Node3D" unique_id=711102452]
+
+[node name="mjolnir_axe2" parent="." unique_id=2104153935 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.30517474, 0)

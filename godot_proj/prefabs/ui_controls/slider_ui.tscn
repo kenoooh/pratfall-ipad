@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://dj7g2meb0pr56"]
+
+[ext_resource type="Script" uid="uid://dtyy8h5dp6a3n" path="res://scripts/ui/controls/SliderUIControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cgq2vy3pofvs4" path="res://assets/sprites/refresh.svg" id="3"]
+
+[node name="SliderUI" type="MarginContainer" unique_id=1943738740 node_paths=PackedStringArray("Title", "Value", "Slider", "BackgroundRect", "ChangedControl", "ShowGamepadControl", "ShowKeyboardControl")]
+texture_filter = 4
+custom_minimum_size = Vector2(0, 112)
+offset_right = 1567.0
+offset_bottom = 112.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+focus_mode = 2
+script = ExtResource("1")
+Title = NodePath("MarginContainer/HBoxContainer/TitleLabel")
+Value = NodePath("MarginContainer/HBoxContainer/ValueEdit")
+Slider = NodePath("MarginContainer/HBoxContainer/HSlider")
+BackgroundRect = NodePath("Panel")
+ChangedControl = NodePath("MarginContainer/HBoxContainer/ChangeContainer")
+ShowGamepadControl = NodePath("MarginContainer/HBoxContainer/ChangeContainer/ChangeMarker")
+ShowKeyboardControl = NodePath("MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton")
+metadata/_custom_type_script = "uid://dtyy8h5dp6a3n"
+
+[node name="Panel" type="Panel" parent="." unique_id=1007762]
+visible = false
+layout_mode = 2
+theme_type_variation = &"options_focus"
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=715126455]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=516009958]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ChangeContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=238437777]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+
+[node name="ChangeMarker" type="TextureRect" parent="MarginContainer/HBoxContainer/ChangeContainer" unique_id=895013186]
+visible = false
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="ChangeResetButton" type="Button" parent="MarginContainer/HBoxContainer/ChangeContainer" unique_id=1332247769]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+focus_mode = 0
+focus_behavior_recursive = 1
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("3")
+icon_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1920982372]
+custom_minimum_size = Vector2(100, 92)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "§Slider Options"
+vertical_alignment = 1
+
+[node name="ValueEdit" type="LineEdit" parent="MarginContainer/HBoxContainer" unique_id=1525043177]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+focus_mode = 1
+alignment = 1
+emoji_menu_enabled = false
+caret_blink = true
+
+[node name="HSlider" type="HSlider" parent="MarginContainer/HBoxContainer" unique_id=856007219]
+custom_minimum_size = Vector2(500, 92)
+layout_mode = 2
+size_flags_vertical = 1
+focus_mode = 1
+scrollable = false
+
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton" to="." method="ApplyDefaultValue"]
+[connection signal="focus_exited" from="MarginContainer/HBoxContainer/ValueEdit" to="." method="OnValueEditLostFocus"]
+[connection signal="text_submitted" from="MarginContainer/HBoxContainer/ValueEdit" to="." method="OnValueEditEnded"]
+[connection signal="drag_ended" from="MarginContainer/HBoxContainer/HSlider" to="." method="OnSliderDragEnded"]
+[connection signal="value_changed" from="MarginContainer/HBoxContainer/HSlider" to="." method="OnSliderValueChanged"]

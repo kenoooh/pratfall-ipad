@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b0nmcthfaemty"]
+
+[ext_resource type="PackedScene" uid="uid://dlrtwg3hxt1qf" path="res://prefabs/interactable_material_chunk.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ddumiulx0hrfd" path="res://assets/icons/interactable_material_chunk_crystals.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://csxj6nhchvyvs" path="res://assets/textures/rubber_a.png" id="4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1r6r4"]
+resource_name = "rough_material"
+specular_mode = 1
+albedo_color = Color(0.27450982, 0.2784314, 0.27058825, 1)
+albedo_texture = ExtResource("3")
+backlight_enabled = true
+backlight = Color(0.6156863, 0.6313726, 0.81960785, 1)
+detail_enabled = true
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("4")
+uv2_scale = Vector3(2.845, 2.845, 2.845)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 128.00005
+
+[node name="InteractableMaterialChunk" unique_id=1255002759 instance=ExtResource("1")]
+
+[node name="IconComponent" parent="." index="4" unique_id=1314021892]
+Icon = ExtResource("2")
+
+[node name="clod" parent="clod" parent_id_path=PackedInt32Array(2014402211) index="0" unique_id=743605527]
+surface_material_override/0 = SubResource("StandardMaterial3D_1r6r4")
+
+[editable path="clod"]

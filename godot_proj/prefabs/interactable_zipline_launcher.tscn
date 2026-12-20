@@ -1,0 +1,177 @@
+[gd_scene format=3 uid="uid://dnd0otyn6dr0d"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://fqn130a8v5p4" path="res://data/localization/localized_strings/Zipline Launcher.tres" id="4"]
+[ext_resource type="Resource" uid="uid://caq2ovupceric" path="res://data/localization/localized_strings/Launch.tres" id="5"]
+[ext_resource type="Script" uid="uid://c4yu275whs2kp" path="res://scripts/ui/hud/ButtonPromptOptions.cs" id="6"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="7"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="8"]
+[ext_resource type="Texture2D" uid="uid://2x88jj3k8cn4" path="res://assets/icons/interactable_zipline_launcher.png" id="9"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="10"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="11"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="12"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="14"]
+[ext_resource type="Script" uid="uid://dkrdmy7kp51rp" path="res://scripts/gameplay/interaction/interactables/InteractableZiplineLauncherComponent.cs" id="15"]
+[ext_resource type="AudioStream" uid="uid://bvek0fjxp6ufm" path="res://assets/audio/items/zipline_shot.wav" id="16"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="17"]
+[ext_resource type="AudioStream" uid="uid://dbcsng3ed8vo6" path="res://assets/audio/items/zipline_shot_empty.wav" id="18"]
+[ext_resource type="AudioStream" uid="uid://dpxynrexulomg" path="res://assets/audio/items/zipline_shot_notarget.wav" id="19"]
+[ext_resource type="PackedScene" uid="uid://c2wui37boubqx" path="res://prefabs/zipline.tscn" id="20"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="21"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="22"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="23"]
+[ext_resource type="PackedScene" uid="uid://dtg436f641pq3" path="res://assets/models/zipline_launcher.glb" id="24"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="25"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_84geo"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_0vnph"]
+points = PackedVector3Array(-0.012361862, -0.09153852, -0.29201743, -0.019500248, -0.08516425, -0.29330057, -0.013054535, -0.08511839, -0.2996092, 0.012343504, -0.09153852, -0.29201743, -0.012361862, -0.09153852, -0.23235255, -0.10417963, 0.124269515, -0.25657135, -0.021847643, -0.063565105, -0.30169427, -0.019500248, -0.08516425, -0.23160407, -0.01540193, -0.063565105, -0.3077891, 0.013036184, -0.08511839, -0.2996092, 0.01948189, -0.08516425, -0.29330057, 0.012343504, -0.09153852, -0.23235255, -0.017710842, -0.03682985, 0.1607086, -0.10902835, 0.1499959, -0.25657135, -0.053595196, 0.11908756, -0.33917195, -0.10417963, 0.124269515, -0.011175454, 0.015383579, -0.063565105, -0.3077891, -0.0024527758, 0.1499959, -0.383386, 0.021829285, -0.063565105, -0.30169427, 0.05875265, 0.11771181, -0.32671502, 0.061215498, 0.115923345, -0.31575507, 0.0638515, 0.11601506, -0.29175013, 0.06608345, 0.11573993, -0.14889656, 0.01948189, -0.08516425, -0.23160407, 0.017692484, -0.03682985, 0.1607086, -0.017710842, 0.0581422, 0.1607086, -0.05877101, 0.11771181, 0.09863788, -0.10902835, 0.1499959, -0.011175454, -0.10271732, 0.16664237, -0.25657135, -0.053595196, 0.14779471, -0.33917195, -0.08755545, 0.31260857, -0.1488431, -0.006377928, 0.17255807, -0.38049898, -0.0005864054, 0.1728332, -0.38547105, 0.005166635, 0.14958318, -0.38295826, 0.05357685, 0.11908756, -0.33917195, 0.006994523, 0.17182434, -0.38504335, 0.061658032, 0.14972074, -0.32045984, 0.06648751, 0.15072963, -0.2964014, 0.0875371, 0.26569578, -0.1488431, 0.06608345, 0.11573993, -0.0055618286, 0.05875265, 0.11771181, 0.09863788, 0.017692484, 0.0581422, 0.1607086, -0.013323911, 0.15692046, 0.13002074, -0.026638642, 0.13385385, 0.13002074, -0.05877101, 0.14921631, 0.09863788, -0.07697294, 0.30976537, 0.0341613, -0.08755545, 0.31260857, -0.005615294, -0.082591295, 0.31109527, -0.1598565, -0.06046421, 0.34938675, -0.1598565, -0.046822384, 0.18393084, -0.32537845, -0.06510128, 0.35145035, -0.1488431, -0.0022411272, 0.19823858, -0.3672401, 0.0039737, 0.20103592, -0.3707152, 0.011419944, 0.19929332, -0.3707152, 0.05357685, 0.14779471, -0.33917195, 0.0875371, 0.31260857, -0.1488431, 0.0875371, 0.26569578, -0.03817436, 0.087517865, 0.26569578, -0.005615294, 0.07695458, 0.26849312, 0.0341613, 0.05875265, 0.14921631, 0.09863788, 0.026620291, 0.13385385, 0.13002074, 0.013305552, 0.15692046, 0.13002074, -0.014709257, 0.34397548, 0.05185762, -0.040145777, 0.32925504, 0.05185762, -0.05484586, 0.30380383, 0.05185762, -0.05634665, 0.34548882, 0.0341613, -0.06510128, 0.35145035, -0.005615294, -0.022136256, 0.3715362, -0.1598565, -0.018403515, 0.3576412, -0.18193679, -0.050285757, 0.33920625, -0.18193679, -0.023098305, 0.37694743, -0.047958106, -0.023098305, 0.37662643, -0.107462615, -0.022136256, 0.37332466, -0.15151624, 0.018385164, 0.3576412, -0.18193679, 0.047188856, 0.18315127, -0.32569924, 0.050267406, 0.33920625, -0.18193679, 0.060445853, 0.34938675, -0.1598565, 0.082572944, 0.31109527, -0.1598565, 0.06508293, 0.35145035, -0.1488431, 0.0875371, 0.31260857, -0.005615294, 0.07695458, 0.30976537, 0.0341613, 0.054827504, 0.30380383, 0.05185762, 0.04012742, 0.32925504, 0.05185762, 0.014690898, 0.34397548, 0.05185762, -0.020635463, 0.3660791, 0.0341613, -0.022540316, 0.37373737, 0.0065743327, -0.061560947, 0.35067075, 0.0065743327, 0.022117905, 0.3715362, -0.1598565, -0.02150131, 0.37685573, -0.0414356, 0.023079954, 0.37694743, -0.047958106, -0.02150131, 0.37465453, -0.0027282834, -0.02150131, 0.3763513, -0.11446628, 0.023079954, 0.37662643, -0.107462615, 0.022117905, 0.37332466, -0.15151624, 0.06508293, 0.35145035, -0.005615294, 0.056328304, 0.34548882, 0.0341613, 0.020617105, 0.3660791, 0.0341613, 0.022521965, 0.37373737, 0.0065743327, 0.021482952, 0.37685573, -0.0414356, 0.021482952, 0.37465453, -0.0027282834, 0.021482952, 0.3763513, -0.11446628, 0.061542593, 0.35067075, 0.0065743327)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_d7smp"]
+points = PackedVector3Array(-0.006220609, -0.088092536, 0.0711357, -0.037889153, -0.06964735, 0.07758814, -0.09918548, 0.13242914, -0.44314206, -0.07821245, 0.12347412, -0.44314206, 0.032750383, -0.06943329, 0.059800327, 0.037815377, -0.081206806, 0.14873952, 0.031152204, -0.082990676, 0.1454261, 0.02094844, -0.0853097, 0.16548097, 0.003712684, -0.071145795, 0.19608653, -0.12126494, 0.058826774, 0.22878474, -0.12559232, 0.06635469, 0.22878474, -0.104938924, 0.12939656, -0.35132542, -0.10835657, 0.15768869, -0.35132542, -0.101914674, 0.15508425, -0.44314206, -0.062673226, 0.15982933, -0.44314206, -0.059944026, 0.13717422, -0.44305485, 0.011383951, 0.11409098, -0.30467594, 0.03437315, -0.06857703, 0.067211926, 0.022792488, 0.13385622, -0.30467594, 0.12559232, 0.06635469, 0.22878474, 0.041872293, -0.07139554, 0.13391632, 0.12124035, 0.058826774, 0.22878474, 0.027587026, -0.083490156, 0.1687944, 0.01079385, -0.0697187, 0.19852799, -2.4586916e-05, 0.13385622, 0.44764495, -0.08858832, 0.10228178, 0.29714584, -0.082318544, 0.14670007, 0.28668243, -0.11568361, 0.16093533, 0.18091458, -0.08556408, 0.17477813, -0.35132542, -0.08367084, 0.16878435, -0.44314206, -0.004351966, 0.2763872, 0.22878474, 0.0043273717, 0.2763872, 0.22878474, 0.011383951, 0.15362148, -0.30467594, 0.12298605, 0.07381126, 0.22486097, 0.088563725, 0.10228178, 0.29714584, 0.016916111, 0.2263676, 0.29714584, -0.016940705, 0.2263676, 0.29714584, 0.009466141, 0.27039343, 0.22486097, 0.022571206, 0.2263676, 0.27552146, 0.09139128, 0.10716957, 0.27552146)
+
+[sub_resource type="Resource" id="Resource_o58jh"]
+script = ExtResource("6")
+LocalizedDescription = ExtResource("5")
+ActionName = "primary_action"
+metadata/_custom_type_script = "uid://c4yu275whs2kp"
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("12")
+Tags = [ExtResource("11")]
+
+[sub_resource type="Resource" id="Resource_igm3m"]
+script = ExtResource("17")
+AudioStreams = [ExtResource("16")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_opa4d"]
+script = ExtResource("17")
+AudioStreams = [ExtResource("18")]
+Volume = 0.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_reb8j"]
+script = ExtResource("17")
+AudioStreams = [ExtResource("19")]
+Volume = 0.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_0vnph"]
+script = ExtResource("23")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_d7smp"]
+script = ExtResource("23")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="ZiplineLauncher" type="RigidBody3D" unique_id=1335239812]
+collision_layer = 8
+collision_mask = 45
+physics_material_override = SubResource("PhysicsMaterial_84geo")
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=24140678]
+shape = SubResource("ConvexPolygonShape3D_0vnph")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=939394055]
+shape = SubResource("ConvexPolygonShape3D_d7smp")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=878750044]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=346848961 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+IsGun = true
+InteractableName = "Zipline Launcher"
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+HoldingButtonPrompts = [SubResource("Resource_o58jh")]
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=1660967258]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=2011545277]
+shape = SubResource("ConvexPolygonShape3D_0vnph")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=1845764037]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=924269669]
+transform = Transform3D(0.8746197, 0.4848096, 0, -0.4848096, 0.8746197, 0, 0, 0, 1, 0.016, 0.003, -0.239)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1547882157]
+script = ExtResource("7")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=229706257]
+script = ExtResource("8")
+Icon = ExtResource("9")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=1836922604]
+script = ExtResource("10")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=1326254463]
+script = ExtResource("13")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=56744879]
+script = ExtResource("14")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="InteractableZiplineLauncherComponent" type="Node" parent="." unique_id=1525334124 node_paths=PackedStringArray("Interactable", "AmmoLabel", "LineOrigin", "AmmoVisuals", "AmmoCollider")]
+script = ExtResource("15")
+Interactable = NodePath("../InteractableComponent")
+AmmoLabel = NodePath("../AmmoLabel")
+ShootAudio = SubResource("Resource_igm3m")
+EmptyAudio = SubResource("Resource_opa4d")
+NoTargetAudio = SubResource("Resource_reb8j")
+ZiplineScene = ExtResource("20")
+LineOrigin = NodePath("../LineOrigin")
+AmmoVisuals = NodePath("../zipline_launcher/zipline_ammo_01")
+AmmoCollider = NodePath("../CollisionShape3D2")
+metadata/_custom_type_script = "uid://dkrdmy7kp51rp"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=1833272717]
+script = ExtResource("21")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="AmmoLabel" type="Label3D" parent="." unique_id=1011374818]
+transform = Transform3D(-1, 0, -8.74228e-08, -6.18172e-08, 0.707107, 0.707107, 6.18172e-08, 0.707107, -0.707107, 0, 0.11583, -0.104414)
+visible = false
+text = "3"
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=2094010773 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("22")
+InteractableComponent = NodePath("../InteractableComponent")
+ActivationStrategy = SubResource("Resource_0vnph")
+ResetStrategy = SubResource("Resource_d7smp")
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="zipline_launcher" parent="." unique_id=1432555237 instance=ExtResource("24")]
+
+[node name="LineOrigin" type="Node3D" parent="." unique_id=849900469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1370723, 0.14118817)
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=541936885]
+script = ExtResource("25")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="zipline_launcher"]

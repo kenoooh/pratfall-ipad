@@ -1,0 +1,317 @@
+[gd_scene format=3 uid="uid://dwl8w4n35xqdk"]
+
+[ext_resource type="Texture2D" uid="uid://dkc6eomro7oye" path="res://assets/sprites/ui_journey_grass.svg" id="1"]
+[ext_resource type="Texture2D" uid="uid://db6pjunx3p03d" path="res://assets/sprites/ui_journey_border_left.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cvb21km1sx40t" path="res://assets/sprites/ui_journey_border_right.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c35k1u077qf0q" path="res://assets/sprites/ui_dotted_line.svg" id="4"]
+[ext_resource type="Script" uid="uid://xnvojqp1swoh" path="res://scripts/ui/controls/PlayerJourneyGraph.cs" id="5"]
+[ext_resource type="PackedScene" uid="uid://b7mrddnbuphmq" path="res://prefabs/ui_controls/player_face.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://c6c7elnnn0op2" path="res://prefabs/ui_controls/death_marker.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://cjxu288j6rvpw" path="res://prefabs/ui_controls/biome_marker.tscn" id="8"]
+[ext_resource type="AudioStream" uid="uid://ctrpq2ghymrlh" path="res://assets/audio/kenney_rpg-audio/footstep01.ogg" id="9"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="10"]
+[ext_resource type="AudioStream" uid="uid://bmch7wlswlcl0" path="res://assets/audio/player/catch_player.wav" id="11"]
+[ext_resource type="Resource" uid="uid://br68m24ey2uds" path="res://noise/biome_core.tres" id="12"]
+[ext_resource type="Texture2D" uid="uid://lw5oh5vd831g" path="res://assets/sprites/dogpark_icon.svg" id="13"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m804b"]
+bg_color = Color(0.17, 0.40799993, 0.85, 0.78431374)
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bpvnp"]
+content_margin_left = 16.0
+content_margin_top = 0.0
+content_margin_right = 4.0
+content_margin_bottom = 0.0
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 24
+corner_detail = 1
+
+[sub_resource type="Resource" id="Resource_m804b"]
+script = ExtResource("10")
+AudioStreams = [ExtResource("9")]
+UnitSize = 1.0
+Volume = -5.0
+BusName = &"UI"
+PanningStrength = 0.0
+Is1D = true
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_bl5n7"]
+script = ExtResource("10")
+AudioStreams = [ExtResource("11")]
+UnitSize = 1.0
+Volume = -3.0
+BusName = &"UI"
+PanningStrength = 0.0
+Is1D = true
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Curve" id="Curve_ocx3o"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.25, 0.09975588), 0.0, 0.0, 0, 0, Vector2(1, 1), 2.7602177, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_08fn8"]
+offsets = PackedFloat32Array(0.05, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4vg8m"]
+gradient = SubResource("Gradient_08fn8")
+fill_from = Vector2(1, 1)
+
+[node name="PlayerJourneyGraph" type="MarginContainer" unique_id=1592778485]
+offset_right = 800.0
+offset_bottom = 1056.0
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="Panel" type="Panel" parent="." unique_id=146071495]
+layout_mode = 2
+theme_type_variation = &"panel_darkbox"
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1463924677]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=559774344]
+custom_minimum_size = Vector2(768, 1024)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_type_variation = &"scrollcontainer_transparent"
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="Control" type="Control" parent="MarginContainer/ScrollContainer" unique_id=704017603]
+custom_minimum_size = Vector2(0, 500)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Control" unique_id=3971034]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 512.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="GrassTexture" type="TextureRect" parent="MarginContainer/ScrollContainer/Control/VBoxContainer" unique_id=785645942]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/Control" unique_id=1484247954]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 60
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/Control/MarginContainer" unique_id=1324488907]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/Control/MarginContainer/HBoxContainer" unique_id=544152987]
+self_modulate = Color(0.03137255, 0.09019608, 0.101960786, 1)
+texture_filter = 1
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("2")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="Control" type="Control" parent="MarginContainer/ScrollContainer/Control/MarginContainer/HBoxContainer" unique_id=744718954]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/ScrollContainer/Control/MarginContainer/HBoxContainer" unique_id=1756023620]
+self_modulate = Color(0.032, 0.09206666, 0.1, 1)
+texture_filter = 1
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("3")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="DepthBar" type="Control" parent="MarginContainer/ScrollContainer/Control" unique_id=288888508]
+custom_minimum_size = Vector2(10, 50)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -10.0
+offset_top = 10.0
+offset_bottom = 60.0
+grow_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Control/DepthBar" unique_id=1244536628]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer/ScrollContainer/Control/DepthBar/VBoxContainer" unique_id=365136860]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_m804b")
+
+[node name="Control" type="Control" parent="MarginContainer/ScrollContainer/Control/DepthBar/VBoxContainer" unique_id=1765921969]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/ScrollContainer/Control/DepthBar/VBoxContainer" unique_id=1925774942]
+visible = false
+layout_mode = 2
+color = Color(1, 1, 1, 0.47058824)
+
+[node name="DepthLine" type="Control" parent="MarginContainer/ScrollContainer/Control" unique_id=141679872]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(0, 15)
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/Control/DepthLine" unique_id=1316272610]
+self_modulate = Color(1, 1, 1, 0.78431374)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -3.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+stretch_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/Control/DepthLine" unique_id=1217093513]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/ScrollContainer/Control/DepthLine/MarginContainer" unique_id=2032822462]
+custom_minimum_size = Vector2(92, 40)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bpvnp")
+
+[node name="DepthText" type="Label" parent="MarginContainer/ScrollContainer/Control/DepthLine/MarginContainer/PanelContainer" unique_id=538534682]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "125m"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayerJourneyGraph" type="Control" parent="MarginContainer/ScrollContainer/Control" unique_id=882759752 node_paths=PackedStringArray("BiomeBackgroundParent", "ScrollContainer", "ScrollTargetWindow", "ScrollContent", "DepthText", "DepthMeterControl", "GrassTexture", "StartBiomeMarker", "DepthBarControl")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("5")
+BiomeBackgroundParent = NodePath("../VBoxContainer")
+ScrollContainer = NodePath("../..")
+ScrollTargetWindow = NodePath("../ScrollTargetWindow")
+ScrollContent = NodePath("..")
+DepthText = NodePath("../DepthLine/MarginContainer/PanelContainer/DepthText")
+DepthMeterControl = NodePath("../DepthLine")
+PlayerFaceScene = ExtResource("6")
+DeathMarkerScene = ExtResource("7")
+BiomeMarkerScene = ExtResource("8")
+GrassTexture = NodePath("../VBoxContainer/GrassTexture")
+DeathSound = SubResource("Resource_m804b")
+FlagpoleSound = SubResource("Resource_bl5n7")
+SlowdownCurve = SubResource("Curve_ocx3o")
+StartBiomeMarker = NodePath("../BiomeMarker")
+DepthBarControl = NodePath("../DepthBar")
+EndBiomeConfig = ExtResource("12")
+metadata/_custom_type_script = "uid://xnvojqp1swoh"
+
+[node name="ScrollTargetWindow" type="Control" parent="MarginContainer/ScrollContainer/Control" unique_id=345696415]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -50.0
+offset_right = 350.0
+offset_bottom = 350.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="BiomeMarker" parent="MarginContainer/ScrollContainer/Control" unique_id=139454017 instance=ExtResource("8")]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -64.0
+offset_right = 64.0
+grow_horizontal = 2
+
+[node name="NotReached" parent="MarginContainer/ScrollContainer/Control/BiomeMarker" index="1" unique_id=1471249277]
+texture = ExtResource("13")
+
+[node name="Reached" parent="MarginContainer/ScrollContainer/Control/BiomeMarker" index="2" unique_id=1185286981]
+texture = ExtResource("13")
+
+[node name="GradientOverlay" type="Control" parent="MarginContainer" unique_id=1873402519]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/GradientOverlay" unique_id=1355334108]
+self_modulate = Color(0.03137255, 0.09019608, 0.09803922, 1)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -200.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_4vg8m")
+
+[editable path="MarginContainer/ScrollContainer/Control/BiomeMarker"]

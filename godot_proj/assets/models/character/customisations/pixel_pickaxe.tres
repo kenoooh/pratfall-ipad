@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cjl1rq6xnkyye"]
+
+[ext_resource type="Texture2D" uid="uid://d2rdfdehtx042" path="res://assets/models/character/customisations/pixel_pickaxe.png" id="1"]
+
+[resource]
+resource_name = "pixel_pickaxe"
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+metallic_specular = 0.2
+texture_filter = 0

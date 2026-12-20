@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://rkmioknwvmpd"]
+
+[ext_resource type="PackedScene" uid="uid://cplahqo0bfuh5" path="res://assets/models/dogpark/FenceGrate01.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_int6s"]
+size = Vector3(1.5087891, 1.1794434, 0.15405273)
+
+[node name="FenceGrate01" type="StaticBody3D" unique_id=1600203698]
+
+[node name="FenceGrate01" parent="." unique_id=500898686 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=775735151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.74858356, 0.5892345, 0)
+shape = SubResource("BoxShape3D_int6s")

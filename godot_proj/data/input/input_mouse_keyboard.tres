@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="InputSourceButtonMapping" format=3 uid="uid://ckwgmdjr6r343"]
+
+[ext_resource type="Texture2D" uid="uid://nb64v3tqpdfi" path="res://assets/sprites/kenney_input-prompts/mouse_and_keyboard/Vector/mouse_scroll_up.svg" id="1"]
+[ext_resource type="Script" uid="uid://bx1kaih8amjrm" path="res://addons/tdd_shared_code/input/InputSourceButtonMappingEntry.cs" id="2"]
+[ext_resource type="Texture2D" uid="uid://bpf6vfj25w8h7" path="res://assets/sprites/kenney_input-prompts/mouse_and_keyboard/Vector/mouse_scroll_down.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://c03224r542b55" path="res://assets/sprites/kenney_input-prompts/mouse_and_keyboard/Vector/mouse_left.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://b661l3ubadh0t" path="res://assets/sprites/kenney_input-prompts/mouse_and_keyboard/Vector/mouse_right.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://cxsgyjfie8d8t" path="res://assets/sprites/kenney_input-prompts/mouse_and_keyboard/Vector/mouse_scroll.svg" id="6"]
+[ext_resource type="Texture2D" uid="uid://11r3yawtlw76" path="res://assets/sprites/kenney_input-prompts/mouse_and_keyboard/Vector/mouse_side_down.svg" id="7"]
+[ext_resource type="Texture2D" uid="uid://cfbakmwcrm43" path="res://assets/sprites/kenney_input-prompts/mouse_and_keyboard/Vector/mouse_side_up.svg" id="8"]
+[ext_resource type="Script" uid="uid://bp5rtojije3b4" path="res://addons/tdd_shared_code/input/InputSourceButtonMapping.cs" id="9"]
+
+[sub_resource type="InputEventMouseButton" id="InputEventMouseButton_1573f"]
+button_mask = 8
+position = Vector2(134, 18)
+global_position = Vector2(143, 66)
+button_index = 4
+pressed = true
+
+[sub_resource type="Resource" id="Resource_4wkpq"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventMouseButton_1573f")
+Icon = ExtResource("1")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventMouseButton" id="InputEventMouseButton_6tkww"]
+button_mask = 16
+position = Vector2(79, 21)
+global_position = Vector2(88, 69)
+button_index = 5
+pressed = true
+
+[sub_resource type="Resource" id="Resource_sbum3"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventMouseButton_6tkww")
+Icon = ExtResource("3")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventMouseButton" id="InputEventMouseButton_3mi2g"]
+button_mask = 1
+position = Vector2(315, 14)
+global_position = Vector2(324, 62)
+button_index = 1
+pressed = true
+
+[sub_resource type="Resource" id="Resource_jredg"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventMouseButton_3mi2g")
+Icon = ExtResource("4")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventMouseButton" id="InputEventMouseButton_8b21d"]
+button_mask = 2
+position = Vector2(137, 25)
+global_position = Vector2(146, 73)
+button_index = 2
+pressed = true
+
+[sub_resource type="Resource" id="Resource_arme1"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventMouseButton_8b21d")
+Icon = ExtResource("5")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventMouseButton" id="InputEventMouseButton_chsft"]
+button_mask = 4
+position = Vector2(386, 14)
+global_position = Vector2(395, 62)
+button_index = 3
+pressed = true
+
+[sub_resource type="Resource" id="Resource_7jxub"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventMouseButton_chsft")
+Icon = ExtResource("6")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventMouseButton" id="InputEventMouseButton_jredg"]
+button_mask = 128
+position = Vector2(102, 27)
+global_position = Vector2(111, 75)
+button_index = 8
+pressed = true
+
+[sub_resource type="Resource" id="Resource_8b21d"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventMouseButton_jredg")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventMouseButton" id="InputEventMouseButton_arme1"]
+button_mask = 256
+position = Vector2(157, 19)
+global_position = Vector2(166, 67)
+button_index = 9
+pressed = true
+
+[sub_resource type="Resource" id="Resource_chsft"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventMouseButton_arme1")
+Icon = ExtResource("8")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[resource]
+script = ExtResource("9")
+Entries = [SubResource("Resource_4wkpq"), SubResource("Resource_sbum3"), SubResource("Resource_jredg"), SubResource("Resource_arme1"), SubResource("Resource_7jxub"), SubResource("Resource_8b21d"), SubResource("Resource_chsft")]

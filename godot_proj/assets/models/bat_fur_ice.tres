@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dl3hpia55gunm"]
+
+[ext_resource type="Texture2D" uid="uid://cu40x4dg7syev" path="res://assets/models/bat_chomp_bat_chomp_fur_diff-BatFur_diff.png" id="1"]
+
+[resource]
+resource_name = "bat_fur_ice"
+transparency = 4
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1")
+roughness = 0.5

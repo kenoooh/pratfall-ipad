@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://blfufpthpsq12"]
+
+[ext_resource type="Script" uid="uid://btqpxepq5gbdy" path="res://scripts/ui/voice_control/PlayerVoiceUiController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://cnd66l50xpu07" path="res://assets/sprites/voice_mute.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://bnj2x3u7jjur7" path="res://assets/sprites/voice_on.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://bji2r1dfe33go" path="res://assets/sprites/burger_menue.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://dpeqs0dxuqx8d" path="res://assets/sprites/quit.svg" id="5"]
+
+[node name="PlayerVoiceUiController" type="MarginContainer" unique_id=1103923691 node_paths=PackedStringArray("NameLabel", "VolumeSlider", "VolumeSliderPlaceholder", "MuteButton", "KickButton", "ManageButton", "IsSpeakingIndicator", "PingLabel", "PlatformIcon")]
+auto_translate_mode = 2
+custom_minimum_size = Vector2(0, 190)
+offset_right = 736.0
+offset_bottom = 190.0
+mouse_filter = 0
+script = ExtResource("1")
+NameLabel = NodePath("PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/NameLabel")
+VolumeSlider = NodePath("PanelContainer/VBoxContainer/HBoxContainer1/VolumeSlider")
+VolumeSliderPlaceholder = NodePath("PanelContainer/VBoxContainer/HBoxContainer1/VolumeSliderPlaceholder")
+MuteButton = NodePath("PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/MuteButton")
+KickButton = NodePath("PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/KickButton")
+ManageButton = NodePath("PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/ManageButton")
+IsSpeakingIndicator = NodePath("PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/IsSpeakingIcon")
+PingLabel = NodePath("PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/PingLabel")
+MuteStateIcon = ExtResource("2")
+UnmuteStateIcon = ExtResource("3")
+PlatformIcon = NodePath("PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/PlatformIcon")
+metadata/_custom_type_script = "uid://btqpxepq5gbdy"
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1417657131]
+custom_minimum_size = Vector2(400, 190)
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1267592289]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/VBoxContainer" unique_id=377948559]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer/MarginContainer" unique_id=1482658158]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="IsSpeakingIcon" type="TextureRect" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1079226564]
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 3
+
+[node name="PlatformIcon" type="TextureRect" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1200858865]
+layout_mode = 2
+expand_mode = 3
+
+[node name="NameLabel" type="Label" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=550360364]
+custom_minimum_size = Vector2(600, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Name"
+vertical_alignment = 1
+
+[node name="PingLabel" type="Label" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1924141245]
+layout_mode = 2
+theme_type_variation = &"label_list"
+
+[node name="MuteButton" type="Button" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=551957870]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("2")
+icon_alignment = 1
+expand_icon = true
+
+[node name="ManageButton" type="Button" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1077744]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("4")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BlockButton" type="Button" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=2028338877]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+text = "Block"
+icon_alignment = 1
+expand_icon = true
+
+[node name="UnblockButton" type="Button" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=436992298]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+text = "Unblock"
+icon_alignment = 1
+expand_icon = true
+
+[node name="ReportButton" type="Button" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1000452822]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+text = "Report"
+icon_alignment = 1
+expand_icon = true
+
+[node name="KickButton" type="Button" parent="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1960313312]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("5")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HBoxContainer1" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=1223289063]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="VolumeSlider" type="HSlider" parent="PanelContainer/VBoxContainer/HBoxContainer1" unique_id=394371860]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+
+[node name="VolumeSliderPlaceholder" type="Control" parent="PanelContainer/VBoxContainer/HBoxContainer1" unique_id=1533481665]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/MuteButton" to="." method="OnMuteButtonPressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/ManageButton" to="." method="OnManageButtonPressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/BlockButton" to="." method="OnBlockButtonPressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/UnblockButton" to="." method="OnUnblockButtonPressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/ReportButton" to="." method="OnReportButtonPressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/KickButton" to="." method="OnKickButtonPressed"]
+[connection signal="value_changed" from="PanelContainer/VBoxContainer/HBoxContainer1/VolumeSlider" to="." method="OnVolumeSliderChanged"]

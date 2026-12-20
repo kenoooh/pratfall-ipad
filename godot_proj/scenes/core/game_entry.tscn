@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://0e5pd1ex5pkn"]
+
+[ext_resource type="Script" uid="uid://b57vsx8ui5xw3" path="res://scripts/game/GameEntry.cs" id="1"]
+[ext_resource type="Script" uid="uid://dcitt1y10cwax" path="res://addons/tdd_shared_code/performance/DynamicResolutionManager.cs" id="2"]
+
+[node name="GameEntry" type="Node" unique_id=484944176]
+script = ExtResource("1")
+AnalyticsApiKey = "g5f7E4hjMUpc2MT4WLNaPJwdiEBJgoJO"
+EosProductId = "955fa707d12f4a308c2d94ac0c303533"
+EosSandboxId = "fa11a433e83740acbd8528545665e731"
+EosDeploymentId = "b6c08c04d0d9490fbdf188b3ca2cc1db"
+EosClientId = "xyza78914KNGO7lt39ntoRlPhhueexri"
+EosClientSecret = "Q/p/esFGgqpYhYtpHllUz4ukYIXgRVMUSlBKe9/FNUM"
+
+[node name="DynamicResolutionManager" type="Node" parent="." unique_id=851020453]
+script = ExtResource("2")
+RiseThreshold = 0.9
+UpCooldown = 1.0
+DownSamples = 2
+MultiStepDropFactor = 1.25
+OutlierFactor = 3.0
+SkipPipelineCompileFrames = true
+metadata/_custom_type_script = "uid://dcitt1y10cwax"

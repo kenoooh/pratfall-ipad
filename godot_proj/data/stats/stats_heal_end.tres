@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://uxnvpcfs0gs"]
+
+[ext_resource type="Script" uid="uid://o65bl2g5x6hh" path="res://scripts/stats/StatsRuntimeBehavior_Heal.cs" id="1"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="2"]
+
+[sub_resource type="Resource" id="Resource_rnrny"]
+script = ExtResource("1")
+MinTotalValue = 500.0
+metadata/_custom_type_script = "uid://o65bl2g5x6hh"
+
+[resource]
+script = ExtResource("2")
+PersistentId = "ID_STATS_HEAL_END"
+Icon = null
+BehaviorType = SubResource("Resource_rnrny")
+LoadFromSavegame = false
+ShowToastOnUnlock = false
+ShowProgressbarIfAvailable = false
+AllowProgressInCustomMode = true
+Achievement = null
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

@@ -1,0 +1,104 @@
+[gd_resource type="Resource" script_class="BiomeConfig" format=3 uid="uid://br68m24ey2uds"]
+
+[ext_resource type="PackedScene" uid="uid://hm4fjdidmxms" path="res://prefabs/particles_floaties.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://d4gyrovrivojt" path="res://assets/textures/texarrays/ice_01_aw_clutter.png" id="2"]
+[ext_resource type="Resource" uid="uid://ctmlos808q3pf" path="res://materials/14_material_carpet.tres" id="3"]
+[ext_resource type="Environment" uid="uid://bl7as7tos2ui8" path="res://environments/environment_core.tres" id="4"]
+[ext_resource type="Script" uid="uid://b525pc1pmgbgh" path="res://scripts/gameplay/procedural/Generators/Generator_VoxelFloor.cs" id="5"]
+[ext_resource type="Resource" uid="uid://bky8uc06uncgw" path="res://materials/2_material_rock_hard.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://c15vxp5isefmj" path="res://prefabs/core.tscn" id="7"]
+[ext_resource type="Script" uid="uid://qnhkhro4pybh" path="res://scripts/gameplay/procedural/Generators/ScenePositionMapping.cs" id="8"]
+[ext_resource type="PackedScene" uid="uid://bfkf31cv8ev61" path="res://prefabs/interactable_core_dog_podest.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://mixr7le8s30b" path="res://prefabs/interactable_core_camera.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://b1s057k3ppob" path="res://prefabs/core_hydrant.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://twhikwqyk745" path="res://prefabs/core_platforms.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://cw7stqsxvm31u" path="res://prefabs/core_podest.tscn" id="13"]
+[ext_resource type="Resource" uid="uid://c5txvsg1w3lnw" path="res://materials/1_material_crystals.tres" id="14"]
+[ext_resource type="Script" uid="uid://ldr15iyfhlyg" path="res://scripts/gameplay/procedural/Generators/Generator_SpawnCore.cs" id="15"]
+[ext_resource type="Resource" uid="uid://881fyaemnoue" path="res://noise/landscape_none.tres" id="16"]
+[ext_resource type="Script" uid="uid://dr06y8ehvo8jg" path="res://scripts/gameplay/procedural/Generators/BiomeConfig.cs" id="17"]
+
+[sub_resource type="Resource" id="Resource_scxbl"]
+script = ExtResource("5")
+Material = ExtResource("3")
+Depth = 20
+DepthRange = Vector2(-1, 1)
+NoiseGraph = null
+MaterialToPlaceAround = null
+RunForUninitializedChunks = true
+metadata/_custom_type_script = "uid://b525pc1pmgbgh"
+
+[sub_resource type="Resource" id="Resource_ql34x"]
+script = ExtResource("5")
+Material = ExtResource("6")
+Depth = 24
+DepthRange = Vector2(-1, 1)
+NoiseGraph = null
+MaterialToPlaceAround = null
+RunForUninitializedChunks = true
+metadata/_custom_type_script = "uid://b525pc1pmgbgh"
+
+[sub_resource type="Resource" id="Resource_styh0"]
+script = ExtResource("8")
+Scene = ExtResource("7")
+SceneOffset = Vector3(-17.5, 0, 0)
+metadata/_custom_type_script = "uid://qnhkhro4pybh"
+
+[sub_resource type="Resource" id="Resource_fqstn"]
+script = ExtResource("8")
+Scene = ExtResource("9")
+SceneOffset = Vector3(-16, 0, -2)
+metadata/_custom_type_script = "uid://qnhkhro4pybh"
+
+[sub_resource type="Resource" id="Resource_2umwv"]
+script = ExtResource("8")
+Scene = ExtResource("10")
+SceneOffset = Vector3(-12, 0, 2)
+metadata/_custom_type_script = "uid://qnhkhro4pybh"
+
+[sub_resource type="Resource" id="Resource_7kmyr"]
+script = ExtResource("8")
+Scene = ExtResource("11")
+SceneOffset = Vector3(12, 0, 0)
+metadata/_custom_type_script = "uid://qnhkhro4pybh"
+
+[sub_resource type="Resource" id="Resource_hquv4"]
+script = ExtResource("8")
+Scene = ExtResource("12")
+SceneOffset = Vector3(0, 0, 0.5)
+Networked = false
+metadata/_custom_type_script = "uid://qnhkhro4pybh"
+
+[sub_resource type="Resource" id="Resource_o6hy2"]
+script = ExtResource("8")
+Scene = ExtResource("13")
+SceneOffset = Vector3(-16, 0, -2)
+Networked = false
+metadata/_custom_type_script = "uid://qnhkhro4pybh"
+
+[sub_resource type="Resource" id="Resource_vwmkp"]
+script = ExtResource("15")
+CoreScenes = [SubResource("Resource_styh0"), SubResource("Resource_fqstn"), SubResource("Resource_2umwv"), SubResource("Resource_7kmyr"), SubResource("Resource_hquv4"), SubResource("Resource_o6hy2")]
+Depth = 19.5
+Radius = 12
+Material = ExtResource("14")
+MaterialHard = ExtResource("6")
+RoomRadius = 23.0
+RunForUninitializedChunks = true
+metadata/_custom_type_script = "uid://ldr15iyfhlyg"
+
+[resource]
+script = ExtResource("17")
+Name = "End"
+Generators = [SubResource("Resource_scxbl"), SubResource("Resource_ql34x"), SubResource("Resource_vwmkp")]
+NoiseGraph = ExtResource("16")
+Environment = ExtResource("4")
+BackgroundTexture = ExtResource("2")
+BackgroundTextureColor = Color(0.58431375, 0.3882353, 0, 1)
+FlareLightColor = Color(1, 0.8392157, 0.47843137, 1)
+AmbientLight = Color(0.105882354, 0.09411765, 0.2901961, 1)
+AmbientParticlesScene = ExtResource("1")
+DefaultBiomeMaterial = ExtResource("3")
+AllowWormSpawn = false
+MusicType = 5
+metadata/_custom_type_script = "uid://dr06y8ehvo8jg"

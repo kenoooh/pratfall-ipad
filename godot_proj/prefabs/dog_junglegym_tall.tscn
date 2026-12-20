@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://257eyncck6vx"]
+
+[ext_resource type="PackedScene" uid="uid://d2r50ogqxthtx" path="res://assets/models/dogpark/junglegym_tall.glb" id="1"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_yko0r"]
+height = 3.36
+radius = 0.065
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y2oyo"]
+size = Vector3(1.0843964, 0.05834961, 1.0703125)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_olmq1"]
+size = Vector3(1, 0.09, 0.09)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5hue5"]
+size = Vector3(0.11752319, 3.752472, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yko0r"]
+size = Vector3(0.224, 0.249, 1)
+
+[node name="DogRamp" type="StaticBody3D" unique_id=212569359]
+
+[node name="junglegym_tall2" parent="." unique_id=352320227 instance=ExtResource("1")]
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=635952953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.47480914, 1.5697033, 0.44926357)
+shape = SubResource("CylinderShape3D_yko0r")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="." unique_id=444600651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.47474882, 1.5697033, -0.4511571)
+shape = SubResource("CylinderShape3D_yko0r")
+
+[node name="CollisionShape3D10" type="CollisionShape3D" parent="." unique_id=668555106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47680518, 1.5697033, 0.44926357)
+shape = SubResource("CylinderShape3D_yko0r")
+
+[node name="CollisionShape3D11" type="CollisionShape3D" parent="." unique_id=1645557074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4768655, 1.5697033, -0.4511571)
+shape = SubResource("CylinderShape3D_yko0r")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="." unique_id=155740319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00090789795, 3.258667, -0.00024414063)
+shape = SubResource("BoxShape3D_y2oyo")
+
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="." unique_id=1649718170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006011963, 2.157158, 0.45334637)
+shape = SubResource("BoxShape3D_olmq1")
+
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="." unique_id=264035586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006011963, 1.1389426, 0.45334637)
+shape = SubResource("BoxShape3D_olmq1")
+
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="." unique_id=772785309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006011963, 2.157158, -0.45347467)
+shape = SubResource("BoxShape3D_olmq1")
+
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="." unique_id=2116029476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006011963, 1.1389426, -0.45347467)
+shape = SubResource("BoxShape3D_olmq1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1449962873]
+transform = Transform3D(0.905517, 0.42431006, 0, -0.42431006, 0.905517, 0, 0, 0, 1, -1.3540766, 1.6596087, 0)
+shape = SubResource("BoxShape3D_5hue5")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=763246786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0283732, 0.47850752, 0)
+shape = SubResource("BoxShape3D_yko0r")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=252979206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.723898, 1.1255475, 0)
+shape = SubResource("BoxShape3D_yko0r")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=1767840095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4200402, 1.771762, 0)
+shape = SubResource("BoxShape3D_yko0r")
+
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="." unique_id=401567087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1144685, 2.4185154, 0)
+shape = SubResource("BoxShape3D_yko0r")
+
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="." unique_id=1718730233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8117747, 3.0650408, 0)
+shape = SubResource("BoxShape3D_yko0r")

@@ -1,0 +1,68 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://dnq7kvyhoqk4p"
+path="res://.godot/imported/cactus.glb-e7eff08017eaf6e23bc1bf328567aad4.scn"
+
+[deps]
+
+source_file="res://assets/models/environment/cactus.glb"
+dest_files=["res://.godot/imported/cactus.glb-e7eff08017eaf6e23bc1bf328567aad4.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="cactus"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"meshes": {
+"cactus_Icosphere": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/environment/cactus_Icosphere.res",
+"save_to_file/path": "uid://bng4m56h6xy4"
+},
+"cactus_Icosphere_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/environment/cactus_Icosphere_001.res",
+"save_to_file/path": "uid://ckxp568h0cfe1"
+},
+"cactus_Icosphere_002": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/environment/cactus_Icosphere_002.res",
+"save_to_file/path": "uid://c860tlopwr1i"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

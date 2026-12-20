@@ -1,0 +1,8 @@
+[gd_resource type="SphereMesh" format=3 uid="uid://0y27ef32afjy"]
+
+[ext_resource type="Material" uid="uid://brpc3hrfjej7h" path="res://shaders/air_horn_shockwave_material.tres" id="1"]
+
+[resource]
+material = ExtResource("1")
+radial_segments = 24
+rings = 12

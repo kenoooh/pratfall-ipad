@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ckyeduf4gtx0w"]
+
+[ext_resource type="Texture2D" uid="uid://dvkrpurf0hlrg" path="res://assets/textures/smoke_cartoon_atlas.png" id="1"]
+
+[resource]
+transparency = 3
+alpha_hash_scale = 2.0
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.34527993, 0.52, 0.1924, 1)
+albedo_texture = ExtResource("1")
+texture_repeat = false
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+proximity_fade_distance = 0.2
+stencil_flags = 2

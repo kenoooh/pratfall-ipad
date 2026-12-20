@@ -1,0 +1,183 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://c08genlj0ek7q"
+path="res://.godot/imported/grenades.glb-c0c759033d616dd626ec9b1d4c2eadcc.scn"
+
+[deps]
+
+source_file="res://assets/models/grenades.glb"
+dest_files=["res://.godot/imported/grenades.glb-c0c759033d616dd626ec9b1d4c2eadcc.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="grenades"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"Metal": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/grenades_Metal.tres",
+"use_external/path": "uid://rp2ego1rdd28"
+},
+"Rubber": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/grenades_Rubber.tres",
+"use_external/path": "uid://shx4naklcey"
+},
+"String": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/grenades_String.tres",
+"use_external/path": "uid://gm1yrvvtp22"
+},
+"TNT": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/grenades_TNT.tres",
+"use_external/path": "uid://bauthnq3dkfk7"
+},
+"Tape": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/grenades_Tape.tres",
+"use_external/path": "uid://2rul7idaomrs"
+},
+"Wood": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/grenades_Wood.tres",
+"use_external/path": "uid://cmnsyhswaqju3"
+}
+},
+"meshes": {
+"grenades_BlueBerry": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/grenades_BlueBerry.res",
+"save_to_file/path": "uid://br80hb82pf873"
+},
+"grenades_BouncyBomb": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/grenades_BouncyBomb.res",
+"save_to_file/path": "uid://2ntww5p8lpjg"
+},
+"grenades_Chestnut": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/grenades_Chestnut.res",
+"save_to_file/path": "uid://dfkx4fgqmci64"
+},
+"grenades_OakSeed": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/grenades_OakSeed.res",
+"save_to_file/path": "uid://dpqj8ofl3njbw"
+},
+"grenades_Shroom": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/grenades_Shroom.res",
+"save_to_file/path": "uid://brqtoxdgqdw3"
+},
+"grenades_StickyBomb": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/grenades_StickyBomb.res",
+"save_to_file/path": "uid://dbwfy2num8qfe"
+}
+},
+"nodes": {
+"PATH:BlueBerry/BlueBerry": {
+"physics/body_type": 1
+},
+"PATH:BlueBerry/StaticBody3D": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:BlueBerry/StaticBody3D/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:BouncyBomb/BouncyBomb": {
+"physics/body_type": 1
+},
+"PATH:BouncyBomb/StaticBody3D": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:BouncyBomb/StaticBody3D/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Chestnut/Chestnut": {
+"physics/body_type": 1
+},
+"PATH:Chestnut/StaticBody3D": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Chestnut/StaticBody3D/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:OakSeed/OakSeed": {
+"physics/body_type": 1
+},
+"PATH:OakSeed/StaticBody3D": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:OakSeed/StaticBody3D/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Shroom/Shroom": {
+"physics/body_type": 1
+},
+"PATH:Shroom/StaticBody3D": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Shroom/StaticBody3D/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:StickyBomb/StaticBody3D": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:StickyBomb/StaticBody3D/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:StickyBomb/StickyBomb": {
+"physics/body_type": 1
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

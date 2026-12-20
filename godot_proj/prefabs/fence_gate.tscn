@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dg81tcqo442ij"]
+
+[ext_resource type="PackedScene" uid="uid://dh5o75nkdglew" path="res://assets/models/dogpark/FenceGate01.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lkjm6"]
+size = Vector3(0.28027344, 1.6610718, 0.3017578)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iw7b8"]
+size = Vector3(1.3007813, 1.0786133, 0.1640625)
+
+[node name="FenceGate01" type="StaticBody3D" unique_id=1584572282]
+
+[node name="FenceGate01" parent="." unique_id=646727148 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1097197931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7347717, 0)
+shape = SubResource("BoxShape3D_lkjm6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1326327167]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4957746, 0.7347717, 0)
+shape = SubResource("BoxShape3D_lkjm6")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1882259540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7306552, 0.6665669, 0)
+shape = SubResource("BoxShape3D_iw7b8")

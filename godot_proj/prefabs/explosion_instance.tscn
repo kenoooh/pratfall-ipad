@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://ba3wto2u5exur"]
+
+[ext_resource type="Script" uid="uid://baf3cch3bt531" path="res://addons/tdd_shared_code/ecs/Node3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://bbljajtlaj7qi" path="res://scripts/gameplay/components/ExplosionInstanceComponent.cs" id="4"]
+[ext_resource type="AudioStream" uid="uid://cqhlljafpbeyc" path="res://assets/audio/items/explosion_big.wav" id="5"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://dvkrpurf0hlrg" path="res://assets/textures/smoke_cartoon_atlas.png" id="7"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_87kdw"]
+radius = 1.0
+height = 2.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4l88g"]
+shading_mode = 0
+albedo_color = Color(4.415934, 4.415934, 4.415934, 1)
+
+[sub_resource type="Resource" id="Resource_87kdw"]
+script = ExtResource("6")
+AudioStreams = [ExtResource("5")]
+Volume = 6.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Curve" id="Curve_r6t5t"]
+_data = [Vector2(0, 0), 0.0, 61.16329, 0, 0, Vector2(0.025196854, 1), 0.0, 0.0, 0, 0, Vector2(0.091338575, 0.3039558), -1.0896171, -1.0896171, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_77me4"]
+_data = [Vector2(0, 0), 0.0, 2.7369864, 0, 0, Vector2(0.2509225, 0.5015337), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_r6t5t"]
+curve = SubResource("Curve_77me4")
+
+[sub_resource type="Curve" id="Curve_87kdw"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0.26027393), 0.0, 0.0, 0, 0, Vector2(1, 1.5205479), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_4l88g"]
+width = 512
+curve = SubResource("Curve_87kdw")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_r58u0"]
+emission_shape = 2
+emission_sphere_radius = 1.0
+angle_min = -229.5
+angle_max = 213.60002
+direction = Vector3(1, 1, 1)
+initial_velocity_min = 0.099999994
+initial_velocity_max = 0.14999999
+angular_velocity_min = -5.000016
+angular_velocity_max = 4.999984
+gravity = Vector3(0, 0.02, 0)
+damping_min = 0.1
+damping_max = 0.2
+scale_min = 0.79999995
+scale_curve = SubResource("CurveTexture_4l88g")
+alpha_curve = SubResource("CurveTexture_r6t5t")
+anim_offset_max = 1.0
+collision_mode = 1
+collision_friction = 0.5
+collision_bounce = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_alofp"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("7")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_u4mon"]
+material = SubResource("StandardMaterial3D_alofp")
+
+[node name="ExplosionInstance" type="Node3D" unique_id=200005545]
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=735148441]
+script = ExtResource("2")
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1220078030]
+script = ExtResource("3")
+SyncVelocities = false
+IsStatic = true
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2019220195]
+visible = false
+mesh = SubResource("SphereMesh_87kdw")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_4l88g")
+
+[node name="ExplosionLight" type="OmniLight3D" parent="." unique_id=2070638838]
+visible = false
+light_energy = 10.0
+light_size = 1.0
+omni_range = 20.0
+omni_attenuation = 0.63
+
+[node name="ExplosionInstanceComponent" type="Node3D" parent="." unique_id=1545883092 node_paths=PackedStringArray("ExplosionVisuals", "ExplosionLight", "Particles")]
+script = ExtResource("4")
+ExplosionVisuals = NodePath("../MeshInstance3D")
+ExplosionLight = NodePath("../ExplosionLight")
+ExplosionSound = SubResource("Resource_87kdw")
+Particles = NodePath("../Particles")
+LightCurve = SubResource("Curve_r6t5t")
+metadata/_custom_type_script = "uid://bbljajtlaj7qi"
+
+[node name="Particles" type="GPUParticles3D" parent="." unique_id=605673525]
+emitting = false
+amount = 40
+one_shot = true
+explosiveness = 0.9
+randomness = 0.29
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_r58u0")
+draw_pass_1 = SubResource("QuadMesh_u4mon")

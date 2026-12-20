@@ -1,0 +1,99 @@
+[gd_resource type="Resource" format=3 uid="uid://cbs6x4htk1gtc"]
+
+[ext_resource type="Script" uid="uid://cilj04548s17u" path="res://addons/tdd_noise_graph/NoiseNodeResource_MasterSelect.cs" id="1"]
+[ext_resource type="Script" uid="uid://d3necwag68u7l" path="res://addons/tdd_noise_graph/NoiseNodeResource_Noise.cs" id="2"]
+[ext_resource type="Script" uid="uid://bfg3sy4yevufo" path="res://addons/tdd_noise_graph/NoiseNodeResource_Mask.cs" id="3"]
+[ext_resource type="Script" uid="uid://b47flxgej1xpw" path="res://addons/tdd_noise_graph/NoiseNodeResource_Combine.cs" id="4"]
+[ext_resource type="Script" uid="uid://0u05h5rw020n" path="res://scripts/gameplay/procedural/NoiseGraphResource.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_wjqt8"]
+script = ExtResource("1")
+ValidRange = Vector2(0.1, 1)
+TypeName = "Master Select"
+Position = Vector2(1380, 880)
+Id = "6671b6a0-a6ba-45a9-b44d-e6a7754cb0ed"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_r72j2"]
+noise_type = 3
+seed = -1295280319
+frequency = 0.1171
+fractal_octaves = 1
+
+[sub_resource type="Resource" id="Resource_orlan"]
+script = ExtResource("2")
+Noise = SubResource("FastNoiseLite_r72j2")
+TypeName = "Noise"
+Position = Vector2(260, 700)
+Id = "08a86047-dbec-43a6-8567-b29d3feafb99"
+
+[sub_resource type="Resource" id="Resource_aeu5d"]
+script = ExtResource("3")
+Min = 0.3
+TypeName = "Mask"
+Position = Vector2(1060, 840)
+Id = "7d909074-2883-4738-a807-7c43ebcdd198"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_dqla8"]
+seed = -1295280319
+frequency = 0.036
+fractal_octaves = 1
+
+[sub_resource type="Resource" id="Resource_73r5f"]
+script = ExtResource("2")
+Noise = SubResource("FastNoiseLite_dqla8")
+TypeName = "Noise"
+Position = Vector2(260, 1040)
+Id = "fa003758-9b71-4971-8004-65aaeea1e9ed"
+
+[sub_resource type="Resource" id="Resource_adp5p"]
+script = ExtResource("4")
+Operation = 2
+TypeName = "Combine"
+Position = Vector2(640, 860)
+Id = "578305e1-4d2c-4f26-a978-c83fe1c89ee7"
+
+[resource]
+script = ExtResource("5")
+Nodes = [SubResource("Resource_wjqt8"), SubResource("Resource_orlan"), SubResource("Resource_aeu5d"), SubResource("Resource_73r5f"), SubResource("Resource_adp5p")]
+Connections = [{
+"from": "@GraphNode@22763",
+"from_slot": "0",
+"to": "@GraphNode@22769",
+"to_slot": "1"
+}, {
+"from": "@GraphNode@23064",
+"from_slot": "0",
+"to": "@GraphNode@23070",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@22950",
+"from_slot": "0",
+"to": "@GraphNode@22944",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@23515",
+"from_slot": "0",
+"to": "@GraphNode@23509",
+"to_slot": "0"
+}, {
+"from": "7d909074-2883-4738-a807-7c43ebcdd198",
+"from_slot": "0",
+"to": "6671b6a0-a6ba-45a9-b44d-e6a7754cb0ed",
+"to_slot": "0"
+}, {
+"from": "08a86047-dbec-43a6-8567-b29d3feafb99",
+"from_slot": "0",
+"to": "578305e1-4d2c-4f26-a978-c83fe1c89ee7",
+"to_slot": "0"
+}, {
+"from": "fa003758-9b71-4971-8004-65aaeea1e9ed",
+"from_slot": "0",
+"to": "578305e1-4d2c-4f26-a978-c83fe1c89ee7",
+"to_slot": "1"
+}, {
+"from": "578305e1-4d2c-4f26-a978-c83fe1c89ee7",
+"from_slot": "0",
+"to": "7d909074-2883-4738-a807-7c43ebcdd198",
+"to_slot": "0"
+}]
+metadata/_custom_type_script = "uid://0u05h5rw020n"

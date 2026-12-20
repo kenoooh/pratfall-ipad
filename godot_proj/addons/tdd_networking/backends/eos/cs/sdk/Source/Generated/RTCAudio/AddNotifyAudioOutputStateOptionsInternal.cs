@@ -1,0 +1,26 @@
+using System;
+
+namespace Epic.OnlineServices.RTCAudio;
+
+internal struct AddNotifyAudioOutputStateOptionsInternal : ISettable<AddNotifyAudioOutputStateOptions>, IDisposable
+{
+	private int m_ApiVersion;
+
+	private nint m_LocalUserId;
+
+	private nint m_RoomName;
+
+	public void Set(ref AddNotifyAudioOutputStateOptions other)
+	{
+		Dispose();
+		m_ApiVersion = 1;
+		Helper.Set((Handle)other.LocalUserId, ref m_LocalUserId);
+		Helper.Set(other.RoomName, ref m_RoomName);
+	}
+
+	public void Dispose()
+	{
+		Helper.Dispose(ref m_LocalUserId);
+		Helper.Dispose(ref m_RoomName);
+	}
+}

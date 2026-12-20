@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b2vbc223gia3n"]
+
+[ext_resource type="Texture2D" uid="uid://bvykatyj2jm6m" path="res://assets/models/character/diggahChar02_pantsShoes_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bcvqumkqqcbf5" path="res://assets/models/character/diggahChar02_pantsShoes_rough.png" id="2"]
+
+[resource]
+resource_name = "pants_shoes"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 4
+backlight_enabled = true
+backlight = Color(0.25490198, 0.25490198, 0.25490198, 1)

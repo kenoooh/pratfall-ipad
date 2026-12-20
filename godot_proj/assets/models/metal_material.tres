@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bflog68x20kmo"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+
+[resource]
+resource_name = "metal_material"
+albedo_texture = ExtResource("1")
+metallic = 0.5
+roughness = 0.42592597
+backlight_enabled = true
+backlight = Color(0.53333336, 0.53333336, 0.53333336, 1)

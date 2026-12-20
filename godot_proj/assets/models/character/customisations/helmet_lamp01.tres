@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ds8pr6d557odq"]
+
+[ext_resource type="Texture2D" uid="uid://cwwj87705ij63" path="res://assets/models/character/customisations/helmet_lamp01.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://rufac0gneybu" path="res://assets/models/character/customisations/helmet_lamp01_ROUGH.png" id="2"]
+
+[resource]
+resource_name = "helmet_lamp01"
+cull_mode = 2
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+backlight_enabled = true
+backlight = Color(0.25490198, 0.25490198, 0.25490198, 1)

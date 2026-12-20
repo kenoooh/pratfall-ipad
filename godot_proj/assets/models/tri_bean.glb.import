@@ -1,0 +1,51 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://diuro0uqprkmi"
+path="res://.godot/imported/tri_bean.glb-992c2a3777bd1c85903eb4609d3670d0.scn"
+
+[deps]
+
+source_file="res://assets/models/tri_bean.glb"
+dest_files=["res://.godot/imported/tri_bean.glb-992c2a3777bd1c85903eb4609d3670d0.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="tri_bean"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"Bean_Rough": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/tri_bean_Bean_Rough.tres",
+"use_external/path": "uid://dobi8t20t0uj2"
+},
+"Bean_Shine": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/sprout_pod_Bean_Shine.tres",
+"use_external/path": "uid://cl43sp7ri5esk"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

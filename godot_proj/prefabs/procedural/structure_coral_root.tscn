@@ -1,0 +1,114 @@
+[gd_scene format=4 uid="uid://bqjcdh6ykxobb"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dkf26iss4chgw" path="res://scripts/gameplay/procedural/ChunkEntityComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://b07fs1v7i8734" path="res://scripts/gameplay/components/NetworkGroupComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://bahlinrvpwpxi" path="res://scripts/gameplay/components/HitPointsComponent.cs" id="4"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="5"]
+[ext_resource type="Resource" uid="uid://crbumhs3x051v" path="res://data/gameplay_tags/harvestable_stone.tres" id="6"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="7"]
+[ext_resource type="Script" uid="uid://ctaw0rhfejfp4" path="res://scripts/gameplay/components/DeathComponent.cs" id="8"]
+[ext_resource type="Script" uid="uid://muvwpxh0dcwi" path="res://scripts/gameplay/components/DestroyOnDeathComponent.cs" id="9"]
+[ext_resource type="Texture2D" uid="uid://b61nqrbp7nmmw" path="res://assets/textures/sea_cutouts_01.png" id="10"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="11"]
+[ext_resource type="PackedScene" uid="uid://cndhbj6cgkwmp" path="res://prefabs/food/interactable_food_buff_pickaxe_speed.tscn" id="12"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_o0c3o"]
+friction = 0.3
+rough = true
+
+[sub_resource type="Resource" id="Resource_4mms8"]
+script = ExtResource("7")
+Tags = [ExtResource("6")]
+metadata/_custom_type_script = "uid://dbevscd5ip5os"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x7b8g"]
+resource_name = "sea_weed_material"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(0.16754735, 0.32885522, 0.21706718, 1)
+albedo_texture = ExtResource("10")
+roughness = 0.5
+backlight_enabled = true
+backlight = Color(0.32708767, 0.660643, 0.61398315, 1)
+uv1_offset = Vector3(0.25, 0, 0)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8prnv"]
+_surfaces = [{
+"aabb": AABB(-0.125, -0.1228684, -5.9604645e-08, 0.25, 1, 1e-05),
+"format": 34359742465,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAAAAIABAACAAUABgAEAAUABgAFAAcACAAGAAcACAAHAAkA"),
+"name": "sea_weed_material",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 10,
+"vertex_data": PackedByteArray("AAAAvrKLID8AAECzAAAAPrKLYD8AAICzAAAAPrKLID8AAECzAAAAvrKLYD8AAICzAAAAvmUXwT4AAACzAAAAPmUXwT4AAACzAAAAvsouAj4AAICyAAAAPsouAj4AAICyAAAAvm2i+73///8kAAAAPm2i+73///+k")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ljvrf"]
+resource_name = "sea_weed_01_sea_weed_01"
+_surfaces = [{
+"aabb": AABB(-0.125, -0.1228684, -5.9604645e-08, 0.25, 1, 1e-05),
+"attribute_data": PackedByteArray("AAAAAPj/fz4AAIA+AAAAAAAAgD74/38+AAAAAAAAAAAAAAAAAgAAPwAAgD4CAAA/AAAAAAEAQD8AAIA+AQBAPwAAAAAAAIA/AACAPgAAgD8="),
+"format": 34359742487,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAAAAIABAACAAUABgAEAAUABgAFAAcACAAGAAcACAAHAAkA"),
+"material": SubResource("StandardMaterial3D_x7b8g"),
+"name": "sea_weed_material",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 10,
+"vertex_data": PackedByteArray("AAAAvrKLID8AAECzAAAAPrKLYD8AAICzAAAAPrKLID8AAECzAAAAvrKLYD8AAICzAAAAvmUXwT4AAACzAAAAPmUXwT4AAACzAAAAvsouAj4AAICyAAAAPsouAj4AAICyAAAAvm2i+73///8kAAAAPm2i+73///+k/3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+//3//f////7//f/9/////v/9//3////+//3//f////78=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_8prnv")
+
+[node name="StructureCoralRoot" type="StaticBody3D" unique_id=1213162467]
+physics_material_override = SubResource("PhysicsMaterial_o0c3o")
+script = ExtResource("1")
+
+[node name="ChunkEntityComponent" type="Node" parent="." unique_id=465088663]
+script = ExtResource("2")
+ForceNoNetwork = true
+metadata/_custom_type_script = "uid://dkf26iss4chgw"
+
+[node name="NetworkGroupComponent" type="Node3D" parent="." unique_id=318214985]
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://b07fs1v7i8734"
+
+[node name="HitPointsComponent" type="Node" parent="." unique_id=501570234]
+script = ExtResource("4")
+MaxHitPoints = 10
+StartHitPoints = 10
+TimeUntilDeath = 0.0
+IsNetworked = false
+metadata/_custom_type_script = "uid://bahlinrvpwpxi"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=505735714]
+script = ExtResource("5")
+Tags = SubResource("Resource_4mms8")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="DeathComponent" type="Node" parent="." unique_id=1760843054]
+script = ExtResource("8")
+CanResurrect = false
+IsNetworked = false
+metadata/_custom_type_script = "uid://ctaw0rhfejfp4"
+
+[node name="DestroyOnDeathComponent" type="Node" parent="." unique_id=1475277472 node_paths=PackedStringArray("DisableNodesOnDeath")]
+script = ExtResource("9")
+Delay = 0.0
+DisableNodesOnDeath = []
+metadata/_custom_type_script = "uid://muvwpxh0dcwi"
+
+[node name="SeaWeed01SeaWeed02" type="MeshInstance3D" parent="." unique_id=1310671240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.49015045, -5.9604645e-08, 2.0231287)
+mesh = SubResource("ArrayMesh_ljvrf")
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=638330272]
+script = ExtResource("11")
+Scene = ExtResource("12")
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"

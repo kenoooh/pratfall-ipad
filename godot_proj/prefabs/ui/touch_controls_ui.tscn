@@ -1,0 +1,173 @@
+[gd_scene format=3 uid="uid://cd5t4o235m6b0"]
+
+[ext_resource type="Script" uid="uid://njr73tqnxagi" path="res://scripts/ui/touch/TouchControlsController.cs" id="1"]
+[ext_resource type="Resource" uid="uid://cerpbc2sb0etw" path="res://data/touch_controls/default_touch_controls_config.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://brrai7nk4xo26" path="res://prefabs/touch_controls/touch_joystick.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bf2rdo21wnmh0" path="res://prefabs/touch_controls/touch_button.tscn" id="4"]
+[ext_resource type="Script" uid="uid://dvkrvosb0tj4d" path="res://scripts/ui/touch/TouchActionButton.cs" id="5"]
+[ext_resource type="Texture2D" uid="uid://c7oeextkhf0jq" path="res://assets/sprites/buff_double_jump.svg" id="6"]
+[ext_resource type="Texture2D" uid="uid://bo7ux3hvgvvya" path="res://assets/sprites/pickaxe.svg" id="7"]
+[ext_resource type="Texture2D" uid="uid://bridtjfu5v5h" path="res://assets/icons/interactable_flare.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://byjhfllbgnhw2" path="res://assets/sprites/hand.svg" id="9"]
+[ext_resource type="Texture2D" uid="uid://bji2r1dfe33go" path="res://assets/sprites/burger_menue.svg" id="10"]
+[ext_resource type="PackedScene" uid="uid://ciujsss3bmeb2" path="res://prefabs/touch_controls/touch_toggle_button.tscn" id="11"]
+[ext_resource type="Texture2D" uid="uid://dv65vtk4uxuc6" path="res://assets/sprites/buff_autowalk.svg" id="12"]
+[ext_resource type="Texture2D" uid="uid://cv6fu5ibu3k3q" path="res://assets/sprites/hand_pet.svg" id="13"]
+[ext_resource type="Texture2D" uid="uid://dteahhqv67spd" path="res://assets/sprites/throw.svg" id="14"]
+[ext_resource type="Texture2D" uid="uid://q6qex16uibw8" path="res://assets/sprites/catch.svg" id="15"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="16"]
+[ext_resource type="Texture2D" uid="uid://dvvp332a5cj5w" path="res://assets/sprites/dog_happy.svg" id="17"]
+[ext_resource type="Texture2D" uid="uid://ch3rjlkv0rf36" path="res://assets/sprites/marker_player.svg" id="18"]
+[ext_resource type="Texture2D" uid="uid://tekdanl6n01h" path="res://assets/sprites/ui_arrow_l.svg" id="19"]
+[ext_resource type="Script" uid="uid://dpgxi10ux3tou" path="res://scripts/ui/touch/TouchCameraLook.cs" id="20"]
+
+[node name="TouchControlsUI" type="Node" unique_id=1202637153 node_paths=PackedStringArray("RootLayer", "CameraLook", "MovementJoystick", "JumpButton", "PickaxeButton", "ThrowFlareButton", "InteractButton", "SprintToggle", "PauseButton", "AllControls")]
+script = ExtResource("1")
+Configs = [ExtResource("2")]
+RootLayer = NodePath("CanvasLayer")
+CameraLook = NodePath("TouchCameraLook")
+MovementJoystick = NodePath("CanvasLayer/MovementJoystick")
+JumpButton = NodePath("CanvasLayer/JumpButton")
+PickaxeButton = NodePath("CanvasLayer/PickaxeButton")
+ThrowFlareButton = NodePath("CanvasLayer/ThrowFlareButton")
+InteractButton = NodePath("CanvasLayer/InteractButton")
+SprintToggle = NodePath("CanvasLayer/SprintToggle")
+PauseButton = NodePath("CanvasLayer/PauseButton")
+AllControls = [NodePath("CanvasLayer/JumpButton"), NodePath("CanvasLayer/PickaxeButton"), NodePath("CanvasLayer/SprintToggle"), NodePath("CanvasLayer/ThrowFlareButton"), NodePath("CanvasLayer/InteractButton"), NodePath("CanvasLayer/PauseButton"), NodePath("CanvasLayer/UseItemButton"), NodePath("CanvasLayer/DropItemButton"), NodePath("CanvasLayer/CatchButton"), NodePath("CanvasLayer/ItemNextButton"), NodePath("CanvasLayer/EmoteButton"), NodePath("CanvasLayer/PingButton"), NodePath("CanvasLayer/SpectatePreviousButton"), NodePath("CanvasLayer/SpectateNextButton")]
+metadata/_custom_type_script = "uid://njr73tqnxagi"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=42375284]
+layer = 100000
+
+[node name="MovementJoystick" parent="CanvasLayer" unique_id=873682372 instance=ExtResource("3")]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 76.0
+offset_top = -593.0
+offset_right = 588.0
+offset_bottom = -81.0
+grow_vertical = 0
+ActivationZoneHorizontalFraction = 0.4
+
+[node name="JumpButton" parent="CanvasLayer" unique_id=1238759431 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"jump"
+Title = "Jump"
+Texture = ExtResource("6")
+
+[node name="PickaxeButton" parent="CanvasLayer" unique_id=1423383407 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+Title = "Pickaxe"
+Texture = ExtResource("7")
+Id = 1
+
+[node name="ThrowFlareButton" parent="CanvasLayer" unique_id=198685024 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"throw_flare"
+Title = "Flare"
+Texture = ExtResource("8")
+Id = 6
+
+[node name="InteractButton" parent="CanvasLayer" unique_id=1096879047 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+Title = "Interact"
+Texture = ExtResource("9")
+Id = 2
+
+[node name="PauseButton" parent="CanvasLayer" unique_id=744288844 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"_toggle_pause_menu"
+Title = "Pause"
+Texture = ExtResource("10")
+Id = 8
+
+[node name="SprintToggle" parent="CanvasLayer" unique_id=707819983 instance=ExtResource("11")]
+Title = "Sprint"
+Texture = ExtResource("12")
+Id = 3
+
+[node name="UseItemButton" parent="CanvasLayer" unique_id=1501795885 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"primary_action"
+Title = "Use"
+Texture = ExtResource("13")
+Id = 9
+
+[node name="DropItemButton" parent="CanvasLayer" unique_id=1561239075 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"drop_item"
+Title = "Drop"
+Texture = ExtResource("14")
+Id = 10
+
+[node name="CatchButton" parent="CanvasLayer" unique_id=849145222 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"catch"
+Title = "Catch"
+Texture = ExtResource("15")
+Id = 4
+
+[node name="ItemNextButton" parent="CanvasLayer" unique_id=640217123 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"item_select_next"
+Title = ">"
+Texture = ExtResource("16")
+Id = 11
+
+[node name="EmoteButton" parent="CanvasLayer" unique_id=1167841568 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"emote"
+Title = "Emote"
+Texture = ExtResource("17")
+Id = 7
+
+[node name="PingButton" parent="CanvasLayer" unique_id=1566592479 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"ping"
+Title = "Ping"
+Texture = ExtResource("18")
+Id = 13
+
+[node name="SpectatePreviousButton" parent="CanvasLayer" unique_id=998752777 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"spectator_previous"
+Title = "<"
+Texture = ExtResource("19")
+Id = 14
+
+[node name="SpectateNextButton" parent="CanvasLayer" unique_id=1643911006 instance=ExtResource("4")]
+offset_right = 256.0
+offset_bottom = 256.0
+script = ExtResource("5")
+Action = &"spectator_next"
+Title = ">"
+Texture = ExtResource("16")
+Id = 15
+
+[node name="TouchCameraLook" type="Node" parent="." unique_id=2106965190]
+script = ExtResource("20")
+ActivationZoneFraction = 1.0
+metadata/_custom_type_script = "uid://dpgxi10ux3tou"

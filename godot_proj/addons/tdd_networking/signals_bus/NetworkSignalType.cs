@@ -1,0 +1,21 @@
+public enum NetworkSignalType
+{
+	Ready,
+	ShutdownComplete,
+	Connected,
+	Disconnected,
+	HostLeft,
+	ConnectionFailed,
+	ConnectionRejectedInvalidVersion,
+	ConnectionRejectedJoinNotAllowed,
+	LobbyCreateFailed,
+	LobbyJoinFailed,
+	LobbyNotFound,
+	LobbyCreated,
+	LobbyJoined,
+	LobbyLeft,
+	LobbyJoinRequested,
+	ConnectionIssueDetected,
+	ConnectionIssueResolved,
+	CommunicationBlocked
+}

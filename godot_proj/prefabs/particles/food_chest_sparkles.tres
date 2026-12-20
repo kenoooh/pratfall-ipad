@@ -1,0 +1,50 @@
+[gd_resource type="ParticleProcessMaterial" format=3 uid="uid://b1j2q5d5yg7tc"]
+
+[sub_resource type="Curve" id="Curve_xefcp"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -360), 0.0, 97.50168, 0, 1, Vector2(1, -262.49832), 97.50168, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_q4ksm"]
+curve = SubResource("Curve_xefcp")
+
+[sub_resource type="Gradient" id="Gradient_xgtkm"]
+offsets = PackedFloat32Array(0.07538803, 0.18847007, 0.23946784, 0.3425775, 0.44535074, 0.60195756, 0.69004893, 0.7781403, 1)
+colors = PackedColorArray(1.353256, 1.353256, 1.353256, 1, 0.53966343, 0.5396635, 0.5396634, 1, 1.25516, 1.25516, 1.25516, 1, 0.50009495, 0.5000951, 0.5000946, 1, 1.1390356, 1.1390356, 1.1390356, 1, 1.0773362, 1.0773362, 1.0773362, 1, 0.5220422, 0.5220422, 0.5220422, 1, 1.1638972, 1.1638972, 1.1638972, 1, 0.73300546, 0.7330054, 0.7330054, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_eehlu"]
+gradient = SubResource("Gradient_xgtkm")
+
+[sub_resource type="Curve" id="Curve_fg5ig"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.029684603, 1), 0.0, 0.0, 0, 0, Vector2(0.10138249, 0.496684), -0.10757377, -0.10757377, 0, 0, Vector2(1, 0.45008063), -0.09335013, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_jmugs"]
+curve = SubResource("Curve_fg5ig")
+
+[resource]
+lifetime_randomness = 0.47
+emission_shape = 2
+emission_sphere_radius = 2.0
+angle_min = -1.9999893
+angle_max = 2.0000107
+angle_curve = SubResource("CurveTexture_q4ksm")
+direction = Vector3(0, 0, 0)
+spread = 180.0
+initial_velocity_min = 0.19999999
+initial_velocity_max = 0.5
+gravity = Vector3(0, 0, 0)
+radial_accel_min = -1.2000022
+radial_accel_max = -0.5000022
+damping_min = 0.5
+damping_max = 0.8
+scale_min = 0.099999994
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_jmugs")
+color = Color(2.454227, 2.454227, 2.454227, 1)
+color_ramp = SubResource("GradientTexture1D_eehlu")
+hue_variation_min = -2.2351742e-08
+hue_variation_max = 0.049999975
+anim_offset_max = 1.0
+turbulence_noise_strength = 0.1
+turbulence_noise_scale = 1.0

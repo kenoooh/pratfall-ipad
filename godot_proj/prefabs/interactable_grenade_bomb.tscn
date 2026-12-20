@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://cljsnx1siqyhu"]
+
+[ext_resource type="PackedScene" uid="uid://bfe41o5tqrq65" path="res://prefabs/interactable_grenade_base.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://ce6k54itcwuh7" path="res://data/localization/localized_strings/Bomb.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://2no8mvfrvq3i" path="res://assets/icons/interactable_grenade_bomb.png" id="3"]
+[ext_resource type="Script" uid="uid://cwookh3rcb33g" path="res://scripts/gameplay/components/InteractableParticleComponent.cs" id="4"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="5"]
+[ext_resource type="PackedScene" uid="uid://b8b8bn4533nwo" path="res://prefabs/particles/fuse_sparks.tscn" id="6"]
+[ext_resource type="Script" uid="uid://dc7kj1g2u08ji" path="res://scripts/gameplay/components/InteractableNodeVisibilityComponent.cs" id="7"]
+[ext_resource type="AudioStream" uid="uid://kanwgtgos4of" path="res://assets/audio/items/fuse_noise.wav" id="8"]
+[ext_resource type="Script" uid="uid://deag1ladkjapl" path="res://scripts/gameplay/components/InteractableAudioPlayerComponent.cs" id="9"]
+[ext_resource type="Script" uid="uid://bhim8ygxivgnn" path="res://scripts/gameplay/components/InteractableSpinComponent.cs" id="10"]
+[ext_resource type="PackedScene" uid="uid://bamtq1vmromkf" path="res://assets/models/bomb.glb" id="11"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ly4qn"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_q6rux"]
+radius = 0.157805
+
+[sub_resource type="Resource" id="Resource_o3i46"]
+script = ExtResource("5")
+OnDrop = true
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_h0v2p"]
+script = ExtResource("5")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_k3h7q"]
+script = ExtResource("5")
+OnDrop = true
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_dbj1l"]
+script = ExtResource("5")
+OnPickup = true
+OnExplosion = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_qyaja"]
+script = ExtResource("5")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="Bomb" unique_id=327499409 instance=ExtResource("1")]
+mass = 3.0
+physics_material_override = SubResource("PhysicsMaterial_ly4qn")
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1025293333]
+InteractableName = "Bomb"
+LocalizedInteractableName = ExtResource("2")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(78338050) index="0" unique_id=1977934079]
+shape = SubResource("SphereShape3D_q6rux")
+
+[node name="SocketTransform" parent="InteractableComponent/Node3D" parent_id_path=PackedInt32Array(1749410437) index="0" unique_id=987574801]
+transform = Transform3D(0.79401165, -0.6079025, 0, 0.58537465, 0.76458687, 0.26970983, -0.16395728, -0.21415274, 0.96294165, -0.055119514, -0.09347752, 0)
+
+[node name="IconComponent" parent="." index="3" unique_id=1041615204]
+Icon = ExtResource("3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="10" unique_id=2037327635]
+shape = SubResource("SphereShape3D_q6rux")
+
+[node name="InteractableParticleComponent_Sparks" type="Node" parent="." index="11" unique_id=851421113 node_paths=PackedStringArray("InteractableComponent", "Particles")]
+script = ExtResource("4")
+InteractableComponent = NodePath("../InteractableComponent")
+Particles = NodePath("../FuseSparks")
+StartEmittingActivation = SubResource("Resource_o3i46")
+StopEmittingActivation = SubResource("Resource_h0v2p")
+metadata/_custom_type_script = "uid://cwookh3rcb33g"
+
+[node name="FuseSparks" parent="." index="12" unique_id=1470759231 instance=ExtResource("6")]
+transform = Transform3D(0.8378128, -0.40799588, 0.3627797, -0.39735615, -2.9802322e-08, 0.91766447, -0.3744033, -0.91298383, -0.1621197, -0.0010295806, 0.2743987, -0.014426606)
+emitting = false
+
+[node name="InteractableNodeVisibilityComponent" type="Node" parent="." index="13" unique_id=1559462277 node_paths=PackedStringArray("InteractableComponent", "Node3D")]
+script = ExtResource("7")
+InteractableComponent = NodePath("../InteractableComponent")
+Node3D = NodePath("../OmniLight3D")
+metadata/_custom_type_script = "uid://dc7kj1g2u08ji"
+
+[node name="FuseAudioPlayer" type="AudioStreamPlayer3D" parent="." index="14" unique_id=378902337]
+stream = ExtResource("8")
+volume_db = -6.0
+pitch_scale = 0.8
+bus = &"Effects"
+
+[node name="InteractableAudioPlayerComponent_Fuse" type="Node" parent="." index="15" unique_id=1821717409 node_paths=PackedStringArray("InteractableComponent", "AudioPlayer")]
+script = ExtResource("9")
+InteractableComponent = NodePath("../InteractableComponent")
+AudioPlayer = NodePath("../FuseAudioPlayer")
+StartAudioPlayerActivation = SubResource("Resource_k3h7q")
+StopAudioPlayerActivation = SubResource("Resource_dbj1l")
+metadata/_custom_type_script = "uid://deag1ladkjapl"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="16" unique_id=163944317]
+transform = Transform3D(0.9130347, 0.3996392, 0.08158533, -0.40774092, 0.88901633, 0.20832033, 0.010722269, -0.22346938, 0.974652, 0.0038546205, 0.2856952, -0.017358607)
+visible = false
+light_color = Color(0.85490197, 0.6039216, 0.26666668, 1)
+light_energy = 0.782
+light_size = 0.073
+omni_range = 1.0
+
+[node name="InteractableSpinComponent" type="Node" parent="." index="17" unique_id=233698472 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("10")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+SpinVelocity = Vector3(5, 5, 5)
+Randomize = 3.0
+SpinActivation = SubResource("Resource_qyaja")
+metadata/_custom_type_script = "uid://bhim8ygxivgnn"
+
+[node name="bomb2" parent="." index="19" unique_id=828612661 instance=ExtResource("11")]

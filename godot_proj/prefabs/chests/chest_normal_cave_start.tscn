@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c8wwkn7okw4nw"]
+
+[ext_resource type="PackedScene" uid="uid://3qpewijh2hql" path="res://prefabs/chests/interactable_treasure_chest_base.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://b5d0rhb07ju81" path="res://prefabs/chests/drop_pool_start.tres" id="2"]
+[ext_resource type="Script" uid="uid://cklfglkyd4l23" path="res://scripts/gameplay/components/ChunkPhysicsObjectComponent.cs" id="3"]
+
+[node name="InteractableTreasureChestBase" unique_id=1260231944 instance=ExtResource("1")]
+
+[node name="InteractableTreasureChestComponent" parent="." index="5" unique_id=1315738196]
+DropPool = ExtResource("2")
+
+[node name="ChunkPhysicsObjectComponent" type="Node3D" parent="." index="11" unique_id=1625965208]
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://cklfglkyd4l23"
+
+[editable path="package"]

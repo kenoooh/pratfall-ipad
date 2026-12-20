@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://g4gb8s7u71s5"]
+
+[ext_resource type="Texture2D" uid="uid://cyj17cxpe8rg1" path="res://assets/sprites/eyes.svg" id="1"]
+[ext_resource type="Texture2D" uid="uid://dodhxx074gb3n" path="res://assets/models/character/customisations/eyes_diff12.png" id="2"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="3"]
+
+[resource]
+script = ExtResource("3")
+PersistentId = "COSMETIC_EYES_11"
+SlotType = 7
+Requirement = null
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("2")
+Icon = ExtResource("1")
+Mask = null
+Emission = null
+Normal = null
+Name = "Eyes {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = null
+IsVendingMachineCosmetic = true
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://doldvnqldcnw1"]
+
+[ext_resource type="PackedScene" uid="uid://cuv1tppk5d7as" path="res://prefabs/flagpole.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://bxo5ve7ndp6kt" path="res://data/localization/localized_strings/Checkpoint.tres" id="2"]
+[ext_resource type="Resource" uid="uid://bbvkfkdx5e3hk" path="res://data/button_prompts/Set Checkpoint.tres" id="3"]
+[ext_resource type="Script" uid="uid://bewd681flkhqc" path="res://scripts/gameplay/components/CheckpointStatueComponent.cs" id="4"]
+[ext_resource type="AudioStream" uid="uid://d0e5lw8wmy263" path="res://assets/audio/kenney_impact-sounds/impactGeneric_light_004.ogg" id="5"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="7"]
+
+[sub_resource type="Resource" id="Resource_t5hpw"]
+script = ExtResource("6")
+AudioStreams = [ExtResource("5")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Curve" id="Curve_8dvu7"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -360), 0.0, 97.50168, 0, 1, Vector2(1, -262.49832), 97.50168, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ug5xe"]
+curve = SubResource("Curve_8dvu7")
+
+[sub_resource type="Gradient" id="Gradient_dqsqh"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0.07538803, 0.18847007, 0.23946784, 0.3481153, 0.45676276, 0.57649666, 0.72727275, 0.83233535)
+colors = PackedColorArray(1.353256, 1.353256, 1.353256, 1, 0.37576327, 0.37576327, 0.37576327, 1, 1.25516, 1.25516, 1.25516, 1, 0.30084792, 0.30084792, 0.30084792, 1, 1.1638972, 1.1638972, 1.1638972, 1, 0.24091564, 0.24091564, 0.24091564, 1, 1.0789914, 1.0789914, 1.0789914, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_6pfa1"]
+gradient = SubResource("Gradient_dqsqh")
+
+[sub_resource type="Curve" id="Curve_gf5qj"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.029684603, 1), 0.0, 0.0, 0, 0, Vector2(0.10204081, 0.45110482), -0.10757377, -0.10757377, 0, 0, Vector2(1, 0), -1.2415938, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_jpmpl"]
+curve = SubResource("Curve_gf5qj")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_a5dei"]
+lifetime_randomness = 0.47
+emission_shape = 2
+emission_sphere_radius = 0.8
+angle_min = -1.9999893
+angle_max = 2.0000107
+angle_curve = SubResource("CurveTexture_ug5xe")
+direction = Vector3(0, 0, 0)
+spread = 180.0
+initial_velocity_min = 0.19999999
+initial_velocity_max = 0.5
+gravity = Vector3(0, 0, 0)
+damping_min = 0.5
+damping_max = 0.8
+scale_min = 0.19999999
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_jpmpl")
+scale_over_velocity_max = 673.14
+color = Color(5.912981, 5.912981, 5.912981, 1)
+color_ramp = SubResource("GradientTexture1D_6pfa1")
+hue_variation_min = -0.050000023
+hue_variation_max = 0.049999975
+anim_offset_max = 1.0
+turbulence_noise_strength = 0.1
+turbulence_noise_scale = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dxqsj"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1, 1, 0, 1)
+albedo_texture = ExtResource("7")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_5m0m4"]
+material = SubResource("StandardMaterial3D_dxqsj")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2ilxq"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1, 1, 0, 1)
+albedo_texture = ExtResource("7")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_21d8t"]
+material = SubResource("StandardMaterial3D_2ilxq")
+
+[node name="FlagPoleSolo" unique_id=457798786 instance=ExtResource("1")]
+
+[node name="InteractableComponent" parent="." index="3" unique_id=1761929359]
+LocalizedInteractableName = ExtResource("2")
+LookAtButtonPrompt = ExtResource("3")
+
+[node name="InteractableReviveAllComponent" parent="." index="5" unique_id=1642836174]
+Enabled = false
+
+[node name="CheckpointStatueComponent" type="Node" parent="." index="16" unique_id=1788780224 node_paths=PackedStringArray("Interactable", "RespawnPoint", "LightMesh", "EnabledParticles", "ParticlesToDisable")]
+script = ExtResource("4")
+Interactable = NodePath("../InteractableComponent")
+RespawnPoint = NodePath("../RevivePosition")
+LightMesh = NodePath("../hydrant2/ValveRespawnLight")
+EnabledLightColor = Color(0, 1, 0, 1)
+DisabledLightColor = Color(0.09019608, 0.09019608, 0.09019608, 1)
+SetCheckpointSound = SubResource("Resource_t5hpw")
+EnabledParticles = NodePath("../Sparkles2")
+ParticlesToDisable = NodePath("../Sparkles")
+DestroyOnRevive = false
+metadata/_custom_type_script = "uid://bewd681flkhqc"
+
+[node name="Sparkles2" type="GPUParticles3D" parent="." index="17" unique_id=238933483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8512988, 1.4962941, -0.7075151)
+emitting = false
+amount = 30
+lifetime = 1.5
+speed_scale = 0.8
+explosiveness = 0.8
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_a5dei")
+draw_pass_1 = SubResource("QuadMesh_5m0m4")
+
+[node name="Sparkles" parent="." index="19" unique_id=1117004095]
+draw_pass_1 = SubResource("QuadMesh_21d8t")
+
+[editable path="dog"]
+[editable path="hydrant2"]

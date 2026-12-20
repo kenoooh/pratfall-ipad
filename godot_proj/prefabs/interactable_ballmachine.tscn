@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://c5gsajwnf8dma"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://bjf12rx4yonri" path="res://scripts/gameplay/components/BallMachineComponent.cs" id="4"]
+[ext_resource type="PackedScene" uid="uid://sgdsk8r2m8fx" path="res://prefabs/interactable_basketball.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://bgralgbpdduio" path="res://assets/models/court/ball_rack.glb" id="6"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pc0pc"]
+friction = 0.2
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_e6f2o"]
+radius = 0.22853528
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_64m5i"]
+height = 1.7641602
+radius = 0.031
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_lo7j7"]
+height = 1.5759277
+radius = 0.031
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_qtswu"]
+height = 0.9986477
+radius = 0.037597656
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_tff82"]
+height = 0.234159
+radius = 0.037597656
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_q2yok"]
+height = 0.65031433
+radius = 0.037597656
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_pc0pc"]
+height = 0.31982422
+radius = 0.037597656
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_7aofc"]
+height = 0.31982422
+radius = 0.037597656
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_64m5i"]
+size = Vector3(0.4482422, 0.52693176, 1.5600586)
+
+[node name="InteractableBallmachine" type="RigidBody3D" unique_id=1356034347]
+collision_layer = 9
+collision_mask = 45
+axis_lock_angular_x = true
+axis_lock_angular_z = true
+mass = 10.0
+physics_material_override = SubResource("PhysicsMaterial_pc0pc")
+linear_damp = 1.0
+angular_damp = 2.0
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1393255156]
+script = ExtResource("2")
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=376322133]
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="BallMachineComponent" type="Node3D" parent="." unique_id=429690426 node_paths=PackedStringArray("SpawnArea", "SpawnPoint")]
+script = ExtResource("4")
+BallScene = ExtResource("5")
+SpawnArea = NodePath("../Area3D")
+SpawnPoint = NodePath("../Area3D")
+metadata/_custom_type_script = "uid://bjf12rx4yonri"
+
+[node name="ball_rack2" parent="." unique_id=676900190 instance=ExtResource("6")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0, 0)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1646062544]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0.8836202, -0.39943445)
+collision_mask = 8
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1851217502]
+shape = SubResource("SphereShape3D_e6f2o")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=30490640]
+transform = Transform3D(0.9, 0, 0, 0, -0.042850863, -0.8989793, 0, 0.8989793, -0.042850863, 0.20814444, 0.57872176, 0.08162212)
+shape = SubResource("CylinderShape3D_64m5i")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=371188318]
+transform = Transform3D(0.9, 0, 0, 0, -0.042850863, -0.8989793, 0, 0.8989793, -0.042850863, -0.208, 0.57865447, 0.082)
+shape = SubResource("CylinderShape3D_64m5i")
+
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="." unique_id=512945514]
+transform = Transform3D(0.9, 0, 0, 0, -3.934025e-08, -0.9, 0, 0.9, -3.934025e-08, 0.208, 0.18756366, -0.003)
+shape = SubResource("CylinderShape3D_lo7j7")
+
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="." unique_id=496029313]
+transform = Transform3D(0.9, 0, 0, 0, -3.934025e-08, -0.9, 0, 0.9, -3.934025e-08, -0.208, 0.18756366, -0.003)
+shape = SubResource("CylinderShape3D_lo7j7")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=1901119734]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0.2118713, 0.44912866, -0.7161479)
+shape = SubResource("CylinderShape3D_qtswu")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=653011006]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -0.212, 0.449, -0.716)
+shape = SubResource("CylinderShape3D_qtswu")
+
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="." unique_id=569670431]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0.2118713, 0.105936825, 0.7033069)
+shape = SubResource("CylinderShape3D_tff82")
+
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="." unique_id=394664794]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -0.212, 0.106, 0.703)
+shape = SubResource("CylinderShape3D_tff82")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="." unique_id=133431057]
+transform = Transform3D(0.9, 0, 0, 0, 0.81594896, -0.37977266, 0, 0.37977266, 0.81594896, 0.2118713, 0.4530767, 0.83710515)
+shape = SubResource("CylinderShape3D_q2yok")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="." unique_id=134188336]
+transform = Transform3D(0.9, 0, 0, 0, 0.81594896, -0.37977266, 0, 0.37977266, 0.81594896, -0.21149999, 0.45270002, 0.8374365)
+shape = SubResource("CylinderShape3D_q2yok")
+
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="." unique_id=787943439]
+transform = Transform3D(0.63639605, -0.63639605, 0, 0.63639605, 0.63639605, 0, 0, 0, 0.9, 0.11311979, 1.004156, -0.7161479)
+shape = SubResource("CylinderShape3D_pc0pc")
+
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="." unique_id=1426677787]
+transform = Transform3D(-0.6363961, -0.63639605, 0, 0.63639605, -0.6363961, 0, 0, 0, 0.9, -0.1134, 1.0044, -0.7158736)
+shape = SubResource("CylinderShape3D_pc0pc")
+
+[node name="CollisionShape3D10" type="CollisionShape3D" parent="." unique_id=1576591927]
+transform = Transform3D(0.63639605, -0.63639605, 0, 0.5739611, 0.5739611, -0.38876384, 0.27489755, 0.27489755, 0.81170356, 0.11311979, 0.7560955, 0.9799161)
+shape = SubResource("CylinderShape3D_7aofc")
+
+[node name="CollisionShape3D11" type="CollisionShape3D" parent="." unique_id=633111671]
+transform = Transform3D(-0.6363961, -0.63639605, 0, 0.5739611, -0.5739611, -0.38876382, 0.27489755, -0.27489755, 0.8117035, -0.1134, 0.756, 0.9796365)
+shape = SubResource("CylinderShape3D_7aofc")
+
+[node name="BallRackPlayerBlocker" type="StaticBody3D" parent="." unique_id=1993209396]
+collision_layer = 256
+collision_mask = 32
+
+[node name="CollisionShape3D16" type="CollisionShape3D" parent="BallRackPlayerBlocker" unique_id=513941739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2782364, 0.0625)
+shape = SubResource("BoxShape3D_64m5i")
+
+[editable path="ball_rack2"]

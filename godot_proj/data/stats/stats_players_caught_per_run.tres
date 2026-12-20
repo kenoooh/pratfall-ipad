@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://dgd5pp6qm7vcy"]
+
+[ext_resource type="Resource" uid="uid://ctnxq10lrlyix" path="res://data/gameplay_tags/stats_gameplay_caught_player.tres" id="1"]
+[ext_resource type="Script" uid="uid://fwutsllg3vhy" path="res://scripts/stats/StatsRuntimeBehavior_BoolAccumulation.cs" id="2"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="3"]
+
+[sub_resource type="Resource" id="Resource_som78"]
+script = ExtResource("2")
+EventTag = ExtResource("1")
+MinValue = 1000000
+metadata/_custom_type_script = "uid://fwutsllg3vhy"
+
+[resource]
+script = ExtResource("3")
+PersistentId = "ID_STATS_PLAYERS_CAUGHT_PER_RUN"
+Icon = null
+BehaviorType = SubResource("Resource_som78")
+LoadFromSavegame = false
+ShowToastOnUnlock = false
+AllowProgressInCustomMode = true
+Achievement = null
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

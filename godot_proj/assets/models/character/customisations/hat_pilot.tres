@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cc5bo5tu2o0oi"]
+
+[ext_resource type="Texture2D" uid="uid://jr0qs8kobmqf" path="res://assets/models/character/customisations/hat_pilot_hat_pilot_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dv4xo167e4pad" path="res://assets/models/character/customisations/hat_pilot_hat_pilot_metal-hat_pilot_rough.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://biju3gxepuqv7" path="res://assets/models/character/customisations/hat_pilot_hat_pilot_norm.png" id="3"]
+
+[resource]
+resource_name = "hat_pilot"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3")

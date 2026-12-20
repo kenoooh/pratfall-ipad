@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c3l8o4uxy5yf1"]
+
+[ext_resource type="Texture2D" uid="uid://c1oxr3a72rj3f" path="res://assets/models/dogpark/poster_posters_diff.png" id="1"]
+
+[resource]
+resource_name = "poster"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.81363636

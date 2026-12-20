@@ -1,0 +1,269 @@
+[gd_resource type="Resource" script_class="InputSourceButtonMapping" format=3 uid="uid://drsahk5oopdoo"]
+
+[ext_resource type="Texture2D" uid="uid://bolb0bmw86rws" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_button_cross.svg" id="1"]
+[ext_resource type="Script" uid="uid://bx1kaih8amjrm" path="res://addons/tdd_shared_code/input/InputSourceButtonMappingEntry.cs" id="2"]
+[ext_resource type="Texture2D" uid="uid://crq4etk80nne5" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_button_circle.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://bqr8hxap5gjvb" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_button_square.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://1th1shqlqlyq" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_button_triangle.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://df1fwqi4325pk" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_dpad_left.svg" id="6"]
+[ext_resource type="Texture2D" uid="uid://c76ah2c5r06bl" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_dpad_right.svg" id="7"]
+[ext_resource type="Texture2D" uid="uid://niqkqg4iygx7" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_dpad_up.svg" id="8"]
+[ext_resource type="Texture2D" uid="uid://dluwroubhhuqg" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_dpad_down.svg" id="9"]
+[ext_resource type="Texture2D" uid="uid://bcvo10bwxh3hn" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_trigger_l1.svg" id="10"]
+[ext_resource type="Texture2D" uid="uid://cl4vq2uxmksmo" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_trigger_r1.svg" id="11"]
+[ext_resource type="Texture2D" uid="uid://2h83ev2ov8f2" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation5_touchpad.svg" id="12"]
+[ext_resource type="Texture2D" uid="uid://b848w7tdixrq4" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation5_button_options.svg" id="13"]
+[ext_resource type="Texture2D" uid="uid://dacf2uyh76who" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_side_l.svg" id="14"]
+[ext_resource type="Texture2D" uid="uid://cy2k62o1j0mmy" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_side_r.svg" id="15"]
+[ext_resource type="Texture2D" uid="uid://b3a6dqh5dsslb" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_trigger_l2_alternative.svg" id="16"]
+[ext_resource type="Texture2D" uid="uid://g05uj6bbrchg" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_trigger_r2_alternative.svg" id="17"]
+[ext_resource type="Texture2D" uid="uid://cclhd1jay7hnq" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_l_left.svg" id="18"]
+[ext_resource type="Texture2D" uid="uid://bly3demdf17il" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_l_right.svg" id="19"]
+[ext_resource type="Texture2D" uid="uid://c240sadscrsmk" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_l_up.svg" id="20"]
+[ext_resource type="Texture2D" uid="uid://3cu5ueqeb8u5" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_l_down.svg" id="21"]
+[ext_resource type="Texture2D" uid="uid://c8oabnmqsaum6" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_r_left.svg" id="22"]
+[ext_resource type="Texture2D" uid="uid://bm7iqg602xywh" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_r_right.svg" id="23"]
+[ext_resource type="Texture2D" uid="uid://sgodu708mm66" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_r_up.svg" id="24"]
+[ext_resource type="Texture2D" uid="uid://b6pioeu6ocmyo" path="res://assets/sprites/kenney_input-prompts/playstation/Vector/playstation_stick_r_down.svg" id="25"]
+[ext_resource type="Script" uid="uid://bp5rtojije3b4" path="res://addons/tdd_shared_code/input/InputSourceButtonMapping.cs" id="26"]
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_xu5kr"]
+pressed = true
+
+[sub_resource type="Resource" id="Resource_ky1u5"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_xu5kr")
+Icon = ExtResource("1")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_w8gtj"]
+button_index = 1
+pressed = true
+
+[sub_resource type="Resource" id="Resource_s3hsl"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_w8gtj")
+Icon = ExtResource("3")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_6ng3b"]
+button_index = 2
+pressed = true
+
+[sub_resource type="Resource" id="Resource_40oou"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_6ng3b")
+Icon = ExtResource("4")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_4al2w"]
+button_index = 3
+pressed = true
+
+[sub_resource type="Resource" id="Resource_wkv8f"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_4al2w")
+Icon = ExtResource("5")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_ms7uq"]
+button_index = 13
+pressed = true
+
+[sub_resource type="Resource" id="Resource_ohhau"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_ms7uq")
+Icon = ExtResource("6")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_j468q"]
+button_index = 14
+pressed = true
+
+[sub_resource type="Resource" id="Resource_ytwmd"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_j468q")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_06con"]
+button_index = 11
+pressed = true
+
+[sub_resource type="Resource" id="Resource_whddl"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_06con")
+Icon = ExtResource("8")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_in4yl"]
+button_index = 12
+pressed = true
+
+[sub_resource type="Resource" id="Resource_47rvc"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_in4yl")
+Icon = ExtResource("9")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_c32a0"]
+button_index = 9
+pressed = true
+
+[sub_resource type="Resource" id="Resource_puieg"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_c32a0")
+Icon = ExtResource("10")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_fgahl"]
+button_index = 10
+pressed = true
+
+[sub_resource type="Resource" id="Resource_h1rxd"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_fgahl")
+Icon = ExtResource("11")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_q4lom"]
+button_index = 4
+pressed = true
+
+[sub_resource type="Resource" id="Resource_v50pk"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_q4lom")
+Icon = ExtResource("12")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_5tw5x"]
+button_index = 6
+pressed = true
+
+[sub_resource type="Resource" id="Resource_wq7fi"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_5tw5x")
+Icon = ExtResource("13")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_5ggmh"]
+button_index = 7
+pressed = true
+
+[sub_resource type="Resource" id="Resource_lmjfn"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_5ggmh")
+Icon = ExtResource("14")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadButton" id="InputEventJoypadButton_0t5ec"]
+button_index = 8
+pressed = true
+
+[sub_resource type="Resource" id="Resource_oe6xv"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadButton_0t5ec")
+Icon = ExtResource("15")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_pt6tx"]
+axis = 4
+axis_value = 1.0
+
+[sub_resource type="Resource" id="Resource_j8q6g"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_pt6tx")
+Icon = ExtResource("16")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_w8oh4"]
+axis = 5
+axis_value = 1.0
+
+[sub_resource type="Resource" id="Resource_2rilp"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_w8oh4")
+Icon = ExtResource("17")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_046b0"]
+axis_value = -1.0
+
+[sub_resource type="Resource" id="Resource_ub06u"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_046b0")
+Icon = ExtResource("18")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_qgtgv"]
+axis_value = 1.0
+
+[sub_resource type="Resource" id="Resource_jsnta"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_qgtgv")
+Icon = ExtResource("19")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_dmofc"]
+axis = 1
+axis_value = -1.0
+
+[sub_resource type="Resource" id="Resource_i2v7l"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_dmofc")
+Icon = ExtResource("20")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_en1bn"]
+axis = 1
+axis_value = 1.0
+
+[sub_resource type="Resource" id="Resource_kfinm"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_en1bn")
+Icon = ExtResource("21")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_wic01"]
+axis = 2
+axis_value = -1.0
+
+[sub_resource type="Resource" id="Resource_qa4if"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_wic01")
+Icon = ExtResource("22")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_6b4rj"]
+axis = 2
+axis_value = 1.0
+
+[sub_resource type="Resource" id="Resource_i7neu"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_6b4rj")
+Icon = ExtResource("23")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_b554n"]
+axis = 3
+axis_value = -1.0
+
+[sub_resource type="Resource" id="Resource_6b4rj"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_b554n")
+Icon = ExtResource("24")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[sub_resource type="InputEventJoypadMotion" id="InputEventJoypadMotion_udtc6"]
+axis = 3
+axis_value = 1.0
+
+[sub_resource type="Resource" id="Resource_udtc6"]
+script = ExtResource("2")
+InputEvent = SubResource("InputEventJoypadMotion_udtc6")
+Icon = ExtResource("25")
+metadata/_custom_type_script = "uid://bx1kaih8amjrm"
+
+[resource]
+script = ExtResource("26")
+Entries = [SubResource("Resource_ky1u5"), SubResource("Resource_s3hsl"), SubResource("Resource_40oou"), SubResource("Resource_wkv8f"), SubResource("Resource_ohhau"), SubResource("Resource_ytwmd"), SubResource("Resource_whddl"), SubResource("Resource_47rvc"), SubResource("Resource_puieg"), SubResource("Resource_h1rxd"), SubResource("Resource_v50pk"), SubResource("Resource_wq7fi"), SubResource("Resource_lmjfn"), SubResource("Resource_oe6xv"), SubResource("Resource_j8q6g"), SubResource("Resource_2rilp"), SubResource("Resource_ub06u"), SubResource("Resource_jsnta"), SubResource("Resource_i2v7l"), SubResource("Resource_kfinm"), SubResource("Resource_qa4if"), SubResource("Resource_i7neu"), SubResource("Resource_6b4rj"), SubResource("Resource_udtc6")]

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b0cvkwhvpr51w"]
+
+[ext_resource type="PackedScene" uid="uid://k1if0k0tv8fl" path="res://assets/models/character/customisations/axes/cardboard_axe.glb" id="1"]
+
+[node name="AxeCardboard" type="Node3D" unique_id=711102452]
+
+[node name="cardboard_axe2" parent="." unique_id=1276515839 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0.3392393, 0)

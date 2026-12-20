@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://capjpxc3jvjyo"]
+
+[ext_resource type="Texture2D" uid="uid://codfn7lfqo5fv" path="res://assets/textures/fireworks_label.png" id="1"]
+
+[resource]
+resource_name = "fireworks_label"
+cull_mode = 2
+albedo_texture = ExtResource("1")

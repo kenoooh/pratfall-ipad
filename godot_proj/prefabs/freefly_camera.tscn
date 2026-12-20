@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cmjj3sjncuqo"]
+
+[ext_resource type="Script" uid="uid://dmkule873qxsn" path="res://scripts/gameplay/components/FreeFlyCamera.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://cywj3sbo0a4et" path="res://scripts/gameplay/procedural/ChunkLoaderComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="4"]
+
+[node name="FreeFlyCamera" type="CharacterBody3D" unique_id=1601795227 node_paths=PackedStringArray("Camera")]
+physics_interpolation_mode = 1
+motion_mode = 1
+script = ExtResource("1")
+Camera = NodePath("Camera3D")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=119417788]
+script = ExtResource("2")
+PlayerMigrationMode = 1
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1849509322]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="ChunkLoaderComponent" type="Node3D" parent="." unique_id=781730447]
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://cywj3sbo0a4et"
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=2008536226]
+script = ExtResource("4")
+SyncVelocities = false
+metadata/_custom_type_script = "uid://ch7yustakj3bp"

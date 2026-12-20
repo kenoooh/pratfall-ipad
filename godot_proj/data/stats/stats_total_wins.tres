@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://cb7x6f3un4ubi"]
+
+[ext_resource type="Resource" uid="uid://ck05xjtovnidi" path="res://data/gameplay_tags/stats_gameplay_win.tres" id="1"]
+[ext_resource type="Script" uid="uid://dnuro1jefb0ug" path="res://scripts/stats/StatsRuntimeBehavior_TotalWins.cs" id="2"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="3"]
+
+[sub_resource type="Resource" id="Resource_x2rqo"]
+script = ExtResource("2")
+EventTag = ExtResource("1")
+MinValue = 1000000
+metadata/_custom_type_script = "uid://dnuro1jefb0ug"
+
+[resource]
+script = ExtResource("3")
+PersistentId = "ID_STATS_TOTAL_WINS"
+Icon = null
+BehaviorType = SubResource("Resource_x2rqo")
+LoadFromSavegame = false
+ShowToastOnUnlock = false
+Achievement = null
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

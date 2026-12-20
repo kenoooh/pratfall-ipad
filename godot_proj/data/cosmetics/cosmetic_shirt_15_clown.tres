@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://bkxc0iavigtoa"]
+
+[ext_resource type="Texture2D" uid="uid://l3xp6eanosr6" path="res://assets/sprites/achievements/underdog_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bdbfg036psjmx" path="res://assets/icons/screenshot_shirt_clown.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dtyihirxyx5ok" path="res://assets/textures/white.png" id="3"]
+[ext_resource type="Resource" uid="uid://b8wjvv8d43211" path="res://data/stats/stats_finish_game.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://defu0bt7cwanc" path="res://assets/models/character/customisations/shirt_print26.png" id="5"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="6"]
+
+[resource]
+script = ExtResource("6")
+PersistentId = "COSMETIC_SHIRT_15"
+ForceDisplayId = 15
+SlotType = 8
+Requirement = ExtResource("4")
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("5")
+Icon = ExtResource("2")
+Mask = ExtResource("3")
+Emission = null
+Normal = null
+Name = "Shirt {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

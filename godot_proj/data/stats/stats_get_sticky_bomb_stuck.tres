@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://bncoe0nm5c81"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Resource" uid="uid://dl5byq603wycq" path="res://data/gameplay_tags/stats_gameplay_stuck_sticky_bomb.tres" id="2"]
+[ext_resource type="Script" uid="uid://d00gn1wmgg13q" path="res://scripts/stats/StatsRuntimeBehavior_StuckToPlayer.cs" id="3"]
+[ext_resource type="Texture2D" uid="uid://wjbwabkdlc73" path="res://assets/sprites/achievements/Flump.png" id="4"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_nv14h"]
+script = ExtResource("1")
+SteamAchievementId = "GET_STICKY_BOMB_STUCK"
+Ps5TrophyId = 16
+GdkAchievementId = "16"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_o4idf"]
+script = ExtResource("3")
+EventTag = ExtResource("2")
+ToDisqualify = []
+metadata/_custom_type_script = "uid://d00gn1wmgg13q"
+
+[resource]
+script = ExtResource("5")
+PersistentId = "ID_STATS_GET_STICKY_BOMB_STUCK"
+Name = "Flump"
+Description = "Stick a Boom Stick to a player"
+Icon = ExtResource("4")
+BehaviorType = SubResource("Resource_o4idf")
+Achievement = SubResource("Resource_nv14h")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

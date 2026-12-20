@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://06omuuygfvj0"]
+
+[ext_resource type="PackedScene" uid="uid://drnaung2bmw5l" path="res://assets/models/character/customisations/teeth_braces.glb" id="1"]
+[ext_resource type="Resource" uid="uid://bncoe0nm5c81" path="res://data/stats/stats_get_sticky_bomb_stuck.tres" id="2"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="3"]
+
+[resource]
+script = ExtResource("3")
+PersistentId = "COSMETIC_TEETH_10"
+SlotType = 3
+Requirement = ExtResource("2")
+MeshScene = ExtResource("1")
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Teeth {0}"
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

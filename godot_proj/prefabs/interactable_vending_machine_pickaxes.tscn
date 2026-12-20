@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://b45gx80ippdo7"]
+
+[ext_resource type="PackedScene" uid="uid://bwui1x56ugx7v" path="res://prefabs/interactable_vending_machine.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://bgswetbjrjhqo" path="res://data/button_prompts/Insert Coins (500).tres" id="2"]
+[ext_resource type="Resource" uid="uid://bslnp1oqar1sc" path="res://data/cosmetics/cosmetic_pickaxe_10.tres" id="3"]
+[ext_resource type="Resource" uid="uid://cey7udq167eja" path="res://data/cosmetics/cosmetic_pickaxe_11_mjolnir.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dftaao45g3na4" path="res://data/cosmetics/cosmetic_pickaxe_12_tennis.tres" id="5"]
+[ext_resource type="Resource" uid="uid://m584c7ydtq1n" path="res://data/cosmetics/cosmetic_pickaxe_13_duster.tres" id="6"]
+[ext_resource type="Resource" uid="uid://cpqigdirnf748" path="res://data/cosmetics/cosmetic_pickaxe_14_laser.tres" id="7"]
+[ext_resource type="Resource" uid="uid://dmm2k84q5huyw" path="res://data/cosmetics/cosmetic_pickaxe_15_ice.tres" id="8"]
+[ext_resource type="Resource" uid="uid://dgr0ayvqpbccf" path="res://data/cosmetics/cosmetic_pickaxe_16_cardboard.tres" id="9"]
+[ext_resource type="Resource" uid="uid://bylu1litvifn8" path="res://data/cosmetics/cosmetic_pickaxe_17_marshmallow.tres" id="10"]
+[ext_resource type="Resource" uid="uid://c4gm1iqo5ao2f" path="res://data/cosmetics/cosmetic_pickaxe_18_sword.tres" id="11"]
+[ext_resource type="Resource" uid="uid://fyvtltkjpwea" path="res://data/cosmetics/cosmetic_pickaxe_19_pan.tres" id="12"]
+[ext_resource type="Resource" uid="uid://b1uo18depu1w4" path="res://data/cosmetics/cosmetic_pickaxe_20_crowbar.tres" id="13"]
+[ext_resource type="Resource" uid="uid://77jmvbolf525" path="res://data/cosmetics/cosmetic_pickaxe_21_lolly.tres" id="14"]
+[ext_resource type="Resource" uid="uid://ghnr4qqrto4r" path="res://data/cosmetics/cosmetic_pickaxe_22_scifi.tres" id="15"]
+[ext_resource type="Texture2D" uid="uid://djtlknrhrypcm" path="res://assets/textures/vending_machine_label_03.png" id="16"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r1cbd"]
+resource_name = "vending_machine_label_material"
+cull_mode = 2
+albedo_texture = ExtResource("16")
+
+[node name="InteractableVendingMachinePickaxes" unique_id=1998476997 instance=ExtResource("1")]
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1881615203]
+LookAtButtonPrompt = ExtResource("2")
+
+[node name="InteractableVendingMachineComponent" parent="." index="7" unique_id=1681416323]
+Cosmetics = [ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15")]
+Price = 500
+EnableFirstRollIsAlwaysCosmetic = false
+
+[node name="vending_machine_mesh" parent="vending_machine/vending_machine/Skeleton3D" parent_id_path=PackedInt32Array(1530977638, 1900450066) index="0" unique_id=2097062298]
+surface_material_override/3 = SubResource("StandardMaterial3D_r1cbd")
+
+[editable path="vending_machine"]

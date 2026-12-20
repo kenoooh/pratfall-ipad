@@ -1,0 +1,7 @@
+[gd_resource type="Shader" format=3 uid="uid://d1d4i06lvbjda"]
+
+[resource]
+code = "shader_type spatial;
+
+#include \"res://assets/materials/procedural_cave.gdshaderinc\"
+"

@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://rj5srhgrj64g"]
+
+[ext_resource type="Texture2D" uid="uid://csxj6nhchvyvs" path="res://assets/textures/rubber_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://5mk7qjisiu0t" path="res://assets/textures/test_white.png" id="2"]
+[ext_resource type="AudioStream" uid="uid://b15cjokefvjoo" path="res://assets/audio/kenney_impact-sounds/impactMining_000.ogg" id="3"]
+[ext_resource type="AudioStream" uid="uid://bs5mnaoa8pr56" path="res://assets/audio/kenney_impact-sounds/impactMining_001.ogg" id="4"]
+[ext_resource type="AudioStream" uid="uid://qeknornpftch" path="res://assets/audio/kenney_impact-sounds/impactMining_002.ogg" id="5"]
+[ext_resource type="AudioStream" uid="uid://dtgo3xcypsnts" path="res://assets/audio/kenney_impact-sounds/impactMining_003.ogg" id="6"]
+[ext_resource type="AudioStream" uid="uid://dsm0sjiaflyss" path="res://assets/audio/kenney_impact-sounds/impactMining_004.ogg" id="7"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="8"]
+[ext_resource type="Texture2D" uid="uid://cn20g4n5f3510" path="res://assets/textures/rubber_n.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://q4ynaerpjxq5" path="res://assets/textures/rubber_r.png" id="10"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="11"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="12"]
+
+[sub_resource type="Resource" id="Resource_myeda"]
+script = ExtResource("8")
+AudioStreams = [ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("12")
+MaterialId = 6
+Name = null
+Icon = null
+Bounce = 0.8
+HitClip = SubResource("Resource_myeda")
+DebugColor = Color(1, 0.966667, 0, 1)
+MaterialChunkScene = null
+ExtractorChunkScene = null
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("11")
+ParticleColor = Color(0.19215687, 0.5411765, 0.32156864, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("1")
+AlbedoColor = Color(0.8076083, 0.66346794, 0, 1)
+AlbedoScale = 0.75
+EmissionTexture = ExtResource("2")
+NormalTexture = ExtResource("9")
+NormalDepth = 0.5
+NormalScale = 0.75
+RoughnessTexture = ExtResource("10")
+RoughnessScale = 0.75
+BacklightColor = Color(0.9999997, 0.5740904, 0.107549794, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

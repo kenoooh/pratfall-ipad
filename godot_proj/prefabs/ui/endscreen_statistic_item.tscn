@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://df5rfw2eftb67"]
+
+[ext_resource type="Texture2D" uid="uid://cgtdcn8qk7xeo" path="res://assets/sprites/skull.svg" id="1"]
+
+[node name="MarginContainer" type="MarginContainer" unique_id=993900004]
+
+[node name="Panel" type="Panel" parent="." unique_id=1693351643]
+layout_mode = 2
+theme_type_variation = &"panel_midbox"
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1503754095]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 4
+
+[node name="VBox" type="HBoxContainer" parent="MarginContainer" unique_id=1080220675]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBox" unique_id=1921429725]
+layout_mode = 2
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="TextureRectIcon" type="TextureRect" parent="MarginContainer/VBox/MarginContainer" unique_id=18507582]
+self_modulate = Color(0.7764706, 0.8784314, 0.8901961, 1)
+layout_mode = 2
+texture = ExtResource("1")
+expand_mode = 3
+
+[node name="LabelName" type="Label" parent="MarginContainer/VBox" unique_id=2122671289]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list"
+text = "asd"
+vertical_alignment = 1
+
+[node name="LabelValue" type="Label" parent="MarginContainer/VBox" unique_id=224706982]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+theme_type_variation = &"label_list_value"
+text = "§100"
+horizontal_alignment = 2
+vertical_alignment = 1

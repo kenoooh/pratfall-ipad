@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bnrtvag4c1maw"]
+
+[ext_resource type="Texture2D" uid="uid://hnp4m7q2sicc" path="res://assets/textures/gradient_map_01.png" id="1"]
+
+[resource]
+albedo_texture = ExtResource("1")
+backlight_enabled = true
+backlight = Color(0.13952732, 0.4577328, 0.24630621, 1)

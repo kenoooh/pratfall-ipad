@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c01j2d5utjw5"]
+
+[ext_resource type="PackedScene" uid="uid://dg6we462j205a" path="res://prefabs/customizations/customization_hat_tracker_base.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dp86e2yijxspc" path="res://assets/models/character/customisations/Helmet_Tracker_Catch_diff.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d05dj3wgvsthy" path="res://assets/models/character/customisations/Helmet_Tracker_catch_emission.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://csj88pkr8k2x8" path="res://assets/models/character/customisations/hat_tracker_Helmet_Tracker_metal-Helmet_Tracker_rough.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cr6gvhnhl47fi" path="res://assets/models/character/customisations/hat_tracker_Helmet_Tracker_norm.png" id="5"]
+[ext_resource type="Resource" uid="uid://ctw0ai0aiic04" path="res://data/stats/stats_players_caught.tres" id="6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eooqm"]
+resource_name = "Helmet_Tracker"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("2")
+metallic = 1.0
+metallic_texture = ExtResource("4")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("4")
+roughness_texture_channel = 1
+emission_enabled = true
+emission_texture = ExtResource("3")
+normal_enabled = true
+normal_texture = ExtResource("5")
+
+[node name="CustomizationHatTrackerCaught" unique_id=2037584313 instance=ExtResource("1")]
+
+[node name="Tracker_Hat" parent="hat_tracker" parent_id_path=PackedInt32Array(1328826405) index="0" unique_id=1615205812]
+surface_material_override/0 = SubResource("StandardMaterial3D_eooqm")
+
+[node name="TrackerHatNumberComponent" parent="." index="6" unique_id=921914565]
+TargetStats = ExtResource("6")
+
+[editable path="hat_tracker"]

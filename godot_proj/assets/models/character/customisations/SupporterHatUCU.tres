@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://mr355dmwiq0v"]
+
+[ext_resource type="Texture2D" uid="uid://bg4mjhp72mdfq" path="res://assets/models/character/customisations/hat_supporter_SupporterHat_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://ddqdoyeaamb63" path="res://assets/models/character/customisations/hat_supporter_SupporterHat_metal-SupporterHat_rough.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dlavpreq2ungw" path="res://assets/models/character/customisations/hat_supporter_SupporterHat_norm.png" id="3"]
+
+[resource]
+resource_name = "SupporterHatUCU"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3")

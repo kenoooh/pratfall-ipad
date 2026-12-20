@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://r6w4a0p27ywm"]
+
+[ext_resource type="Script" uid="uid://dwc1o56aacohi" path="res://scripts/player/PlayerSpawnManager.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://cak2in5ss1aij" path="res://prefabs/player.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://dqw5vesjlhilj" path="res://prefabs/player_spawn.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dxpklyvbhrqyp" path="res://prefabs/interactable_driller.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://c8wwkn7okw4nw" path="res://prefabs/chests/chest_normal_cave_start.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://by7h46u2d1sk3" path="res://prefabs/chests/interactable_food_chest_rare_start.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bb2peq0xr0nmv" path="res://prefabs/spawn_lamp.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://b0ryiqhrht0ln" path="res://prefabs/generator.tscn" id="8"]
+
+[node name="PlayerSpawns" type="Node3D" unique_id=241727111 node_paths=PackedStringArray("PlayerSpawns")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+script = ExtResource("1")
+PlayerPrefab = ExtResource("2")
+PlayerSpawns = [NodePath("PlayerSpawn0"), NodePath("PlayerSpawn1"), NodePath("PlayerSpawn2"), NodePath("PlayerSpawn3")]
+
+[node name="PlayerSpawn0" parent="." unique_id=450246687 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, -2, 0)
+
+[node name="PlayerSpawn1" parent="." unique_id=1806216039 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, -2, 0)
+
+[node name="PlayerSpawn2" parent="." unique_id=886147298 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, -2, 0)
+
+[node name="PlayerSpawn3" parent="." unique_id=190647797 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, -2, 0)
+
+[node name="InteractableDriller" parent="." unique_id=539721682 instance=ExtResource("4")]
+transform = Transform3D(-4.371139e-08, -0.46947157, -0.88294756, 0, 0.8829477, -0.46947163, 1.0000001, -2.0521256e-08, -3.8594866e-08, -4.699942, -0.24003568, 0.014828867)
+freeze = true
+
+[node name="InteractableComponent" parent="InteractableDriller" index="1" unique_id=687875066]
+IsInteractable = false
+
+[node name="StartDrillInteractableComponent" parent="InteractableDriller" index="2" unique_id=1965970179]
+IsInteractable = true
+
+[node name="InteractableDrillerComponent" parent="InteractableDriller" index="8" unique_id=1694628414]
+DrillRadius = 2.0
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1202535894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0.528475, 1.5736103e-07)
+light_color = Color(0.956528, 0.868471, 0.605234, 1)
+light_energy = 0.1
+omni_range = 4.69956
+
+[node name="InteractableTreasureChestBase3" parent="." unique_id=501666267 instance=ExtResource("5")]
+transform = Transform3D(-0.8921683, 0, -0.4517031, 0, 1, 0, 0.4517031, 0, -0.8921683, 0.75000006, -0.25030637, 3.4558144)
+
+[node name="InteractableTreasureChestBase4" parent="." unique_id=1241563129 instance=ExtResource("5")]
+transform = Transform3D(-0.74526656, 0, 0.6667666, 0, 1, 0, -0.6667666, 0, -0.74526656, -1.410625, -0.25030637, 2.4025853)
+
+[node name="InteractableTreasureChestBase5" parent="." unique_id=1158681014 instance=ExtResource("5")]
+transform = Transform3D(0.5368725, 0, 0.84366333, 0, 1, 0, -0.84366333, 0, 0.5368725, -1.7388936, -0.25030637, -2.8251224)
+
+[node name="InteractableTreasureChestBase6" parent="." unique_id=2135916597 instance=ExtResource("5")]
+transform = Transform3D(-0.6240431, 0, -0.7813898, 0, 1, 0, 0.7813898, 0, -0.6240431, 0.09883007, -0.25030637, -3.537163)
+
+[node name="InteractableFoodChestRare" parent="." unique_id=1469011810 instance=ExtResource("6")]
+transform = Transform3D(0.64515114, -0.37176186, -0.6675128, -1.4901161e-08, 0.8736449, -0.4865642, 0.7640552, 0.31390738, 0.5636329, -3.6467938, -0.17901054, 1.7435101)
+
+[node name="SpawnLamp" parent="." unique_id=409116381 instance=ExtResource("7")]
+transform = Transform3D(0.30659258, 0, -0.9518408, 0, 1, 0, 0.9518408, 0, 0.30659258, 1.8932986, -0.95941, -1.4367739)
+
+[node name="Generator" parent="." unique_id=1633610980 instance=ExtResource("8")]
+transform = Transform3D(0.6795309, 0, -0.73364687, 0, 1, 0, 0.73364687, 0, 0.6795309, 2.6885464, -0.95315135, -2.8545728)
+
+[editable path="InteractableDriller"]
+[editable path="InteractableDriller/start_drill2"]

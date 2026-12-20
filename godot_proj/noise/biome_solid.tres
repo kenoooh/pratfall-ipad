@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BiomeConfig" format=3 uid="uid://ddvyjcjgt702a"]
+
+[ext_resource type="Texture2D" uid="uid://bbveqnfwtjywu" path="res://assets/textures/Rock04_a_diff.png" id="1"]
+[ext_resource type="Resource" uid="uid://bky8uc06uncgw" path="res://materials/2_material_rock_hard.tres" id="2"]
+[ext_resource type="Script" uid="uid://c8mx3hdu4xh7p" path="res://scripts/gameplay/procedural/Generators/Generator_VoxelMaterial.cs" id="3"]
+[ext_resource type="Resource" uid="uid://cie6jfoddhyke" path="res://noise/landscape_solid.tres" id="4"]
+[ext_resource type="Script" uid="uid://dr06y8ehvo8jg" path="res://scripts/gameplay/procedural/Generators/BiomeConfig.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_llb1h"]
+script = ExtResource("3")
+Material = ExtResource("2")
+DepthRange = Vector2(-1, 1)
+NoiseGraph = null
+MaterialToPlaceAround = null
+RunForUninitializedChunks = true
+metadata/_custom_type_script = "uid://c8mx3hdu4xh7p"
+
+[resource]
+script = ExtResource("5")
+Generators = [SubResource("Resource_llb1h")]
+NoiseGraph = ExtResource("4")
+Environment = null
+BackgroundTexture = ExtResource("1")
+AmbientParticlesScene = null
+DefaultBiomeMaterial = ExtResource("2")
+metadata/_custom_type_script = "uid://dr06y8ehvo8jg"

@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://cfwgw6ptvguev"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://u0xopddjyok1" path="res://data/localization/localized_strings/Megaphone.tres" id="4"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://bqu8ugqso3sjk" path="res://assets/icons/interactable_megaphone.png" id="7"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="8"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="9"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="10"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://dwiunboqcgnou" path="res://scripts/gameplay/interaction/interactables/InteractableMegaphoneComponent.cs" id="12"]
+[ext_resource type="PackedScene" uid="uid://hw4n58gqex5n" path="res://assets/models/megaphone.glb" id="13"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="14"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k3u7t"]
+size = Vector3(0.6816406, 1.4465027, 0.6485596)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_i2y7h"]
+points = PackedVector3Array(-0.8892637, -0.00011783838, 1.369428, -0.8892637, -0.00011783838, 1.4271325, -0.7701845, 0.4445141, 1.369428, -0.27593637, 0.15917665, 0.31265426, -0.31858897, -0.00011783838, 0.31265426, -0.82432723, -0.34116477, 1.369428, -0.8741177, -0.00011783838, 1.4425046, -0.7701845, 0.4445141, 1.4271325, -0.82432723, -0.34116477, 1.4271325, -0.81074804, -0.33333063, 1.4425046, -0.46935296, 0.7700668, 1.369428, -0.15929449, 0.27581853, 0.31265426, -0.26305354, 0.15186483, 0.2974004, -0.3039652, -0.00011783838, 0.2974004, -0.22684228, -0.21668875, 0.2974004, -0.23641741, -0.22974569, 0.31265426, -0.4249594, -0.83419436, 1.369428, -0.66520685, -0.00011783838, 1.5052938, -0.7569535, 0.4370281, 1.4425046, -0.46935296, 0.7700668, 1.4271325, -0.4249594, -0.83419436, 1.4271325, -0.5765939, -0.33280838, 1.5052938, -0.41660297, -0.8197447, 1.4425046, -0.00017404556, 0.8891459, 1.369428, 0.0053969026, 0.34005862, 0.31537393, -0.1518085, 0.26276165, 0.2974004, -0.15146035, -0.26212686, 0.2974004, -0.15929449, -0.27588016, 0.31265426, -0.00017404556, -0.88920754, 1.369428, -0.00017404556, -0.31853276, 0.31265426, -0.61019367, -0.00011783838, 1.5054121, -0.5287185, 0.3052401, 1.5054121, -0.5757234, 0.3323986, 1.5052938, -0.354452, 0.57752055, 1.5052938, -0.4615188, 0.7566616, 1.4425046, -0.00017404556, 0.87382585, 1.4425046, -0.00017404556, 0.8891459, 1.4271325, -0.00017404556, -0.88920754, 1.4271325, -0.00017404556, -0.8737133, 1.4425046, -0.52819616, -0.30495358, 1.5054121, -0.3175444, -0.6357291, 1.5052938, 0.5555287, 0.75718397, 1.369428, 0.2047326, 0.27024764, 0.31265426, 0.004874587, 0.32369393, 0.29988357, 0.1935907, 0.25753886, 0.2974004, -0.00017404556, -0.30303854, 0.2974004, 0.44445783, -0.77012837, 1.369428, 0.18819386, -0.25220358, 0.2974004, 0.19916171, -0.26456416, 0.31265426, -0.30796933, 0.5265115, 1.5054121, -0.00017404556, 0.6092054, 1.5054121, -0.00017404556, 0.6656113, 1.5052938, 0.40911704, 0.58535475, 1.5052938, 0.544735, 0.7444752, 1.4425046, 0.5555287, 0.75718397, 1.4271325, 0.44445783, -0.77012837, 1.4271325, 0.43679768, -0.7567233, 1.4425046, 0.3316459, -0.5744486, 1.5052938, -0.00017404556, -0.66288745, 1.5052938, -0.3003093, -0.53197, 1.5054121, -0.00017404556, -0.6120525, 1.5054121, 0.7700104, 0.4445141, 1.369428, 0.27280277, 0.20792252, 0.31537393, 0.25991994, 0.19643241, 0.29988357, 0.30292076, -0.00011783838, 0.2974004, 0.79473156, -0.51369035, 1.369428, 0.26200897, -0.15140414, 0.2974004, 0.27576226, -0.15923828, 0.31265426, 0.3755172, 0.5458358, 1.5054121, 0.7560831, 0.43650573, 1.4425046, 0.57502705, 0.33205038, 1.5052938, 0.7700104, 0.4445141, 1.4271325, 0.79473156, -0.51369035, 1.4271325, 0.7801078, -0.5051598, 1.4425046, 0.3057062, -0.52970684, 1.5054121, 0.57467884, -0.3317638, 1.5052938, 0.88908964, -0.00011783838, 1.369428, 0.31841487, -0.00011783838, 0.31265426, 0.5290666, 0.30541426, 1.5054121, 0.87307316, -0.00011783838, 1.4425046, 0.61106414, -0.00011783838, 1.5054121, 0.6638141, -0.00011783838, 1.5052938, 0.88908964, -0.00011783838, 1.4271325, 0.52941483, -0.30582404, 1.5054121)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_i2y7h"]
+top_radius = 0.01
+bottom_radius = 0.01
+height = 0.05
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i2y7h"]
+albedo_color = Color(0.23137255, 0.23137255, 0.23137255, 1)
+
+[node name="Megaphone" type="RigidBody3D" unique_id=1708587961]
+collision_layer = 8
+collision_mask = 45
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1179336544]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1592795193 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+IsGun = true
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=205905585]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1010439167]
+transform = Transform3D(0.2843602, 0, 0, 0, 0.2843602, 0, 0, 0, 0.2843602, 0, 0.06574923, -0.024003306)
+shape = SubResource("BoxShape3D_k3u7t")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=121661323]
+transform = Transform3D(0.2843602, 0, 0, 0, 0.2843602, 0, 0, 0, 0.2843602, 0, 0.19957665, 0)
+shape = SubResource("ConvexPolygonShape3D_i2y7h")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=1706175354]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=603287535]
+transform = Transform3D(0.8468012, 0.5296025, 0.049484618, -0.5149663, 0.7929785, 0.3255681, 0.13318148, -0.30117437, 0.9442227, 0.008, -0.005, -0.015)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=590414697]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=1935426790]
+script = ExtResource("6")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=547845929]
+script = ExtResource("8")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=844724813]
+script = ExtResource("9")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=136460080]
+script = ExtResource("10")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=1871573335]
+script = ExtResource("11")
+EnabledOnReady = true
+ForceMultiplier = 3.0
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="InteractableMegaphoneComponent" type="Node" parent="." unique_id=781707278 node_paths=PackedStringArray("Interactable", "IndicatorMesh")]
+script = ExtResource("12")
+Interactable = NodePath("../InteractableComponent")
+IndicatorMesh = NodePath("../MeshInstance3D")
+IndicatorColorInactive = Color(0.23031479, 0.23031497, 0.23031494, 1)
+metadata/_custom_type_script = "uid://dwiunboqcgnou"
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=290742127]
+transform = Transform3D(0.2843602, 0, 0, 0, 0.2843602, 0, 0, 0, 0.2843602, 0, 0.06574923, -0.024003306)
+shape = SubResource("BoxShape3D_k3u7t")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1611337491]
+transform = Transform3D(0.2843602, 0, 0, 0, 0.2843602, 0, 0, 0, 0.2843602, 0, 0.19957665, 0)
+shape = SubResource("ConvexPolygonShape3D_i2y7h")
+
+[node name="megaphone" parent="." unique_id=1657484995 instance=ExtResource("13")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1241709816]
+transform = Transform3D(0.44471335, 0.895673, 0, -0.895673, 0.44471335, 0, 0, 0, 1, 0.05405841, 0.23064008, 0)
+mesh = SubResource("CylinderMesh_i2y7h")
+surface_material_override/0 = SubResource("StandardMaterial3D_i2y7h")
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=1281858684]
+script = ExtResource("14")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="megaphone"]

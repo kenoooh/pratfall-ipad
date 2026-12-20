@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://brpc3hrfjej7h"]
+
+[ext_resource type="Shader" uid="uid://dan1j4rbrkaof" path="res://shaders/fresnel_shockwave.gdshader" id="1"]
+
+[resource]
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/fresnel_color = Color(1, 1, 1, 0.32941177)
+shader_parameter/fresnel_sharpness = 0.0030000001425
+shader_parameter/fresnel_size = 0.05400000256499999
+shader_parameter/hard_edge = false

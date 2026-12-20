@@ -1,0 +1,163 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://bpaumqewkughw"
+path="res://.godot/imported/diggahChar02.glb-a05fd74028e7f6ef0f12216ce03d9d36.scn"
+
+[deps]
+
+source_file="res://assets/models/character/diggahChar02.glb"
+dest_files=["res://.godot/imported/diggahChar02.glb-a05fd74028e7f6ef0f12216ce03d9d36.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="diggahChar02"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=false
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=true
+skins/use_named_skins=true
+animation/import=true
+animation/fps=24
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"animations": {
+"Cry": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Dance": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Fall": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Idle Small": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Sidestep": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Sit": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Swing Pickaxe": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Swing Pickaxe Down": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Swing Pickaxe Up": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+},
+"Walk": {
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/keep_custom_tracks": false,
+"save_to_file/path": "",
+"settings/loop_mode": 1,
+"slices/amount": 0
+}
+},
+"materials": {
+"eyes": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/character/eyes.tres",
+"use_external/path": "uid://dtmq05fahkfb7"
+},
+"hat_01": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/character/hat_01.tres",
+"use_external/path": "uid://bvy25crj71u7j"
+},
+"mouth": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/character/mouth.tres",
+"use_external/path": "uid://fb1lvjfxuwpy"
+},
+"nose": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/character/nose.tres",
+"use_external/path": "uid://cpatwk4te745r"
+},
+"pants_shoes": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/character/pants_shoes.tres",
+"use_external/path": "uid://b2vbc223gia3n"
+},
+"shirt": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/character/shirt.tres",
+"use_external/path": "uid://dy84k4ufpwith"
+},
+"skin": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/character/skin.tres",
+"use_external/path": "uid://djt44gxi88mtn"
+},
+"teeth": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/character/teeth.tres",
+"use_external/path": "uid://2dkn1e5mrbv"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

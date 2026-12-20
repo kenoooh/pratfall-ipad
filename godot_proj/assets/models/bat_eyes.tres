@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dr1k436rd3ijt"]
+
+[ext_resource type="Texture2D" uid="uid://bm1uu1xovrkgk" path="res://assets/models/bat_body_diff.png" id="1"]
+
+[resource]
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1")
+emission_enabled = true
+emission = Color(0.6578085, 0.074539356, 0.14835909, 1)
+emission_energy_multiplier = 0.57
+emission_texture = ExtResource("1")

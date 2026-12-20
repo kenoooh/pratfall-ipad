@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://616t1ovfnlfh"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://dkf26iss4chgw" path="res://scripts/gameplay/procedural/ChunkEntityComponent.cs" id="4"]
+[ext_resource type="Script" uid="uid://h041kwfo1hoe" path="res://scripts/gameplay/components/DiggingMineComponent.cs" id="5"]
+[ext_resource type="Resource" uid="uid://b182g432kpndd" path="res://materials/4_material_ice.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://bxa5a8186c4s0" path="res://prefabs/ice_light.tscn" id="7"]
+[ext_resource type="AudioStream" uid="uid://biexfd5knlmlc" path="res://assets/audio/items/dig_ice_01.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://c17v5lkdowmki" path="res://assets/audio/items/dig_ice_02.wav" id="9"]
+[ext_resource type="AudioStream" uid="uid://bdmxpigrkhgea" path="res://assets/audio/items/dig_ice_03.wav" id="10"]
+[ext_resource type="AudioStream" uid="uid://b6xn1ymo6mp31" path="res://assets/audio/items/dig_ice_04.wav" id="11"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="12"]
+[ext_resource type="Script" uid="uid://or0pkahdd72y" path="res://scripts/gameplay/manager/DynamicParticleSystem.cs" id="13"]
+[ext_resource type="Script" uid="uid://jmpagadpx55y" path="res://scripts/gameplay/components/LightBlinkComponent.cs" id="14"]
+[ext_resource type="AudioStream" uid="uid://cnnuoev83rw6s" path="res://assets/audio/items/beep_mine_dig.wav" id="15"]
+[ext_resource type="PackedScene" uid="uid://bj5hm30u1y7dl" path="res://assets/models/drill_trap.glb" id="16"]
+[ext_resource type="AudioStream" uid="uid://bd1xs05pun1t" path="res://assets/audio/items/drill_engine_short.wav" id="17"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="18"]
+[ext_resource type="Resource" uid="uid://crbumhs3x051v" path="res://data/gameplay_tags/harvestable_stone.tres" id="19"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="20"]
+[ext_resource type="Script" uid="uid://cepsup7w64kno" path="res://scripts/gameplay/components/PickaxeHittableComponent.cs" id="21"]
+[ext_resource type="AudioStream" uid="uid://28f8idvamw2t" path="res://assets/audio/pickaxe/hit_yarn_01.wav" id="22"]
+[ext_resource type="AudioStream" uid="uid://dmmda3kcnc84m" path="res://assets/audio/pickaxe/hit_yarn_02.wav" id="23"]
+[ext_resource type="AudioStream" uid="uid://dn2wvqdnp2eds" path="res://assets/audio/pickaxe/hit_yarn_03.wav" id="24"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="25"]
+[ext_resource type="PackedScene" uid="uid://cl8cj3b24g68u" path="res://prefabs/interactable_drill_launcher.tscn" id="26"]
+
+[sub_resource type="Resource" id="Resource_dpqd1"]
+script = ExtResource("12")
+AudioStreams = [ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_husvk"]
+script = ExtResource("13")
+Meshes = null
+NumParticles = 5
+VelocityRange = Vector2(4, 10)
+Scale = 3.0
+metadata/_custom_type_script = "uid://or0pkahdd72y"
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_pm17q"]
+radius = 3.0
+
+[sub_resource type="Curve" id="Curve_7370p"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.092165895, 1), 0.0, 0.0, 0, 0, Vector2(0.42857143, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Resource" id="Resource_vq5o1"]
+script = ExtResource("12")
+AudioStreams = [ExtResource("15")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_nrr7n"]
+points = PackedVector3Array(0.06071942, -0.44043672, -0.16542265, -0.092684574, -0.034517065, 0.3102441, 0.29918355, 0.47158015, -0.043475993, -0.25028223, 0.106019035, -0.16404283, 0.11479787, -0.08144471, -0.32848012, 0.26468122, -0.2684947, 0.08507065, -0.095836416, -0.48750407, 0.10066609, -0.28249612, 0.106699996, 0.10026659, -0.25378162, -0.11504409, -0.22781321, 0.3327722, -0.064750016, -0.110543504, -0.32083094, -0.14843348, 0.10726185, 0.31594592, 0.45478046, 0.040194336, 0.14832254, -0.11504409, 0.30839875, -0.09526736, 0.10646983, -0.289128, -0.06488992, -0.5528048, -0.024652619, -0.095403455, 0.106699996, 0.2874084, 0.10740113, -0.5176535, 0.022322895, 0.3327722, -0.04805532, 0.10719623, -0.096588425, 0.28225702, 0.054043096, -0.18673225, -0.0982444, 0.29159907, 0.06076662, -0.3781249, 0.21043949, -0.10298455, -0.0982444, -0.32848012, -0.32083094, -0.11504409, -0.11047788, 0.13162419, -0.03136063, 0.32513285, -0.11283373, -0.47664112, -0.10408927, 0.20191784, -0.29989332, -0.16571465, -0.09587941, 0.26415396, -0.10283482, -0.22347496, -0.36535907, 0.0067262053, 0.09168919, 0.106699996, -0.28952572, -0.08094254, -0.20689224, 0.29132017, -0.079631485, -0.31381977, -0.24235569, -0.2858928, 0.12443481, -0.040532928)
+
+[sub_resource type="Resource" id="Resource_ab7xh"]
+script = ExtResource("20")
+Tags = [ExtResource("19")]
+metadata/_custom_type_script = "uid://dbevscd5ip5os"
+
+[sub_resource type="Resource" id="Resource_b3np5"]
+script = ExtResource("12")
+AudioStreams = [ExtResource("22"), ExtResource("23"), ExtResource("24")]
+UnitSize = 3.0
+MaxDB = 0.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="DiggingMine" type="StaticBody3D" unique_id=513912902]
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1735166054]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1631319767]
+script = ExtResource("3")
+SyncVelocities = false
+IsStatic = true
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="ChunkEntityComponent" type="Node" parent="." unique_id=1063003251]
+script = ExtResource("4")
+metadata/_custom_type_script = "uid://dkf26iss4chgw"
+
+[node name="DiggingMineComponent" type="Node" parent="." unique_id=467191145 node_paths=PackedStringArray("Trigger", "DiggingPlayer")]
+script = ExtResource("5")
+Trigger = NodePath("../Area3D")
+DisableVisualsOnTrigger = false
+StartDirModifier = Vector3(0, -0.3, 0)
+DetonateOnVoxelChange = true
+BranchLength = 40.0
+BranchRadius = 2.0
+TriggerDelay = 1.0
+BranchMaterial = ExtResource("6")
+SetMaterialAround = true
+SetMaterialAroundRadius = 3.0
+LightPointScene = ExtResource("7")
+BreakAudio = SubResource("Resource_dpqd1")
+DynamicParticles = SubResource("Resource_husvk")
+DiggingPlayer = NodePath("../AudioStreamPlayer3D")
+metadata/_custom_type_script = "uid://h041kwfo1hoe"
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1782546518]
+collision_layer = 0
+collision_mask = 32
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=654848143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CylinderShape3D_pm17q")
+
+[node name="LightBlinkComponent" type="Node" parent="." unique_id=1192894887 node_paths=PackedStringArray("Light")]
+script = ExtResource("14")
+Light = NodePath("../OmniLight3D")
+BlinkInterval = 0.3
+BlinkCurve = SubResource("Curve_7370p")
+Enabled = false
+IntervalDecreasePerSecond = 0.1
+BeepSound = SubResource("Resource_vq5o1")
+metadata/_custom_type_script = "uid://jmpagadpx55y"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=2019431422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14116246, 0)
+light_color = Color(1, 0, 0, 1)
+light_size = 0.3
+omni_attenuation = 1.5
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=941257741]
+transform = Transform3D(1.0608635, 0, 0, 0, 1.0608635, 0, 0, 0, 1.0608635, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_nrr7n")
+
+[node name="drill_trap" parent="." unique_id=1784234142 instance=ExtResource("16")]
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=728900094]
+stream = ExtResource("17")
+bus = &"Effects"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=1778640767]
+script = ExtResource("18")
+Tags = SubResource("Resource_ab7xh")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="PickaxeHittableComponent" type="Node" parent="." unique_id=1423780309]
+script = ExtResource("21")
+HitSound = SubResource("Resource_b3np5")
+CanBreak = false
+metadata/_custom_type_script = "uid://cepsup7w64kno"
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=377863562]
+script = ExtResource("25")
+Scene = ExtResource("26")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="drill_trap"]

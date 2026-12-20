@@ -1,0 +1,282 @@
+[gd_scene format=3 uid="uid://doq2a72i6oj5f"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://dgfjbeob7nsph" path="res://data/localization/localized_strings/Gold Bean.tres" id="4"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://byfme76prxerq" path="res://assets/icons/interactable_grenade_gold.png" id="7"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="8"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="9"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="10"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://cedubay7tsnbp" path="res://scripts/gameplay/interaction/interactables/InverseExplosionSnakeComponent.cs" id="13"]
+[ext_resource type="Resource" uid="uid://kosu7niqpuqq" path="res://materials/17_material_gold.tres" id="14"]
+[ext_resource type="PackedScene" uid="uid://6dn4q1qnrqki" path="res://prefabs/branch_light_gold.tscn" id="15"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="16"]
+[ext_resource type="Script" uid="uid://chq0troagbooh" path="res://scripts/gameplay/components/StickyComponent.cs" id="17"]
+[ext_resource type="Script" uid="uid://hi7xufkc3umu" path="res://scripts/gameplay/components/InteractableScaleCurveComponent.cs" id="18"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="19"]
+[ext_resource type="Script" uid="uid://cwookh3rcb33g" path="res://scripts/gameplay/components/InteractableParticleComponent.cs" id="20"]
+[ext_resource type="Texture2D" uid="uid://cqq834du0c1fy" path="res://assets/sprites/circle_filled.svg" id="21"]
+[ext_resource type="Script" uid="uid://dc7kj1g2u08ji" path="res://scripts/gameplay/components/InteractableNodeVisibilityComponent.cs" id="22"]
+[ext_resource type="Script" uid="uid://cwtse8enef2c3" path="res://scripts/gameplay/components/AlignWithVelocityComponent.cs" id="23"]
+[ext_resource type="PackedScene" uid="uid://d0eqyw76reep" path="res://assets/models/gold_bean.glb" id="24"]
+[ext_resource type="Script" uid="uid://deag1ladkjapl" path="res://scripts/gameplay/components/InteractableAudioPlayerComponent.cs" id="25"]
+[ext_resource type="AudioStream" uid="uid://o51k1oueb4hv" path="res://assets/audio/items/stick_gold.wav" id="26"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="27"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_6ywgp"]
+points = PackedVector3Array(-0.0024750084, 0.16031155, 0.12849775, -0.082913026, 0.028902277, 0.08348538, -0.07649606, -0.037488155, 0.083310515, -0.0028003752, -0.031927817, 0.11026299, 0.015365958, 0.15426934, 0.12774837, 0.017155483, 0.15849519, 0.1278233, 0.03841281, 0.23215112, 0.030729488, -0.017514206, 0.17521328, 0.10921386, -0.019430257, 0.17095035, 0.10943867, -0.09406589, 0.03275743, -1.9803643e-05, -0.08690781, -0.04149159, -1.9803643e-05, -0.05256349, -0.10410099, -1.9803643e-05, -0.045658473, -0.09420359, 0.06297752, 0.019270368, -0.082638085, 0.088206425, 0.08421728, -0.071072586, 0.05963032, 0.04573357, 0.15137795, 0.105167255, 0.04625778, 0.22903731, 0.030604586, 0.048860714, 0.23374507, 0.0113456845, 0.04110612, 0.23689595, 0.010721207, 0.032736957, 0.236933, 0.009946853, 0.030134015, 0.2321882, 0.029205754, -0.022828542, 0.17369345, 0.077989966, -0.082913026, 0.028902277, -0.08352499, -0.06604815, 0.095997006, -1.9803643e-05, -0.012922913, 0.20238477, -0.08604788, -0.07649606, -0.037488155, -0.08335014, -0.045658473, -0.09420359, -0.06301714, -0.0045537427, -0.141763, -1.9803643e-05, -0.002402708, -0.12953027, 0.039821878, 0.03443609, -0.1213751, 0.055883452, 0.07127489, -0.11318287, 0.042294815, 0.07783647, -0.123488024, -1.9803643e-05, 0.09059809, -0.0845286, -1.9803643e-05, 0.060067803, 0.14092451, 0.06555037, 0.048336506, 0.22447786, 0.028706178, 0.04981874, 0.2298899, -0.008237936, 0.04211837, 0.23304078, -0.009636767, 0.050650224, 0.22859251, 0.011395648, 0.06355646, 0.19070807, -0.08817111, 0.009437047, 0.21354252, -0.11759651, -0.010066912, 0.02604796, -0.109753065, -0.0028003752, -0.031927817, -0.11027762, -0.013609804, 0.19856668, -0.08897044, 0.009057447, 0.20942786, -0.11991956, 0.03443609, -0.1213751, -0.055898085, -0.002402708, -0.12953027, -0.0398615, 0.019270368, -0.082638085, -0.088221066, 0.03664136, -0.13264404, -1.9803643e-05, 0.07127489, -0.11318287, -0.04233443, 0.08421728, -0.071072586, -0.059669934, 0.071943715, 0.075312555, 0.008997649, 0.051644415, 0.20887184, -0.11267562, 0.062959954, 0.18703824, -0.09114362, 0.051282883, 0.20494252, -0.115273446, 0.029266372, 0.20757443, -0.1250153, 0.029302523, 0.20472011, -0.12666392)
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("10")
+Tags = [ExtResource("9")]
+
+[sub_resource type="Curve" id="Curve_30j63"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0.99706113), 0.0, 0.0, 0, 0, Vector2(0.08333334, 1.0352683), 0.0, 0.0, 0, 0, Vector2(0.13993712, 0.9731816), 0.0, 0.0, 0, 0, Vector2(0.15408805, 1.054372), 0.0, 0.0, 0, 0, Vector2(0.20597485, 0.98750925), 0.0, 0.0, 0, 0, Vector2(0.3081761, 1.054372), 0.0, 0.0, 0, 0, Vector2(0.37421384, 0.9445262), 0.0, 0.0, 0, 0, Vector2(0.46540883, 1.0782514), 0.0, 0.0, 0, 0, Vector2(0.51572335, 1.0352683), 0.0, 0.0, 0, 0, Vector2(0.5786164, 1.0782514), 0.0, 0.0, 0, 0, Vector2(0.6116352, 1.0352683), 0.0, 0.0, 0, 0, Vector2(0.66666675, 1.0830274), 0.0, 0.0, 0, 0, Vector2(0.7578616, 0.98273337), 0.15187316, 0.15187316, 0, 0, Vector2(0.85220134, 1.0639237), -0.0674992, -0.0674992, 0, 0, Vector2(1, 0), -17.913372, 0.0, 0, 0]
+point_count = 15
+
+[sub_resource type="Resource" id="Resource_rtrak"]
+script = ExtResource("19")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_oqtm0"]
+script = ExtResource("19")
+OnDestroy = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_tpg6a"]
+script = ExtResource("19")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_1ixh7"]
+script = ExtResource("19")
+OnContactAfterThrow = true
+ActivationDelay = 1.0
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_sd36u"]
+script = ExtResource("19")
+OnDestroy = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Curve" id="Curve_winqx"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.25848946, 49.486298), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_tpg6a"]
+curve = SubResource("Curve_winqx")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_jdsy0"]
+lifetime_randomness = 0.76
+emission_shape = 6
+emission_ring_axis = Vector3(0, 0, 1)
+emission_ring_height = 0.0
+emission_ring_radius = 0.23
+emission_ring_inner_radius = 0.0
+emission_ring_cone_angle = 90.0
+direction = Vector3(0, 0, -1)
+initial_velocity_min = 3.0
+initial_velocity_max = 4.0
+damping_min = 0.15
+damping_max = 0.2
+damping_curve = SubResource("CurveTexture_tpg6a")
+scale_min = 0.049999997
+scale_max = 0.08
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dtarc"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9607843, 0.79607844, 0.14509805, 1)
+albedo_texture = ExtResource("21")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_6ywgp"]
+material = SubResource("StandardMaterial3D_dtarc")
+
+[sub_resource type="Resource" id="Resource_winqx"]
+script = ExtResource("19")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_f6li7"]
+script = ExtResource("19")
+OnDestroy = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_4isch"]
+script = ExtResource("19")
+OnContactAfterThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="GoldBean" type="RigidBody3D" unique_id=1907035767]
+collision_layer = 8
+collision_mask = 45
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=2036953186]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1038389350 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+BrieflyShrinkColliderOnThrow = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=321688723]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1840967607]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -3.9276093e-09, -0.08985323)
+shape = SubResource("ConvexPolygonShape3D_6ywgp")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=1278054123]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=256460483]
+transform = Transform3D(0.9848076, -0.17231661, 0.021463169, 0, 0.12360147, 0.9923318, -0.17364816, -0.97725606, 0.121723674, -0.028, -0.009, -0.082)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=749046679]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=1423478956]
+script = ExtResource("6")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=1417333661]
+script = ExtResource("8")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=1281748413]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=1059458910]
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="InverseExplosionSnakeComponent" type="Node" parent="." unique_id=97201297 node_paths=PackedStringArray("Interactable")]
+script = ExtResource("13")
+Interactable = NodePath("../InteractableComponent")
+Material = ExtResource("14")
+Branches = 1
+BranchLength = 20.0
+BranchRadius = 1.0
+BranchSpawnStepLength = 0.5
+SpawnLights = true
+LightPointScene = ExtResource("15")
+GenerateInsideTerrain = true
+GenerateTerrain = false
+GenerateSmallBlob = true
+SmallBlobRadius = 0.75
+GrowLeafs = false
+metadata/_custom_type_script = "uid://cedubay7tsnbp"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=1339106937]
+script = ExtResource("16")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="StickyComponent" type="Node" parent="." unique_id=1027445499 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("17")
+InteractableComponent = NodePath("../InteractableComponent")
+AlignOnStick = true
+metadata/_custom_type_script = "uid://chq0troagbooh"
+
+[node name="InteractableScaleCurveComponent" type="Node" parent="." unique_id=237012982 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("18")
+InteractableComponent = NodePath("../InteractableComponent")
+ScaleCurveX = SubResource("Curve_30j63")
+StartScaleActivation = SubResource("Resource_rtrak")
+CancelScaleActivation = SubResource("Resource_oqtm0")
+metadata/_custom_type_script = "uid://hi7xufkc3umu"
+
+[node name="InteractableParticleComponent_Trail" type="Node" parent="." unique_id=1275245235 node_paths=PackedStringArray("InteractableComponent", "Particles")]
+script = ExtResource("20")
+InteractableComponent = NodePath("../InteractableComponent")
+Particles = NodePath("../GPUParticles_Stuck")
+DestroyDelay = 1.0
+StartEmittingActivation = SubResource("Resource_tpg6a")
+StopEmittingActivation = SubResource("Resource_1ixh7")
+DelayDestroyActivation = SubResource("Resource_sd36u")
+metadata/_custom_type_script = "uid://cwookh3rcb33g"
+
+[node name="GPUParticles_Stuck" type="GPUParticles3D" parent="." unique_id=1944837527]
+emitting = false
+randomness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_jdsy0")
+draw_pass_1 = SubResource("QuadMesh_6ywgp")
+
+[node name="InteractableNodeVisibilityComponent" type="Node" parent="." unique_id=475986646 node_paths=PackedStringArray("InteractableComponent", "Node3D")]
+script = ExtResource("22")
+InteractableComponent = NodePath("../InteractableComponent")
+Node3D = NodePath("../OmniLight3D")
+VisibleActivation = SubResource("Resource_winqx")
+InvisibleActivation = SubResource("Resource_f6li7")
+metadata/_custom_type_script = "uid://dc7kj1g2u08ji"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=481939283]
+visible = false
+light_color = Color(0.9975503, 0.92266864, 0.6809291, 1)
+light_energy = 0.5
+light_size = 0.311
+omni_range = 1.5
+omni_attenuation = 1.5
+
+[node name="AlignWithVelocityComponent" type="Node" parent="." unique_id=779771085 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("23")
+InteractableComponent = NodePath("../InteractableComponent")
+RotateAfterAlign = true
+RotationSpeed = 720.0
+metadata/_custom_type_script = "uid://cwtse8enef2c3"
+
+[node name="gold_bean2" parent="." unique_id=1910766338 instance=ExtResource("24")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, -0.09)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1912305422]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -3.9276093e-09, -0.08985323)
+shape = SubResource("ConvexPolygonShape3D_6ywgp")
+
+[node name="InteractableAudioPlayerComponent_Stick" type="Node" parent="." unique_id=1578369020 node_paths=PackedStringArray("InteractableComponent", "AudioPlayer")]
+script = ExtResource("25")
+InteractableComponent = NodePath("../InteractableComponent")
+AudioPlayer = NodePath("../AudioStreamPlayer3D_Stick")
+StartAudioPlayerActivation = SubResource("Resource_4isch")
+metadata/_custom_type_script = "uid://deag1ladkjapl"
+
+[node name="AudioStreamPlayer3D_Stick" type="AudioStreamPlayer3D" parent="." unique_id=261114449]
+stream = ExtResource("26")
+volume_db = -8.0
+pitch_scale = 0.7
+bus = &"Effects"
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=1954607030]
+script = ExtResource("27")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="gold_bean2"]

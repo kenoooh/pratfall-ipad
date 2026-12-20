@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://decm1g13x1ykb"]
+
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+PersistentId = "COSMETIC_TEETH_03"
+SlotType = 3
+Requirement = null
+MeshScene = null
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Teeth {0}"
+LockedInDemo = false
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

@@ -1,0 +1,1171 @@
+[gd_scene format=3 uid="uid://bxdi0ud7ucxn0"]
+
+[ext_resource type="Script" uid="uid://dcjjld0vih8eh" path="res://scripts/ui/hud/CustomGameModeUIController.cs" id="1"]
+[ext_resource type="Resource" uid="uid://dhbnwap6y0nr8" path="res://materials/0_material_stone.tres" id="2"]
+[ext_resource type="Resource" uid="uid://c5txvsg1w3lnw" path="res://materials/1_material_crystals.tres" id="3"]
+[ext_resource type="Resource" uid="uid://bky8uc06uncgw" path="res://materials/2_material_rock_hard.tres" id="4"]
+[ext_resource type="Resource" uid="uid://b182g432kpndd" path="res://materials/4_material_ice.tres" id="5"]
+[ext_resource type="Resource" uid="uid://ckxh2jyys1xpf" path="res://materials/12_material_snow.tres" id="6"]
+[ext_resource type="Resource" uid="uid://put7xek06ctq" path="res://materials/15_material_ice_hard.tres" id="7"]
+[ext_resource type="Resource" uid="uid://ckdl2ccbvv32" path="res://materials/8_material_lava.tres" id="8"]
+[ext_resource type="Resource" uid="uid://b51qfc1tx7q1b" path="res://materials/9_material_obsidian.tres" id="9"]
+[ext_resource type="Resource" uid="uid://se7d71s88j01" path="res://materials/3_material_rock_soft.tres" id="10"]
+[ext_resource type="Resource" uid="uid://dtndrt3rhlelv" path="res://materials/16_material_rock_ash.tres" id="11"]
+[ext_resource type="Resource" uid="uid://c2wstlrns8eyk" path="res://materials/7_material_bridge.tres" id="12"]
+[ext_resource type="Resource" uid="uid://bmsgd7or4o0yw" path="res://materials/5_material_foam.tres" id="13"]
+[ext_resource type="Resource" uid="uid://gb2c2nh1g163" path="res://materials/10_material_tasty.tres" id="14"]
+[ext_resource type="Resource" uid="uid://0dve4c4hsxyq" path="res://materials/11_material_explosive.tres" id="15"]
+[ext_resource type="Resource" uid="uid://df5k1vdrmc6gy" path="res://materials/13_material_clouds.tres" id="16"]
+[ext_resource type="Resource" uid="uid://ctmlos808q3pf" path="res://materials/14_material_carpet.tres" id="17"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://d2po3i30bnfli" path="res://assets/sprites/ui_border_end_center.svg" id="20"]
+[ext_resource type="Texture2D" uid="uid://br2504tanguht" path="res://assets/sprites/custom.svg" id="21"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="22"]
+[ext_resource type="Texture2D" uid="uid://dpeqs0dxuqx8d" path="res://assets/sprites/quit.svg" id="23"]
+[ext_resource type="Texture2D" uid="uid://d1yvbg3d5jpm3" path="res://assets/sprites/ui_border_end_right.svg" id="24"]
+[ext_resource type="Texture2D" uid="uid://c8hihx0744mcr" path="res://assets/sprites/ui_border_slim_right.png" id="25"]
+[ext_resource type="PackedScene" uid="uid://bixv4g27ghxmy" path="res://prefabs/ui_controls/carousel_segment_ui.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="27"]
+[ext_resource type="Texture2D" uid="uid://dvn4fdy7f5x3w" path="res://assets/sprites/cave.svg" id="28"]
+[ext_resource type="Texture2D" uid="uid://ch3rjlkv0rf36" path="res://assets/sprites/marker_player.svg" id="29"]
+[ext_resource type="Texture2D" uid="uid://ww0h37n2bb8n" path="res://assets/sprites/package.svg" id="30"]
+[ext_resource type="Texture2D" uid="uid://bdkalvxa88cxd" path="res://assets/sprites/enemies.svg" id="31"]
+[ext_resource type="Script" uid="uid://c033ml8kfp3ve" path="res://scripts/ui/controls/LocalizedTabBar.cs" id="32"]
+[ext_resource type="Resource" uid="uid://b7gsk0sv1i3ei" path="res://data/localization/localized_strings/General.tres" id="33"]
+[ext_resource type="Resource" uid="uid://ck0ajlhp5d3io" path="res://data/localization/localized_strings/Cave.tres" id="34"]
+[ext_resource type="Resource" uid="uid://dq2iykkfekcs2" path="res://data/localization/localized_strings/Player.tres" id="35"]
+[ext_resource type="Resource" uid="uid://c5pimk0e8i8tw" path="res://data/localization/localized_strings/Items.tres" id="36"]
+[ext_resource type="Resource" uid="uid://dtbep3eskp40i" path="res://data/localization/localized_strings/Enemies.tres" id="37"]
+[ext_resource type="PackedScene" uid="uid://t0wqqaa53xdg" path="res://prefabs/ui_controls/value_input_ui.tscn" id="38"]
+[ext_resource type="PackedScene" uid="uid://c5o2akb8dqjm5" path="res://prefabs/ui_controls/toggle_ui.tscn" id="39"]
+[ext_resource type="PackedScene" uid="uid://csigeshgsvw48" path="res://prefabs/ui_controls/grid_toggle_ui.tscn" id="40"]
+[ext_resource type="Texture2D" uid="uid://bx5r4opm3vru" path="res://assets/icons/bouncy_mushroom.png" id="41"]
+[ext_resource type="Resource" uid="uid://coiwfnsh38p41" path="res://data/localization/localized_strings/Bonk Shroom.tres" id="42"]
+[ext_resource type="Texture2D" uid="uid://cuwo0xfspq334" path="res://assets/icons/buried_mine.png" id="43"]
+[ext_resource type="Resource" uid="uid://dlkamuib4a5sk" path="res://data/localization/localized_strings/Mine Trap.tres" id="44"]
+[ext_resource type="Texture2D" uid="uid://d2q6dvnqpn138" path="res://assets/icons/digging_mine.png" id="45"]
+[ext_resource type="Resource" uid="uid://b7s11uyq01tnb" path="res://data/localization/localized_strings/Drill Trap.tres" id="46"]
+[ext_resource type="Texture2D" uid="uid://b1hsc7omu7np1" path="res://assets/icons/lava_bubble.png" id="47"]
+[ext_resource type="Resource" uid="uid://crw1x4bxrxipa" path="res://data/localization/localized_strings/Lava Bubble.tres" id="48"]
+[ext_resource type="Texture2D" uid="uid://c4uphvegqgfab" path="res://assets/icons/interactable_food_berry.png" id="49"]
+[ext_resource type="Resource" uid="uid://bxxpkqlq3sojp" path="res://data/localization/localized_strings/Cucumber.tres" id="50"]
+[ext_resource type="Texture2D" uid="uid://cqg636vrt17ce" path="res://assets/icons/interactable_food_icecream.png" id="51"]
+[ext_resource type="Resource" uid="uid://5u751xuui5ks" path="res://data/localization/localized_strings/Wild Mint.tres" id="52"]
+[ext_resource type="Texture2D" uid="uid://dr7wsmy1pxtu1" path="res://assets/icons/interactable_grenade_water.png" id="53"]
+[ext_resource type="Resource" uid="uid://bvka64tb55ujx" path="res://data/localization/localized_strings/Splash Berry.tres" id="54"]
+[ext_resource type="Texture2D" uid="uid://cpr5w64yy3wsd" path="res://assets/icons/interactable_food_ham.png" id="55"]
+[ext_resource type="Resource" uid="uid://c825n6e0agewq" path="res://data/localization/localized_strings/Ham.tres" id="56"]
+[ext_resource type="Texture2D" uid="uid://coxknre7xxkqt" path="res://assets/icons/interactable_food_can.png" id="57"]
+[ext_resource type="Resource" uid="uid://cdm5kcvmwidjl" path="res://data/localization/localized_strings/Canned Tuna.tres" id="58"]
+[ext_resource type="Texture2D" uid="uid://bn483prtx87s5" path="res://assets/icons/interactable_food_milk.png" id="59"]
+[ext_resource type="Resource" uid="uid://134bhmlvfg13" path="res://data/localization/localized_strings/Milk.tres" id="60"]
+[ext_resource type="Texture2D" uid="uid://dkipnmods38qc" path="res://assets/icons/interactable_food_lolly.png" id="61"]
+[ext_resource type="Resource" uid="uid://dd0nkoknqn8gi" path="res://data/localization/localized_strings/Freeze Pop.tres" id="62"]
+[ext_resource type="Texture2D" uid="uid://c4r6rmu5pnrkg" path="res://assets/icons/interactable_food_wine.png" id="63"]
+[ext_resource type="Resource" uid="uid://uh5d2ipqv644" path="res://data/localization/localized_strings/Grape Juice.tres" id="64"]
+[ext_resource type="Texture2D" uid="uid://bptpl6nr548ay" path="res://assets/icons/interactable_food_deepdishpizza.png" id="65"]
+[ext_resource type="Resource" uid="uid://b1wruxwpc1rhq" path="res://data/localization/localized_strings/Deep Dish Pizza.tres" id="66"]
+[ext_resource type="Texture2D" uid="uid://bijg5ear8kvii" path="res://assets/icons/interactable_food_squeakers.png" id="67"]
+[ext_resource type="Resource" uid="uid://dgf332ajqjajr" path="res://data/localization/localized_strings/Squeakers.tres" id="68"]
+[ext_resource type="Texture2D" uid="uid://bkq3psiqtra05" path="res://assets/icons/interactable_bounce_spikes.png" id="69"]
+[ext_resource type="Resource" uid="uid://dpfprv1swupyd" path="res://data/localization/localized_strings/Dingus.tres" id="70"]
+[ext_resource type="Texture2D" uid="uid://tyy5wh7ntqj0" path="res://assets/icons/interactable_generate_bridge.png" id="71"]
+[ext_resource type="Resource" uid="uid://c36y0lkq8raix" path="res://data/localization/localized_strings/Arch Bean.tres" id="72"]
+[ext_resource type="Texture2D" uid="uid://2xcdvwe33euu" path="res://assets/icons/interactable_grenade_branches.png" id="73"]
+[ext_resource type="Resource" uid="uid://cma63k7s2gxrl" path="res://data/localization/localized_strings/Trine Bean.tres" id="74"]
+[ext_resource type="Texture2D" uid="uid://chicjrq6das47" path="res://assets/icons/interactable_grenade_branch_chameleon.png" id="75"]
+[ext_resource type="Resource" uid="uid://chnqyd37vjhch" path="res://data/localization/localized_strings/Sprout Pod.tres" id="76"]
+[ext_resource type="Texture2D" uid="uid://cpjk1su0sq1cp" path="res://assets/icons/interactable_grenade_foam.png" id="77"]
+[ext_resource type="Resource" uid="uid://diemuwfbii8cj" path="res://data/localization/localized_strings/Foam Berry.tres" id="78"]
+[ext_resource type="Texture2D" uid="uid://bdmw1xajnbxq1" path="res://assets/icons/interactable_grenade_tasty.png" id="79"]
+[ext_resource type="Resource" uid="uid://cnjhae3wwkqhk" path="res://data/localization/localized_strings/Tasty Bomb.tres" id="80"]
+[ext_resource type="Texture2D" uid="uid://dilm3fde34ycf" path="res://assets/icons/interactable_grenade_cloudy.png" id="81"]
+[ext_resource type="Resource" uid="uid://b1568g85g5vqh" path="res://data/localization/localized_strings/Cloud Bomb.tres" id="82"]
+[ext_resource type="Texture2D" uid="uid://2no8mvfrvq3i" path="res://assets/icons/interactable_grenade_bomb.png" id="83"]
+[ext_resource type="Resource" uid="uid://ce6k54itcwuh7" path="res://data/localization/localized_strings/Bomb.tres" id="84"]
+[ext_resource type="Texture2D" uid="uid://dnqer8klex178" path="res://assets/icons/interactable_grenade_bouncy.png" id="85"]
+[ext_resource type="Resource" uid="uid://6xpywvn7qwc0" path="res://data/localization/localized_strings/Gomb.tres" id="86"]
+[ext_resource type="Texture2D" uid="uid://cbhdw0nna416k" path="res://assets/icons/interactable_grenade_sticky.png" id="87"]
+[ext_resource type="Resource" uid="uid://btuybm00xrbps" path="res://data/localization/localized_strings/Boom Stick.tres" id="88"]
+[ext_resource type="Texture2D" uid="uid://dx7vy5u76g7on" path="res://assets/icons/interactable_hot_grenade.png" id="89"]
+[ext_resource type="Resource" uid="uid://cij0f4xse4o52" path="res://data/localization/localized_strings/Time Bomb.tres" id="90"]
+[ext_resource type="Texture2D" uid="uid://bsnx0tton6wtm" path="res://assets/icons/interactable_grenade_bouncy_continous.png" id="91"]
+[ext_resource type="Resource" uid="uid://ckc0ti5vrvnng" path="res://data/localization/localized_strings/Continous Bomb.tres" id="92"]
+[ext_resource type="Texture2D" uid="uid://corn31317ug84" path="res://assets/icons/interactable_teleporter.png" id="93"]
+[ext_resource type="Resource" uid="uid://thmulq8u12qw" path="res://data/localization/localized_strings/Long Range Warp.tres" id="94"]
+[ext_resource type="Texture2D" uid="uid://tw0f7bi67ux4" path="res://assets/icons/interactable_extractor.png" id="95"]
+[ext_resource type="Resource" uid="uid://cisxwj2e3d82d" path="res://data/localization/localized_strings/Extractor.tres" id="96"]
+[ext_resource type="Texture2D" uid="uid://bqu8ugqso3sjk" path="res://assets/icons/interactable_megaphone.png" id="97"]
+[ext_resource type="Resource" uid="uid://u0xopddjyok1" path="res://data/localization/localized_strings/Megaphone.tres" id="98"]
+[ext_resource type="Texture2D" uid="uid://b8uqpnasfmtmw" path="res://assets/icons/interactable_gun_flare_sticky.png" id="99"]
+[ext_resource type="Resource" uid="uid://v8we6g5klpnn" path="res://data/localization/localized_strings/Flare Gun.tres" id="100"]
+[ext_resource type="Texture2D" uid="uid://dabcjluymtnao" path="res://assets/icons/interactable_drill_launcher.png" id="101"]
+[ext_resource type="Resource" uid="uid://c045y86bj5n6m" path="res://data/localization/localized_strings/Drill Launcher.tres" id="102"]
+[ext_resource type="Texture2D" uid="uid://yabuooobwdao" path="res://assets/icons/interactable_gun_foam.png" id="103"]
+[ext_resource type="Resource" uid="uid://41co2cyivdwv" path="res://data/localization/localized_strings/Foam Cannon.tres" id="104"]
+[ext_resource type="Texture2D" uid="uid://14tniyynsv47" path="res://assets/icons/interactable_laser_gun.png" id="105"]
+[ext_resource type="Resource" uid="uid://dcwmw0v83ltsd" path="res://data/localization/localized_strings/Beam Blaster.tres" id="106"]
+[ext_resource type="Texture2D" uid="uid://2x88jj3k8cn4" path="res://assets/icons/interactable_zipline_launcher.png" id="107"]
+[ext_resource type="Resource" uid="uid://fqn130a8v5p4" path="res://data/localization/localized_strings/Zipline Launcher.tres" id="108"]
+[ext_resource type="Texture2D" uid="uid://oitx1xa8x3ja" path="res://assets/icons/interactable_thumper.png" id="109"]
+[ext_resource type="Resource" uid="uid://dn33nia3xcj2d" path="res://data/localization/localized_strings/Thumper.tres" id="110"]
+[ext_resource type="Texture2D" uid="uid://cataug121umin" path="res://assets/icons/interactable_horn.png" id="111"]
+[ext_resource type="Resource" uid="uid://dcbckqoesn0nw" path="res://data/localization/localized_strings/Air Horn.tres" id="112"]
+[ext_resource type="Texture2D" uid="uid://dxrsp541hdm1j" path="res://assets/icons/interactable_grenade_bubble.png" id="113"]
+[ext_resource type="Resource" uid="uid://bd1rknhy0fjtm" path="res://data/localization/localized_strings/Pocket Bubble.tres" id="114"]
+[ext_resource type="Texture2D" uid="uid://bobruq0e6wc2r" path="res://assets/icons/interactable_grapple_hook.png" id="115"]
+[ext_resource type="Resource" uid="uid://6jn6dpygvx6n" path="res://data/localization/localized_strings/Grapple Hook.tres" id="116"]
+[ext_resource type="Texture2D" uid="uid://bq1jxxf0b6cd0" path="res://assets/icons/interactable_gun_hitscan.png" id="117"]
+[ext_resource type="Resource" uid="uid://dq3hkk5krk31n" path="res://data/localization/localized_strings/Nail Gun.tres" id="118"]
+[ext_resource type="Texture2D" uid="uid://dup35u1ulgrqk" path="res://assets/icons/worm_head_glb.png" id="119"]
+[ext_resource type="Texture2D" uid="uid://bl1yo28bit2qa" path="res://assets/icons/enemy_bat_kick.png" id="120"]
+[ext_resource type="Texture2D" uid="uid://dscejifwrlfwu" path="res://assets/icons/enemy_bat_explode.png" id="121"]
+[ext_resource type="Texture2D" uid="uid://cjipt2h2m0w7d" path="res://assets/icons/enemy_bat_eat.png" id="122"]
+[ext_resource type="Resource" uid="uid://bp0s3j6n3wdvv" path="res://data/localization/localized_strings/Accept.tres" id="123"]
+[ext_resource type="Resource" uid="uid://cuq85yddtety2" path="res://data/localization/localized_strings/loc_reset.tres" id="124"]
+[ext_resource type="Resource" uid="uid://bofxcb3mbkvr2" path="res://data/localization/localized_strings/UI Back.tres" id="125"]
+
+[node name="CustomGameModeUI" type="Node" unique_id=255608202 node_paths=PackedStringArray("CustomizationTabBar", "StartButton", "EditButton", "CloseButton", "EditOverlay", "CustomizationTabBarItems", "AllControls", "ControlsOnlyInEditMode", "ButtonsToMakeReadonly", "SegmentsPresets", "SegmentsBiomeGeneration", "SegmentsBiomeLength", "ValueInputSeed", "SegmentsHydrantCheckpoints", "ToggleDisableDirectRevive", "ToggleDisableHydrantRevive", "SegmentsExplosionRadius", "SegmentsExplosionDamage", "ToggleLowGravity", "DescriptionLabel", "MaterialControls", "GridToggleControlsHazardsPlants", "SegmentsFallDamage", "ToggleFallRagdoll", "SegmentsHealthDrain", "ToggleDisableRagdollOnHit", "ToggleDisableJump", "ToggleDisableGlowsticks", "ToggleDisablePickaxe", "ToggleDisableHighSpeedPickaxe", "SegmentsPickaxeStrength", "SegmentsPackageAmount", "SegmentsSnackBoxAmount", "SegmentsReviveAmount", "SegmentsBeanBoxAmount", "ToggleInfiniteAmmo", "GridToggleControlsFood", "GridToggleControlsItems", "SegmentsEnemiesWorm", "SegmentsEnemiesBonkBat", "SegmentsEnemiesBoomBat", "SegmentsEnemiesBiteBat", "ShowGamepadControls", "ShowKeyboardControls", "TabDefaultFocusControls", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+CustomizationTabBar = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer/TabBar")
+StartButton = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer/StartGameButton")
+EditButton = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer/Edit")
+CloseButton = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/CloseButton")
+EditOverlay = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/Overlay")
+CustomizationTabBarItems = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies")]
+AllControls = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/SegmentPresetSelection"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox/SegmentsBiomeGeneration"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox/SegmentsBiomeLength"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox/ValueInputUISeed"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox/ToggleUIReverse"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox/SegmentsHydrantCheckpoints"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox/ToggleUIDisableDirectRevive"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox/ToggleUIDisableHydrantRevive"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer4/Vbox/SegmentsExplosionRadius"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer4/Vbox/SegmentsExplosionDamage"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer6/Vbox/ToggleUILowGravity"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/SegmentsFallDamage"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/ToggleUIFallRagdoll"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/SegmentsHealthDrain"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/ToggleUIDisableRagdollOnItemHit"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/ToggleUIHighSpeedDigging"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/SegmentsDiggingStrength"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/ToggleDisablePickaxe"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/ToggleDisableJump"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/ToggleDisableGlowsticks"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsPackageSpawnRate"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsSnackboxSpawnRate"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsReviveIdolSpawnRate"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency2"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency3"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency4"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer3/Vbox/ToggleUIInfiniteAmmo"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsBeanBoxSpawnRate")]
+ControlsOnlyInEditMode = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer/ResetButtonPrompt")]
+ButtonsToMakeReadonly = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/HBoxContainer/Enable All"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/HBoxContainer/Disable All"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/HBoxContainer/Enable All"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/HBoxContainer/Disable All"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/HBoxContainer/Enable All"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/HBoxContainer/Disable All")]
+SegmentsPresets = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/SegmentPresetSelection")
+SegmentsBiomeGeneration = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox/SegmentsBiomeGeneration")
+SegmentsBiomeLength = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox/SegmentsBiomeLength")
+ValueInputSeed = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox/ValueInputUISeed")
+SegmentsHydrantCheckpoints = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox/SegmentsHydrantCheckpoints")
+ToggleDisableDirectRevive = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox/ToggleUIDisableDirectRevive")
+ToggleDisableHydrantRevive = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox/ToggleUIDisableHydrantRevive")
+SegmentsExplosionRadius = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer4/Vbox/SegmentsExplosionRadius")
+SegmentsExplosionDamage = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer4/Vbox/SegmentsExplosionDamage")
+ToggleLowGravity = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer6/Vbox/ToggleUILowGravity")
+DescriptionLabel = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerDescription/MarginContainer/CustomDescription/Title2")
+MaterialControls = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial2"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial3"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial4"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial5"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial6"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial7"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial8"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial9"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial10"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial11"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial12"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial13"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial14"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox/SegmentsMaterial15")]
+ValidMaterials = [ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15"), ExtResource("16"), ExtResource("17")]
+GridToggleControlsHazardsPlants = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer/HazardMushroom"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer/HazardMine"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer/HazardDrillTrap"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer/HazardLavaBubble"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer2/PlantCucumber"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer2/PlantWildMint"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer2/PlantSplashberry")]
+SegmentsFallDamage = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/SegmentsFallDamage")
+ToggleFallRagdoll = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/ToggleUIFallRagdoll")
+SegmentsHealthDrain = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/SegmentsHealthDrain")
+ToggleDisableRagdollOnHit = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/ToggleUIDisableRagdollOnItemHit")
+ToggleDisableJump = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/ToggleDisableJump")
+ToggleDisableGlowsticks = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/ToggleDisableGlowsticks")
+ToggleDisablePickaxe = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/ToggleDisablePickaxe")
+ToggleDisableHighSpeedPickaxe = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/ToggleUIHighSpeedDigging")
+SegmentsPickaxeStrength = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox/SegmentsDiggingStrength")
+SegmentsPackageAmount = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsPackageSpawnRate")
+SegmentsSnackBoxAmount = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsSnackboxSpawnRate")
+SegmentsReviveAmount = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsReviveIdolSpawnRate")
+SegmentsBeanBoxAmount = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsBeanBoxSpawnRate")
+ToggleInfiniteAmmo = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer3/Vbox/ToggleUIInfiniteAmmo")
+GridToggleControlsFood = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer/GridToggleFoodHam"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer/GridToggleFoodTuna"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer/GridToggleFoodMilk"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer/GridToggleFoodFreezePop"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer/GridToggleFoodGrapeJuice"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer/GridToggleFoodPizza"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer/GridToggleFoodSqueakers")]
+GridToggleControlsItems = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemDingus"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemArchBean"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemTrineBean"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemSproutPod"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemFoamJar"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemCheeseBomb"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemCloudBomb"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemBomb"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemBeachBomb"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemBoomStick"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemTimeBomb"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemPopFrog"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemLongRangeWarp"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemExtractor"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemMegaphone"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemFlareGun"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemDrillLauncher"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemFoamCannon"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemBeamBlaster"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemZiplineLauncher"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemThumper"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemBatHorn"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemBubbleBomb"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemGrappleHook"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer/GridToggleItemHitScanGun")]
+SegmentsEnemiesWorm = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency")
+SegmentsEnemiesBonkBat = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency2")
+SegmentsEnemiesBoomBat = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency3")
+SegmentsEnemiesBiteBat = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency4")
+ShowGamepadControls = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer")]
+ShowKeyboardControls = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer")]
+TabDefaultFocusControls = [NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox/SegmentsBiomeGeneration"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/HBoxContainer/Enable All"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox/SegmentsFallDamage"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox/SegmentsPackageSpawnRate"), NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency")]
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/SegmentPresetSelection")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1361405804]
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=676671352]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=588400704]
+layout_mode = 0
+offset_right = 3840.0
+offset_bottom = 2160.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0429, 0.09434335, 0.11, 0.5019608)
+
+[node name="MenuContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1500547735]
+layout_mode = 0
+offset_right = 3840.0
+offset_bottom = 2160.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/MenuContainer" unique_id=1208561279]
+layout_mode = 2
+size_flags_horizontal = 0
+texture = ExtResource("18")
+expand_mode = 3
+flip_v = true
+
+[node name="Spacer1" type="Control" parent="RootCanvasLayer/Root/MenuContainer" unique_id=590042903]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MenuContainer" unique_id=1600487286]
+layout_mode = 2
+texture = ExtResource("19")
+expand_mode = 3
+
+[node name="CustomGameModeUI" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=1361782120]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI" unique_id=958262238]
+layout_mode = 2
+theme_override_constants/separation = -1
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer" unique_id=1818140736]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="MarginContainerGameMode" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer" unique_id=850687393]
+custom_minimum_size = Vector2(400, 600)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode" unique_id=428313424]
+layout_mode = 2
+texture = ExtResource("20")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode" unique_id=218046221]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer" unique_id=418111178]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=1217747727]
+custom_minimum_size = Vector2(0, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("21")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=58664460]
+visible = false
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Custom"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=1510748796]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 32
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1746535088]
+layout_mode = 2
+
+[node name="StartGameButton" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=70092102]
+custom_minimum_size = Vector2(0, 192)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Start"
+icon = ExtResource("22")
+alignment = 0
+
+[node name="Edit" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=1022059054]
+custom_minimum_size = Vector2(0, 192)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Edit"
+icon = ExtResource("22")
+alignment = 0
+
+[node name="CloseButton" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1855322814]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Close"
+icon = ExtResource("23")
+alignment = 0
+
+[node name="MarginContainerDescription" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer" unique_id=610129557]
+custom_minimum_size = Vector2(400, 600)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerDescription" unique_id=326491441]
+layout_mode = 2
+texture = ExtResource("24")
+expand_mode = 3
+flip_h = true
+flip_v = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerDescription" unique_id=643818832]
+layout_mode = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 148
+
+[node name="CustomDescription" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerDescription/MarginContainer" unique_id=1533815694]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerDescription/MarginContainer/CustomDescription" unique_id=1493429618]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Custom"
+horizontal_alignment = 1
+
+[node name="Title2" type="Label" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerDescription/MarginContainer/CustomDescription" unique_id=897848248]
+custom_minimum_size = Vector2(558, 0)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+text = "Play how you like.
+Achievements are disabled."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer" unique_id=1473371630]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer" unique_id=790298120]
+layout_mode = 2
+texture = ExtResource("25")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer" unique_id=242714723]
+custom_minimum_size = Vector2(1800, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer" unique_id=1523448793]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainerContent" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer" unique_id=353754951]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent" unique_id=820180788]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 32
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer" unique_id=598580537]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_top = 30
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2" unique_id=1009061658]
+layout_mode = 2
+theme_override_constants/margin_top = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer" unique_id=1503974752]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=977624703]
+layout_mode = 2
+theme_type_variation = &"options_group"
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 42
+theme_override_constants/margin_bottom = 16
+
+[node name="Panel" type="Panel" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer" unique_id=186334572]
+layout_mode = 2
+theme_type_variation = &"options_rebinds"
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer" unique_id=2100567953]
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_right = 32
+
+[node name="SegmentPresetSelection" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer/MarginContainer" unique_id=2132009624 instance=ExtResource("26")]
+layout_mode = 2
+size_flags_vertical = 4
+focus_neighbor_left = NodePath(".")
+focus_neighbor_right = NodePath(".")
+
+[node name="MarginContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/SegmentPresetSelection/MarginContainer" parent_id_path=PackedInt32Array(2132009624, 449831353) index="1" unique_id=1928711568]
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_right = 24
+
+[node name="ValueLabel" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/SegmentPresetSelection/MarginContainer/MarginContainer/HBoxContainer/MarginContainerValue/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(2132009624, 1974183553) index="0" unique_id=2112466779]
+custom_minimum_size = Vector2(600, 0)
+theme_type_variation = &"label_headline"
+
+[node name="TabBarContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=263809731]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+size_flags_vertical = 0
+focus_behavior_recursive = 1
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="PrevButtonPrompt" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer" unique_id=1422320100 instance=ExtResource("27")]
+layout_mode = 2
+ActionName = "ui_tab_prev"
+
+[node name="TabBar" type="TabBar" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer" unique_id=941899866]
+layout_mode = 2
+current_tab = 0
+tab_alignment = 1
+clip_tabs = false
+close_with_middle_mouse = false
+scrolling_enabled = false
+tab_count = 5
+tab_0/title = "General"
+tab_0/icon = ExtResource("21")
+tab_1/title = "Cave"
+tab_1/icon = ExtResource("28")
+tab_2/title = "Player"
+tab_2/icon = ExtResource("29")
+tab_3/title = "Items"
+tab_3/icon = ExtResource("30")
+tab_4/title = "Enemies"
+tab_4/icon = ExtResource("31")
+script = ExtResource("32")
+TabTitles = [ExtResource("33"), ExtResource("34"), ExtResource("35"), ExtResource("36"), ExtResource("37")]
+metadata/_custom_type_script = "uid://c033ml8kfp3ve"
+
+[node name="NextButtonPrompt" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer" unique_id=1858474960 instance=ExtResource("27")]
+layout_mode = 2
+ActionName = "ui_tab_next"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=1904275751]
+custom_minimum_size = Vector2(1800, 0)
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainerGeneral" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1189743468]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="PanelContainer2" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral" unique_id=1155486817]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2" unique_id=970949156]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SegmentsBiomeGeneration" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox" unique_id=103548333 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsBiomeLength" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox" unique_id=165366133 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="ValueInputUISeed" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox" unique_id=145440746 instance=ExtResource("38")]
+layout_mode = 2
+
+[node name="ToggleUIReverse" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer2/Vbox" unique_id=1506022524 instance=ExtResource("39")]
+visible = false
+layout_mode = 2
+
+[node name="PanelContainer5" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral" unique_id=198510348]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5" unique_id=1655291684]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SegmentsHydrantCheckpoints" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox" unique_id=441661093 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="ToggleUIDisableDirectRevive" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox" unique_id=2037611427 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="ToggleUIDisableHydrantRevive" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer5/Vbox" unique_id=1911265087 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="PanelContainer4" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral" unique_id=845105813]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer4" unique_id=1094519662]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SegmentsExplosionRadius" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer4/Vbox" unique_id=332494249 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsExplosionDamage" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer4/Vbox" unique_id=1496688689 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="PanelContainer6" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral" unique_id=1763548599]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer6" unique_id=1721056989]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ToggleUILowGravity" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerGeneral/PanelContainer6/Vbox" unique_id=711816375 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="VBoxContainerCave" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=970218544]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="HazardsPlants" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave" unique_id=1947801495]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants" unique_id=132410268]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer" unique_id=917576968]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Enable All" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/HBoxContainer" unique_id=2023848329]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Enable All"
+
+[node name="Disable All" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/HBoxContainer" unique_id=1536147470]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Disable All"
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer" unique_id=1129464295]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Active Hazards"
+
+[node name="GridContainer" type="GridContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer" unique_id=3390251]
+layout_mode = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 24
+columns = 2
+
+[node name="HazardMushroom" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer" unique_id=454347920 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("41")
+CustomGameSettings = 103
+Title = ExtResource("42")
+
+[node name="HazardMine" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer" unique_id=123880168 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("43")
+CustomGameSettings = 101
+Title = ExtResource("44")
+
+[node name="HazardDrillTrap" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer" unique_id=705783564 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("45")
+CustomGameSettings = 102
+Title = ExtResource("46")
+
+[node name="HazardLavaBubble" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer" unique_id=299912302 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("47")
+CustomGameSettings = 104
+Title = ExtResource("48")
+
+[node name="Label2" type="Label" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer" unique_id=2042987939]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Active Plants"
+
+[node name="GridContainer2" type="GridContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer" unique_id=1582077665]
+layout_mode = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 24
+columns = 2
+
+[node name="PlantCucumber" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer2" unique_id=1715758484 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("49")
+CustomGameSettings = 105
+Title = ExtResource("50")
+
+[node name="PlantWildMint" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer2" unique_id=1396818022 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("51")
+CustomGameSettings = 106
+Title = ExtResource("52")
+
+[node name="PlantSplashberry" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/GridContainer2" unique_id=2043244929 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("53")
+CustomGameSettings = 107
+Title = ExtResource("54")
+
+[node name="Materials" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave" unique_id=1611616047]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials" unique_id=1191005488]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=255847669]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Swap Materials"
+
+[node name="SegmentsMaterial" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1105391639 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial2" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1376378188 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial3" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1204930441 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial4" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=415561600 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial5" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1678223261 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial6" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=2068254732 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial7" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1840195095 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial8" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1755361219 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial9" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=67780537 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial10" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=566740890 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial11" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=356792600 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial12" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1990255106 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial13" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1061474933 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial14" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=1709159241 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsMaterial15" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/Materials/Vbox" unique_id=388170195 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="VBoxContainerPlayer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=2037744894]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="PanelContainer2" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer" unique_id=64491212]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2" unique_id=1562897178]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SegmentsFallDamage" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox" unique_id=1812075845 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="ToggleUIFallRagdoll" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox" unique_id=543141337 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="SegmentsHealthDrain" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox" unique_id=768109202 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="ToggleUIDisableRagdollOnItemHit" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer2/Vbox" unique_id=2027004534 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="PanelContainer5" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer" unique_id=787180428]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5" unique_id=1163957278]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ToggleUIHighSpeedDigging" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox" unique_id=793177790 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="SegmentsDiggingStrength" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox" unique_id=732732348 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="ToggleDisablePickaxe" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox" unique_id=508575923 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="ToggleDisableJump" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox" unique_id=1320474073 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="ToggleDisableGlowsticks" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerPlayer/PanelContainer5/Vbox" unique_id=877925952 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="VBoxContainerItems" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1000573202]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="PanelContainer2" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems" unique_id=2068851258]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2" unique_id=1822016763]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SegmentsPackageSpawnRate" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox" unique_id=1205590193 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsSnackboxSpawnRate" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox" unique_id=894998425 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsBeanBoxSpawnRate" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox" unique_id=685353118 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="SegmentsReviveIdolSpawnRate" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer2/Vbox" unique_id=1267937241 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="PanelContainer3" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems" unique_id=470259666]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer3" unique_id=1951737121]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ToggleUIInfiniteAmmo" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer3/Vbox" unique_id=1457614762 instance=ExtResource("39")]
+layout_mode = 2
+
+[node name="PanelContainer4" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems" unique_id=2068502689]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4" unique_id=1199269634]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer" unique_id=1167510837]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Active Food"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer" unique_id=1759338561]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Enable All" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/HBoxContainer" unique_id=736395619]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Enable All"
+
+[node name="Disable All" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/HBoxContainer" unique_id=2066639463]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Disable All"
+
+[node name="GridContainer" type="GridContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer" unique_id=948639454]
+layout_mode = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 24
+columns = 2
+
+[node name="GridToggleFoodHam" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer" unique_id=1896906539 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("55")
+CustomGameSettings = 200
+Title = ExtResource("56")
+
+[node name="GridToggleFoodTuna" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer" unique_id=1617962427 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("57")
+CustomGameSettings = 201
+Title = ExtResource("58")
+
+[node name="GridToggleFoodMilk" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer" unique_id=1174750154 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("59")
+CustomGameSettings = 202
+Title = ExtResource("60")
+
+[node name="GridToggleFoodFreezePop" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer" unique_id=705048418 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("61")
+CustomGameSettings = 203
+Title = ExtResource("62")
+
+[node name="GridToggleFoodGrapeJuice" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer" unique_id=1612323604 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("63")
+CustomGameSettings = 204
+Title = ExtResource("64")
+
+[node name="GridToggleFoodPizza" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer" unique_id=613250912 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("65")
+CustomGameSettings = 205
+Title = ExtResource("66")
+
+[node name="GridToggleFoodSqueakers" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/GridContainer" unique_id=1420342907 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("67")
+CustomGameSettings = 206
+Title = ExtResource("68")
+
+[node name="PanelContainer5" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems" unique_id=315644841]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5" unique_id=554456929]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer" unique_id=1508875230]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Active Items"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer" unique_id=1575117823]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Enable All" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/HBoxContainer" unique_id=363884397]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Enable All"
+
+[node name="Disable All" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/HBoxContainer" unique_id=2129427802]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Disable All"
+
+[node name="GridContainer" type="GridContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer" unique_id=78978859]
+layout_mode = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 24
+columns = 2
+
+[node name="GridToggleItemDingus" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=2097155734 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("69")
+CustomGameSettings = 300
+Title = ExtResource("70")
+
+[node name="GridToggleItemArchBean" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1361246072 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("71")
+CustomGameSettings = 301
+Title = ExtResource("72")
+
+[node name="GridToggleItemTrineBean" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=809699686 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("73")
+CustomGameSettings = 302
+Title = ExtResource("74")
+
+[node name="GridToggleItemSproutPod" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=586454246 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("75")
+CustomGameSettings = 303
+Title = ExtResource("76")
+
+[node name="GridToggleItemFoamJar" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=2015004841 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("77")
+CustomGameSettings = 304
+Title = ExtResource("78")
+
+[node name="GridToggleItemCheeseBomb" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1745304093 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("79")
+CustomGameSettings = 305
+Title = ExtResource("80")
+
+[node name="GridToggleItemCloudBomb" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=202791158 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("81")
+CustomGameSettings = 306
+Title = ExtResource("82")
+
+[node name="GridToggleItemBomb" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=382446691 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("83")
+CustomGameSettings = 308
+Title = ExtResource("84")
+
+[node name="GridToggleItemBeachBomb" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=900829560 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("85")
+CustomGameSettings = 309
+Title = ExtResource("86")
+
+[node name="GridToggleItemBoomStick" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=2115294501 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("87")
+CustomGameSettings = 310
+Title = ExtResource("88")
+
+[node name="GridToggleItemTimeBomb" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=37466383 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("89")
+CustomGameSettings = 311
+Title = ExtResource("90")
+
+[node name="GridToggleItemPopFrog" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=79220801 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("91")
+CustomGameSettings = 312
+Title = ExtResource("92")
+
+[node name="GridToggleItemLongRangeWarp" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=236541126 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("93")
+CustomGameSettings = 313
+Title = ExtResource("94")
+
+[node name="GridToggleItemExtractor" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1611446379 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("95")
+CustomGameSettings = 314
+Title = ExtResource("96")
+
+[node name="GridToggleItemMegaphone" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1825689319 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("97")
+CustomGameSettings = 315
+Title = ExtResource("98")
+
+[node name="GridToggleItemFlareGun" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1899452312 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("99")
+CustomGameSettings = 316
+Title = ExtResource("100")
+
+[node name="GridToggleItemDrillLauncher" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1155025199 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("101")
+CustomGameSettings = 317
+Title = ExtResource("102")
+
+[node name="GridToggleItemFoamCannon" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1093127086 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("103")
+CustomGameSettings = 318
+Title = ExtResource("104")
+
+[node name="GridToggleItemBeamBlaster" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=309253452 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("105")
+CustomGameSettings = 319
+Title = ExtResource("106")
+
+[node name="GridToggleItemZiplineLauncher" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=382799967 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("107")
+CustomGameSettings = 320
+Title = ExtResource("108")
+
+[node name="GridToggleItemThumper" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=274437471 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("109")
+CustomGameSettings = 321
+Title = ExtResource("110")
+
+[node name="GridToggleItemBatHorn" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=689693079 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("111")
+CustomGameSettings = 322
+Title = ExtResource("112")
+
+[node name="GridToggleItemBubbleBomb" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1886086538 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("113")
+CustomGameSettings = 323
+Title = ExtResource("114")
+
+[node name="GridToggleItemGrappleHook" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=513315529 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("115")
+CustomGameSettings = 324
+Title = ExtResource("116")
+
+[node name="GridToggleItemHitScanGun" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/GridContainer" unique_id=1297119888 instance=ExtResource("40")]
+layout_mode = 2
+IconTexture = ExtResource("117")
+CustomGameSettings = 325
+Title = ExtResource("118")
+
+[node name="VBoxContainerEnemies" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1343823072]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="PanelContainer3" type="PanelContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies" unique_id=1963433243]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="Vbox" type="VBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3" unique_id=1976736589]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SegmentsEnemyFrequency" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox" unique_id=1644184007 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="IconTitle" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency/MarginContainer/MarginContainer/HBoxContainer" parent_id_path=PackedInt32Array(1644184007, 2010282147) index="1" unique_id=605204051]
+visible = true
+texture = ExtResource("119")
+flip_h = true
+
+[node name="SegmentsEnemyFrequency2" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox" unique_id=1196796653 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="IconTitle" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency2/MarginContainer/MarginContainer/HBoxContainer" parent_id_path=PackedInt32Array(1196796653, 2010282147) index="1" unique_id=605204051]
+visible = true
+texture = ExtResource("120")
+flip_h = true
+
+[node name="SegmentsEnemyFrequency3" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox" unique_id=426708988 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="IconTitle" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency3/MarginContainer/MarginContainer/HBoxContainer" parent_id_path=PackedInt32Array(426708988, 2010282147) index="1" unique_id=605204051]
+visible = true
+texture = ExtResource("121")
+flip_h = true
+
+[node name="SegmentsEnemyFrequency4" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox" unique_id=1746393094 instance=ExtResource("26")]
+layout_mode = 2
+
+[node name="IconTitle" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency4/MarginContainer/MarginContainer/HBoxContainer" parent_id_path=PackedInt32Array(1746393094, 2010282147) index="1" unique_id=605204051]
+visible = true
+texture = ExtResource("122")
+flip_h = true
+
+[node name="Overlay" type="Panel" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2" unique_id=1775519056]
+layout_mode = 2
+
+[node name="GamepadPromptsContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer" unique_id=669351976]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ConfirmButtonPrompt" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=2003557258 instance=ExtResource("27")]
+layout_mode = 2
+ActionName = "ui_accept"
+LocalizedDescription = ExtResource("123")
+ShowOnKeyboard = false
+
+[node name="ResetButtonPrompt" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=1370041194 instance=ExtResource("27")]
+layout_mode = 2
+ActionName = "ui_reset_option"
+LocalizedDescription = ExtResource("124")
+ShowOnKeyboard = false
+
+[node name="BackButtonPrompt" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=1139892957 instance=ExtResource("27")]
+layout_mode = 2
+ActionName = "ui_cancel"
+LocalizedDescription = ExtResource("125")
+ShowOnKeyboard = false
+
+[node name="KeyboardButtonsContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer" unique_id=992115173]
+visible = false
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ButtonBack" type="Button" parent="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer" unique_id=1314539871]
+layout_mode = 2
+text = "Back"
+
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer/StartGameButton" to="." method="OnStartGameButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer/Edit" to="." method="OnEditButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/CloseButton" to="." method="OnCloseButtonClicked"]
+[connection signal="tab_selected" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer/TabBar" to="." method="SetTabActive"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/HBoxContainer/Enable All" to="." method="EnableAllHazardsAndPlants"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerCave/HazardsPlants/VBoxContainer/HBoxContainer/Disable All" to="." method="DisableAllHazardsAndPlants"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/HBoxContainer/Enable All" to="." method="EnableAllFood"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer4/VBoxContainer/HBoxContainer/Disable All" to="." method="DisableAllFood"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/HBoxContainer/Enable All" to="." method="EnableAllItems"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerItems/PanelContainer5/VBoxContainer/HBoxContainer/Disable All" to="." method="DisableAllItems"]
+[connection signal="pressed" from="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer/ButtonBack" to="." method="OnCloseButtonClicked"]
+
+[editable path="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/SegmentPresetSelection"]
+[editable path="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency"]
+[editable path="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency2"]
+[editable path="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency3"]
+[editable path="RootCanvasLayer/Root/CustomGameModeUI/HBoxContainer/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainerEnemies/PanelContainer3/Vbox/SegmentsEnemyFrequency4"]

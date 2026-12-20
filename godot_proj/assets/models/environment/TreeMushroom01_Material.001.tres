@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bj345x3vw0g45"]
+
+[ext_resource type="Texture2D" uid="uid://d3satfcgf1eta" path="res://assets/models/environment/MossTest_Lazy01.png" id="1"]
+
+[resource]
+resource_name = "Material.001"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.8090909

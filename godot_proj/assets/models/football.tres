@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://7nr6muddsvwj"]
+
+[ext_resource type="Texture2D" uid="uid://cdj0oglr415m8" path="res://assets/models/ball_football_football_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://do2kbsvti8l5a" path="res://assets/models/ball_football_football_norm.png" id="2"]
+
+[resource]
+resource_name = "football"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.5
+normal_enabled = true
+normal_texture = ExtResource("2")

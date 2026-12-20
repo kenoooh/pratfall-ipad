@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="AudioClip" format=3 uid="uid://d1wi8rpoog4l4"]
+
+[ext_resource type="AudioStream" uid="uid://dslgptwjq2oix" path="res://assets/audio/pickaxe/weed_pull_a.wav" id="1"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+AudioStreams = [ExtResource("1")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cgjlhpye3h4fw"]
+
+[ext_resource type="Texture2D" uid="uid://bl0uuwgsi44ux" path="res://assets/models/character/customisations/pixel_hair.png" id="1"]
+
+[resource]
+resource_name = "pixel_hair"
+albedo_texture = ExtResource("1")
+metallic_specular = 0.2
+texture_filter = 0

@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b7bf43hbrpa28"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+
+[resource]
+resource_name = "satin_material"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+metallic = 0.2247191
+roughness = 0.6310862
+backlight_enabled = true
+backlight = Color(0.53333336, 0.53333336, 0.53333336, 1)

@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://blxutcqpj1ji4"]
+
+[ext_resource type="Texture2D" uid="uid://ca2vl3onv84oh" path="res://assets/models/character/customisations/hat_magicalgirl_magicalgirl_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://6ht4qixwby0f" path="res://assets/models/character/customisations/hat_magicalgirl_magicalgirl_metall-magicalgirl_rough.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dogu6vmj67sur" path="res://assets/models/character/customisations/hat_magicalgirl_magicalgirl_norm.png" id="3"]
+
+[resource]
+resource_name = "magicalgirl"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3")

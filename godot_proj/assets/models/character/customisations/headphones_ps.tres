@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://1y8y2havvutx"]
+
+[ext_resource type="Texture2D" uid="uid://bshnptsgfuaga" path="res://assets/models/character/customisations/headphones_ps_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bo8fx4knm7p6n" path="res://assets/models/character/customisations/headphones_ps_emis.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://db5ssa0aro0h" path="res://assets/models/character/customisations/headphones_norm.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dj51k06qgew21" path="res://assets/models/character/customisations/headphones_rough.png" id="4"]
+
+[resource]
+resource_name = "headphones"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("4")
+emission_enabled = true
+emission_texture = ExtResource("2")
+normal_enabled = true
+normal_texture = ExtResource("3")

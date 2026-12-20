@@ -1,0 +1,289 @@
+[gd_scene format=3 uid="uid://bwui1x56ugx7v"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://c6xeqlosu7sd4" path="res://data/localization/localized_strings/Gumball Machine.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bt7g3bye4lr5m" path="res://data/button_prompts/Insert Coins (100).tres" id="5"]
+[ext_resource type="Script" uid="uid://dbgy7vpxkjbmp" path="res://scripts/gameplay/interaction/interactables/InteractableVendingMachineComponent.cs" id="6"]
+[ext_resource type="Resource" uid="uid://g4gb8s7u71s5" path="res://data/cosmetics/cosmetic_eyes_11.tres" id="7"]
+[ext_resource type="Resource" uid="uid://0i6jdq1bmlqv" path="res://data/cosmetics/cosmetic_eyes_12.tres" id="8"]
+[ext_resource type="Resource" uid="uid://dkm7035bb6h4i" path="res://data/cosmetics/cosmetic_eyes_13.tres" id="9"]
+[ext_resource type="Resource" uid="uid://bgtfdbu6fx2tl" path="res://data/cosmetics/cosmetic_eyes_14.tres" id="10"]
+[ext_resource type="Resource" uid="uid://2waj3tuj3gkt" path="res://data/cosmetics/cosmetic_eyes_15.tres" id="11"]
+[ext_resource type="Resource" uid="uid://cvhj1oo3qy4b" path="res://data/cosmetics/cosmetic_eyes_16.tres" id="12"]
+[ext_resource type="Resource" uid="uid://bssmp4m3mbfa3" path="res://data/cosmetics/cosmetic_eyes_17.tres" id="13"]
+[ext_resource type="Resource" uid="uid://dmq4djptwbfrd" path="res://data/cosmetics/cosmetic_eyes_18.tres" id="14"]
+[ext_resource type="Resource" uid="uid://cm3ob8gpfw1o7" path="res://data/cosmetics/cosmetic_eyes_19.tres" id="15"]
+[ext_resource type="Resource" uid="uid://s3eq5eamk5vr" path="res://data/cosmetics/cosmetic_eyes_20.tres" id="16"]
+[ext_resource type="Resource" uid="uid://bdwrv1kgkcfnl" path="res://data/cosmetics/cosmetic_eyes_21.tres" id="17"]
+[ext_resource type="Resource" uid="uid://btxm56qdoy2da" path="res://data/cosmetics/cosmetic_teeth_11.tres" id="18"]
+[ext_resource type="Resource" uid="uid://bl4sr25obyetv" path="res://data/cosmetics/cosmetic_teeth_12.tres" id="19"]
+[ext_resource type="Resource" uid="uid://dx1l0yarg6dfd" path="res://data/cosmetics/cosmetic_teeth_13.tres" id="20"]
+[ext_resource type="Resource" uid="uid://dcf0siorsfba7" path="res://data/cosmetics/cosmetic_teeth_14.tres" id="21"]
+[ext_resource type="Resource" uid="uid://dkevqj8eo7j18" path="res://data/cosmetics/cosmetic_eyebrows_11.tres" id="22"]
+[ext_resource type="Resource" uid="uid://dg132iwa4ouw3" path="res://data/cosmetics/cosmetic_eyebrows_12.tres" id="23"]
+[ext_resource type="Resource" uid="uid://dvnmqta6cvhno" path="res://data/cosmetics/cosmetic_eyebrows_13.tres" id="24"]
+[ext_resource type="Resource" uid="uid://cvmyucpu6l4g" path="res://data/cosmetics/cosmetic_eyebrows_14.tres" id="25"]
+[ext_resource type="Resource" uid="uid://djk35nvb6lali" path="res://data/cosmetics/cosmetic_ears_11.tres" id="26"]
+[ext_resource type="Resource" uid="uid://b03lxkw7t8h74" path="res://data/cosmetics/cosmetic_ears_12.tres" id="27"]
+[ext_resource type="Resource" uid="uid://lg80b4u8ywf6" path="res://data/cosmetics/cosmetic_ears_13.tres" id="28"]
+[ext_resource type="Resource" uid="uid://bsfhgyea61ei5" path="res://data/cosmetics/cosmetic_ears_14.tres" id="29"]
+[ext_resource type="Resource" uid="uid://ckhxq58dhfudl" path="res://data/cosmetics/cosmetic_nose_11.tres" id="30"]
+[ext_resource type="Resource" uid="uid://d1644fy1ej82b" path="res://data/cosmetics/cosmetic_nose_12.tres" id="31"]
+[ext_resource type="Resource" uid="uid://bvwd2ytl1fe0i" path="res://data/cosmetics/cosmetic_nose_13.tres" id="32"]
+[ext_resource type="Resource" uid="uid://45aiqa52uore" path="res://data/cosmetics/cosmetic_nose_14.tres" id="33"]
+[ext_resource type="Resource" uid="uid://d31saj1lhdj1i" path="res://data/cosmetics/cosmetic_nose_15.tres" id="34"]
+[ext_resource type="Resource" uid="uid://bxfbigdmqki5d" path="res://data/cosmetics/cosmetic_nose_16.tres" id="35"]
+[ext_resource type="Resource" uid="uid://cfahqwhurx5ue" path="res://data/cosmetics/cosmetic_nose_17.tres" id="36"]
+[ext_resource type="Resource" uid="uid://d01e8h42aym0v" path="res://data/cosmetics/cosmetic_nose_18.tres" id="37"]
+[ext_resource type="Resource" uid="uid://0ef7p7mk1w" path="res://data/cosmetics/cosmetic_nose_19.tres" id="38"]
+[ext_resource type="Resource" uid="uid://bhl538fyj5euk" path="res://data/cosmetics/cosmetic_eyelids_11.tres" id="39"]
+[ext_resource type="Resource" uid="uid://b4g6rew8f3ng2" path="res://data/cosmetics/cosmetic_eyelids_12.tres" id="40"]
+[ext_resource type="Resource" uid="uid://cv3c75qao3oe6" path="res://data/cosmetics/cosmetic_eyelids_13.tres" id="41"]
+[ext_resource type="Resource" uid="uid://n145qkfp7x5w" path="res://data/cosmetics/cosmetic_eyelids_14.tres" id="42"]
+[ext_resource type="Resource" uid="uid://cf2mpigqqjkgi" path="res://data/cosmetics/cosmetic_eyelids_15.tres" id="43"]
+[ext_resource type="Resource" uid="uid://dbj1s6byk5ik6" path="res://data/cosmetics/cosmetic_eyelids_16.tres" id="44"]
+[ext_resource type="PackedScene" uid="uid://bp7h7oybq6vhc" path="res://prefabs/chests/vending_machine_capsule.tscn" id="45"]
+[ext_resource type="PackedScene" uid="uid://bdsbkbisbuj64" path="res://assets/models/vending_machine.glb" id="46"]
+[ext_resource type="Texture2D" uid="uid://bb1nxh7ik63k4" path="res://assets/textures/vending_machine_label_01.png" id="47"]
+[ext_resource type="PackedScene" uid="uid://b8b8bn4533nwo" path="res://prefabs/particles/fuse_sparks.tscn" id="48"]
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="49"]
+[ext_resource type="AudioStream" uid="uid://cr8al6a1htpaa" path="res://assets/audio/vending_machine/vending_machine_pull_nomoney.wav" id="50"]
+[ext_resource type="AudioStream" uid="uid://b6k32kpyww1o" path="res://assets/audio/vending_machine/vending_machine_pull_price.wav" id="51"]
+[ext_resource type="AudioStream" uid="uid://cjm4ri84bc4u8" path="res://assets/audio/vending_machine/vending_machine_pull_cosmetic.wav" id="52"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_am57t"]
+size = Vector3(0.2640381, 0.3901024, 0.068603516)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lswmo"]
+size = Vector3(0.62, 2.1758242, 0.61694336)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uedxa"]
+size = Vector3(0.05996093, 0.11778808, 0.5270996)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lvkj7"]
+size = Vector3(0.585, 0.1616377, 0.59229493)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4pm1g"]
+resource_name = "vending_machine_label_material"
+cull_mode = 2
+albedo_texture = ExtResource("47")
+
+[sub_resource type="Curve" id="Curve_2ionl"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -346.37222), 0.0, 0.0, 0, 0, Vector2(1, 360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_y763f"]
+curve = SubResource("Curve_2ionl")
+
+[sub_resource type="Gradient" id="Gradient_muqi3"]
+offsets = PackedFloat32Array(0, 0.5098425, 1)
+colors = PackedColorArray(0.98431224, 0.7914894, 0, 1, 0, 0.60682184, 0.67820054, 1, 0.8306534, 0, 0.23271835, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_37ud6"]
+gradient = SubResource("Gradient_muqi3")
+
+[sub_resource type="Curve" id="Curve_7p8gm"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.17566574, 0, 0, Vector2(0.29120883, 1.5399224), 0.07533063, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_5dmmw"]
+curve = SubResource("Curve_7p8gm")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ocgie"]
+emission_shape = 1
+emission_sphere_radius = 0.13
+angle_min = -9.9999895
+angle_max = 10.0000105
+angle_curve = SubResource("CurveTexture_y763f")
+direction = Vector3(0, 0, 0)
+spread = 35.942
+initial_velocity_min = 2.0
+initial_velocity_max = 3.0
+gravity = Vector3(0, 0, 0)
+damping_min = 2.0
+damping_max = 2.2
+damping_curve = SubResource("CurveTexture_5dmmw")
+scale_min = 0.06
+scale_max = 0.099999994
+scale_over_velocity_max = 673.14
+color_initial_ramp = SubResource("GradientTexture1D_37ud6")
+anim_offset_max = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q2cej"]
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1.8247963, 1.8247963, 1.8247963, 1)
+albedo_texture = ExtResource("49")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_rkq41"]
+material = SubResource("StandardMaterial3D_q2cej")
+
+[sub_resource type="Curve" id="Curve_q2cej"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -346.37222), 0.0, 0.0, 0, 0, Vector2(1, 360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_sbp45"]
+curve = SubResource("Curve_q2cej")
+
+[sub_resource type="Gradient" id="Gradient_2ionl"]
+colors = PackedColorArray(0.5864862, 0.30299369, 0.34521818, 1, 1, 0.91550314, 0.69763833, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_2ionl"]
+gradient = SubResource("Gradient_2ionl")
+
+[sub_resource type="Curve" id="Curve_muqi3"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.17566574, 0, 0, Vector2(0.29120883, 1.5399224), 0.07533063, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_muqi3"]
+curve = SubResource("Curve_muqi3")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_7p8gm"]
+emission_shape = 1
+emission_sphere_radius = 0.13
+angle_min = -9.9999895
+angle_max = 10.0000105
+angle_curve = SubResource("CurveTexture_sbp45")
+direction = Vector3(0, 0, 0)
+spread = 42.581
+initial_velocity_min = 1.5
+initial_velocity_max = 2.0
+gravity = Vector3(0, -4, 0)
+damping_min = 2.0
+damping_max = 2.2
+damping_curve = SubResource("CurveTexture_muqi3")
+scale_min = 0.04
+scale_max = 0.06
+scale_over_velocity_max = 673.14
+color = Color(0.95083266, 0.9097262, 0.8157265, 1)
+color_initial_ramp = SubResource("GradientTexture1D_2ionl")
+anim_offset_max = 1.0
+
+[node name="InteractableVendingMachine" type="StaticBody3D" unique_id=1998476997]
+collision_layer = 9
+collision_mask = 45
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1393255156]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1881615203 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+script = ExtResource("3")
+LocalizedInteractableName = ExtResource("4")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("5")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=1588119366]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1028218050]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.00046807528, 0.76604426, 0.20288086)
+shape = SubResource("BoxShape3D_am57t")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=743654233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0134596, 0)
+shape = SubResource("BoxShape3D_lswmo")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=54074870]
+transform = Transform3D(0.99607205, 0, 0.088546626, 0, 1, 0, -0.088546626, 0, 0.99607205, -0.284957, 0.13758188, 0.6028883)
+shape = SubResource("BoxShape3D_uedxa")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=2127966510]
+transform = Transform3D(0.99604106, 0, -0.08889429, 0, 1, 0, 0.08889429, 0, 0.99604106, 0.2869506, 0.13758188, 0.6028883)
+shape = SubResource("BoxShape3D_uedxa")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=1729734644]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.138, 0.8599489)
+shape = SubResource("BoxShape3D_uedxa")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1728524076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004734054, 0.58919394)
+shape = SubResource("BoxShape3D_lvkj7")
+
+[node name="InteractableVendingMachineComponent" type="Node3D" parent="." unique_id=1681416323 node_paths=PackedStringArray("Interactable", "SpawnPosition", "AnimationPlayer")]
+script = ExtResource("6")
+Interactable = NodePath("../InteractableComponent")
+Cosmetics = [ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15"), ExtResource("16"), ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20"), ExtResource("21"), ExtResource("22"), ExtResource("23"), ExtResource("24"), ExtResource("25"), ExtResource("26"), ExtResource("27"), ExtResource("28"), ExtResource("29"), ExtResource("30"), ExtResource("31"), ExtResource("32"), ExtResource("33"), ExtResource("34"), ExtResource("35"), ExtResource("36"), ExtResource("37"), ExtResource("38"), ExtResource("39"), ExtResource("40"), ExtResource("41"), ExtResource("42"), ExtResource("43"), ExtResource("44")]
+SpawnPosition = NodePath("SpawnPosition")
+Capsule = ExtResource("45")
+AnimationPlayer = NodePath("../vending_machine/AnimationPlayer")
+
+[node name="SpawnPosition" type="Node3D" parent="InteractableVendingMachineComponent" unique_id=1429284288]
+transform = Transform3D(1, 0, 0, 0, 0.97114265, 0.23849937, 0, -0.23849937, 0.97114265, 0, 0.51070327, 0.34243143)
+
+[node name="vending_machine" parent="." unique_id=1530977638 instance=ExtResource("46")]
+
+[node name="Skeleton3D" parent="vending_machine/vending_machine" parent_id_path=PackedInt32Array(1530977638, 1218224762) index="0" unique_id=1900450066]
+bones/3/rotation = Quaternion(0, 2.7794207e-18, 1.7094313e-19, 1)
+bones/6/position = Vector3(-1.0643691e-09, 0.7319023, 0.2831631)
+bones/6/rotation = Quaternion(0.7071068, -3.0908623e-08, -3.0908623e-08, 0.7071068)
+bones/6/scale = Vector3(0, 0, 0)
+bones/7/rotation = Quaternion(0.7071068, -3.0908623e-08, -3.0908623e-08, 0.7071068)
+bones/8/rotation = Quaternion(0.7071067, -1.15202305e-07, -1.15202305e-07, 0.7071068)
+
+[node name="vending_machine_mesh" parent="vending_machine/vending_machine/Skeleton3D" index="0" unique_id=2097062298]
+surface_material_override/3 = SubResource("StandardMaterial3D_4pm1g")
+
+[node name="BoneAttachment3D" type="BoneAttachment3D" parent="vending_machine/vending_machine/Skeleton3D" index="1" unique_id=912872615]
+transform = Transform3D(1, 0, -3.442664e-21, 0, 1, 0, 3.442664e-21, 0, 1, 0, 0.3741179, 0)
+bone_name = "body"
+bone_idx = 2
+
+[node name="ParticlesPullCosmetic" parent="vending_machine/vending_machine/Skeleton3D/BoneAttachment3D" unique_id=887059176 instance=ExtResource("48")]
+transform = Transform3D(1, 1.11759195e-23, 3.4426457e-21, 0, 0.9999947, -0.0032463, -3.442664e-21, 0.0032463, 0.9999947, 4.9102944e-12, 0.15705296, 0.26002777)
+emitting = false
+amount = 32
+lifetime = 0.54
+explosiveness = 0.1
+process_material = SubResource("ParticleProcessMaterial_ocgie")
+draw_pass_1 = SubResource("QuadMesh_rkq41")
+
+[node name="ParticlesPullPrice" parent="vending_machine/vending_machine/Skeleton3D/BoneAttachment3D" unique_id=1809732284 instance=ExtResource("48")]
+transform = Transform3D(1, 1.11759195e-23, 3.4426457e-21, 0, 0.9999947, -0.0032463, -3.442664e-21, 0.0032463, 0.9999947, 4.9102944e-12, 0.17058021, 0.26007167)
+emitting = false
+amount = 5
+lifetime = 0.54
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_7p8gm")
+draw_pass_1 = SubResource("QuadMesh_rkq41")
+
+[node name="AudioStreamPlayer3D_nomoney" type="AudioStreamPlayer3D" parent="." unique_id=1451181008]
+stream = ExtResource("50")
+attenuation_model = 2
+volume_db = 2.0
+unit_size = 5.0
+panning_strength = 1.3
+bus = &"Effects"
+
+[node name="AudioStreamPlayer3D_price" type="AudioStreamPlayer3D" parent="." unique_id=900741807]
+stream = ExtResource("51")
+attenuation_model = 1
+volume_db = 3.0
+unit_size = 5.0
+panning_strength = 1.3
+bus = &"Effects"
+
+[node name="AudioStreamPlayer3D_cosmetic" type="AudioStreamPlayer3D" parent="." unique_id=221356302]
+stream = ExtResource("52")
+attenuation_model = 1
+volume_db = 3.0
+unit_size = 5.0
+panning_strength = 1.3
+bus = &"Effects"
+
+[editable path="vending_machine"]

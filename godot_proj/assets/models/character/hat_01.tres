@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bvy25crj71u7j"]
+
+[ext_resource type="Texture2D" uid="uid://c1747al7swojg" path="res://assets/models/character/diggahChar02_hat01_diff.png" id="1"]
+
+[resource]
+resource_name = "hat_01"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.5
+backlight_enabled = true
+backlight = Color(0.25490198, 0.25490198, 0.25490198, 1)

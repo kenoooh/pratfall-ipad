@@ -1,0 +1,67 @@
+[gd_resource type="Resource" script_class="BiomeGenerationConfig" format=3 uid="uid://dheog6qcf137u"]
+
+[ext_resource type="Resource" uid="uid://s5a4svlke6tl" path="res://noise/biome_normal_cave.tres" id="1"]
+[ext_resource type="Script" uid="uid://dhm482i4417nd" path="res://scripts/gameplay/procedural/BiomeDepthMapping.cs" id="2"]
+[ext_resource type="Resource" uid="uid://kjptto0q5g0o" path="res://noise/biome_separator.tres" id="3"]
+[ext_resource type="Resource" uid="uid://1vat2x53j776" path="res://noise/biome_frozen_cave.tres" id="4"]
+[ext_resource type="Resource" uid="uid://c4yei7mjgjppy" path="res://noise/biome_lava_cave.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dhq3j6oxp01ej" path="res://noise/biome_separator_last.tres" id="6"]
+[ext_resource type="Resource" uid="uid://br68m24ey2uds" path="res://noise/biome_core.tres" id="7"]
+[ext_resource type="Script" uid="uid://b6k8kpewsrber" path="res://scripts/gameplay/procedural/BiomeGenerationConfig.cs" id="8"]
+
+[sub_resource type="Resource" id="Resource_xt0vv"]
+script = ExtResource("2")
+Depth = 500
+Biome = ExtResource("1")
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[sub_resource type="Resource" id="Resource_fjyty"]
+script = ExtResource("2")
+Depth = 5
+Biome = ExtResource("3")
+IsMarkedAsBiome = false
+ScaleWithCustomGame = false
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[sub_resource type="Resource" id="Resource_13i8e"]
+script = ExtResource("2")
+Depth = 600
+Biome = ExtResource("4")
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[sub_resource type="Resource" id="Resource_eh70w"]
+script = ExtResource("2")
+Depth = 5
+Biome = ExtResource("3")
+IsMarkedAsBiome = false
+ScaleWithCustomGame = false
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[sub_resource type="Resource" id="Resource_7730r"]
+script = ExtResource("2")
+Depth = 300
+Biome = ExtResource("5")
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[sub_resource type="Resource" id="Resource_ift44"]
+script = ExtResource("2")
+Depth = 5
+Biome = ExtResource("6")
+IsMarkedAsBiome = false
+ScaleWithCustomGame = false
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[sub_resource type="Resource" id="Resource_44mrr"]
+script = ExtResource("2")
+Depth = 100
+Biome = ExtResource("7")
+ScaleWithCustomGame = false
+CountInTotalDepth = false
+metadata/_custom_type_script = "uid://dhm482i4417nd"
+
+[resource]
+script = ExtResource("8")
+BiomeConfigDepths = [SubResource("Resource_xt0vv"), SubResource("Resource_fjyty"), SubResource("Resource_13i8e"), SubResource("Resource_eh70w"), SubResource("Resource_7730r"), SubResource("Resource_ift44"), SubResource("Resource_44mrr")]
+BottomDepth = 1467.0
+DepthOffset = 52.0
+metadata/_custom_type_script = "uid://b6k8kpewsrber"

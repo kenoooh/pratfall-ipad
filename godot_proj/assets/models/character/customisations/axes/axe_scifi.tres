@@ -1,0 +1,24 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://danfv5x8np808"]
+
+[ext_resource type="Texture2D" uid="uid://dyyegd4ckuvsk" path="res://assets/models/character/customisations/axes/axe_scifi_axe_scifi_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://oboekm68pp2l" path="res://assets/models/character/customisations/axes/axe_scifi_scifi_emiss.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b1hi56qsc30k4" path="res://assets/models/character/customisations/axes/axe_scifi_axe_scifi_metall-axe_scifi_rough.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dcig3rxx1tevf" path="res://assets/models/character/customisations/axes/axe_scifi_axe_scifi_norm.png" id="4"]
+
+[resource]
+resource_name = "axe_scifi"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("3")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("3")
+roughness_texture_channel = 1
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 3.0
+emission_operator = 1
+emission_texture = ExtResource("2")
+normal_enabled = true
+normal_texture = ExtResource("4")

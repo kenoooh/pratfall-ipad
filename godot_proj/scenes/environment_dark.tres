@@ -1,0 +1,43 @@
+[gd_resource type="Environment" format=3 uid="uid://d2jh2ar1f6ngs"]
+
+[sub_resource type="Gradient" id="Gradient_oajcm"]
+offsets = PackedFloat32Array(0.232, 0.64)
+colors = PackedColorArray(0.0452616, 0.201267, 0.215854, 1, 0.54473, 0.708968, 0.688702, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_gbmpj"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_hcd4w"]
+height = 1024
+noise = SubResource("FastNoiseLite_gbmpj")
+color_ramp = SubResource("Gradient_oajcm")
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sbx44"]
+sky_top_color = Color(0.054902, 0.0980392, 0.105882, 1)
+sky_horizon_color = Color(0.270794, 0.499569, 0.537716, 1)
+sky_cover = SubResource("NoiseTexture2D_hcd4w")
+sky_cover_modulate = Color(0.591518, 0.591518, 0.591518, 1)
+ground_bottom_color = Color(0.054902, 0.0980392, 0.105882, 1)
+ground_horizon_color = Color(0.270588, 0.498039, 0.537255, 1)
+
+[sub_resource type="Sky" id="Sky_pf00l"]
+sky_material = SubResource("ProceduralSkyMaterial_sbx44")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_pf00l")
+ambient_light_sky_contribution = 0.0
+ambient_light_energy = 0.0
+tonemap_mode = 2
+ssao_enabled = true
+ssao_radius = 1.24
+ssao_intensity = 4.62
+ssao_power = 4.87351
+glow_enabled = true
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.0541719, 0.0969637, 0.105255, 1)
+fog_density = 1.0
+fog_sky_affect = 0.967
+fog_depth_begin = -2.7
+fog_depth_end = 52.4
+volumetric_fog_density = 0.0

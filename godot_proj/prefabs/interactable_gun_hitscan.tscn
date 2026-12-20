@@ -1,0 +1,206 @@
+[gd_scene format=3 uid="uid://brhmxa7hkck86"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://dq3hkk5krk31n" path="res://data/localization/localized_strings/Nail Gun.tres" id="4"]
+[ext_resource type="Resource" uid="uid://ymldhn60kyvi" path="res://data/button_prompts/Shoot.tres" id="5"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="6"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="7"]
+[ext_resource type="Texture2D" uid="uid://bq1jxxf0b6cd0" path="res://assets/icons/interactable_gun_hitscan.png" id="8"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="9"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="10"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="11"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="14"]
+[ext_resource type="PackedScene" uid="uid://coma2h3t45jan" path="res://assets/models/beam_blaster.glb" id="15"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="16"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="17"]
+[ext_resource type="Script" uid="uid://ftvqqrtgqdh7" path="res://scripts/gameplay/interaction/interactables/InteractableHitscanGunComponent.cs" id="18"]
+[ext_resource type="AudioStream" uid="uid://vr0yj3kj7wvs" path="res://assets/audio/items/nail_gun_shot.wav" id="19"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="20"]
+[ext_resource type="AudioStream" uid="uid://dbcsng3ed8vo6" path="res://assets/audio/items/zipline_shot_empty.wav" id="21"]
+[ext_resource type="AudioStream" uid="uid://dg04tu1gut3j4" path="res://assets/audio/items/nail_gun_hit.wav" id="22"]
+[ext_resource type="PackedScene" uid="uid://ofqitcyu15qr" path="res://prefabs/hitscan_hit_light.tscn" id="23"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="24"]
+[ext_resource type="PackedScene" uid="uid://308qopmrmw66" path="res://assets/models/nail_gun.glb" id="25"]
+[ext_resource type="PackedScene" uid="uid://bddecf07rxxl8" path="res://prefabs/particles/nail_gun_muzzle_particles.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://dyg4knpa4kkc6" path="res://prefabs/particles/nail_gun_nail_particles.tscn" id="27"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_84geo"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_4liuu"]
+points = PackedVector3Array(-0.013937935, -0.14304468, -0.2694964, -0.016884327, -0.13881584, -0.26968023, -0.104046375, 0.077175826, -0.6583112, -0.060360953, 0.03469512, -0.66667575, -0.001085192, 0.019958213, -0.67366153, 0.0139251575, -0.14304468, -0.2694964, -0.009228356, -0.038220495, 0.20820343, -0.024354696, -0.029634647, 0.16674829, -0.097504005, 0.059619695, -0.3793389, -0.045397013, 0.032644764, 0.1948753, -0.120402314, 0.13599527, -0.6508658, -0.062170547, 0.23940983, -0.6459022, 0.10083201, 0.080892086, -0.6770625, 0.05793538, 0.03687361, -0.6774302, 0.016848333, -0.13881584, -0.26968023, 0.03209067, -0.027520224, 0.24000722, -0.0067691654, -0.037836052, 0.20939839, -0.008161165, -0.034055717, 0.2225427, -0.009529956, -0.031620927, 0.2224508, -0.112607144, 0.1158762, -0.37869546, -0.05330818, 0.09601341, 0.25756365, -0.10509037, 0.19539136, -0.64626986, -0.09562481, 0.48250458, 0.054332078, -0.098455206, 0.4928845, -0.054131627, -0.098455206, 0.4928845, -0.06387496, -0.00317318, 0.25632522, -0.64967084, 0.099788, 0.19910762, -0.66502124, 0.116167136, 0.14028817, -0.67246664, 0.11660794, 0.13983968, -0.6677788, 0.1012728, 0.08044356, -0.67228276, 0.10080881, 0.06455335, -0.5328426, 0.09746801, 0.059619695, -0.3793389, 0.053295396, 0.09601341, 0.25756365, 0.031858675, -0.026815414, 0.24267286, 0.11254796, 0.1158762, -0.37869546, 0.0062691793, -0.029122062, 0.2355032, -0.03614025, 0.07416436, 0.26160806, -0.039017037, 0.07128106, 0.25756365, -0.049364194, 0.09710267, 0.26160806, -0.05330818, 0.12459019, 0.25756365, -0.056579366, 0.50954354, 0.05479169, -0.049364194, 0.12350094, 0.26160806, -0.03614025, 0.14643922, 0.26160806, -0.056579366, 0.50954354, 0.045048296, -0.04428342, 0.5114658, 0.045048296, -0.086066455, 0.4944863, -0.06387496, 0.05610258, 0.24158832, -0.6566567, 0.10022881, 0.19865912, -0.6603334, -0.039898634, 0.48474714, -0.061852753, 0.09746801, 0.17219678, -0.37814394, 0.11577275, 0.11497918, -0.53661126, 0.053295396, 0.12459019, 0.25756365, 0.049328215, 0.09710267, 0.26160806, 0.031812273, -0.0241884, 0.2433163, -0.013241939, 0.06096524, 0.26160806, -0.04428342, 0.5114658, 0.05479169, -0.013241939, 0.15963838, 0.26160806, 0.039004244, 0.14932254, 0.25756365, 0.036104254, 0.14643922, 0.26160806, 0.049328215, 0.12350094, 0.26160806, 0.036104254, 0.07416436, 0.26160806, 0.013205953, 0.06096524, 0.26160806, 0.013205953, 0.15963838, 0.26160806)
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("11")
+Tags = [ExtResource("10")]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p1itd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mtv6a"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a6vph"]
+
+[sub_resource type="Resource" id="Resource_itw3f"]
+script = ExtResource("17")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_wwm4i"]
+script = ExtResource("17")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_hln8e"]
+script = ExtResource("20")
+AudioStreams = [ExtResource("19")]
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_ehqan"]
+script = ExtResource("20")
+AudioStreams = [ExtResource("21")]
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_q4kk4"]
+script = ExtResource("20")
+AudioStreams = [ExtResource("22")]
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="GunHitscan" type="RigidBody3D" unique_id=493663149]
+collision_layer = 8
+collision_mask = 45
+physics_material_override = SubResource("PhysicsMaterial_84geo")
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=422836245]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1053844743 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+IsGun = true
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+HoldingButtonPrompts = [ExtResource("5")]
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=947220932]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=802984271]
+shape = SubResource("ConvexPolygonShape3D_4liuu")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=251363603]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=2107112731]
+transform = Transform3D(0.9335804, 0.35836792, 0, -0.35836795, 0.93358034, 0, 0, 0, 1.0000004, 0.005, -0.039, -0.253)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1116313869]
+script = ExtResource("6")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=861122133]
+script = ExtResource("7")
+Icon = ExtResource("8")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=74622630]
+script = ExtResource("9")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=621102522]
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=1260090984]
+script = ExtResource("13")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=1029129171]
+script = ExtResource("14")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="AmmoLabel" type="Label3D" parent="." unique_id=1039733886]
+transform = Transform3D(-1, 0, -8.74228e-08, -6.18172e-08, 0.707107, 0.707107, 6.18172e-08, 0.707107, -0.707107, 0, 0.34168017, -0.104414)
+visible = false
+text = "3"
+
+[node name="Origin" type="Node3D" parent="." unique_id=830506204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16754942, 0.7109808)
+
+[node name="beam_blaster" parent="." unique_id=1818983968 instance=ExtResource("15")]
+visible = false
+
+[node name="battery_03" parent="beam_blaster" index="0" unique_id=1180641520]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_p1itd")
+surface_material_override/1 = SubResource("StandardMaterial3D_mtv6a")
+surface_material_override/2 = SubResource("StandardMaterial3D_a6vph")
+
+[node name="battery_02" parent="beam_blaster" index="1" unique_id=1243048545]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_p1itd")
+surface_material_override/1 = SubResource("StandardMaterial3D_mtv6a")
+surface_material_override/2 = SubResource("StandardMaterial3D_a6vph")
+
+[node name="battery_01" parent="beam_blaster" index="2" unique_id=163050206]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_p1itd")
+surface_material_override/1 = SubResource("StandardMaterial3D_mtv6a")
+surface_material_override/2 = SubResource("StandardMaterial3D_a6vph")
+
+[node name="blaster_body" parent="beam_blaster" index="3" unique_id=1784921420]
+surface_material_override/0 = SubResource("StandardMaterial3D_p1itd")
+surface_material_override/1 = SubResource("StandardMaterial3D_mtv6a")
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=1652720547 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("16")
+InteractableComponent = NodePath("../InteractableComponent")
+ActivationStrategy = SubResource("Resource_itw3f")
+ResetStrategy = SubResource("Resource_wwm4i")
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="InteractableHitscanGunComponent" type="Node" parent="." unique_id=1672155001 node_paths=PackedStringArray("Interactable", "AmmoLabel", "ShootParticles", "GunParticles", "AmmoNodes")]
+script = ExtResource("18")
+Interactable = NodePath("../InteractableComponent")
+AmmoLabel = NodePath("../AmmoLabel")
+ShootAudio = SubResource("Resource_hln8e")
+EmptyAudio = SubResource("Resource_ehqan")
+HitAudio = SubResource("Resource_q4kk4")
+ShootParticles = NodePath("../NailGunMuzzleParticles")
+GunParticles = NodePath("../NailGunNailParticles")
+HitLightScene = ExtResource("23")
+HitLightDuration = 0.1
+BurstDelay = 0.1
+AmmoNodes = [NodePath("../nail_gun2/nail_gun_ammo_00"), NodePath("../nail_gun2/nail_gun_ammo_01"), NodePath("../nail_gun2/nail_gun_ammo_02"), NodePath("../nail_gun2/nail_gun_ammo_03"), NodePath("../nail_gun2/nail_gun_ammo_04"), NodePath("../nail_gun2/nail_gun_ammo_05"), NodePath("../nail_gun2/nail_gun_ammo_06"), NodePath("../nail_gun2/nail_gun_ammo_07"), NodePath("../nail_gun2/nail_gun_ammo_08"), NodePath("../nail_gun2/nail_gun_ammo_09"), NodePath("../nail_gun2/nail_gun_ammo_10"), NodePath("../nail_gun2/nail_gun_ammo_11"), NodePath("../nail_gun2/nail_gun_ammo_12"), NodePath("../nail_gun2/nail_gun_ammo_13"), NodePath("../nail_gun2/nail_gun_ammo_14")]
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=140495892]
+script = ExtResource("24")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[node name="nail_gun2" parent="." unique_id=834838650 instance=ExtResource("25")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1974110630]
+shape = SubResource("ConvexPolygonShape3D_4liuu")
+
+[node name="NailGunMuzzleParticles" parent="." unique_id=901768198 instance=ExtResource("26")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11064018, 0.33475643)
+
+[node name="NailGunNailParticles" parent="." unique_id=881626498 instance=ExtResource("27")]
+transform = Transform3D(0.92541057, 0.024082704, 0.37820005, -0.37894014, 0.047136683, 0.9242199, 0.004430622, -0.99859804, 0.05274669, 0.014960289, 0.12186034, -0.006935835)
+
+[editable path="beam_blaster"]
+[editable path="nail_gun2"]

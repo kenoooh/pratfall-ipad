@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dhurb75cwui48"]
+
+[ext_resource type="Texture2D" uid="uid://b61nqrbp7nmmw" path="res://assets/textures/sea_cutouts_01.png" id="1"]
+
+[resource]
+resource_name = "sea_weed_material"
+transparency = 3
+alpha_hash_scale = 1.0
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0.1892, 0.4099333, 0.43, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.5
+backlight_enabled = true
+backlight = Color(0.259723, 0.47610372, 0.40306494, 1)
+detail_blend_mode = 3
+detail_uv_layer = 1
+uv2_triplanar_sharpness = 13.928802
+texture_repeat = false

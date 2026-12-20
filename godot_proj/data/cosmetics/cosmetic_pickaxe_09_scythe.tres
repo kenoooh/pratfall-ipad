@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://bfesy1h4uayjt"]
+
+[ext_resource type="Texture2D" uid="uid://dhhqyvo54l8fi" path="res://assets/sprites/achievements/relentless_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://8u3w8m2rldvx" path="res://assets/icons/axe_scythe.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://ddew6bht3g1ix" path="res://assets/models/character/customisations/axes/axe_scythe.tscn" id="3"]
+[ext_resource type="Resource" uid="uid://ng165wywsdl4" path="res://data/stats/stats_progression_7.tres" id="4"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="5"]
+
+[resource]
+script = ExtResource("5")
+PersistentId = "COSMETIC_PICKAXE_SCYTHE"
+ForceDisplayId = 9
+SlotType = 9
+Requirement = ExtResource("4")
+MeshScene = ExtResource("3")
+Texture = null
+Icon = ExtResource("2")
+Mask = null
+Emission = null
+Normal = null
+Name = "Pickaxe {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

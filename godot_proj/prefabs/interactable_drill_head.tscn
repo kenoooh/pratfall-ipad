@@ -1,0 +1,273 @@
+[gd_scene format=3 uid="uid://chqgucrb43qjw"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="4"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="5"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="6"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="7"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="8"]
+[ext_resource type="Script" uid="uid://m4y347nbcqi6" path="res://scripts/gameplay/interaction/interactables/InteractableDrillerComponent.cs" id="9"]
+[ext_resource type="AudioStream" uid="uid://cxsdkq3tpssy5" path="res://assets/audio/kenney_impact-sounds/impactPlank_medium_000.ogg" id="10"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="11"]
+[ext_resource type="Script" uid="uid://or0pkahdd72y" path="res://scripts/gameplay/manager/DynamicParticleSystem.cs" id="12"]
+[ext_resource type="AudioStream" uid="uid://cn8t0twwmustc" path="res://assets/audio/items/drill_engine.wav" id="13"]
+[ext_resource type="AudioStream" uid="uid://t3h45spx8kbm" path="res://assets/audio/pickaxe/hit_dirt_02.wav" id="14"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="15"]
+[ext_resource type="Texture2D" uid="uid://dvkrpurf0hlrg" path="res://assets/textures/smoke_cartoon_atlas.png" id="16"]
+[ext_resource type="Script" uid="uid://c5tkneergfl5h" path="res://scripts/gameplay/components/ShakeComponent.cs" id="17"]
+[ext_resource type="PackedScene" uid="uid://b44n2tn1ankd3" path="res://assets/models/drill_launcher.glb" id="18"]
+[ext_resource type="PackedScene" uid="uid://b8b8bn4533nwo" path="res://prefabs/particles/fuse_sparks.tscn" id="19"]
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="20"]
+[ext_resource type="Script" uid="uid://dvmyfus68iw1e" path="res://scripts/gameplay/components/RotateComponent.cs" id="21"]
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("6")
+Tags = [ExtResource("5")]
+
+[sub_resource type="Resource" id="Resource_ejhet"]
+script = ExtResource("11")
+AudioStreams = [ExtResource("10")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_smfyu"]
+script = ExtResource("12")
+Meshes = []
+VelocityRange = Vector2(4, 10)
+Scale = 2.0
+metadata/_custom_type_script = "uid://or0pkahdd72y"
+
+[sub_resource type="Curve" id="Curve_ch2i5"]
+_data = [Vector2(0, 0), 0.0, 2.7369864, 0, 0, Vector2(0.2509225, 0.5015337), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_2f515"]
+curve = SubResource("Curve_ch2i5")
+
+[sub_resource type="Curve" id="Curve_p552q"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0.26027393), 0.0, 0.0, 0, 0, Vector2(1, 1.5205479), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ejhet"]
+width = 512
+curve = SubResource("Curve_p552q")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_as8x1"]
+angle_min = -229.5
+angle_max = 213.60002
+direction = Vector3(1, 1, 1)
+initial_velocity_min = 0.099999994
+initial_velocity_max = 0.14999999
+angular_velocity_min = -5.000016
+angular_velocity_max = 4.999984
+gravity = Vector3(0, 0.02, 0)
+damping_min = 0.1
+damping_max = 0.2
+scale_min = 0.79999995
+scale_curve = SubResource("CurveTexture_ejhet")
+alpha_curve = SubResource("CurveTexture_2f515")
+anim_offset_max = 1.0
+collision_mode = 1
+collision_friction = 0.5
+collision_bounce = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v6eju"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("16")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_an6sn"]
+material = SubResource("StandardMaterial3D_v6eju")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ltnsm"]
+points = PackedVector3Array(0.061490685, -0.22963496, 0.14728186, 0.16899866, -0.1690473, 0.13797536, 0.16488439, -0.16491735, 0.18771267, 0.059791297, -0.22319043, 0.19819017, -0.061132804, -0.22818267, 0.15695813, -0.00071546435, -0.1724511, 4.221499e-05, 0.043065876, -0.16046971, 0.014587447, 0.13505584, -0.13510004, 0.06913206, 0.23192033, -0.062167928, 0.12897705, 0.22709054, -0.06089717, 0.17754333, 0.18921232, -0.050731152, 0.3134426, 0.13523471, -0.13528158, 0.3252144, 0.048253447, -0.18021175, 0.33698618, -0.059165105, -0.22083046, 0.20891418, -0.16577867, -0.16577965, 0.16694257, -0.13380355, -0.1338293, 0.06913206, -0.022181287, -0.14712681, -0.03416373, 0.03729692, -0.15370749, 0.00540423, 0.05361989, -0.1264317, -0.0089561045, 0.06538138, -0.12320943, -0.0050116368, 0.18478498, -0.049551174, 0.06913206, 0.23272532, 0.062320426, 0.12034853, 0.22874519, 0.0612766, 0.16768216, 0.13845459, 0.054332837, -0.03416373, 0.19346076, 0.051836714, 0.30160922, 0.13250676, 0.035498485, 0.436584, 0.12705088, -0.034075215, 0.44619864, 0.08899376, -0.08903527, 0.45550513, -0.04700114, -0.17540106, 0.3486963, 0.031080782, -0.116129525, 0.46450347, -0.15978612, -0.15978895, 0.21988474, -0.1840246, -0.049324244, 0.06913206, -0.22413886, -0.06008026, 0.17772822, -0.13997495, 0.0052273422, -0.0042720474, -0.10679238, 0.009811133, -0.03816983, 0.00013422966, -0.10986653, -0.05376281, 0.03792301, -0.10791502, -0.03397883, 0.04391554, -0.097930536, -0.039217576, 0.17078748, 0.17078824, 0.11215143, 0.16846201, 0.16847365, 0.15819077, 0.14963472, 0.08560245, 4.221499e-05, 0.14462602, 0.14460166, 0.2897758, 0.09503102, 0.055013612, -0.05376281, 0.07445961, 0.08678241, -0.03397883, 0.11439499, 0.10915674, 0.00540423, 0.10097885, 0.10098763, 0.4266612, 0.053530455, 0.053561315, 0.52354723, 0.06855652, 0.018343315, 0.5289709, 0.06403977, -0.017192364, 0.5340247, 0.043691933, -0.043742016, 0.5386472, -0.12481473, -0.12479787, 0.3602832, -0.029694319, -0.11068344, 0.473132, 0.014847249, -0.055541858, 0.5429614, -0.21497115, -0.057629526, 0.23177977, -0.2074134, 0.05555822, 0.07523365, -0.1608147, 0.043985292, 0.01409439, -0.22194755, 0.05946125, 0.18832898, -0.13666564, 0.016891032, -0.008463044, -0.10339363, 0.051927492, -0.044641223, -0.094449535, 0.053152874, -0.05376281, 0.06260869, 0.23369049, 0.104200855, 0.061982602, 0.23128514, 0.14894593, 0.05397764, 0.20142244, 0.27800405, 0.11739126, 0.11755277, 0.014587447, 0.038414925, 0.14333092, 0.41643023, 0.06278759, 0.08696397, -0.039217576, 0.08264345, 0.10965596, -0.0089561045, 0.020839795, 0.07793255, 0.5178154, 0.007870868, 0.029371634, 0.56471765, 0.01963234, 0.01961407, 0.56650496, 0.024462149, 0.0065434724, 0.5681074, 0.022270843, -0.005982518, 0.5694633, 0.014847249, -0.014877781, 0.57063437, -0.07705328, -0.07705389, 0.4813907, -0.1643476, -0.04405971, 0.37310272, -0.013818562, -0.05150269, 0.5469675, 0.0049193203, -0.018508509, 0.5716821, -0.21193017, 0.056738213, 0.24312012, -0.17150289, 0.17142363, 0.0888544, -0.14847185, 0.08732702, -0.0014985912, -0.14288178, 0.076888695, -0.0064291805, -0.17056376, 0.17051594, 0.13168888, -0.11528927, 0.091865435, -0.035396375, -0.06274274, 0.23400818, 0.09649682, -0.062250808, 0.23223819, 0.1401325, 0.073967695, 0.11823355, -0.0050116368, -0.0550061, 0.20514394, 0.26623225, -0.039890587, 0.14868622, 0.40595275, -0.022226006, 0.08278863, 0.51165223, -0.008630991, 0.03214006, 0.56268376, -0.010330364, -0.0027602464, 0.57581145, -0.03488189, -0.034846753, 0.55060387, -0.09811662, -0.026314557, 0.49082047, -0.15920475, 0.042623773, 0.38425815, -0.004516706, -0.016829297, 0.57254493, -0.152765, 0.15268002, 0.25464535, -0.112740204, 0.11269669, 0.39522874, -0.06430796, 0.06427194, 0.5050576, -0.025714204, 0.025695518, 0.5604034, -0.0112247765, -0.011247054, 0.5733462, -0.03828065, 0.010219589, 0.55787647, -0.04163468, -0.011156291, 0.5550414, -0.092929035, 0.024878606, 0.4981547)
+
+[sub_resource type="Curve" id="Curve_oj2is"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -346.37222), 0.0, 0.0, 0, 0, Vector2(1, 360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_smfyu"]
+curve = SubResource("Curve_oj2is")
+
+[sub_resource type="Gradient" id="Gradient_p4078"]
+offsets = PackedFloat32Array(0.13469388, 0.64081633, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 0.81666666, 0, 1, 0.84, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_j6sb5"]
+gradient = SubResource("Gradient_p4078")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_pfb7m"]
+angle_min = -9.9999895
+angle_max = 10.0000105
+angle_curve = SubResource("CurveTexture_smfyu")
+direction = Vector3(0, 0, 1)
+spread = 15.924
+initial_velocity_min = 1.0
+initial_velocity_max = 1.1999999
+gravity = Vector3(0, 0, 0)
+damping_min = 2.0
+damping_max = 2.2
+scale_min = 0.03
+scale_max = 0.049999997
+scale_over_velocity_max = 673.14
+color_ramp = SubResource("GradientTexture1D_j6sb5")
+anim_offset_max = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y2cem"]
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1.8247963, 1.8247963, 1.8247963, 1)
+albedo_texture = ExtResource("20")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_4iuxj"]
+material = SubResource("StandardMaterial3D_y2cem")
+
+[node name="InteractableDrillHead" type="RigidBody3D" unique_id=700888120]
+collision_layer = 8
+collision_mask = 45
+freeze = true
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1165463901]
+script = ExtResource("2")
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1327658627]
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=1502339056]
+script = ExtResource("4")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=442577852]
+script = ExtResource("7")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=1241976557]
+script = ExtResource("8")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="InteractableDrillerComponent" type="Node" parent="." unique_id=1245955823 node_paths=PackedStringArray("DrillTipCast", "FlyCheckCast", "DrillPosition", "DrillAudio", "DrillWallAudio", "Light", "HittingWallParticles")]
+script = ExtResource("9")
+AutoStart = true
+DrillTipCast = NodePath("../DrillCast")
+FlyCheckCast = NodePath("../FlyCast")
+DrillPosition = NodePath("../DrillPosition")
+DrillAudio = NodePath("../DrillAudioStream")
+DrillWallAudio = NodePath("../DrilWalllAudioStream")
+HitWallAudio = SubResource("Resource_ejhet")
+Light = NodePath("../SpotLight3D")
+HittingWallParticles = NodePath("../HitWallParticles")
+DynamicParticles = SubResource("Resource_smfyu")
+metadata/_custom_type_script = "uid://m4y347nbcqi6"
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=881172701]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.61745e-08, 0, -0.413788)
+visible = false
+light_color = Color(1, 0, 0, 1)
+light_energy = 1.5
+spot_range = 3.0
+spot_angle = 80.0
+spot_angle_attenuation = 0.594604
+
+[node name="DrillPosition" type="Node3D" parent="." unique_id=867873102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="DrillAudioStream" type="AudioStreamPlayer3D" parent="." unique_id=132967070]
+stream = ExtResource("13")
+attenuation_model = 2
+panning_strength = 1.51
+bus = &"Effects"
+
+[node name="DrilWalllAudioStream" type="AudioStreamPlayer3D" parent="." unique_id=2130369740]
+stream = ExtResource("14")
+max_db = -5.0
+bus = &"Effects"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=695398853]
+script = ExtResource("15")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="DrillCast" type="RayCast3D" parent="." unique_id=663324095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.42117998)
+target_position = Vector3(0, 0, 0.3)
+collision_mask = 4
+
+[node name="FlyCast" type="RayCast3D" parent="." unique_id=1490114438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.25371894)
+target_position = Vector3(0, 0, 3)
+collision_mask = 4
+hit_from_inside = true
+debug_shape_thickness = 5
+
+[node name="HitWallParticles" type="GPUParticles3D" parent="." unique_id=1104432209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.45084536)
+emitting = false
+amount = 10
+randomness = 0.29
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_as8x1")
+draw_pass_1 = SubResource("QuadMesh_an6sn")
+
+[node name="ShakeComponent" type="Node" parent="." unique_id=1295977825 node_paths=PackedStringArray("NodeToShake")]
+script = ExtResource("17")
+AxisMultiplier = Vector3(0.1, 0.1, 1)
+ShakeStrength = 0.1
+NodeToShake = NodePath("../drill_launcher2")
+metadata/_custom_type_script = "uid://c5tkneergfl5h"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1337365680]
+shape = SubResource("ConvexPolygonShape3D_ltnsm")
+
+[node name="drill_launcher2" parent="." unique_id=1531867420 instance=ExtResource("18")]
+
+[node name="FuseSparks" parent="drill_launcher2/drill_head" parent_id_path=PackedInt32Array(1531867420, 1934450907) index="0" unique_id=904833439 instance=ExtResource("19")]
+transform = Transform3D(1, 0, 0, 0, -0.64195836, 0.76673955, 0, -0.76673955, -0.64195836, 0.09950845, 0.08175233, -0.015648011)
+amount = 48
+explosiveness = 0.11
+process_material = SubResource("ParticleProcessMaterial_pfb7m")
+draw_pass_1 = SubResource("QuadMesh_4iuxj")
+
+[node name="FuseSparks2" parent="drill_launcher2/drill_head" parent_id_path=PackedInt32Array(1531867420, 1934450907) index="1" unique_id=480145055 instance=ExtResource("19")]
+transform = Transform3D(0.41530448, 0.4741341, -0.7763501, 0.79984087, -0.596859, 0.06335585, -0.43333235, -0.6472685, -0.62711006, -0.12508355, 0.046669967, -0.015752817)
+amount = 48
+explosiveness = 0.11
+process_material = SubResource("ParticleProcessMaterial_pfb7m")
+draw_pass_1 = SubResource("QuadMesh_4iuxj")
+
+[node name="FuseSparks3" parent="drill_launcher2/drill_head" parent_id_path=PackedInt32Array(1531867420, 1934450907) index="2" unique_id=1559462987 instance=ExtResource("19")]
+transform = Transform3D(0.4153045, 0.81579006, 0.4025038, 0.799841, -0.11669667, -0.5887586, -0.4333324, 0.56645286, -0.70096684, 0.01885517, -0.135862, -0.015752697)
+amount = 48
+explosiveness = 0.11
+process_material = SubResource("ParticleProcessMaterial_pfb7m")
+draw_pass_1 = SubResource("QuadMesh_4iuxj")
+
+[node name="drill_launcher" parent="drill_launcher2" index="1" unique_id=451400680]
+visible = false
+
+[node name="RotateComponent" type="Node" parent="." unique_id=104767187 node_paths=PackedStringArray("NodeToRotate")]
+script = ExtResource("21")
+AxisSpeed = Vector3(0, 0, -450)
+Enabled = true
+NodeToRotate = NodePath("../drill_launcher2")
+metadata/_custom_type_script = "uid://dvmyfus68iw1e"
+
+[editable path="drill_launcher2"]

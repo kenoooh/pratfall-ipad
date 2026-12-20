@@ -1,0 +1,692 @@
+[gd_scene format=3 uid="uid://bthidnpp4hbg4"]
+
+[ext_resource type="Script" uid="uid://ds0j0px2ixjkp" path="res://scripts/ui/options/OptionsUIViewController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://c8hihx0744mcr" path="res://assets/sprites/ui_border_slim_right.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://cdv50jp1ng0hm" path="res://assets/sprites/options.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://dhp3gci3rdwsf" path="res://assets/sprites/graphics_icon.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://bnj2x3u7jjur7" path="res://assets/sprites/voice_on.svg" id="6"]
+[ext_resource type="Texture2D" uid="uid://c23g48d3vlfk4" path="res://assets/sprites/controls_icon.svg" id="7"]
+[ext_resource type="Script" uid="uid://c033ml8kfp3ve" path="res://scripts/ui/controls/LocalizedTabBar.cs" id="8"]
+[ext_resource type="Resource" uid="uid://ckuchgo4drr4" path="res://data/localization/localized_strings/Game.tres" id="9"]
+[ext_resource type="Resource" uid="uid://d1glwubhuf2cx" path="res://data/localization/localized_strings/Graphics.tres" id="10"]
+[ext_resource type="Resource" uid="uid://bbqxdqk081v3b" path="res://data/localization/localized_strings/Audio.tres" id="11"]
+[ext_resource type="Resource" uid="uid://cwna0utaygg3g" path="res://data/localization/localized_strings/Controls.tres" id="12"]
+[ext_resource type="Script" uid="uid://ds4fxp8cat5cv" path="res://scripts/ui/options/GeneralOptionsContentUIView.cs" id="13"]
+[ext_resource type="PackedScene" uid="uid://cir8pygt6jd6h" path="res://prefabs/ui/manage_blocked_players_ui.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://prefabs/ui/list_select_ui.tscn" id="15"]
+[ext_resource type="PackedScene" path="res://prefabs/ui_controls/list_select_control_ui.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://b2obowp86p8kd" path="res://prefabs/ui_controls/carousel_ui.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://dj7g2meb0pr56" path="res://prefabs/ui_controls/slider_ui.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://byihv2jggudep" path="res://prefabs/ui_controls/button_ui.tscn" id="19"]
+[ext_resource type="Script" uid="uid://csdyexccox281" path="res://scripts/ui/options/VideoOptionsContentUIView.cs" id="20"]
+[ext_resource type="Script" uid="uid://d35k4w83nw5my" path="res://scripts/ui/options/AudioOptionsContentUIView.cs" id="21"]
+[ext_resource type="Script" uid="uid://jvrkyfmxb1mo" path="res://scripts/ui/options/InputOptionsContentUIView.cs" id="22"]
+[ext_resource type="PackedScene" uid="uid://b2vkoi2s7qjll" path="res://prefabs/ui_controls/input_remapping_control.tscn" id="23"]
+[ext_resource type="Script" uid="uid://sk7xngqd075u" path="res://scripts/ui/controls/EmptyUIControl.cs" id="24"]
+[ext_resource type="Resource" uid="uid://bp0s3j6n3wdvv" path="res://data/localization/localized_strings/Accept.tres" id="25"]
+[ext_resource type="Resource" uid="uid://bph6sji53j86r" path="res://data/localization/localized_strings/UI Reset Category.tres" id="26"]
+[ext_resource type="Resource" uid="uid://cuq85yddtety2" path="res://data/localization/localized_strings/loc_reset.tres" id="27"]
+[ext_resource type="Resource" uid="uid://bofxcb3mbkvr2" path="res://data/localization/localized_strings/UI Back.tres" id="28"]
+[ext_resource type="Texture2D" uid="uid://bok6l04jdv3yg" path="res://assets/sprites/ui_border_slim_left.png" id="29"]
+
+[node name="OptionsUI" type="Node" unique_id=723795077 node_paths=PackedStringArray("Background", "TabBar", "TabBarItems", "ResetCategoryButtonPrompt", "BackButtonPrompt", "ShowGamepadControl", "ShowKeyboardControl", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+Background = NodePath("RootCanvasLayer/Root/Background")
+TabBar = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/TabBarContainer/TabBar")
+TabBarItems = [NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem"), NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem"), NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem"), NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem")]
+ResetCategoryButtonPrompt = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer/ResetCatergoryButton")
+BackButtonPrompt = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer/BackButtonPrompt")
+ShowGamepadControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer")
+ShowKeyboardControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer/VBoxContainer/LanguageSelect")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1547862595]
+layer = 50
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=1059754742]
+texture_filter = 4
+texture_repeat = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=902548018]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.92156863)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1837925670]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -1
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1484936892]
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=134491623]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=976090978]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainerContent" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=962636670]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent" unique_id=563538389]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="TabBarContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer" unique_id=1733989365]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+size_flags_vertical = 0
+focus_behavior_recursive = 1
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="PrevButtonPrompt" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/TabBarContainer" unique_id=925867798 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "ui_tab_prev"
+
+[node name="TabBar" type="TabBar" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/TabBarContainer" unique_id=1803831989]
+layout_mode = 2
+current_tab = 0
+tab_alignment = 1
+clip_tabs = false
+close_with_middle_mouse = false
+scrolling_enabled = false
+tab_count = 4
+tab_0/title = "Game"
+tab_0/icon = ExtResource("4")
+tab_1/title = "Graphics"
+tab_1/icon = ExtResource("5")
+tab_2/title = "Audio"
+tab_2/icon = ExtResource("6")
+tab_3/title = "Controls"
+tab_3/icon = ExtResource("7")
+script = ExtResource("8")
+TabTitles = [ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12")]
+metadata/_custom_type_script = "uid://c033ml8kfp3ve"
+
+[node name="NextButtonPrompt" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/TabBarContainer" unique_id=1951777506 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "ui_tab_next"
+
+[node name="ScrollContainer2" type="ScrollContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer" unique_id=544392556]
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="GeneralTabItem" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2" unique_id=2111175649 node_paths=PackedStringArray("LanguageSelect", "UseMetricUnitsCarousel", "CameraFovSlider", "ScreenshakeSlider", "VibrationSlider", "NameTagsCarousel", "LobbyVisibilityModeCarousel", "CrossplayCarousel", "EosRelayCarousel", "AnalyticsModeCarousel", "CrowdControlButtonConnect", "CrowdControlButton_Twitch", "CrowdControlButton_Youtube", "CrowdControlButton_Discord", "ChaosTricksButtonConnect", "SpeedrunButtonConnect", "ManageBlockedPlayersButton", "CrowdControlPanel", "AnalyticsPanel", "ManageBlockedPlayersPanel", "DefaultFocusControl")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+script = ExtResource("13")
+LanguageSelect = NodePath("PanelContainer/VBoxContainer/LanguageSelect")
+ManageBlockedUIPrefab = ExtResource("14")
+ListSelectUIPrefab = ExtResource("15")
+UseMetricUnitsCarousel = NodePath("PanelContainer/VBoxContainer/UnitsCarousel")
+CameraFovSlider = NodePath("PanelContainer2/VBoxContainer2/CameraFovSlider")
+ScreenshakeSlider = NodePath("PanelContainer2/VBoxContainer2/CameraScreenshakeSlider")
+VibrationSlider = NodePath("PanelContainer2/VBoxContainer2/VibrationSlider")
+NameTagsCarousel = NodePath("PanelContainer/VBoxContainer/ShowNameTagsCarousel")
+LobbyVisibilityModeCarousel = NodePath("PanelContainer3/VBoxContainer3/LobbyVisibilityModeCarousel")
+CrossplayCarousel = NodePath("PanelContainer3/VBoxContainer3/CrossplayCarousel")
+EosRelayCarousel = NodePath("PanelContainer3/VBoxContainer3/EosForceRelayCarousel")
+AnalyticsModeCarousel = NodePath("PanelContainer5/AnalyticsCarousel")
+CrowdControlButtonConnect = NodePath("PanelContainer4/VBoxContainer4/CrowdControlButton")
+CrowdControlButton_Twitch = NodePath("PanelContainer4/VBoxContainer4/CrowdControlButton/MarginContainer/HBoxContainer/LoginTwitch")
+CrowdControlButton_Youtube = NodePath("PanelContainer4/VBoxContainer4/CrowdControlButton/MarginContainer/HBoxContainer/LoginYoutube")
+CrowdControlButton_Discord = NodePath("PanelContainer4/VBoxContainer4/CrowdControlButton/MarginContainer/HBoxContainer/LoginDiscord")
+ChaosTricksButtonConnect = NodePath("PanelContainer4/VBoxContainer4/ChaosTricksButton")
+SpeedrunButtonConnect = NodePath("PanelContainer4/VBoxContainer4/SpeedrunButton")
+ManageBlockedPlayersButton = NodePath("PanelContainer6/ManagedBlockedPlayersButton")
+CrowdControlPanel = NodePath("PanelContainer4")
+AnalyticsPanel = NodePath("PanelContainer5")
+ManageBlockedPlayersPanel = NodePath("PanelContainer6")
+DefaultFocusControl = NodePath("PanelContainer/VBoxContainer/LanguageSelect")
+
+[node name="PanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem" unique_id=1900058771]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer" unique_id=1119946796]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="LanguageSelect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer/VBoxContainer" unique_id=667608887 instance=ExtResource("16")]
+layout_mode = 2
+focus_neighbor_top = NodePath("../../../PanelContainer5/AnalyticsCarousel")
+
+[node name="UnitsCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer/VBoxContainer" unique_id=863153211 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="ShowNameTagsCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer/VBoxContainer" unique_id=411309610 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="PanelContainer2" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem" unique_id=2083038290]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer2" unique_id=1032714429]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="CameraFovSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer2/VBoxContainer2" unique_id=894154200 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="CameraScreenshakeSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer2/VBoxContainer2" unique_id=937209354 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="VibrationSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer2/VBoxContainer2" unique_id=1736402913 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="PanelContainer3" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem" unique_id=1848293936]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer3" unique_id=973334197]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="LobbyVisibilityModeCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer3/VBoxContainer3" unique_id=1590316796 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="CrossplayCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer3/VBoxContainer3" unique_id=1107685738 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="EosForceRelayCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer3/VBoxContainer3" unique_id=1221275200 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="PanelContainer4" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem" unique_id=1512159098]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer4" unique_id=1669174743]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="CrowdControlButton" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer4/VBoxContainer4" unique_id=1274420054 instance=ExtResource("19")]
+layout_mode = 2
+
+[node name="LoginTwitch" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer4/VBoxContainer4/CrowdControlButton/MarginContainer/HBoxContainer" parent_id_path=PackedInt32Array(1274420054, 258568881) index="3" unique_id=622271053]
+visible = false
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+focus_mode = 0
+text = "Login Twitch"
+
+[node name="LoginYoutube" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer4/VBoxContainer4/CrowdControlButton/MarginContainer/HBoxContainer" parent_id_path=PackedInt32Array(1274420054, 258568881) index="4" unique_id=803978299]
+visible = false
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+focus_mode = 0
+text = "Login Youtube"
+
+[node name="LoginDiscord" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer4/VBoxContainer4/CrowdControlButton/MarginContainer/HBoxContainer" parent_id_path=PackedInt32Array(1274420054, 258568881) index="5" unique_id=193954326]
+visible = false
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+focus_mode = 0
+text = "Login Discord"
+
+[node name="ChaosTricksButton" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer4/VBoxContainer4" unique_id=1405065412 instance=ExtResource("19")]
+layout_mode = 2
+
+[node name="SpeedrunButton" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer4/VBoxContainer4" unique_id=1894796552 instance=ExtResource("19")]
+layout_mode = 2
+
+[node name="PanelContainer5" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem" unique_id=2116768916]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="AnalyticsCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer5" unique_id=788866807 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="PanelContainer6" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem" unique_id=118916784]
+visible = false
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="ManagedBlockedPlayersButton" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer6" unique_id=1042191803 instance=ExtResource("19")]
+layout_mode = 2
+
+[node name="VideoTabItem" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2" unique_id=1612187238 node_paths=PackedStringArray("WindowModeCarousel", "VSyncCarousel", "MaxFpsSlider", "ResolutionScaleSlider", "DynamicResolutionCarousel", "UIScaleCarousel", "BrightnessSlider", "AntialiasingCarousel", "ShadowQualityCarousel", "AmbientOcclusionCarousel", "VolumetricFogCarousel", "PlayerLightShadowsCarousel", "MeshDetailCarousel", "AnisotropicFilteringCarousel", "FoliageDensityCarousel", "AnimationLodCarousel", "PerformanceOverlayCarousel", "QualityPresetCarousel", "AutoDetectQualityButton", "ResolutionLabel", "WindowModePanel", "ResolutionPanel", "DefaultFocusControl")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+script = ExtResource("20")
+WindowModeCarousel = NodePath("PanelContainer/VBoxContainer/WindowModeCarousel")
+VSyncCarousel = NodePath("PanelContainer/VBoxContainer/VSyncCarousel")
+MaxFpsSlider = NodePath("PanelContainer/VBoxContainer/MaxFpsSlider")
+ResolutionScaleSlider = NodePath("PanelContainer2/VBoxContainer/ResolutionScaleSlider")
+DynamicResolutionCarousel = NodePath("PanelContainer2/VBoxContainer/DynamicResolutionCarousel")
+UIScaleCarousel = NodePath("PanelContainer4/VBoxContainer/UIScaleCarousel")
+BrightnessSlider = NodePath("PanelContainer4/VBoxContainer/BrightnessSlider")
+AntialiasingCarousel = NodePath("PanelContainer2/VBoxContainer/AntialiasingCarousel")
+ShadowQualityCarousel = NodePath("PanelContainer3/VBoxContainer/ShadowQualityCarousel")
+AmbientOcclusionCarousel = NodePath("PanelContainer3/VBoxContainer/AmbientOcclusionCarousel")
+VolumetricFogCarousel = NodePath("PanelContainer3/VBoxContainer/VolumetricFogCarousel")
+PlayerLightShadowsCarousel = NodePath("PanelContainer3/VBoxContainer/PlayerLightShadowsCarousel")
+MeshDetailCarousel = NodePath("PanelContainer3/VBoxContainer/MeshDetailCarousel")
+AnisotropicFilteringCarousel = NodePath("PanelContainer3/VBoxContainer/AnisotropicFilteringCarousel")
+FoliageDensityCarousel = NodePath("PanelContainer3/VBoxContainer/FoliageDensityCarousel")
+AnimationLodCarousel = NodePath("PanelContainer3/VBoxContainer/AnimationLodCarousel")
+PerformanceOverlayCarousel = NodePath("PerformancePanel/VBoxContainer/PerformanceOverlayCarousel")
+QualityPresetCarousel = NodePath("PanelContainer5/VBoxContainer/QualityPresetCarousel")
+AutoDetectQualityButton = NodePath("PanelContainer5/VBoxContainer/AutoDetectQualityButton")
+ResolutionLabel = NodePath("PanelContainer2/VBoxContainer/ResolutionLabel")
+WindowModePanel = NodePath("PanelContainer")
+ResolutionPanel = NodePath("PanelContainer2")
+HideBackground = true
+BackgroundAlpha = 0.0
+DefaultFocusControl = NodePath("PanelContainer/VBoxContainer/WindowModeCarousel")
+
+[node name="PanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem" unique_id=47080673]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer" unique_id=1150898740]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="WindowModeCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer/VBoxContainer" unique_id=1915920551 instance=ExtResource("17")]
+layout_mode = 2
+focus_neighbor_top = NodePath("../../../PanelContainer3/VBoxContainer/AnimationLodCarousel")
+
+[node name="VSyncCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer/VBoxContainer" unique_id=474309482 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="MaxFpsSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer/VBoxContainer" unique_id=285453551 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="PanelContainer4" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem" unique_id=1384117021]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer4" unique_id=1848810573]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="BrightnessSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer4/VBoxContainer" unique_id=1022121096 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="UIScaleCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer4/VBoxContainer" unique_id=1570980520 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="PanelContainer2" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem" unique_id=881869602]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer2" unique_id=1635307058]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="ResolutionScaleSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer2/VBoxContainer" unique_id=2020966653 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="ResolutionLabel" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer2/VBoxContainer" unique_id=1305490839]
+layout_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="DynamicResolutionCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer2/VBoxContainer" unique_id=1739468205 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="AntialiasingCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer2/VBoxContainer" unique_id=1885594665 instance=ExtResource("17")]
+visible = false
+layout_mode = 2
+
+[node name="PanelContainer5" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem" unique_id=1962205831]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer5" unique_id=517342987]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="QualityPresetCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer5/VBoxContainer" unique_id=444874196 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="AutoDetectQualityButton" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer5/VBoxContainer" unique_id=500183827 instance=ExtResource("19")]
+layout_mode = 2
+
+[node name="PanelContainer3" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem" unique_id=1693973637]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3" unique_id=1430663569]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="ShadowQualityCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3/VBoxContainer" unique_id=1833596630 instance=ExtResource("17")]
+visible = false
+layout_mode = 2
+
+[node name="AmbientOcclusionCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3/VBoxContainer" unique_id=725841926 instance=ExtResource("17")]
+visible = false
+layout_mode = 2
+
+[node name="VolumetricFogCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3/VBoxContainer" unique_id=1925710107 instance=ExtResource("17")]
+visible = false
+layout_mode = 2
+
+[node name="PlayerLightShadowsCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3/VBoxContainer" unique_id=1456199656 instance=ExtResource("17")]
+visible = false
+layout_mode = 2
+
+[node name="MeshDetailCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3/VBoxContainer" unique_id=1982434022 instance=ExtResource("17")]
+visible = false
+layout_mode = 2
+
+[node name="AnisotropicFilteringCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3/VBoxContainer" unique_id=772766435 instance=ExtResource("17")]
+visible = false
+layout_mode = 2
+
+[node name="FoliageDensityCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3/VBoxContainer" unique_id=1112322822 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="AnimationLodCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PanelContainer3/VBoxContainer" unique_id=1136035746 instance=ExtResource("17")]
+layout_mode = 2
+focus_neighbor_bottom = NodePath("../../../PanelContainer/VBoxContainer/WindowModeCarousel")
+
+[node name="PerformancePanel" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem" unique_id=1529384617]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PerformancePanel" unique_id=1529384618]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="PerformanceOverlayCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VideoTabItem/PerformancePanel/VBoxContainer" unique_id=1407731596 instance=ExtResource("17")]
+visible = false
+layout_mode = 2
+
+[node name="AudioTabItem" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2" unique_id=2124593994 node_paths=PackedStringArray("OutputDeviceCarousel", "MasterVolumeCarousel", "MusicVolumeCarousel", "EnvironmentVolumeCarousel", "VoiceVolumeCarousel", "EffectsVolumeCarousel", "UiVolumeCarousel", "VoiceChatEnabledCarousel", "PushToTalkCarousel", "DenoiserCarousel", "EosDeviceCarousel", "SteamVoiceButton", "DefaultFocusControl")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+script = ExtResource("21")
+OutputDeviceCarousel = NodePath("PanelContainer8/VBoxContainer/OutputDeviceCarousel")
+MasterVolumeCarousel = NodePath("PanelContainer4/VBoxContainer/MasterVolumeCarouselSlider")
+MusicVolumeCarousel = NodePath("PanelContainer5/VBoxContainer/MusicVolumeSlider")
+EnvironmentVolumeCarousel = NodePath("PanelContainer5/VBoxContainer/EnvironmentVolumeSlider")
+VoiceVolumeCarousel = NodePath("PanelContainer7/VBoxContainer/VoiceVolumeSlider")
+EffectsVolumeCarousel = NodePath("PanelContainer5/VBoxContainer/EffectsVolumeSlider")
+UiVolumeCarousel = NodePath("PanelContainer5/VBoxContainer/UiVolumeSlider2")
+VoiceChatEnabledCarousel = NodePath("PanelContainer7/VBoxContainer/VoiceChatEnabledCarousel")
+PushToTalkCarousel = NodePath("PanelContainer7/VBoxContainer/PushToTalkCarousel")
+DenoiserCarousel = NodePath("PanelContainer7/VBoxContainer/NoiseReductionCarousel")
+EosDeviceCarousel = NodePath("PanelContainer7/VBoxContainer/EosDeviceCarousel")
+SteamVoiceButton = NodePath("PanelContainer7/VBoxContainer/SteamVoiceButton")
+DefaultFocusControl = NodePath("PanelContainer4/VBoxContainer/MasterVolumeCarouselSlider")
+
+[node name="PanelContainer4" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem" unique_id=227693193]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer4" unique_id=1419647721]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="MasterVolumeCarouselSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer4/VBoxContainer" unique_id=1330368877 instance=ExtResource("18")]
+layout_mode = 2
+focus_neighbor_top = NodePath("../../../PanelContainer7/VBoxContainer/PushToTalkCarousel")
+
+[node name="PanelContainer5" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem" unique_id=471654637]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer5" unique_id=1773629703]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="MusicVolumeSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer5/VBoxContainer" unique_id=2108066961 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="EnvironmentVolumeSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer5/VBoxContainer" unique_id=1982252006 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="EffectsVolumeSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer5/VBoxContainer" unique_id=1321446883 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="UiVolumeSlider2" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer5/VBoxContainer" unique_id=887269312 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="PanelContainer8" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem" unique_id=146787192]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer8" unique_id=1021534901]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer8/VBoxContainer" unique_id=10370259]
+layout_mode = 2
+text = "Output Device"
+
+[node name="OutputDeviceCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer8/VBoxContainer" unique_id=1291687012 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="PanelContainer7" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem" unique_id=1631443867]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer7" unique_id=439049714]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="VoiceChatEnabledCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer7/VBoxContainer" unique_id=502848031 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="VoiceVolumeSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer7/VBoxContainer" unique_id=1958832639 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="NoiseReductionCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer7/VBoxContainer" unique_id=471961989 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="PushToTalkCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer7/VBoxContainer" unique_id=1431592708 instance=ExtResource("17")]
+layout_mode = 2
+focus_neighbor_bottom = NodePath("../../../PanelContainer4/VBoxContainer/MasterVolumeCarouselSlider")
+
+[node name="SteamVoiceButton" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer7/VBoxContainer" unique_id=102712469 instance=ExtResource("19")]
+layout_mode = 2
+focus_neighbor_bottom = NodePath("../../../PanelContainer4/VBoxContainer/MasterVolumeCarouselSlider")
+
+[node name="EosDeviceCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/AudioTabItem/PanelContainer7/VBoxContainer" unique_id=346388447 instance=ExtResource("17")]
+layout_mode = 2
+focus_neighbor_bottom = NodePath("../../../PanelContainer4/VBoxContainer/MasterVolumeCarouselSlider")
+
+[node name="InputTabItem" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2" unique_id=1001008388 node_paths=PackedStringArray("MouseSensitivitySlider", "GamepadCameraSensitivitySlider", "VerticalCameraSensitivitySlider", "StickDeadzoneSlider", "TouchCameraSensitivitySlider", "JoyConMousePanel", "JoyConMouseCarousel", "JoyConMouseSensitivitySlider", "InvertXAxisCarousel", "InvertYAxisCarousel", "AutoOpenChestsCarousel", "DoubleTapModeCarousel", "TouchLayoutButton", "RemappingTable", "DefaultFocusControl")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+script = ExtResource("22")
+MouseSensitivitySlider = NodePath("PanelContainer4/VBoxContainer/MouseSensitivitySlider")
+GamepadCameraSensitivitySlider = NodePath("PanelContainer4/VBoxContainer/GamepadCameraSensitivitySlider")
+VerticalCameraSensitivitySlider = NodePath("ControllerStickPanel/VBoxContainer/VerticalCameraSensitivitySlider")
+StickDeadzoneSlider = NodePath("ControllerStickPanel/VBoxContainer/StickDeadzoneSlider")
+TouchCameraSensitivitySlider = NodePath("PanelContainer4/VBoxContainer/TouchCameraSensitivitySlider")
+JoyConMousePanel = NodePath("JoyConMousePanel")
+JoyConMouseCarousel = NodePath("JoyConMousePanel/VBoxContainer/JoyConMouseCarousel")
+JoyConMouseSensitivitySlider = NodePath("JoyConMousePanel/VBoxContainer/JoyConMouseSensitivitySlider")
+InvertXAxisCarousel = NodePath("PanelContainer4/VBoxContainer/InvertXAxis")
+InvertYAxisCarousel = NodePath("PanelContainer4/VBoxContainer/InvertYAxis")
+AutoOpenChestsCarousel = NodePath("PanelContainer5/VBoxContainer/AutoOpenChestsCarousel")
+DoubleTapModeCarousel = NodePath("PanelContainer5/VBoxContainer/DoubleTapModeCarousel")
+TouchLayoutButton = NodePath("PanelContainer5/VBoxContainer/CustomLayoutButton")
+RemappingRowScene = ExtResource("23")
+RemappingTable = NodePath("ButtonMappings/VBoxContainer")
+DefaultFocusControl = NodePath("PanelContainer4/VBoxContainer/MouseSensitivitySlider")
+
+[node name="PanelContainer4" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem" unique_id=1826237205]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer4" unique_id=197137713]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="MouseSensitivitySlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer4/VBoxContainer" unique_id=1449460064 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="GamepadCameraSensitivitySlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer4/VBoxContainer" unique_id=1943672252 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="TouchCameraSensitivitySlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer4/VBoxContainer" unique_id=1943738740 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="InvertXAxis" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer4/VBoxContainer" unique_id=998025679 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="InvertYAxis" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer4/VBoxContainer" unique_id=35540651 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="ControllerStickPanel" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem" unique_id=1736402931]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/ControllerStickPanel" unique_id=1736402932]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="VerticalCameraSensitivitySlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/ControllerStickPanel/VBoxContainer" unique_id=1736402921 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="StickDeadzoneSlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/ControllerStickPanel/VBoxContainer" unique_id=1736402924 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="JoyConMousePanel" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem" unique_id=1527740915]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/JoyConMousePanel" unique_id=1527740916]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="JoyConMouseCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/JoyConMousePanel/VBoxContainer" unique_id=1527740913 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="JoyConMouseSensitivitySlider" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/JoyConMousePanel/VBoxContainer" unique_id=1527740914 instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="PanelContainer5" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem" unique_id=1730226733]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer5" unique_id=1147785664]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="AutoOpenChestsCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer5/VBoxContainer" unique_id=1917030913 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="DoubleTapModeCarousel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer5/VBoxContainer" unique_id=111334398 instance=ExtResource("17")]
+layout_mode = 2
+
+[node name="CustomLayoutButton" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/PanelContainer5/VBoxContainer" unique_id=199616350 instance=ExtResource("19")]
+layout_mode = 2
+
+[node name="ButtonMappings" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem" unique_id=1792898341]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 0
+script = ExtResource("24")
+metadata/_custom_type_script = "uid://sk7xngqd075u"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/InputTabItem/ButtonMappings" unique_id=162595834]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="GamepadPromptsContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer" unique_id=2046947611]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ConfirmButtonPrompt" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=1474430826 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "ui_accept"
+LocalizedDescription = ExtResource("25")
+ShowOnKeyboard = false
+
+[node name="ResetCatergoryButton" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=1517034453 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "ui_reset_category_option"
+LocalizedDescription = ExtResource("26")
+ShowOnKeyboard = false
+
+[node name="ResetButtonPrompt" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=651727146 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "ui_reset_option"
+LocalizedDescription = ExtResource("27")
+ShowOnKeyboard = false
+
+[node name="BackButtonPrompt" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=1334678652 instance=ExtResource("3")]
+layout_mode = 2
+ActionName = "ui_cancel"
+LocalizedDescription = ExtResource("28")
+ShowOnKeyboard = false
+
+[node name="KeyboardButtonsContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer" unique_id=4790683]
+visible = false
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ButtonResetAll" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer" unique_id=131000580]
+layout_mode = 2
+text = "Reset All Settings"
+
+[node name="ButtonBack" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer" unique_id=919393900]
+layout_mode = 2
+text = "Back"
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1283829026]
+layout_mode = 2
+texture = ExtResource("29")
+expand_mode = 3
+
+[connection signal="tab_selected" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/TabBarContainer/TabBar" to="." method="SetTabActive"]
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer/ButtonResetAll" to="." method="ShowResetAllDialog"]
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer/ButtonBack" to="." method="CloseOptionsUI"]
+
+[editable path="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/GeneralTabItem/PanelContainer4/VBoxContainer4/CrowdControlButton"]

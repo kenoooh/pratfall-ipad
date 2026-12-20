@@ -1,0 +1,1367 @@
+[gd_resource type="Resource" script_class="NetworkPrefabsConfig" format=3 uid="uid://bj6x8rm0tosxk"]
+
+[ext_resource type="PackedScene" uid="uid://2gudckbdafm8" path="res://prefabs/branch_light.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dxb4o8npy2ckt" path="res://addons/tdd_networking/prefabs/NetworkPrefabsConfigItem.cs" id="2"]
+[ext_resource type="PackedScene" uid="uid://6dn4q1qnrqki" path="res://prefabs/branch_light_gold.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://3h5qwj2iu42d" path="res://prefabs/branch_light_neutral.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://c15vxp5isefmj" path="res://prefabs/core.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://b1s057k3ppob" path="res://prefabs/core_hydrant.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://ebmvux3sy8gp" path="res://prefabs/dog_rescued_networked.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://ba3wto2u5exur" path="res://prefabs/explosion_instance.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://cuv1tppk5d7as" path="res://prefabs/flagpole.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://doldvnqldcnw1" path="res://prefabs/flag_pole_solo.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://cmjj3sjncuqo" path="res://prefabs/freefly_camera.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://cxxj0ceb88ta1" path="res://prefabs/halloween_manager.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://bxa5a8186c4s0" path="res://prefabs/ice_light.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://0bl8t4yxhnte" path="res://prefabs/interactable_american_football.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://dlbku4ukjuy67" path="res://prefabs/interactable_ball.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://c5gsajwnf8dma" path="res://prefabs/interactable_ballmachine.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://sgdsk8r2m8fx" path="res://prefabs/interactable_basketball.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://x3oit8tbieyn" path="res://prefabs/interactable_beach_ball.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://dolqqm22ymu80" path="res://prefabs/interactable_bounce_spikes.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://bkvck1yh0sarh" path="res://prefabs/interactable_bouncy_ball.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://j3g6ab80app1" path="res://prefabs/interactable_character_editor.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://d340hvqqa8ggq" path="res://prefabs/interactable_cheese.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://c5mt2piccn51s" path="res://prefabs/interactable_cloud_bit.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://gx1ufgvav21k" path="res://prefabs/interactable_color_balloon.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://mixr7le8s30b" path="res://prefabs/interactable_core_camera.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://bfkf31cv8ev61" path="res://prefabs/interactable_core_dog_podest.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://c8l2yeq71m5pt" path="res://prefabs/interactable_crown.tscn" id="27"]
+[ext_resource type="PackedScene" uid="uid://cimilio1ryrw3" path="res://prefabs/interactable_dinosaur.tscn" id="28"]
+[ext_resource type="PackedScene" uid="uid://coong1pvtwe58" path="res://prefabs/interactable_dog_park_hole.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://dhovqohle5mpt" path="res://prefabs/interactable_dog_park_hole_challenge.tscn" id="30"]
+[ext_resource type="PackedScene" uid="uid://cd2sdune2yaje" path="res://prefabs/interactable_dog_park_hole_custom.tscn" id="31"]
+[ext_resource type="PackedScene" uid="uid://xenqe3p1rwvr" path="res://prefabs/interactable_dog_park_hole_progression.tscn" id="32"]
+[ext_resource type="PackedScene" uid="uid://cfg7inmpofq80" path="res://prefabs/interactable_dog_poop_bag.tscn" id="33"]
+[ext_resource type="PackedScene" uid="uid://dxpklyvbhrqyp" path="res://prefabs/interactable_driller.tscn" id="34"]
+[ext_resource type="PackedScene" uid="uid://chqgucrb43qjw" path="res://prefabs/interactable_drill_head.tscn" id="35"]
+[ext_resource type="PackedScene" uid="uid://cl8cj3b24g68u" path="res://prefabs/interactable_drill_launcher.tscn" id="36"]
+[ext_resource type="PackedScene" uid="uid://cr7ljbcfec4n3" path="res://prefabs/interactable_explosives.tscn" id="37"]
+[ext_resource type="PackedScene" uid="uid://c8211y5kdcj1t" path="res://prefabs/interactable_extractor.tscn" id="38"]
+[ext_resource type="PackedScene" uid="uid://bqwllsb1uf0s8" path="res://prefabs/interactable_fireworks.tscn" id="39"]
+[ext_resource type="PackedScene" uid="uid://mqyc4y0f4mr4" path="res://prefabs/interactable_fireworks_projectile.tscn" id="40"]
+[ext_resource type="PackedScene" uid="uid://cb35lhbhotik3" path="res://prefabs/interactable_flag.tscn" id="41"]
+[ext_resource type="PackedScene" uid="uid://3tohn5holaxg" path="res://prefabs/interactable_flare.tscn" id="42"]
+[ext_resource type="PackedScene" uid="uid://b224sietp7m34" path="res://prefabs/interactable_flare_huge.tscn" id="43"]
+[ext_resource type="PackedScene" uid="uid://csw276etrxrfq" path="res://prefabs/interactable_flare_sticky.tscn" id="44"]
+[ext_resource type="PackedScene" uid="uid://uveu1mtt7p1i" path="res://prefabs/interactable_football.tscn" id="45"]
+[ext_resource type="PackedScene" uid="uid://c0vlou6thiwxn" path="res://prefabs/interactable_frisbee.tscn" id="46"]
+[ext_resource type="PackedScene" uid="uid://cn4ykhk32iled" path="res://prefabs/interactable_generate_bridge.tscn" id="47"]
+[ext_resource type="PackedScene" uid="uid://x48s78h0aa1q" path="res://prefabs/interactable_grapple_hook.tscn" id="48"]
+[ext_resource type="PackedScene" uid="uid://bfe41o5tqrq65" path="res://prefabs/interactable_grenade_base.tscn" id="49"]
+[ext_resource type="PackedScene" uid="uid://cljsnx1siqyhu" path="res://prefabs/interactable_grenade_bomb.tscn" id="50"]
+[ext_resource type="PackedScene" uid="uid://bvjmn10fkb3c0" path="res://prefabs/interactable_grenade_bouncy.tscn" id="51"]
+[ext_resource type="PackedScene" uid="uid://b8qfn3uxyhxi0" path="res://prefabs/interactable_grenade_bouncy_continous.tscn" id="52"]
+[ext_resource type="PackedScene" uid="uid://cxmxdmvvqqj0m" path="res://prefabs/interactable_grenade_branches.tscn" id="53"]
+[ext_resource type="PackedScene" uid="uid://mhvqdl7t3qdm" path="res://prefabs/interactable_grenade_branch_chameleon.tscn" id="54"]
+[ext_resource type="PackedScene" uid="uid://bnc5v8yfhmvgn" path="res://prefabs/interactable_grenade_bubble.tscn" id="55"]
+[ext_resource type="PackedScene" uid="uid://fysp1hx2yux6" path="res://prefabs/interactable_grenade_cloudy.tscn" id="56"]
+[ext_resource type="PackedScene" uid="uid://d1v5hea5saqhc" path="res://prefabs/interactable_grenade_foam.tscn" id="57"]
+[ext_resource type="PackedScene" uid="uid://doq2a72i6oj5f" path="res://prefabs/interactable_grenade_gold.tscn" id="58"]
+[ext_resource type="PackedScene" uid="uid://c6bqxt4quivpv" path="res://prefabs/interactable_grenade_sticky.tscn" id="59"]
+[ext_resource type="PackedScene" uid="uid://cp51a02yskfbo" path="res://prefabs/interactable_grenade_tasty.tscn" id="60"]
+[ext_resource type="PackedScene" uid="uid://jtc2h4usplyr" path="res://prefabs/interactable_grenade_water.tscn" id="61"]
+[ext_resource type="PackedScene" uid="uid://dofcctm5douyd" path="res://prefabs/interactable_gumball.tscn" id="62"]
+[ext_resource type="PackedScene" uid="uid://7k1e2run0qkh" path="res://prefabs/interactable_gun.tscn" id="63"]
+[ext_resource type="PackedScene" uid="uid://caacpyfmqv1l7" path="res://prefabs/interactable_gun_flare_sticky.tscn" id="64"]
+[ext_resource type="PackedScene" uid="uid://b1c5xq0nvoibt" path="res://prefabs/interactable_gun_foam.tscn" id="65"]
+[ext_resource type="PackedScene" uid="uid://brhmxa7hkck86" path="res://prefabs/interactable_gun_hitscan.tscn" id="66"]
+[ext_resource type="PackedScene" uid="uid://d3x2byjfr5f6n" path="res://prefabs/interactable_horn.tscn" id="67"]
+[ext_resource type="PackedScene" uid="uid://o4k80owuqi22" path="res://prefabs/interactable_hot_grenade.tscn" id="68"]
+[ext_resource type="PackedScene" uid="uid://cqcit1ewca208" path="res://prefabs/interactable_invite_overlay.tscn" id="69"]
+[ext_resource type="PackedScene" uid="uid://bqtprobappfpt" path="res://prefabs/interactable_laser_gun.tscn" id="70"]
+[ext_resource type="PackedScene" uid="uid://dlrtwg3hxt1qf" path="res://prefabs/interactable_material_chunk.tscn" id="71"]
+[ext_resource type="PackedScene" uid="uid://bg0888bkmecvj" path="res://prefabs/interactable_material_chunk_bridge.tscn" id="72"]
+[ext_resource type="PackedScene" uid="uid://cva2erflqgw8l" path="res://prefabs/interactable_material_chunk_carpet.tscn" id="73"]
+[ext_resource type="PackedScene" uid="uid://1dpa5cmgcy4l" path="res://prefabs/interactable_material_chunk_clouds.tscn" id="74"]
+[ext_resource type="PackedScene" uid="uid://b0nmcthfaemty" path="res://prefabs/interactable_material_chunk_crystals.tscn" id="75"]
+[ext_resource type="PackedScene" uid="uid://k5cubqtf7i5l" path="res://prefabs/interactable_material_chunk_explosives.tscn" id="76"]
+[ext_resource type="PackedScene" uid="uid://dhac5wmim8vwh" path="res://prefabs/interactable_material_chunk_foam.tscn" id="77"]
+[ext_resource type="PackedScene" uid="uid://b25vtxvfilj4c" path="res://prefabs/interactable_material_chunk_gold.tscn" id="78"]
+[ext_resource type="PackedScene" uid="uid://0k7dn54vhhd3" path="res://prefabs/interactable_material_chunk_ice.tscn" id="79"]
+[ext_resource type="PackedScene" uid="uid://b6hr1rr57hhhk" path="res://prefabs/interactable_material_chunk_ice_hard.tscn" id="80"]
+[ext_resource type="PackedScene" uid="uid://cu0l2u7vykoqr" path="res://prefabs/interactable_material_chunk_lava.tscn" id="81"]
+[ext_resource type="PackedScene" uid="uid://b5q77hm2lruc7" path="res://prefabs/interactable_material_chunk_obsidian.tscn" id="82"]
+[ext_resource type="PackedScene" uid="uid://dkb4rt6srp8pd" path="res://prefabs/interactable_material_chunk_rock_ash.tscn" id="83"]
+[ext_resource type="PackedScene" uid="uid://blifcp0lyhcxl" path="res://prefabs/interactable_material_chunk_rock_hard.tscn" id="84"]
+[ext_resource type="PackedScene" uid="uid://76rkr8hbe7k0" path="res://prefabs/interactable_material_chunk_rock_soft.tscn" id="85"]
+[ext_resource type="PackedScene" uid="uid://dhlq70rsfgpay" path="res://prefabs/interactable_material_chunk_snow.tscn" id="86"]
+[ext_resource type="PackedScene" uid="uid://iklfm0qev8e4" path="res://prefabs/interactable_material_chunk_stone.tscn" id="87"]
+[ext_resource type="PackedScene" uid="uid://o5bkch1lbllw" path="res://prefabs/interactable_material_chunk_tasty.tscn" id="88"]
+[ext_resource type="PackedScene" uid="uid://cfwgw6ptvguev" path="res://prefabs/interactable_megaphone.tscn" id="89"]
+[ext_resource type="PackedScene" uid="uid://btx2eqga1kfcp" path="res://prefabs/interactable_plunger.tscn" id="90"]
+[ext_resource type="PackedScene" uid="uid://cnbw7ywjkutov" path="res://prefabs/interactable_scoreboard_radial.tscn" id="91"]
+[ext_resource type="PackedScene" uid="uid://cxg5a2r2b5cw5" path="res://prefabs/interactable_soda_can.tscn" id="92"]
+[ext_resource type="PackedScene" uid="uid://bc2sxd41ff8jy" path="res://prefabs/interactable_spawn_foam.tscn" id="93"]
+[ext_resource type="PackedScene" uid="uid://bqsdppt3u24ef" path="res://prefabs/interactable_teleporter.tscn" id="94"]
+[ext_resource type="PackedScene" uid="uid://c0sgayfi562lv" path="res://prefabs/interactable_thumper.tscn" id="95"]
+[ext_resource type="PackedScene" uid="uid://dt2kj05ligbve" path="res://prefabs/interactable_toy_car.tscn" id="96"]
+[ext_resource type="PackedScene" uid="uid://r5gdm11d8020" path="res://prefabs/interactable_trashcan.tscn" id="97"]
+[ext_resource type="PackedScene" uid="uid://dgny4cbaw5t1" path="res://prefabs/interactable_treasure.tscn" id="98"]
+[ext_resource type="PackedScene" uid="uid://bwui1x56ugx7v" path="res://prefabs/interactable_vending_machine.tscn" id="99"]
+[ext_resource type="PackedScene" uid="uid://dy78oicv5pbqv" path="res://prefabs/interactable_vending_machine_hats.tscn" id="100"]
+[ext_resource type="PackedScene" uid="uid://b45gx80ippdo7" path="res://prefabs/interactable_vending_machine_pickaxes.tscn" id="101"]
+[ext_resource type="PackedScene" uid="uid://c10b68jeqfhld" path="res://prefabs/interactable_whistle.tscn" id="102"]
+[ext_resource type="PackedScene" uid="uid://dnd0otyn6dr0d" path="res://prefabs/interactable_zipline_launcher.tscn" id="103"]
+[ext_resource type="PackedScene" uid="uid://citvsworsvtxr" path="res://prefabs/laser_line.tscn" id="104"]
+[ext_resource type="PackedScene" uid="uid://cqh8a3ye5pclf" path="res://prefabs/lava_light.tscn" id="105"]
+[ext_resource type="PackedScene" uid="uid://cs5jolg8yotul" path="res://prefabs/mushroom_platform.tscn" id="106"]
+[ext_resource type="PackedScene" uid="uid://brgwrkmdb8eek" path="res://prefabs/ping.tscn" id="107"]
+[ext_resource type="PackedScene" uid="uid://cak2in5ss1aij" path="res://prefabs/player.tscn" id="108"]
+[ext_resource type="PackedScene" uid="uid://cy8g4heprp66h" path="res://prefabs/procedural_cave.tscn" id="109"]
+[ext_resource type="PackedScene" uid="uid://b1rt06gp3yif3" path="res://prefabs/spectator_camera.tscn" id="110"]
+[ext_resource type="PackedScene" uid="uid://u6yxtgfox2ho" path="res://prefabs/world_entity.tscn" id="111"]
+[ext_resource type="PackedScene" uid="uid://c2wui37boubqx" path="res://prefabs/zipline.tscn" id="112"]
+[ext_resource type="PackedScene" uid="uid://bxf4hheltabw2" path="res://prefabs/chests/chest_normal_cave_common.tscn" id="113"]
+[ext_resource type="PackedScene" uid="uid://cjqmjplti76aq" path="res://prefabs/chests/chest_normal_cave_rare.tscn" id="114"]
+[ext_resource type="PackedScene" uid="uid://c8wwkn7okw4nw" path="res://prefabs/chests/chest_normal_cave_start.tscn" id="115"]
+[ext_resource type="PackedScene" uid="uid://bmt6spnupfdvs" path="res://prefabs/chests/interactable_food_chest_base.tscn" id="116"]
+[ext_resource type="PackedScene" uid="uid://cqhp7s2ve4w1d" path="res://prefabs/chests/interactable_food_chest_rare.tscn" id="117"]
+[ext_resource type="PackedScene" uid="uid://by7h46u2d1sk3" path="res://prefabs/chests/interactable_food_chest_rare_start.tscn" id="118"]
+[ext_resource type="PackedScene" uid="uid://3qpewijh2hql" path="res://prefabs/chests/interactable_treasure_chest_base.tscn" id="119"]
+[ext_resource type="PackedScene" uid="uid://bp7h7oybq6vhc" path="res://prefabs/chests/vending_machine_capsule.tscn" id="120"]
+[ext_resource type="PackedScene" uid="uid://kl85o3krghjn" path="res://prefabs/food/food_plant_base.tscn" id="121"]
+[ext_resource type="PackedScene" uid="uid://lklbw4hobf3l" path="res://prefabs/food/food_plant_berries.tscn" id="122"]
+[ext_resource type="PackedScene" uid="uid://co0o58pb12uxw" path="res://prefabs/food/food_plant_icecream.tscn" id="123"]
+[ext_resource type="PackedScene" uid="uid://bevayhvput8km" path="res://prefabs/food/interactable_food_base.tscn" id="124"]
+[ext_resource type="PackedScene" uid="uid://bekdn4e2q5q85" path="res://prefabs/food/interactable_food_berry.tscn" id="125"]
+[ext_resource type="PackedScene" uid="uid://nk03jha41dhv" path="res://prefabs/food/interactable_food_buff_armor.tscn" id="126"]
+[ext_resource type="PackedScene" uid="uid://c0otf8jkkk1rd" path="res://prefabs/food/interactable_food_buff_auto_walk.tscn" id="127"]
+[ext_resource type="PackedScene" uid="uid://chul7u24tu81s" path="res://prefabs/food/interactable_food_buff_base.tscn" id="128"]
+[ext_resource type="PackedScene" uid="uid://crk5ubmq2ak0r" path="res://prefabs/food/interactable_food_buff_bouncy_player.tscn" id="129"]
+[ext_resource type="PackedScene" uid="uid://clk1f2rflfm5c" path="res://prefabs/food/interactable_food_buff_double_jump.tscn" id="130"]
+[ext_resource type="PackedScene" uid="uid://cxmvkxwqnyp3" path="res://prefabs/food/interactable_food_buff_glow.tscn" id="131"]
+[ext_resource type="PackedScene" uid="uid://dmt3kj62r2qsu" path="res://prefabs/food/interactable_food_buff_heal_over_time.tscn" id="132"]
+[ext_resource type="PackedScene" uid="uid://cxehjxfv1dh0s" path="res://prefabs/food/interactable_food_buff_huge_flares.tscn" id="133"]
+[ext_resource type="PackedScene" uid="uid://djvf7d5x2kyr8" path="res://prefabs/food/interactable_food_buff_knockback_resistance.tscn" id="134"]
+[ext_resource type="PackedScene" uid="uid://bcn8o8qbrmc7n" path="res://prefabs/food/interactable_food_buff_low_gravity.tscn" id="135"]
+[ext_resource type="PackedScene" uid="uid://cndhbj6cgkwmp" path="res://prefabs/food/interactable_food_buff_pickaxe_speed.tscn" id="136"]
+[ext_resource type="PackedScene" uid="uid://f1citneqf8ch" path="res://prefabs/food/interactable_food_buff_pickaxe_strength.tscn" id="137"]
+[ext_resource type="PackedScene" uid="uid://b5xks8h4a5564" path="res://prefabs/food/interactable_food_buff_poop_gold.tscn" id="138"]
+[ext_resource type="PackedScene" uid="uid://2q843n2blakl" path="res://prefabs/food/interactable_food_can.tscn" id="139"]
+[ext_resource type="PackedScene" uid="uid://cwom3y3iwaxd6" path="res://prefabs/food/interactable_food_deepdishpizza.tscn" id="140"]
+[ext_resource type="PackedScene" uid="uid://d0yw8vnpfxdqe" path="res://prefabs/food/interactable_food_ham.tscn" id="141"]
+[ext_resource type="PackedScene" uid="uid://c5r0q7fixpofv" path="res://prefabs/food/interactable_food_icecream.tscn" id="142"]
+[ext_resource type="PackedScene" uid="uid://lmgugiawg3tu" path="res://prefabs/food/interactable_food_lolly.tscn" id="143"]
+[ext_resource type="PackedScene" uid="uid://bxb07g8bx0b87" path="res://prefabs/food/interactable_food_milk.tscn" id="144"]
+[ext_resource type="PackedScene" uid="uid://c1cuxre74cq6x" path="res://prefabs/food/interactable_food_squeakers.tscn" id="145"]
+[ext_resource type="PackedScene" uid="uid://bsxosig2rsrby" path="res://prefabs/food/interactable_food_wine.tscn" id="146"]
+[ext_resource type="PackedScene" uid="uid://dwt248w80puh7" path="res://prefabs/procedural/bouncy_mushroom_body.tscn" id="147"]
+[ext_resource type="PackedScene" uid="uid://g7xycbjblld4" path="res://prefabs/procedural/buried_mine.tscn" id="148"]
+[ext_resource type="PackedScene" uid="uid://x27tdmfe8thi" path="res://prefabs/procedural/checkpoint_crystal.tscn" id="149"]
+[ext_resource type="PackedScene" uid="uid://616t1ovfnlfh" path="res://prefabs/procedural/digging_mine.tscn" id="150"]
+[ext_resource type="PackedScene" uid="uid://cjl4jsefy14h3" path="res://prefabs/procedural/enemy_bat.tscn" id="151"]
+[ext_resource type="PackedScene" uid="uid://c16l8n3sf5lgw" path="res://prefabs/procedural/enemy_bat_eat.tscn" id="152"]
+[ext_resource type="PackedScene" uid="uid://cpqd22qxa57ys" path="res://prefabs/procedural/enemy_bat_explode.tscn" id="153"]
+[ext_resource type="PackedScene" uid="uid://bo5uivbfuusm5" path="res://prefabs/procedural/enemy_bat_kick.tscn" id="154"]
+[ext_resource type="PackedScene" uid="uid://c4h4umv7x5nr2" path="res://prefabs/procedural/enemy_worm.tscn" id="155"]
+[ext_resource type="PackedScene" uid="uid://qaxarxyfq68b" path="res://prefabs/procedural/gold_statue.tscn" id="156"]
+[ext_resource type="PackedScene" uid="uid://cb5l6qgqopq7h" path="res://prefabs/procedural/gold_statue_A.tscn" id="157"]
+[ext_resource type="PackedScene" uid="uid://bumpwdy8hm7ll" path="res://prefabs/procedural/gold_statue_B.tscn" id="158"]
+[ext_resource type="PackedScene" uid="uid://c4ve1yygfiluh" path="res://prefabs/procedural/gold_statue_C.tscn" id="159"]
+[ext_resource type="PackedScene" uid="uid://n27q38b5mtkw" path="res://prefabs/procedural/lava_bubble.tscn" id="160"]
+[ext_resource type="PackedScene" uid="uid://dkmgn6sxudekm" path="res://prefabs/procedural/lava_mine.tscn" id="161"]
+[ext_resource type="PackedScene" uid="uid://d4gls1hr15mdq" path="res://prefabs/procedural/revive_crystal.tscn" id="162"]
+[ext_resource type="PackedScene" uid="uid://d0n6yhlxeqkfb" path="res://prefabs/procedural/spawner_bat_eat.tscn" id="163"]
+[ext_resource type="PackedScene" uid="uid://b2vt24lykj6fa" path="res://prefabs/procedural/spawner_bat_explode.tscn" id="164"]
+[ext_resource type="PackedScene" uid="uid://cexdw72pcqcjj" path="res://prefabs/procedural/spawner_bat_kick.tscn" id="165"]
+[ext_resource type="PackedScene" uid="uid://cnltnjj22b2tq" path="res://prefabs/procedural/structure_water_bubble_big.tscn" id="166"]
+[ext_resource type="PackedScene" uid="uid://bxorftfy8px78" path="res://prefabs/procedural/water_baloon_plant.tscn" id="167"]
+[ext_resource type="Script" uid="uid://dhkosp3pp1xp2" path="res://addons/tdd_networking/prefabs/NetworkPrefabsConfig.cs" id="168"]
+
+[sub_resource type="Resource" id="Resource_lmw3e"]
+script = ExtResource("2")
+Prefab = ExtResource("1")
+NetworkComponentChildIndex = 0
+Name = "branch_light"
+Path = "res://prefabs/branch_light.tscn"
+
+[sub_resource type="Resource" id="Resource_8kilb"]
+script = ExtResource("2")
+Prefab = ExtResource("3")
+NetworkComponentChildIndex = 0
+Name = "branch_light_gold"
+Path = "res://prefabs/branch_light_gold.tscn"
+
+[sub_resource type="Resource" id="Resource_kl3gu"]
+script = ExtResource("2")
+Prefab = ExtResource("4")
+NetworkComponentChildIndex = 0
+Name = "branch_light_neutral"
+Path = "res://prefabs/branch_light_neutral.tscn"
+
+[sub_resource type="Resource" id="Resource_vrytw"]
+script = ExtResource("2")
+Prefab = ExtResource("5")
+NetworkComponentChildIndex = 1
+Name = "core"
+Path = "res://prefabs/core.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_ih3w4"]
+script = ExtResource("2")
+Prefab = ExtResource("6")
+NetworkComponentChildIndex = 0
+Name = "core_hydrant"
+Path = "res://prefabs/core_hydrant.tscn"
+
+[sub_resource type="Resource" id="Resource_dyooo"]
+script = ExtResource("2")
+Prefab = ExtResource("7")
+NetworkComponentChildIndex = 0
+Name = "dog_rescued_networked"
+Path = "res://prefabs/dog_rescued_networked.tscn"
+
+[sub_resource type="Resource" id="Resource_w4n77"]
+script = ExtResource("2")
+Prefab = ExtResource("8")
+NetworkComponentChildIndex = 0
+Name = "explosion_instance"
+Path = "res://prefabs/explosion_instance.tscn"
+
+[sub_resource type="Resource" id="Resource_vkfk6"]
+script = ExtResource("2")
+Prefab = ExtResource("9")
+NetworkComponentChildIndex = 0
+Name = "flagpole"
+Path = "res://prefabs/flagpole.tscn"
+
+[sub_resource type="Resource" id="Resource_x7u67"]
+script = ExtResource("2")
+Prefab = ExtResource("10")
+NetworkComponentChildIndex = 0
+Name = "flag_pole_solo"
+Path = "res://prefabs/flag_pole_solo.tscn"
+
+[sub_resource type="Resource" id="Resource_463gl"]
+script = ExtResource("2")
+Prefab = ExtResource("11")
+NetworkComponentChildIndex = 0
+Name = "freefly_camera"
+Path = "res://prefabs/freefly_camera.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_23x6u"]
+script = ExtResource("2")
+Prefab = ExtResource("12")
+NetworkComponentChildIndex = 0
+Name = "halloween_manager"
+Path = "res://prefabs/halloween_manager.tscn"
+
+[sub_resource type="Resource" id="Resource_08f8s"]
+script = ExtResource("2")
+Prefab = ExtResource("13")
+NetworkComponentChildIndex = 0
+Name = "ice_light"
+Path = "res://prefabs/ice_light.tscn"
+
+[sub_resource type="Resource" id="Resource_er16d"]
+script = ExtResource("2")
+Prefab = ExtResource("14")
+NetworkComponentChildIndex = 0
+Name = "interactable_american_football"
+Path = "res://prefabs/interactable_american_football.tscn"
+
+[sub_resource type="Resource" id="Resource_5026u"]
+script = ExtResource("2")
+Prefab = ExtResource("15")
+NetworkComponentChildIndex = 0
+Name = "interactable_ball"
+Path = "res://prefabs/interactable_ball.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_uhcha"]
+script = ExtResource("2")
+Prefab = ExtResource("16")
+NetworkComponentChildIndex = 0
+Name = "interactable_ballmachine"
+Path = "res://prefabs/interactable_ballmachine.tscn"
+
+[sub_resource type="Resource" id="Resource_ko6bl"]
+script = ExtResource("2")
+Prefab = ExtResource("17")
+NetworkComponentChildIndex = 0
+Name = "interactable_basketball"
+Path = "res://prefabs/interactable_basketball.tscn"
+
+[sub_resource type="Resource" id="Resource_kytt8"]
+script = ExtResource("2")
+Prefab = ExtResource("18")
+NetworkComponentChildIndex = 0
+Name = "interactable_beach_ball"
+Path = "res://prefabs/interactable_beach_ball.tscn"
+
+[sub_resource type="Resource" id="Resource_wr650"]
+script = ExtResource("2")
+Prefab = ExtResource("19")
+NetworkComponentChildIndex = 1
+Name = "interactable_bounce_spikes"
+Path = "res://prefabs/interactable_bounce_spikes.tscn"
+
+[sub_resource type="Resource" id="Resource_f683k"]
+script = ExtResource("2")
+Prefab = ExtResource("20")
+NetworkComponentChildIndex = 0
+Name = "interactable_bouncy_ball"
+Path = "res://prefabs/interactable_bouncy_ball.tscn"
+
+[sub_resource type="Resource" id="Resource_uw0r3"]
+script = ExtResource("2")
+Prefab = ExtResource("21")
+NetworkComponentChildIndex = 0
+Name = "interactable_character_editor"
+Path = "res://prefabs/interactable_character_editor.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_vkgse"]
+script = ExtResource("2")
+Prefab = ExtResource("22")
+NetworkComponentChildIndex = 2
+Name = "interactable_cheese"
+Path = "res://prefabs/interactable_cheese.tscn"
+
+[sub_resource type="Resource" id="Resource_o0a3p"]
+script = ExtResource("2")
+Prefab = ExtResource("23")
+NetworkComponentChildIndex = 1
+Name = "interactable_cloud_bit"
+Path = "res://prefabs/interactable_cloud_bit.tscn"
+
+[sub_resource type="Resource" id="Resource_hn8bu"]
+script = ExtResource("2")
+Prefab = ExtResource("24")
+NetworkComponentChildIndex = 0
+Name = "interactable_color_balloon"
+Path = "res://prefabs/interactable_color_balloon.tscn"
+
+[sub_resource type="Resource" id="Resource_ulehw"]
+script = ExtResource("2")
+Prefab = ExtResource("25")
+NetworkComponentChildIndex = 2
+Name = "interactable_core_camera"
+Path = "res://prefabs/interactable_core_camera.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_hons0"]
+script = ExtResource("2")
+Prefab = ExtResource("26")
+NetworkComponentChildIndex = 0
+Name = "interactable_core_dog_podest"
+Path = "res://prefabs/interactable_core_dog_podest.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_3dcl6"]
+script = ExtResource("2")
+Prefab = ExtResource("27")
+NetworkComponentChildIndex = 0
+Name = "interactable_crown"
+Path = "res://prefabs/interactable_crown.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_fxlaq"]
+script = ExtResource("2")
+Prefab = ExtResource("28")
+NetworkComponentChildIndex = 0
+Name = "interactable_dinosaur"
+Path = "res://prefabs/interactable_dinosaur.tscn"
+
+[sub_resource type="Resource" id="Resource_tdp6i"]
+script = ExtResource("2")
+Prefab = ExtResource("29")
+NetworkComponentChildIndex = 0
+Name = "interactable_dog_park_hole"
+Path = "res://prefabs/interactable_dog_park_hole.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_rhdwx"]
+script = ExtResource("2")
+Prefab = ExtResource("30")
+NetworkComponentChildIndex = 0
+Name = "interactable_dog_park_hole_challenge"
+Path = "res://prefabs/interactable_dog_park_hole_challenge.tscn"
+
+[sub_resource type="Resource" id="Resource_p7fwt"]
+script = ExtResource("2")
+Prefab = ExtResource("31")
+NetworkComponentChildIndex = 0
+Name = "interactable_dog_park_hole_custom"
+Path = "res://prefabs/interactable_dog_park_hole_custom.tscn"
+
+[sub_resource type="Resource" id="Resource_qsfmd"]
+script = ExtResource("2")
+Prefab = ExtResource("32")
+NetworkComponentChildIndex = 0
+Name = "interactable_dog_park_hole_progression"
+Path = "res://prefabs/interactable_dog_park_hole_progression.tscn"
+
+[sub_resource type="Resource" id="Resource_05we4"]
+script = ExtResource("2")
+Prefab = ExtResource("33")
+NetworkComponentChildIndex = 0
+Name = "interactable_dog_poop_bag"
+Path = "res://prefabs/interactable_dog_poop_bag.tscn"
+
+[sub_resource type="Resource" id="Resource_hbmfg"]
+script = ExtResource("2")
+Prefab = ExtResource("34")
+NetworkComponentChildIndex = 0
+Name = "interactable_driller"
+Path = "res://prefabs/interactable_driller.tscn"
+
+[sub_resource type="Resource" id="Resource_ogsa7"]
+script = ExtResource("2")
+Prefab = ExtResource("35")
+NetworkComponentChildIndex = 0
+Name = "interactable_drill_head"
+Path = "res://prefabs/interactable_drill_head.tscn"
+
+[sub_resource type="Resource" id="Resource_4j7ca"]
+script = ExtResource("2")
+Prefab = ExtResource("36")
+NetworkComponentChildIndex = 0
+Name = "interactable_drill_launcher"
+Path = "res://prefabs/interactable_drill_launcher.tscn"
+
+[sub_resource type="Resource" id="Resource_jv5hh"]
+script = ExtResource("2")
+Prefab = ExtResource("37")
+NetworkComponentChildIndex = 1
+Name = "interactable_explosives"
+Path = "res://prefabs/interactable_explosives.tscn"
+
+[sub_resource type="Resource" id="Resource_tkbc7"]
+script = ExtResource("2")
+Prefab = ExtResource("38")
+NetworkComponentChildIndex = 1
+Name = "interactable_extractor"
+Path = "res://prefabs/interactable_extractor.tscn"
+
+[sub_resource type="Resource" id="Resource_3o0g1"]
+script = ExtResource("2")
+Prefab = ExtResource("39")
+NetworkComponentChildIndex = 0
+Name = "interactable_fireworks"
+Path = "res://prefabs/interactable_fireworks.tscn"
+
+[sub_resource type="Resource" id="Resource_k70hb"]
+script = ExtResource("2")
+Prefab = ExtResource("40")
+NetworkComponentChildIndex = 1
+Name = "interactable_fireworks_projectile"
+Path = "res://prefabs/interactable_fireworks_projectile.tscn"
+
+[sub_resource type="Resource" id="Resource_rpkib"]
+script = ExtResource("2")
+Prefab = ExtResource("41")
+NetworkComponentChildIndex = 0
+Name = "interactable_flag"
+Path = "res://prefabs/interactable_flag.tscn"
+
+[sub_resource type="Resource" id="Resource_5uunv"]
+script = ExtResource("2")
+Prefab = ExtResource("42")
+NetworkComponentChildIndex = 1
+Name = "interactable_flare"
+Path = "res://prefabs/interactable_flare.tscn"
+
+[sub_resource type="Resource" id="Resource_fs3jm"]
+script = ExtResource("2")
+Prefab = ExtResource("43")
+NetworkComponentChildIndex = 1
+Name = "interactable_flare_huge"
+Path = "res://prefabs/interactable_flare_huge.tscn"
+
+[sub_resource type="Resource" id="Resource_0droc"]
+script = ExtResource("2")
+Prefab = ExtResource("44")
+NetworkComponentChildIndex = 1
+Name = "interactable_flare_sticky"
+Path = "res://prefabs/interactable_flare_sticky.tscn"
+
+[sub_resource type="Resource" id="Resource_k6mt6"]
+script = ExtResource("2")
+Prefab = ExtResource("45")
+NetworkComponentChildIndex = 0
+Name = "interactable_football"
+Path = "res://prefabs/interactable_football.tscn"
+
+[sub_resource type="Resource" id="Resource_taxed"]
+script = ExtResource("2")
+Prefab = ExtResource("46")
+NetworkComponentChildIndex = 1
+Name = "interactable_frisbee"
+Path = "res://prefabs/interactable_frisbee.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_hwimv"]
+script = ExtResource("2")
+Prefab = ExtResource("47")
+NetworkComponentChildIndex = 1
+Name = "interactable_generate_bridge"
+Path = "res://prefabs/interactable_generate_bridge.tscn"
+
+[sub_resource type="Resource" id="Resource_avhpx"]
+script = ExtResource("2")
+Prefab = ExtResource("48")
+NetworkComponentChildIndex = 0
+Name = "interactable_grapple_hook"
+Path = "res://prefabs/interactable_grapple_hook.tscn"
+
+[sub_resource type="Resource" id="Resource_xc2ia"]
+script = ExtResource("2")
+Prefab = ExtResource("49")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_base"
+Path = "res://prefabs/interactable_grenade_base.tscn"
+
+[sub_resource type="Resource" id="Resource_eop6p"]
+script = ExtResource("2")
+Prefab = ExtResource("50")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_bomb"
+Path = "res://prefabs/interactable_grenade_bomb.tscn"
+
+[sub_resource type="Resource" id="Resource_cj2jd"]
+script = ExtResource("2")
+Prefab = ExtResource("51")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_bouncy"
+Path = "res://prefabs/interactable_grenade_bouncy.tscn"
+
+[sub_resource type="Resource" id="Resource_vswsk"]
+script = ExtResource("2")
+Prefab = ExtResource("52")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_bouncy_continous"
+Path = "res://prefabs/interactable_grenade_bouncy_continous.tscn"
+
+[sub_resource type="Resource" id="Resource_nr64o"]
+script = ExtResource("2")
+Prefab = ExtResource("53")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_branches"
+Path = "res://prefabs/interactable_grenade_branches.tscn"
+
+[sub_resource type="Resource" id="Resource_bhuhr"]
+script = ExtResource("2")
+Prefab = ExtResource("54")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_branch_chameleon"
+Path = "res://prefabs/interactable_grenade_branch_chameleon.tscn"
+
+[sub_resource type="Resource" id="Resource_7cgvc"]
+script = ExtResource("2")
+Prefab = ExtResource("55")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_bubble"
+Path = "res://prefabs/interactable_grenade_bubble.tscn"
+
+[sub_resource type="Resource" id="Resource_m2f02"]
+script = ExtResource("2")
+Prefab = ExtResource("56")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_cloudy"
+Path = "res://prefabs/interactable_grenade_cloudy.tscn"
+
+[sub_resource type="Resource" id="Resource_707pe"]
+script = ExtResource("2")
+Prefab = ExtResource("57")
+NetworkComponentChildIndex = 1
+Name = "interactable_grenade_foam"
+Path = "res://prefabs/interactable_grenade_foam.tscn"
+
+[sub_resource type="Resource" id="Resource_17k07"]
+script = ExtResource("2")
+Prefab = ExtResource("58")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_gold"
+Path = "res://prefabs/interactable_grenade_gold.tscn"
+
+[sub_resource type="Resource" id="Resource_i4wxi"]
+script = ExtResource("2")
+Prefab = ExtResource("59")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_sticky"
+Path = "res://prefabs/interactable_grenade_sticky.tscn"
+
+[sub_resource type="Resource" id="Resource_ab88p"]
+script = ExtResource("2")
+Prefab = ExtResource("60")
+NetworkComponentChildIndex = 0
+Name = "interactable_grenade_tasty"
+Path = "res://prefabs/interactable_grenade_tasty.tscn"
+
+[sub_resource type="Resource" id="Resource_3dtlr"]
+script = ExtResource("2")
+Prefab = ExtResource("61")
+NetworkComponentChildIndex = 1
+Name = "interactable_grenade_water"
+Path = "res://prefabs/interactable_grenade_water.tscn"
+
+[sub_resource type="Resource" id="Resource_tqcqj"]
+script = ExtResource("2")
+Prefab = ExtResource("62")
+NetworkComponentChildIndex = 0
+Name = "interactable_gumball"
+Path = "res://prefabs/interactable_gumball.tscn"
+
+[sub_resource type="Resource" id="Resource_6omyt"]
+script = ExtResource("2")
+Prefab = ExtResource("63")
+NetworkComponentChildIndex = 0
+Name = "interactable_gun"
+Path = "res://prefabs/interactable_gun.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_u7f78"]
+script = ExtResource("2")
+Prefab = ExtResource("64")
+NetworkComponentChildIndex = 0
+Name = "interactable_gun_flare_sticky"
+Path = "res://prefabs/interactable_gun_flare_sticky.tscn"
+
+[sub_resource type="Resource" id="Resource_m3ylb"]
+script = ExtResource("2")
+Prefab = ExtResource("65")
+NetworkComponentChildIndex = 0
+Name = "interactable_gun_foam"
+Path = "res://prefabs/interactable_gun_foam.tscn"
+
+[sub_resource type="Resource" id="Resource_skg1s"]
+script = ExtResource("2")
+Prefab = ExtResource("66")
+NetworkComponentChildIndex = 0
+Name = "interactable_gun_hitscan"
+Path = "res://prefabs/interactable_gun_hitscan.tscn"
+
+[sub_resource type="Resource" id="Resource_5wf3b"]
+script = ExtResource("2")
+Prefab = ExtResource("67")
+NetworkComponentChildIndex = 0
+Name = "interactable_horn"
+Path = "res://prefabs/interactable_horn.tscn"
+
+[sub_resource type="Resource" id="Resource_y6q6c"]
+script = ExtResource("2")
+Prefab = ExtResource("68")
+NetworkComponentChildIndex = 0
+Name = "interactable_hot_grenade"
+Path = "res://prefabs/interactable_hot_grenade.tscn"
+
+[sub_resource type="Resource" id="Resource_1gtmr"]
+script = ExtResource("2")
+Prefab = ExtResource("69")
+NetworkComponentChildIndex = 0
+Name = "interactable_invite_overlay"
+Path = "res://prefabs/interactable_invite_overlay.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_5qrjm"]
+script = ExtResource("2")
+Prefab = ExtResource("70")
+NetworkComponentChildIndex = 0
+Name = "interactable_laser_gun"
+Path = "res://prefabs/interactable_laser_gun.tscn"
+
+[sub_resource type="Resource" id="Resource_yvd76"]
+script = ExtResource("2")
+Prefab = ExtResource("71")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk"
+Path = "res://prefabs/interactable_material_chunk.tscn"
+
+[sub_resource type="Resource" id="Resource_x0emf"]
+script = ExtResource("2")
+Prefab = ExtResource("72")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_bridge"
+Path = "res://prefabs/interactable_material_chunk_bridge.tscn"
+
+[sub_resource type="Resource" id="Resource_ge7hb"]
+script = ExtResource("2")
+Prefab = ExtResource("73")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_carpet"
+Path = "res://prefabs/interactable_material_chunk_carpet.tscn"
+
+[sub_resource type="Resource" id="Resource_taxrr"]
+script = ExtResource("2")
+Prefab = ExtResource("74")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_clouds"
+Path = "res://prefabs/interactable_material_chunk_clouds.tscn"
+
+[sub_resource type="Resource" id="Resource_1m7yg"]
+script = ExtResource("2")
+Prefab = ExtResource("75")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_crystals"
+Path = "res://prefabs/interactable_material_chunk_crystals.tscn"
+
+[sub_resource type="Resource" id="Resource_cuyy6"]
+script = ExtResource("2")
+Prefab = ExtResource("76")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_explosives"
+Path = "res://prefabs/interactable_material_chunk_explosives.tscn"
+
+[sub_resource type="Resource" id="Resource_flj5q"]
+script = ExtResource("2")
+Prefab = ExtResource("77")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_foam"
+Path = "res://prefabs/interactable_material_chunk_foam.tscn"
+
+[sub_resource type="Resource" id="Resource_ldkr2"]
+script = ExtResource("2")
+Prefab = ExtResource("78")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_gold"
+Path = "res://prefabs/interactable_material_chunk_gold.tscn"
+
+[sub_resource type="Resource" id="Resource_jnxut"]
+script = ExtResource("2")
+Prefab = ExtResource("79")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_ice"
+Path = "res://prefabs/interactable_material_chunk_ice.tscn"
+
+[sub_resource type="Resource" id="Resource_wvrv4"]
+script = ExtResource("2")
+Prefab = ExtResource("80")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_ice_hard"
+Path = "res://prefabs/interactable_material_chunk_ice_hard.tscn"
+
+[sub_resource type="Resource" id="Resource_3vcp8"]
+script = ExtResource("2")
+Prefab = ExtResource("81")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_lava"
+Path = "res://prefabs/interactable_material_chunk_lava.tscn"
+
+[sub_resource type="Resource" id="Resource_8q5h4"]
+script = ExtResource("2")
+Prefab = ExtResource("82")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_obsidian"
+Path = "res://prefabs/interactable_material_chunk_obsidian.tscn"
+
+[sub_resource type="Resource" id="Resource_nwn42"]
+script = ExtResource("2")
+Prefab = ExtResource("83")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_rock_ash"
+Path = "res://prefabs/interactable_material_chunk_rock_ash.tscn"
+
+[sub_resource type="Resource" id="Resource_xbn4x"]
+script = ExtResource("2")
+Prefab = ExtResource("84")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_rock_hard"
+Path = "res://prefabs/interactable_material_chunk_rock_hard.tscn"
+
+[sub_resource type="Resource" id="Resource_hdgtg"]
+script = ExtResource("2")
+Prefab = ExtResource("85")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_rock_soft"
+Path = "res://prefabs/interactable_material_chunk_rock_soft.tscn"
+
+[sub_resource type="Resource" id="Resource_nfrq1"]
+script = ExtResource("2")
+Prefab = ExtResource("86")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_snow"
+Path = "res://prefabs/interactable_material_chunk_snow.tscn"
+
+[sub_resource type="Resource" id="Resource_s5pff"]
+script = ExtResource("2")
+Prefab = ExtResource("87")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_stone"
+Path = "res://prefabs/interactable_material_chunk_stone.tscn"
+
+[sub_resource type="Resource" id="Resource_dwb15"]
+script = ExtResource("2")
+Prefab = ExtResource("88")
+NetworkComponentChildIndex = 1
+Name = "interactable_material_chunk_tasty"
+Path = "res://prefabs/interactable_material_chunk_tasty.tscn"
+
+[sub_resource type="Resource" id="Resource_livfk"]
+script = ExtResource("2")
+Prefab = ExtResource("89")
+NetworkComponentChildIndex = 0
+Name = "interactable_megaphone"
+Path = "res://prefabs/interactable_megaphone.tscn"
+
+[sub_resource type="Resource" id="Resource_6g03y"]
+script = ExtResource("2")
+Prefab = ExtResource("90")
+NetworkComponentChildIndex = 0
+Name = "interactable_plunger"
+Path = "res://prefabs/interactable_plunger.tscn"
+
+[sub_resource type="Resource" id="Resource_uy3su"]
+script = ExtResource("2")
+Prefab = null
+NetworkComponentChildIndex = 0
+Name = "interactable_pumpkinball"
+Path = "res://prefabs/interactable_pumpkinball.tscn"
+ShouldPreload = false
+LoadOnDemand = true
+
+[sub_resource type="Resource" id="Resource_qrffs"]
+script = ExtResource("2")
+Prefab = ExtResource("91")
+NetworkComponentChildIndex = 0
+Name = "interactable_scoreboard_radial"
+Path = "res://prefabs/interactable_scoreboard_radial.tscn"
+
+[sub_resource type="Resource" id="Resource_yhj6e"]
+script = ExtResource("2")
+Prefab = ExtResource("92")
+NetworkComponentChildIndex = 0
+Name = "interactable_soda_can"
+Path = "res://prefabs/interactable_soda_can.tscn"
+
+[sub_resource type="Resource" id="Resource_q0t7a"]
+script = ExtResource("2")
+Prefab = ExtResource("93")
+NetworkComponentChildIndex = 0
+Name = "interactable_spawn_foam"
+Path = "res://prefabs/interactable_spawn_foam.tscn"
+
+[sub_resource type="Resource" id="Resource_sw0d4"]
+script = ExtResource("2")
+Prefab = ExtResource("94")
+NetworkComponentChildIndex = 1
+Name = "interactable_teleporter"
+Path = "res://prefabs/interactable_teleporter.tscn"
+
+[sub_resource type="Resource" id="Resource_xseqf"]
+script = ExtResource("2")
+Prefab = ExtResource("95")
+NetworkComponentChildIndex = 0
+Name = "interactable_thumper"
+Path = "res://prefabs/interactable_thumper.tscn"
+
+[sub_resource type="Resource" id="Resource_78heu"]
+script = ExtResource("2")
+Prefab = ExtResource("96")
+NetworkComponentChildIndex = 0
+Name = "interactable_toy_car"
+Path = "res://prefabs/interactable_toy_car.tscn"
+
+[sub_resource type="Resource" id="Resource_jekxy"]
+script = ExtResource("2")
+Prefab = ExtResource("97")
+NetworkComponentChildIndex = 0
+Name = "interactable_trashcan"
+Path = "res://prefabs/interactable_trashcan.tscn"
+
+[sub_resource type="Resource" id="Resource_qbnpy"]
+script = ExtResource("2")
+Prefab = ExtResource("98")
+NetworkComponentChildIndex = 0
+Name = "interactable_treasure"
+Path = "res://prefabs/interactable_treasure.tscn"
+
+[sub_resource type="Resource" id="Resource_88074"]
+script = ExtResource("2")
+Prefab = ExtResource("99")
+NetworkComponentChildIndex = 0
+Name = "interactable_vending_machine"
+Path = "res://prefabs/interactable_vending_machine.tscn"
+
+[sub_resource type="Resource" id="Resource_nsyab"]
+script = ExtResource("2")
+Prefab = ExtResource("100")
+NetworkComponentChildIndex = 0
+Name = "interactable_vending_machine_hats"
+Path = "res://prefabs/interactable_vending_machine_hats.tscn"
+
+[sub_resource type="Resource" id="Resource_qhjtc"]
+script = ExtResource("2")
+Prefab = ExtResource("101")
+NetworkComponentChildIndex = 0
+Name = "interactable_vending_machine_pickaxes"
+Path = "res://prefabs/interactable_vending_machine_pickaxes.tscn"
+
+[sub_resource type="Resource" id="Resource_s4aw5"]
+script = ExtResource("2")
+Prefab = ExtResource("102")
+NetworkComponentChildIndex = 0
+Name = "interactable_whistle"
+Path = "res://prefabs/interactable_whistle.tscn"
+
+[sub_resource type="Resource" id="Resource_k4ht1"]
+script = ExtResource("2")
+Prefab = ExtResource("103")
+NetworkComponentChildIndex = 2
+Name = "interactable_zipline_launcher"
+Path = "res://prefabs/interactable_zipline_launcher.tscn"
+
+[sub_resource type="Resource" id="Resource_yl422"]
+script = ExtResource("2")
+Prefab = ExtResource("104")
+NetworkComponentChildIndex = 2
+Name = "laser_line"
+Path = "res://prefabs/laser_line.tscn"
+
+[sub_resource type="Resource" id="Resource_axsr6"]
+script = ExtResource("2")
+Prefab = ExtResource("105")
+NetworkComponentChildIndex = 0
+Name = "lava_light"
+Path = "res://prefabs/lava_light.tscn"
+
+[sub_resource type="Resource" id="Resource_ybhqu"]
+script = ExtResource("2")
+Prefab = ExtResource("106")
+NetworkComponentChildIndex = 1
+Name = "mushroom_platform"
+Path = "res://prefabs/mushroom_platform.tscn"
+
+[sub_resource type="Resource" id="Resource_lwiju"]
+script = ExtResource("2")
+Prefab = ExtResource("107")
+NetworkComponentChildIndex = 0
+Name = "ping"
+Path = "res://prefabs/ping.tscn"
+
+[sub_resource type="Resource" id="Resource_u1lml"]
+script = ExtResource("2")
+Prefab = ExtResource("108")
+NetworkComponentChildIndex = 1
+Name = "player"
+Path = "res://prefabs/player.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_g21l7"]
+script = ExtResource("2")
+Prefab = ExtResource("109")
+NetworkComponentChildIndex = 1
+Name = "procedural_cave"
+Path = "res://prefabs/procedural_cave.tscn"
+
+[sub_resource type="Resource" id="Resource_5fwlc"]
+script = ExtResource("2")
+Prefab = ExtResource("110")
+NetworkComponentChildIndex = 0
+Name = "spectator_camera"
+Path = "res://prefabs/spectator_camera.tscn"
+
+[sub_resource type="Resource" id="Resource_d3neo"]
+script = ExtResource("2")
+Prefab = ExtResource("111")
+NetworkComponentChildIndex = 0
+Name = "world_entity"
+Path = "res://prefabs/world_entity.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_0oooo"]
+script = ExtResource("2")
+Prefab = ExtResource("112")
+NetworkComponentChildIndex = 2
+Name = "zipline"
+Path = "res://prefabs/zipline.tscn"
+
+[sub_resource type="Resource" id="Resource_8dl08"]
+script = ExtResource("2")
+Prefab = ExtResource("113")
+NetworkComponentChildIndex = 0
+Name = "chest_normal_cave_common"
+Path = "res://prefabs/chests/chest_normal_cave_common.tscn"
+
+[sub_resource type="Resource" id="Resource_j43te"]
+script = ExtResource("2")
+Prefab = ExtResource("114")
+NetworkComponentChildIndex = 0
+Name = "chest_normal_cave_rare"
+Path = "res://prefabs/chests/chest_normal_cave_rare.tscn"
+
+[sub_resource type="Resource" id="Resource_efsie"]
+script = ExtResource("2")
+Prefab = ExtResource("115")
+NetworkComponentChildIndex = 0
+Name = "chest_normal_cave_start"
+Path = "res://prefabs/chests/chest_normal_cave_start.tscn"
+
+[sub_resource type="Resource" id="Resource_7wmnr"]
+script = ExtResource("2")
+Prefab = ExtResource("116")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_chest_base"
+Path = "res://prefabs/chests/interactable_food_chest_base.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_86uxp"]
+script = ExtResource("2")
+Prefab = ExtResource("117")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_chest_rare"
+Path = "res://prefabs/chests/interactable_food_chest_rare.tscn"
+
+[sub_resource type="Resource" id="Resource_lxmes"]
+script = ExtResource("2")
+Prefab = ExtResource("118")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_chest_rare_start"
+Path = "res://prefabs/chests/interactable_food_chest_rare_start.tscn"
+
+[sub_resource type="Resource" id="Resource_c17h8"]
+script = ExtResource("2")
+Prefab = ExtResource("119")
+NetworkComponentChildIndex = 0
+Name = "interactable_treasure_chest_base"
+Path = "res://prefabs/chests/interactable_treasure_chest_base.tscn"
+
+[sub_resource type="Resource" id="Resource_weups"]
+script = ExtResource("2")
+Prefab = ExtResource("120")
+NetworkComponentChildIndex = 0
+Name = "vending_machine_capsule"
+Path = "res://prefabs/chests/vending_machine_capsule.tscn"
+
+[sub_resource type="Resource" id="Resource_r8rhg"]
+script = ExtResource("2")
+Prefab = ExtResource("121")
+NetworkComponentChildIndex = 0
+Name = "food_plant_base"
+Path = "res://prefabs/food/food_plant_base.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_cqew7"]
+script = ExtResource("2")
+Prefab = ExtResource("122")
+NetworkComponentChildIndex = 0
+Name = "food_plant_berries"
+Path = "res://prefabs/food/food_plant_berries.tscn"
+
+[sub_resource type="Resource" id="Resource_0fqmn"]
+script = ExtResource("2")
+Prefab = ExtResource("123")
+NetworkComponentChildIndex = 0
+Name = "food_plant_icecream"
+Path = "res://prefabs/food/food_plant_icecream.tscn"
+
+[sub_resource type="Resource" id="Resource_pecff"]
+script = ExtResource("2")
+Prefab = ExtResource("124")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_base"
+Path = "res://prefabs/food/interactable_food_base.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_mi50q"]
+script = ExtResource("2")
+Prefab = ExtResource("125")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_berry"
+Path = "res://prefabs/food/interactable_food_berry.tscn"
+
+[sub_resource type="Resource" id="Resource_vxf06"]
+script = ExtResource("2")
+Prefab = ExtResource("126")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_armor"
+Path = "res://prefabs/food/interactable_food_buff_armor.tscn"
+
+[sub_resource type="Resource" id="Resource_g4fdc"]
+script = ExtResource("2")
+Prefab = ExtResource("127")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_auto_walk"
+Path = "res://prefabs/food/interactable_food_buff_auto_walk.tscn"
+
+[sub_resource type="Resource" id="Resource_blvfn"]
+script = ExtResource("2")
+Prefab = ExtResource("128")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_base"
+Path = "res://prefabs/food/interactable_food_buff_base.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_otxsd"]
+script = ExtResource("2")
+Prefab = ExtResource("129")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_bouncy_player"
+Path = "res://prefabs/food/interactable_food_buff_bouncy_player.tscn"
+
+[sub_resource type="Resource" id="Resource_haydi"]
+script = ExtResource("2")
+Prefab = ExtResource("130")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_double_jump"
+Path = "res://prefabs/food/interactable_food_buff_double_jump.tscn"
+
+[sub_resource type="Resource" id="Resource_vrc0j"]
+script = ExtResource("2")
+Prefab = ExtResource("131")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_glow"
+Path = "res://prefabs/food/interactable_food_buff_glow.tscn"
+
+[sub_resource type="Resource" id="Resource_nsxqw"]
+script = ExtResource("2")
+Prefab = ExtResource("132")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_heal_over_time"
+Path = "res://prefabs/food/interactable_food_buff_heal_over_time.tscn"
+
+[sub_resource type="Resource" id="Resource_0ntp8"]
+script = ExtResource("2")
+Prefab = ExtResource("133")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_huge_flares"
+Path = "res://prefabs/food/interactable_food_buff_huge_flares.tscn"
+
+[sub_resource type="Resource" id="Resource_f7c2f"]
+script = ExtResource("2")
+Prefab = ExtResource("134")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_knockback_resistance"
+Path = "res://prefabs/food/interactable_food_buff_knockback_resistance.tscn"
+
+[sub_resource type="Resource" id="Resource_v63f5"]
+script = ExtResource("2")
+Prefab = ExtResource("135")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_low_gravity"
+Path = "res://prefabs/food/interactable_food_buff_low_gravity.tscn"
+
+[sub_resource type="Resource" id="Resource_sjcba"]
+script = ExtResource("2")
+Prefab = ExtResource("136")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_pickaxe_speed"
+Path = "res://prefabs/food/interactable_food_buff_pickaxe_speed.tscn"
+
+[sub_resource type="Resource" id="Resource_1gqeo"]
+script = ExtResource("2")
+Prefab = ExtResource("137")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_pickaxe_strength"
+Path = "res://prefabs/food/interactable_food_buff_pickaxe_strength.tscn"
+
+[sub_resource type="Resource" id="Resource_557cv"]
+script = ExtResource("2")
+Prefab = ExtResource("138")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_buff_poop_gold"
+Path = "res://prefabs/food/interactable_food_buff_poop_gold.tscn"
+
+[sub_resource type="Resource" id="Resource_tless"]
+script = ExtResource("2")
+Prefab = ExtResource("139")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_can"
+Path = "res://prefabs/food/interactable_food_can.tscn"
+
+[sub_resource type="Resource" id="Resource_lfd45"]
+script = ExtResource("2")
+Prefab = ExtResource("140")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_deepdishpizza"
+Path = "res://prefabs/food/interactable_food_deepdishpizza.tscn"
+
+[sub_resource type="Resource" id="Resource_st15g"]
+script = ExtResource("2")
+Prefab = ExtResource("141")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_ham"
+Path = "res://prefabs/food/interactable_food_ham.tscn"
+
+[sub_resource type="Resource" id="Resource_f0l6a"]
+script = ExtResource("2")
+Prefab = ExtResource("142")
+NetworkComponentChildIndex = 1
+Name = "interactable_food_icecream"
+Path = "res://prefabs/food/interactable_food_icecream.tscn"
+
+[sub_resource type="Resource" id="Resource_vmaf7"]
+script = ExtResource("2")
+Prefab = ExtResource("143")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_lolly"
+Path = "res://prefabs/food/interactable_food_lolly.tscn"
+
+[sub_resource type="Resource" id="Resource_pf5kh"]
+script = ExtResource("2")
+Prefab = ExtResource("144")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_milk"
+Path = "res://prefabs/food/interactable_food_milk.tscn"
+
+[sub_resource type="Resource" id="Resource_yf1us"]
+script = ExtResource("2")
+Prefab = ExtResource("145")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_squeakers"
+Path = "res://prefabs/food/interactable_food_squeakers.tscn"
+
+[sub_resource type="Resource" id="Resource_gyihq"]
+script = ExtResource("2")
+Prefab = ExtResource("146")
+NetworkComponentChildIndex = 0
+Name = "interactable_food_wine"
+Path = "res://prefabs/food/interactable_food_wine.tscn"
+
+[sub_resource type="Resource" id="Resource_u0sfh"]
+script = ExtResource("2")
+Prefab = ExtResource("147")
+NetworkComponentChildIndex = 0
+Name = "bouncy_mushroom_body"
+Path = "res://prefabs/procedural/bouncy_mushroom_body.tscn"
+
+[sub_resource type="Resource" id="Resource_7q3fj"]
+script = ExtResource("2")
+Prefab = ExtResource("148")
+NetworkComponentChildIndex = 0
+Name = "buried_mine"
+Path = "res://prefabs/procedural/buried_mine.tscn"
+
+[sub_resource type="Resource" id="Resource_xeehd"]
+script = ExtResource("2")
+Prefab = ExtResource("149")
+NetworkComponentChildIndex = 0
+Name = "checkpoint_crystal"
+Path = "res://prefabs/procedural/checkpoint_crystal.tscn"
+
+[sub_resource type="Resource" id="Resource_gc0sw"]
+script = ExtResource("2")
+Prefab = ExtResource("150")
+NetworkComponentChildIndex = 0
+Name = "digging_mine"
+Path = "res://prefabs/procedural/digging_mine.tscn"
+
+[sub_resource type="Resource" id="Resource_4yrjw"]
+script = ExtResource("2")
+Prefab = ExtResource("151")
+NetworkComponentChildIndex = 0
+Name = "enemy_bat"
+Path = "res://prefabs/procedural/enemy_bat.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_iyxpg"]
+script = ExtResource("2")
+Prefab = ExtResource("152")
+NetworkComponentChildIndex = 0
+Name = "enemy_bat_eat"
+Path = "res://prefabs/procedural/enemy_bat_eat.tscn"
+
+[sub_resource type="Resource" id="Resource_j7b6i"]
+script = ExtResource("2")
+Prefab = ExtResource("153")
+NetworkComponentChildIndex = 0
+Name = "enemy_bat_explode"
+Path = "res://prefabs/procedural/enemy_bat_explode.tscn"
+
+[sub_resource type="Resource" id="Resource_xupjs"]
+script = ExtResource("2")
+Prefab = ExtResource("154")
+NetworkComponentChildIndex = 0
+Name = "enemy_bat_kick"
+Path = "res://prefabs/procedural/enemy_bat_kick.tscn"
+
+[sub_resource type="Resource" id="Resource_1e73r"]
+script = ExtResource("2")
+Prefab = ExtResource("155")
+NetworkComponentChildIndex = 0
+Name = "enemy_worm"
+Path = "res://prefabs/procedural/enemy_worm.tscn"
+
+[sub_resource type="Resource" id="Resource_o77wr"]
+script = ExtResource("2")
+Prefab = ExtResource("156")
+NetworkComponentChildIndex = 0
+Name = "gold_statue"
+Path = "res://prefabs/procedural/gold_statue.tscn"
+ShouldPreload = false
+
+[sub_resource type="Resource" id="Resource_ph7s5"]
+script = ExtResource("2")
+Prefab = ExtResource("157")
+NetworkComponentChildIndex = 0
+Name = "gold_statue_A"
+Path = "res://prefabs/procedural/gold_statue_A.tscn"
+
+[sub_resource type="Resource" id="Resource_cji5n"]
+script = ExtResource("2")
+Prefab = ExtResource("158")
+NetworkComponentChildIndex = 0
+Name = "gold_statue_B"
+Path = "res://prefabs/procedural/gold_statue_B.tscn"
+
+[sub_resource type="Resource" id="Resource_ae4ro"]
+script = ExtResource("2")
+Prefab = ExtResource("159")
+NetworkComponentChildIndex = 0
+Name = "gold_statue_C"
+Path = "res://prefabs/procedural/gold_statue_C.tscn"
+
+[sub_resource type="Resource" id="Resource_7c2h8"]
+script = ExtResource("2")
+Prefab = ExtResource("160")
+NetworkComponentChildIndex = 0
+Name = "lava_bubble"
+Path = "res://prefabs/procedural/lava_bubble.tscn"
+
+[sub_resource type="Resource" id="Resource_4rur8"]
+script = ExtResource("2")
+Prefab = ExtResource("161")
+NetworkComponentChildIndex = 0
+Name = "lava_mine"
+Path = "res://prefabs/procedural/lava_mine.tscn"
+
+[sub_resource type="Resource" id="Resource_8ynh7"]
+script = ExtResource("2")
+Prefab = ExtResource("162")
+NetworkComponentChildIndex = 0
+Name = "revive_crystal"
+Path = "res://prefabs/procedural/revive_crystal.tscn"
+
+[sub_resource type="Resource" id="Resource_ejeae"]
+script = ExtResource("2")
+Prefab = ExtResource("163")
+NetworkComponentChildIndex = 0
+Name = "spawner_bat_eat"
+Path = "res://prefabs/procedural/spawner_bat_eat.tscn"
+
+[sub_resource type="Resource" id="Resource_12fni"]
+script = ExtResource("2")
+Prefab = ExtResource("164")
+NetworkComponentChildIndex = 0
+Name = "spawner_bat_explode"
+Path = "res://prefabs/procedural/spawner_bat_explode.tscn"
+
+[sub_resource type="Resource" id="Resource_nq8gq"]
+script = ExtResource("2")
+Prefab = ExtResource("165")
+NetworkComponentChildIndex = 0
+Name = "spawner_bat_kick"
+Path = "res://prefabs/procedural/spawner_bat_kick.tscn"
+
+[sub_resource type="Resource" id="Resource_ic40g"]
+script = ExtResource("2")
+Prefab = ExtResource("166")
+NetworkComponentChildIndex = 0
+Name = "structure_water_bubble_big"
+Path = "res://prefabs/procedural/structure_water_bubble_big.tscn"
+
+[sub_resource type="Resource" id="Resource_dnokc"]
+script = ExtResource("2")
+Prefab = ExtResource("167")
+NetworkComponentChildIndex = 0
+Name = "water_baloon_plant"
+Path = "res://prefabs/procedural/water_baloon_plant.tscn"
+
+[resource]
+script = ExtResource("168")
+Prefabs = [SubResource("Resource_lmw3e"), SubResource("Resource_8kilb"), SubResource("Resource_kl3gu"), SubResource("Resource_vrytw"), SubResource("Resource_ih3w4"), SubResource("Resource_dyooo"), SubResource("Resource_w4n77"), SubResource("Resource_vkfk6"), SubResource("Resource_x7u67"), SubResource("Resource_463gl"), SubResource("Resource_23x6u"), SubResource("Resource_08f8s"), SubResource("Resource_er16d"), SubResource("Resource_5026u"), SubResource("Resource_uhcha"), SubResource("Resource_ko6bl"), SubResource("Resource_kytt8"), SubResource("Resource_wr650"), SubResource("Resource_f683k"), SubResource("Resource_uw0r3"), SubResource("Resource_vkgse"), SubResource("Resource_o0a3p"), SubResource("Resource_hn8bu"), SubResource("Resource_ulehw"), SubResource("Resource_hons0"), SubResource("Resource_3dcl6"), SubResource("Resource_fxlaq"), SubResource("Resource_tdp6i"), SubResource("Resource_rhdwx"), SubResource("Resource_p7fwt"), SubResource("Resource_qsfmd"), SubResource("Resource_05we4"), SubResource("Resource_hbmfg"), SubResource("Resource_ogsa7"), SubResource("Resource_4j7ca"), SubResource("Resource_jv5hh"), SubResource("Resource_tkbc7"), SubResource("Resource_3o0g1"), SubResource("Resource_k70hb"), SubResource("Resource_rpkib"), SubResource("Resource_5uunv"), SubResource("Resource_fs3jm"), SubResource("Resource_0droc"), SubResource("Resource_k6mt6"), SubResource("Resource_taxed"), SubResource("Resource_hwimv"), SubResource("Resource_avhpx"), SubResource("Resource_xc2ia"), SubResource("Resource_eop6p"), SubResource("Resource_cj2jd"), SubResource("Resource_vswsk"), SubResource("Resource_nr64o"), SubResource("Resource_bhuhr"), SubResource("Resource_7cgvc"), SubResource("Resource_m2f02"), SubResource("Resource_707pe"), SubResource("Resource_17k07"), SubResource("Resource_i4wxi"), SubResource("Resource_ab88p"), SubResource("Resource_3dtlr"), SubResource("Resource_tqcqj"), SubResource("Resource_6omyt"), SubResource("Resource_u7f78"), SubResource("Resource_m3ylb"), SubResource("Resource_skg1s"), SubResource("Resource_5wf3b"), SubResource("Resource_y6q6c"), SubResource("Resource_1gtmr"), SubResource("Resource_5qrjm"), SubResource("Resource_yvd76"), SubResource("Resource_x0emf"), SubResource("Resource_ge7hb"), SubResource("Resource_taxrr"), SubResource("Resource_1m7yg"), SubResource("Resource_cuyy6"), SubResource("Resource_flj5q"), SubResource("Resource_ldkr2"), SubResource("Resource_jnxut"), SubResource("Resource_wvrv4"), SubResource("Resource_3vcp8"), SubResource("Resource_8q5h4"), SubResource("Resource_nwn42"), SubResource("Resource_xbn4x"), SubResource("Resource_hdgtg"), SubResource("Resource_nfrq1"), SubResource("Resource_s5pff"), SubResource("Resource_dwb15"), SubResource("Resource_livfk"), SubResource("Resource_6g03y"), SubResource("Resource_uy3su"), SubResource("Resource_qrffs"), SubResource("Resource_yhj6e"), SubResource("Resource_q0t7a"), SubResource("Resource_sw0d4"), SubResource("Resource_xseqf"), SubResource("Resource_78heu"), SubResource("Resource_jekxy"), SubResource("Resource_qbnpy"), SubResource("Resource_88074"), SubResource("Resource_nsyab"), SubResource("Resource_qhjtc"), SubResource("Resource_s4aw5"), SubResource("Resource_k4ht1"), SubResource("Resource_yl422"), SubResource("Resource_axsr6"), SubResource("Resource_ybhqu"), SubResource("Resource_lwiju"), SubResource("Resource_u1lml"), SubResource("Resource_g21l7"), SubResource("Resource_5fwlc"), SubResource("Resource_d3neo"), SubResource("Resource_0oooo"), SubResource("Resource_8dl08"), SubResource("Resource_j43te"), SubResource("Resource_efsie"), SubResource("Resource_7wmnr"), SubResource("Resource_86uxp"), SubResource("Resource_lxmes"), SubResource("Resource_c17h8"), SubResource("Resource_weups"), SubResource("Resource_r8rhg"), SubResource("Resource_cqew7"), SubResource("Resource_0fqmn"), SubResource("Resource_pecff"), SubResource("Resource_mi50q"), SubResource("Resource_vxf06"), SubResource("Resource_g4fdc"), SubResource("Resource_blvfn"), SubResource("Resource_otxsd"), SubResource("Resource_haydi"), SubResource("Resource_vrc0j"), SubResource("Resource_nsxqw"), SubResource("Resource_0ntp8"), SubResource("Resource_f7c2f"), SubResource("Resource_v63f5"), SubResource("Resource_sjcba"), SubResource("Resource_1gqeo"), SubResource("Resource_557cv"), SubResource("Resource_tless"), SubResource("Resource_lfd45"), SubResource("Resource_st15g"), SubResource("Resource_f0l6a"), SubResource("Resource_vmaf7"), SubResource("Resource_pf5kh"), SubResource("Resource_yf1us"), SubResource("Resource_gyihq"), SubResource("Resource_u0sfh"), SubResource("Resource_7q3fj"), SubResource("Resource_xeehd"), SubResource("Resource_gc0sw"), SubResource("Resource_4yrjw"), SubResource("Resource_iyxpg"), SubResource("Resource_j7b6i"), SubResource("Resource_xupjs"), SubResource("Resource_1e73r"), SubResource("Resource_o77wr"), SubResource("Resource_ph7s5"), SubResource("Resource_cji5n"), SubResource("Resource_ae4ro"), SubResource("Resource_7c2h8"), SubResource("Resource_4rur8"), SubResource("Resource_8ynh7"), SubResource("Resource_ejeae"), SubResource("Resource_12fni"), SubResource("Resource_nq8gq"), SubResource("Resource_ic40g"), SubResource("Resource_dnokc")]
+IgnorePreloadList = PackedStringArray("enemy_goblin", "food_plant_base", "interactable_food_chest_base", "world_entity", "player", "load_level_platform", "interactable_invite_overlay", "interactable_frisbee", "interactable_game_customizer", "interactable_dog_park_hole", "interactable_crown", "interactable_core_dog_podest", "interactable_core_camera", "interactable_character_editor", "interactable_ball", "freefly_camera", "core", "interactable_food_base", "interactable_food_buff_base", "enemy_bat", "gold_statue", "structure_coral_root", "structure_plants", "interactable_gun", "yarn_piece_base")
+LoadOnDemandList = PackedStringArray("interactable_pumpkinball")
+metadata/_custom_type_script = "uid://dhkosp3pp1xp2"

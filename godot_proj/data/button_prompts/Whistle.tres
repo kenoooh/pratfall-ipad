@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ButtonPromptOptions" format=3 uid="uid://f30hvdipwjk2"]
+
+[ext_resource type="Resource" uid="uid://c2kahxh83kva8" path="res://data/localization/localized_strings/Whistle.tres" id="1"]
+[ext_resource type="Script" uid="uid://c4yu275whs2kp" path="res://scripts/ui/hud/ButtonPromptOptions.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+LocalizedDescription = ExtResource("1")
+ActionName = "primary_action"
+metadata/_custom_type_script = "uid://c4yu275whs2kp"

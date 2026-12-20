@@ -1,0 +1,103 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://bdsbkbisbuj64"
+path="res://.godot/imported/vending_machine.glb-0d46a14441690d0573ca6d9a1c9ca157.scn"
+
+[deps]
+
+source_file="res://assets/models/vending_machine.glb"
+dest_files=["res://.godot/imported/vending_machine.glb-0d46a14441690d0573ca6d9a1c9ca157.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="vending_machine2"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=false
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=true
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"animations": {
+"idle": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/vending_machine_idle.res",
+"save_to_file/keep_custom_tracks": true,
+"save_to_file/path": "uid://bmf5xkd7jq4yo",
+"settings/loop_mode": 0,
+"slices/amount": 0
+},
+"pull_cosmetic": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/vending_machine_pull_cosmetic.res",
+"save_to_file/keep_custom_tracks": true,
+"save_to_file/path": "uid://ck5a7828n5nns",
+"settings/loop_mode": 0,
+"slices/amount": 0
+},
+"pull_nomoney": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/vending_machine_pull_nomoney.res",
+"save_to_file/keep_custom_tracks": true,
+"save_to_file/path": "uid://b4wmeamun5hmf",
+"settings/loop_mode": 0,
+"slices/amount": 0
+},
+"pull_price": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/vending_machine_pull_price.res",
+"save_to_file/keep_custom_tracks": true,
+"save_to_file/path": "uid://dbiwcdfxbemmb",
+"settings/loop_mode": 0,
+"slices/amount": 0
+},
+"reset": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/vending_machine_reset.res",
+"save_to_file/keep_custom_tracks": true,
+"save_to_file/path": "uid://dbnhkcpeaytcm",
+"settings/loop_mode": 0,
+"slices/amount": 0
+}
+},
+"materials": {
+"metal_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/metal_material.tres",
+"use_external/path": "uid://bflog68x20kmo"
+},
+"rough_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/rough_material.tres",
+"use_external/path": "uid://v8c0x5pjs864"
+},
+"trans_plastic_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/trans_plastic_material.tres",
+"use_external/path": "uid://b8qetsse1vw0d"
+},
+"vending_machine_label_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/vending_machine_label_material.tres",
+"use_external/path": "uid://brpfatxsdvejj"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

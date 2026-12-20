@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dnxlijfobbwrw"]
+
+[ext_resource type="Texture2D" uid="uid://cjxymhgjwhadg" path="res://assets/models/character/customisations/hat_referee_referee_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bjqv7be7nj1i4" path="res://assets/models/character/customisations/hat_referee_referee_rough.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dtgdva5l0lfnh" path="res://assets/models/character/customisations/hat_referee_referee_norm.png" id="3"]
+
+[resource]
+resource_name = "referee"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3")

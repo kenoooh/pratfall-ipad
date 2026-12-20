@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://jq5y8rnoyyhg"]
+
+[ext_resource type="PackedScene" uid="uid://c2fk8hn7d747y" path="res://assets/models/character/customisations/axes/axe_balloon.glb" id="1"]
+
+[node name="AxeBalloon" type="Node3D" unique_id=711102452]
+
+[node name="axe_balloon" parent="." unique_id=5901021 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.34677726, 0)

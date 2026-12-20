@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://2d5x4qf8mcyq"]
+
+[ext_resource type="PackedScene" uid="uid://c01r60a2hoc1p" path="res://assets/models/character/customisations/axes/axe_standard.tscn" id="1"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+PersistentId = "COSMETIC_DEFAULT_PICKAXE"
+SlotType = 9
+Requirement = null
+IsDefault = true
+MeshScene = ExtResource("1")
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Default Pickaxe"
+LockedInDemo = false
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

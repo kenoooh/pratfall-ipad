@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://dsboxnaungnj6"]
+
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_incbb"]
+offsets = PackedFloat32Array(0.98653847, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_4wwek"]
+gradient = SubResource("Gradient_incbb")
+
+[sub_resource type="Curve" id="Curve_s2v1i"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 8), 0.0, 0.0, 0, 0, Vector2(0.23641524, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_cqaqv"]
+curve = SubResource("Curve_s2v1i")
+
+[sub_resource type="Curve" id="Curve_incbb"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.72401434, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -10.5637245, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_s2v1i"]
+curve = SubResource("Curve_incbb")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_l0te2"]
+direction = Vector3(0, 0, 1)
+spread = 180.0
+initial_velocity_min = 12.0
+initial_velocity_max = 17.0
+damping_min = 10.0
+damping_max = 12.000001
+damping_curve = SubResource("CurveTexture_cqaqv")
+scale_min = 0.099999994
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_s2v1i")
+color = Color(0.96767145, 0.96767133, 0.96767145, 1)
+color_ramp = SubResource("GradientTexture1D_4wwek")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dxhtd"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_no6le"]
+material = SubResource("StandardMaterial3D_dxhtd")
+
+[node name="GPUParticles_Burst2" type="GPUParticles3D" unique_id=2112742449]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+emitting = false
+amount = 32
+one_shot = true
+explosiveness = 0.93
+randomness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_l0te2")
+draw_pass_1 = SubResource("QuadMesh_no6le")

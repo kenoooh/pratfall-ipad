@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://csigeshgsvw48"]
+
+[ext_resource type="Script" uid="uid://bvpq0vsjo6n6h" path="res://scripts/ui/controls/GridToggleUIControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://dnqer8klex178" path="res://assets/icons/interactable_grenade_bouncy.png" id="2"]
+
+[node name="GridToggleUI" type="MarginContainer" unique_id=454347920 node_paths=PackedStringArray("Icon", "ButtonToggle")]
+offset_right = 603.0
+offset_bottom = 128.0
+size_flags_horizontal = 3
+script = ExtResource("1")
+Icon = NodePath("HBoxContainer/MarginContainer/TextureRectIcon")
+ButtonToggle = NodePath("HBoxContainer/CheckButton")
+IconActive = Color(1, 1, 1, 1)
+IconInactive = Color(1, 1, 1, 0.5019608)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=2060082770]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer" unique_id=946490700]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="HBoxContainer/MarginContainer" unique_id=987815508]
+layout_mode = 2
+theme_type_variation = &"options_focus"
+
+[node name="TextureRectIcon" type="TextureRect" parent="HBoxContainer/MarginContainer" unique_id=984026741]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 3
+
+[node name="CheckButton" type="CheckButton" parent="HBoxContainer" unique_id=600842962]
+custom_minimum_size = Vector2(92, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+theme_type_variation = &"checkbutton_gridtoggle"
+toggle_mode = false
+text = "§Item Name"
+
+[connection signal="pressed" from="HBoxContainer/CheckButton" to="." method="OnButtonTogglePressed"]

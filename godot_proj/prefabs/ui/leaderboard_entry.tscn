@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://cukbqiwed8dei"]
+
+[ext_resource type="Script" uid="uid://cen13qipx6b3n" path="res://scripts/ui/leaderboards/LeaderboardEntryUIController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://cgtdcn8qk7xeo" path="res://assets/sprites/skull.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://ct5icvvjm0r6n" path="res://assets/sprites/profile01.svg" id="3"]
+
+[node name="LeaderboardEntry" type="HBoxContainer" unique_id=912413540 node_paths=PackedStringArray("RankLabel", "PlatformIcon", "NameLabel", "GroupSizeLabel", "TimeLabel", "OpenProfileButton")]
+theme_override_constants/separation = 32
+script = ExtResource("1")
+RankLabel = NodePath("RankLabel")
+PlatformIcon = NodePath("PlatformIcon")
+NameLabel = NodePath("NameLabel")
+GroupSizeLabel = NodePath("GroupSizeLabel")
+TimeLabel = NodePath("TimeLabel")
+OpenProfileButton = NodePath("ProfileButton")
+LocalPlayerColor = Color(1, 1, 1, 1)
+OtherPlayerColor = Color(0.03137255, 0.09019608, 0.09803922, 1)
+metadata/_custom_type_script = "uid://cen13qipx6b3n"
+
+[node name="RankLabel" type="Label" parent="." unique_id=1244160893]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list_value"
+text = "$123456"
+
+[node name="PlatformIcon" type="TextureRect" parent="." unique_id=1782706656]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="." unique_id=90447104]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list_value"
+text = "§Gustavo Pepperoni"
+
+[node name="TimeLabel" type="Label" parent="." unique_id=2029518235]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list_value"
+text = "§00:00:00:000"
+
+[node name="GroupSizeLabel" type="Label" parent="." unique_id=463845579]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list_value"
+text = "99"
+
+[node name="ProfileButton" type="Button" parent="." unique_id=440010954]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+icon = ExtResource("3")
+icon_alignment = 1
+
+[connection signal="pressed" from="ProfileButton" to="." method="OnOpenProfileButtonPressed"]

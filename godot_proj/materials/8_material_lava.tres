@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://ckdl2ccbvv32"]
+
+[ext_resource type="Texture2D" uid="uid://bsi0ipdcr2nvi" path="res://assets/textures/lava_01_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://8a5rxyvhtwal" path="res://assets/textures/lava_01_e.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://cu0l2u7vykoqr" path="res://prefabs/interactable_material_chunk_lava.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://cydaci5d1jpx4" path="res://assets/audio/pickaxe/fire_impact_short_a.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://cappt7quhctfy" path="res://assets/audio/pickaxe/fire_impact_short_b.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://s1pam3w3blgl" path="res://assets/audio/pickaxe/fire_impact_short_d.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://dc0xhpq8cdvlg" path="res://assets/audio/pickaxe/fire_impact_short_e.wav" id="7"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="8"]
+[ext_resource type="Texture2D" uid="uid://dpgp33seh357i" path="res://assets/icons/interactable_material_chunk_lava.png" id="9"]
+[ext_resource type="Resource" uid="uid://yypgvu4pqavc" path="res://data/localization/localized_strings/Lava.tres" id="10"]
+[ext_resource type="Texture2D" uid="uid://c0k07hxml8wyp" path="res://assets/textures/lava_01_n.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://q4ynaerpjxq5" path="res://assets/textures/rubber_r.png" id="12"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="13"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="14"]
+
+[sub_resource type="Resource" id="Resource_yliqh"]
+script = ExtResource("8")
+AudioStreams = [ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("14")
+MaterialId = 8
+Name = ExtResource("10")
+Icon = ExtResource("9")
+Bounce = 0.5
+Damage = 5
+HitsNeededToBreak = 2
+HitClip = SubResource("Resource_yliqh")
+DebugColor = Color(0.7015356, 0, 0.06301525, 1)
+MaterialChunkScene = null
+ExtractorChunkScene = ExtResource("3")
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("13")
+ParticleColor = Color(0.8005218, 0.11966544, 0.27968803, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("1")
+AlbedoColor = Color(0.7294118, 0.5764706, 0.8117647, 1)
+AlbedoScale = 0.2
+EmissionColor = Color(0.82561946, 0.045743465, 7.70092e-07, 1)
+EmissionTexture = ExtResource("2")
+EmissionScale = 0.2
+NormalTexture = ExtResource("11")
+NormalScale = 0.2
+RoughnessTexture = ExtResource("12")
+BacklightColor = Color(0.43137255, 0.3647059, 0.47058824, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

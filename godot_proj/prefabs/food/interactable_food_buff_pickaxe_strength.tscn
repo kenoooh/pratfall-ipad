@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://f1citneqf8ch"]
+
+[ext_resource type="PackedScene" uid="uid://chul7u24tu81s" path="res://prefabs/food/interactable_food_buff_base.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://djpcfikuxpxa" path="res://data/localization/localized_strings/Silly Bean.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://sldpxc8dd3wc" path="res://assets/icons/interactable_food_buff_pickaxe_strength.png" id="3"]
+[ext_resource type="Material" uid="uid://fjofb2jjhx6l" path="res://assets/models/jelly_bean_pickaxe_strength_material.tres" id="4"]
+
+[node name="FoofBuffPickaxeStrength" unique_id=139524013 instance=ExtResource("1")]
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1308068775]
+LocalizedInteractableName = ExtResource("2")
+
+[node name="IconComponent" parent="." index="3" unique_id=91891281]
+Icon = ExtResource("3")
+
+[node name="InteractableActivatePlayerBuffComponent" parent="." index="9" unique_id=1863849674]
+Duration = 30
+Buffs = [2]
+
+[node name="jelly_bean" parent="jelly_bean2" parent_id_path=PackedInt32Array(1621299951) index="0" unique_id=552276972]
+surface_material_override/0 = ExtResource("4")
+
+[editable path="jelly_bean2"]

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dayl1ad6kbymx"]
+
+[ext_resource type="Texture2D" uid="uid://dobgh8rioog5q" path="res://assets/textures/soda_can_label.png" id="1"]
+
+[resource]
+resource_name = "soda_can_label"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.49

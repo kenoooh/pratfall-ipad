@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dhf61ceh6ac5w"]
+
+[ext_resource type="Texture2D" uid="uid://3mp8kjtuvbfk" path="res://assets/models/foamgun_glass_rough.png" id="1"]
+
+[resource]
+resource_name = "Glass"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(0.28513795, 0.28513795, 0.28513795, 0.5)
+metallic = 0.2
+metallic_texture = ExtResource("1")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("1")
+roughness_texture_channel = 1

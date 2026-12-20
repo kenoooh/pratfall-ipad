@@ -1,0 +1,17 @@
+[gd_resource type="StyleBoxFlat" format=3 uid="uid://bn7tfcwa3ple5"]
+
+[resource]
+bg_color = Color(1, 1, 1, 0.27450982)
+border_width_left = 8
+border_width_top = 9
+border_width_right = 10
+border_width_bottom = 11
+border_color = Color(1, 1, 1, 0.627451)
+corner_radius_top_left = 64
+corner_radius_top_right = 60
+corner_radius_bottom_right = 56
+corner_radius_bottom_left = 58
+corner_detail = 2
+shadow_color = Color(0, 0, 0, 0.15686275)
+shadow_size = 10
+shadow_offset = Vector2(0, 3)

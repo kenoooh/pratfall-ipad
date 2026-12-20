@@ -1,0 +1,61 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bvj45qkccufr1" path="res://scripts/ui/controls/ListSelectEntryUIControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://pwb2u6lxn06y" path="res://assets/sprites/check.svg" id="2"]
+
+[node name="ListSelectEntryUI" type="MarginContainer" unique_id=318724323 node_paths=PackedStringArray("SelectedMarker", "Title", "Button", "BackgroundRect")]
+custom_minimum_size = Vector2(0, 112)
+offset_right = 1200.0
+offset_bottom = 112.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+focus_mode = 2
+mouse_filter = 0
+script = ExtResource("1")
+SelectedMarker = NodePath("MarginContainer/HBoxContainer/SelectedMarker")
+Title = NodePath("MarginContainer/HBoxContainer/TitleLabel")
+Button = NodePath("Button")
+BackgroundRect = NodePath("Panel")
+
+[node name="Panel" type="Panel" parent="." unique_id=1547172850]
+visible = false
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"options_focus"
+
+[node name="Button" type="Button" parent="." unique_id=721166339]
+layout_mode = 2
+focus_mode = 0
+flat = true
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1981284278]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1292221469]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/HBoxContainer" unique_id=2056947554]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "§Entry"
+vertical_alignment = 1
+
+[node name="SelectedMarker" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=2135230147]
+visible = false
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="pressed" from="Button" to="." method="OnButtonPressedInternal"]

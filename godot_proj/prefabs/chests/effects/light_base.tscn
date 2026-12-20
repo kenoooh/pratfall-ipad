@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cjst1mw43es2u"]
+
+[node name="OmniLight3Da" type="OmniLight3D" unique_id=1057063878]
+light_color = Color(3.465414e-06, 0.60759544, 0.95129615, 1)
+light_energy = 2.0
+omni_range = 2.0

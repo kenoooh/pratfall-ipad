@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://jkmuvn0occ5o"]
+
+[ext_resource type="Texture2D" uid="uid://cqq834du0c1fy" path="res://assets/sprites/circle_filled.svg" id="1"]
+
+[sub_resource type="Curve" id="Curve_sda1e"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 8), 0.0, 0.0, 0, 0, Vector2(0.23641524, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_8maob"]
+curve = SubResource("Curve_sda1e")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_xjdli"]
+direction = Vector3(0, 0, 1)
+spread = 90.0
+initial_velocity_min = 10.0
+initial_velocity_max = 15.0
+damping_min = 5.0
+damping_max = 5.0
+damping_curve = SubResource("CurveTexture_8maob")
+scale_min = 0.099999994
+scale_max = 0.19999999
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8maob"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(1.0462428, 0.43982515, 0.56110877, 1)
+albedo_texture = ExtResource("1")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_a3qou"]
+material = SubResource("StandardMaterial3D_8maob")
+
+[node name="WaterBubbleParticles" type="GPUParticles3D" unique_id=156858592]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+emitting = false
+amount = 64
+lifetime = 2.0
+one_shot = true
+explosiveness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_xjdli")
+draw_pass_1 = SubResource("QuadMesh_a3qou")

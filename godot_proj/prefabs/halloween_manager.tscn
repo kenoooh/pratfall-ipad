@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cxxj0ceb88ta1"]
+
+[ext_resource type="Script" uid="uid://dbuejuy3t48na" path="res://scripts/gameplay/manager/HalloweenManager.cs" id="1"]
+[ext_resource type="AudioStream" uid="uid://b4dpfhxvp5pua" path="res://assets/audio/656643__ienba__game-reward.wav" id="2"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="3"]
+[ext_resource type="Resource" uid="uid://bujub6hegyfse" path="res://data/cosmetics/cosmetic_pickaxe_23_cleaver.tres" id="4"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_3y3ql"]
+script = ExtResource("3")
+AudioStreams = [ExtResource("2")]
+Volume = -5.0
+Is1D = true
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="HalloweenManager" type="Node3D" unique_id=1929652760 node_paths=PackedStringArray("PumpkinBallSpawnPoint")]
+script = ExtResource("1")
+HalloweenHubScenePath = "res://prefabs/halloween_hub.tscn"
+PumpkinBallScenePath = "res://prefabs/interactable_pumpkinball.tscn"
+NightAmbiencePath = "res://assets/audio/ambience/night_ambience.mp3"
+UnlockSound = SubResource("Resource_3y3ql")
+PumpkinHitCosmetic = ExtResource("4")
+PumpkinBallSpawnPoint = NodePath("PumpkinBallSpawn")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1171610364]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="PumpkinBallSpawn" type="Node3D" parent="." unique_id=270076859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.975293, 2.3885915, -5.5878906)

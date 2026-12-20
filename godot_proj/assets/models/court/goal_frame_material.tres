@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dy0xr1ig2i5jw"]
+
+[ext_resource type="Texture2D" uid="uid://78hm2lov7jsw" path="res://assets/textures/cloud_01_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://ds2thbaeh6h01" path="res://assets/textures/coral_02_a.png" id="2"]
+
+[resource]
+resource_name = "goal_frame_material"
+albedo_color = Color(0.61385286, 0.6182319, 0.5922292, 1)
+albedo_texture = ExtResource("1")
+metallic = 0.5
+metallic_specular = 0.42
+roughness = 0.75
+roughness_texture = ExtResource("2")
+uv1_scale = Vector3(1.23, 1.23, 1.23)
+uv1_offset = Vector3(0, 0.105, 0.155)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 6.9644065
+uv1_world_triplanar = true

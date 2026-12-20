@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bad4ckmjhq0qf"]
+
+[ext_resource type="Texture2D" uid="uid://bk8etkvuqtepo" path="res://assets/models/character/customisations/nose04_nose_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dk5olg1iam1ci" path="res://assets/models/character/nose_norm.png" id="2"]
+
+[resource]
+resource_name = "nose"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.886364
+normal_enabled = true
+normal_texture = ExtResource("2")

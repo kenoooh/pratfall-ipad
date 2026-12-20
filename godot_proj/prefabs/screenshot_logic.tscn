@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://caugdnwn4ltkw"]
+
+[ext_resource type="Script" uid="uid://hjr7s48fpo6s" path="res://scripts/gameplay/components/ScreenshotComponent.cs" id="1"]
+
+[node name="ScreenshotComponent" type="Node3D" unique_id=1948501280 node_paths=PackedStringArray("Camera", "PhotoViewport")]
+script = ExtResource("1")
+Camera = NodePath("SubViewport/Camera3D")
+PhotoViewport = NodePath("SubViewport")
+metadata/_custom_type_script = "uid://hjr7s48fpo6s"
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1392781648]
+msaa_3d = 3
+size = Vector2i(1920, 1080)
+render_target_update_mode = 0
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=2007928861]
+current = true

@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cbuwlmwljapyl"]
+
+[ext_resource type="Texture2D" uid="uid://c4f6tp0r1rvnp" path="res://assets/models/dogpark/Treebark01b_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://77ox4ryv1bou" path="res://assets/models/dogpark/tree01_Treebark01_norm.png" id="2"]
+
+[resource]
+resource_name = "Tree_bark01"
+cull_mode = 2
+albedo_color = Color(0.8857155, 0.74320346, 0.6310495, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.917178
+normal_enabled = true
+normal_scale = 1.8
+normal_texture = ExtResource("2")

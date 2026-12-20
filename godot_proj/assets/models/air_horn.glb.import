@@ -1,0 +1,61 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://c12bayn0373go"
+path="res://.godot/imported/air_horn.glb-bbb743b9ea9c75cf8a51bf97d8d7c26d.scn"
+
+[deps]
+
+source_file="res://assets/models/air_horn.glb"
+dest_files=["res://.godot/imported/air_horn.glb-bbb743b9ea9c75cf8a51bf97d8d7c26d.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="air_horn"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"air_horn_label": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/air_horn_label.tres",
+"use_external/path": "uid://bu10q5wnfpuv8"
+},
+"metal_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/metal_material.tres",
+"use_external/path": "uid://bflog68x20kmo"
+},
+"plastic_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/plastic_material.tres",
+"use_external/path": "uid://dmjhsw54ln2tp"
+},
+"unlit_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/unlit_material.tres",
+"use_external/path": "uid://uenialbhocfa"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

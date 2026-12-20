@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://hm4fjdidmxms"]
+
+[sub_resource type="Gradient" id="Gradient_4sx8p"]
+offsets = PackedFloat32Array(0, 0.3573201, 0.6550869, 1)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_bsy8b"]
+gradient = SubResource("Gradient_4sx8p")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_jm8bq"]
+emission_shape_scale = Vector3(8, 8, 8)
+emission_shape = 1
+emission_sphere_radius = 1.0
+direction = Vector3(0, -1, 0)
+initial_velocity_min = 0.01
+initial_velocity_max = 0.04
+gravity = Vector3(0, 0, 0)
+linear_accel_min = -2.2351742e-06
+linear_accel_max = -2.2351742e-06
+scale_min = 0.79999995
+scale_max = 1.4
+color = Color(0.3816627, 0.31838432, 0.22925547, 0.99215686)
+color_ramp = SubResource("GradientTexture1D_bsy8b")
+turbulence_noise_strength = 8.6
+collision_mode = 2
+
+[sub_resource type="Gradient" id="Gradient_lhjfg"]
+offsets = PackedFloat32Array(0.31051344, 0.5770171)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4sx8p"]
+gradient = SubResource("Gradient_lhjfg")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5099715, 0.5156695)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jm8bq"]
+blend_mode = 1
+diffuse_mode = 3
+specular_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = SubResource("GradientTexture2D_4sx8p")
+texture_repeat = false
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_7kurn"]
+material = SubResource("StandardMaterial3D_jm8bq")
+size = Vector2(0.03, 0.03)
+
+[node name="ParticlesFloaties" type="GPUParticles3D" unique_id=144843578]
+amount = 300
+lifetime = 3.0
+preprocess = 3.0
+collision_base_size = 0.0
+process_material = SubResource("ParticleProcessMaterial_jm8bq")
+draw_pass_1 = SubResource("QuadMesh_7kurn")
+
+[node name="GPUParticlesCollisionSphere3D" type="GPUParticlesCollisionSphere3D" parent="." unique_id=1188162785]
+radius = 1.49559

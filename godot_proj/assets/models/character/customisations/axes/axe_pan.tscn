@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b4hescjjoon48"]
+
+[ext_resource type="PackedScene" uid="uid://ct1eyjvexscu3" path="res://assets/models/character/customisations/axes/axe_pan.glb" id="1"]
+
+[node name="AxePan" type="Node3D" unique_id=711102452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.038352698, 0)
+
+[node name="axe_pan2" parent="." unique_id=330661263 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3140137, 0)

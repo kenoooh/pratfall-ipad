@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dmjhsw54ln2tp"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+
+[resource]
+resource_name = "plastic_material"
+albedo_texture = ExtResource("1")
+roughness = 0.24074076
+backlight_enabled = true
+backlight = Color(0.53333336, 0.53333336, 0.53333336, 1)

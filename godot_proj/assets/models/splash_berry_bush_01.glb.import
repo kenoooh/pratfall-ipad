@@ -1,0 +1,51 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://y3aqyjxgmunk"
+path="res://.godot/imported/splash_berry_bush_01.glb-8281db186fcaf7e04c7b12c939f24cde.scn"
+
+[deps]
+
+source_file="res://assets/models/splash_berry_bush_01.glb"
+dest_files=["res://.godot/imported/splash_berry_bush_01.glb-8281db186fcaf7e04c7b12c939f24cde.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="splash_berry_bush_012"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"rough_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/rough_material.tres",
+"use_external/path": "uid://v8c0x5pjs864"
+},
+"splash_berry_leaves_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/splash_berry_leaves_material.tres",
+"use_external/path": "uid://d27y8x8cyl4u"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

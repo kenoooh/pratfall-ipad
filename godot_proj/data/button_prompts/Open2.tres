@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ButtonPromptOptions" format=3 uid="uid://dsw7rncqj3lw0"]
+
+[ext_resource type="Script" uid="uid://ccn8kwyxsifh1" path="res://addons/tdd_shared_code/localization/LocalizedString.cs" id="1"]
+[ext_resource type="Script" uid="uid://c4yu275whs2kp" path="res://scripts/ui/hud/ButtonPromptOptions.cs" id="2"]
+
+[sub_resource type="Resource" id="Resource_tesw1"]
+script = ExtResource("1")
+Value = &"Open"
+metadata/_custom_type_script = "uid://ccn8kwyxsifh1"
+
+[resource]
+script = ExtResource("2")
+LocalizedDescription = SubResource("Resource_tesw1")
+ActionName = "interact"
+metadata/_custom_type_script = "uid://c4yu275whs2kp"

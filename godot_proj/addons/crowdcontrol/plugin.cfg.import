@@ -1,0 +1,14 @@
+[remap]
+
+importer="gdk_packaging.config_file"
+type="Resource"
+uid="uid://8xs603bu4d3h"
+path="res://.godot/imported/plugin.cfg-f2abc1e8bae55e4fa374309343c370d0.res"
+
+[deps]
+
+source_file="res://addons/crowdcontrol/plugin.cfg"
+dest_files=["res://.godot/imported/plugin.cfg-f2abc1e8bae55e4fa374309343c370d0.res"]
+
+[params]
+

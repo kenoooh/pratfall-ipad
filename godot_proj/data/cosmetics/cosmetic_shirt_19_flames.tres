@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://dm8cno0bn5fhu"]
+
+[ext_resource type="Texture2D" uid="uid://djjwkulegyu43" path="res://assets/sprites/achievements/obsessed_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://csxfibce0rbpe" path="res://assets/icons/screenshot_shirt_flames.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://df0xju2b1uck8" path="res://assets/models/character/customisations/shirt_print24_mask.png" id="3"]
+[ext_resource type="Resource" uid="uid://cbflp1xj6oomb" path="res://data/stats/stats_progression_4.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://do3xbkee1jq34" path="res://assets/models/character/customisations/shirt_print24.png" id="5"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="6"]
+
+[resource]
+script = ExtResource("6")
+PersistentId = "COSMETIC_SHIRT_19"
+ForceDisplayId = 19
+SlotType = 8
+Requirement = ExtResource("4")
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("5")
+Icon = ExtResource("2")
+Mask = ExtResource("3")
+Emission = null
+Normal = null
+Name = "Shirt {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

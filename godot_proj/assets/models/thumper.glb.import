@@ -1,0 +1,82 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://crcqthpsh2ivw"
+path="res://.godot/imported/thumper.glb-d53b6596f709d739903e8b007684f107.scn"
+
+[deps]
+
+source_file="res://assets/models/thumper.glb"
+dest_files=["res://.godot/imported/thumper.glb-d53b6596f709d739903e8b007684f107.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="thumper2"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=false
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=true
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"animations": {
+"idle": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/thumper_idle.res",
+"save_to_file/keep_custom_tracks": true,
+"save_to_file/path": "uid://ffnwr0sjpw76",
+"settings/loop_mode": 0,
+"slices/amount": 0
+},
+"reset": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/thumper_reset.res",
+"save_to_file/keep_custom_tracks": true,
+"save_to_file/path": "uid://ct8h5855xwftn",
+"settings/loop_mode": 0,
+"slices/amount": 0
+},
+"thumping": {
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/thumper_thumping.res",
+"save_to_file/keep_custom_tracks": true,
+"save_to_file/path": "uid://cbsr257by78kf",
+"settings/loop_mode": 1,
+"slices/amount": 0
+}
+},
+"materials": {
+"metal_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/metal_material.tres",
+"use_external/path": "uid://bflog68x20kmo"
+},
+"plastic_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/plastic_material.tres",
+"use_external/path": "uid://dmjhsw54ln2tp"
+},
+"rough_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/rough_material.tres",
+"use_external/path": "uid://v8c0x5pjs864"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

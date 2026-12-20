@@ -1,0 +1,445 @@
+[gd_scene format=3 uid="uid://c0xm7yvr1m4n3"]
+
+[ext_resource type="Script" uid="uid://dxqfnwsvajq5x" path="res://scripts/ui/credits/CreditsUIViewController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://ttulfd2wo4n8" path="res://assets/sprites/pratfall_logo_2_crop.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cv8yt21wv0tby" path="res://assets/sprites/pratfall_logo_korean.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://clq18lbdegdxk" path="res://assets/sprites/pratfall_logo_chinese.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="7"]
+[ext_resource type="Resource" uid="uid://bofxcb3mbkvr2" path="res://data/localization/localized_strings/UI Back.tres" id="8"]
+
+[node name="CreditsUI" type="Node" unique_id=961522302 node_paths=PackedStringArray("MainScrollContainer", "ContentRoot", "BackButtonPrompt", "LogoTexture", "ShowGamepadControl", "ShowKeyboardControl", "RootLayer", "RootControl")]
+script = ExtResource("1")
+MainScrollContainer = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer")
+ContentRoot = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer")
+BackButtonPrompt = NodePath("RootCanvasLayer/Root/MarginContainer/ButtonPromptsContainer/Prompt/BackButtonPrompt")
+LogoTexture = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/Logo")
+LogoTextures = {
+"en": ExtResource("2"),
+"ko": ExtResource("3"),
+"zh_Hans": ExtResource("4")
+}
+ShowGamepadControl = NodePath("RootCanvasLayer/Root/MarginContainer/ButtonPromptsContainer/Prompt")
+ShowKeyboardControl = NodePath("RootCanvasLayer/Root/MarginContainer/ButtonPromptsContainer/Button")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+metadata/_custom_type_script = "uid://dxqfnwsvajq5x"
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=550692046]
+layer = 50
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=23123249]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=1210593457]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03137255, 0.09019608, 0.09803922, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1424335262]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1104200810]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1097088465]
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 3
+flip_h = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1520426256]
+custom_minimum_size = Vector2(1100, 0)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=189109295]
+layout_mode = 2
+theme_override_constants/margin_bottom = 64
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer" unique_id=1356237990]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=519114421]
+custom_minimum_size = Vector2(800, 400)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Logo" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1478014929]
+texture_filter = 4
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="ScrollContainer" type="ScrollContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=1073952508]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"scrollcontainer_transparent"
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1887091790]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1952469268]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="QHTitleLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer" unique_id=1757013661]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"richtext_credits_header"
+text = "A Game by Quad Head"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="QHLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer" unique_id=1717522622]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"richtext_credits_text"
+text = "Christiane Ebrecht-Hepke
+Michael Koloch
+Robert Schneider
+Tim Schroeder
+"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=480426756]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ThanksTitleLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=137965158]
+layout_mode = 2
+theme_type_variation = &"richtext_credits_header"
+text = "Special Thanks"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ThanksLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer2" unique_id=2069383729]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"richtext_credits_text"
+text = "Anastasia Shedu
+Nikolai Keilpflug
+Mom and Dad"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1929228146]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TranslationTitleLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer3" unique_id=1847842773]
+layout_mode = 2
+theme_type_variation = &"richtext_credits_header"
+text = "Localization"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TranslationLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer3" unique_id=743080020]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"richtext_credits_text"
+text = "Localization by Riotloc
+
+Localization coordination
+Natalia Nesterova
+Sidonie Ganuchaud
+
+Russian
+Editor: Mike Kalinchenkov
+Translators: Daria Shapiro
+
+Simplified Chinese
+Editor: Albert Wei
+Translators: Yu Duan
+
+Traditional Chinese
+Editor: Cynthia Lin
+Translator: Crystal Dawn
+
+Korean
+Editor: Hyang Jung
+Translators: Yooshin Yang
+
+Japanese
+Editor: Masakazu Ohshiro
+Translators: Masaru Funahashi
+
+Spanish
+Team Lead: Ramón Méndez
+Editor: Curri Barceló
+Translator: Cristina Rubiols Aguña
+
+Spanish (Latin America)
+Adaptation: Juan Ignacio Luque
+
+French
+Editor: Violaine Sauze
+Translator: Jonathan Pierre
+
+Polish
+Editor: Krzysztof Karabin
+Translator: Mariusz Jagodziński
+
+Turkish
+Editor: Umut Dönmezoğlu, Onur Küçük
+Translator: Hilal Uyanık
+
+Additional Localization
+
+Brazilian Portuguese
+Translator: Maria Julia Comparin
+
+Dutch
+Translator: Robin Dw (Duckobread)"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1655376627]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="PlaytesterTitleLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer4" unique_id=1727299206]
+layout_mode = 2
+theme_type_variation = &"richtext_credits_header"
+text = "Playtester / QA"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlaytesterLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer4" unique_id=1499289232]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"richtext_credits_text"
+text = "Barbara Sedderz
+Karo & Tim
+Kat
+Luca
+Ria Delva
+Timo
+
+MomTech:
+Austin Horenkamp
+The Moogle
+Avenagaliene"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=2115565126]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="PlaytesterTitleLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer6" unique_id=1052688491]
+layout_mode = 2
+theme_type_variation = &"richtext_credits_header"
+text = "Music"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlaytesterLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer6" unique_id=786999629]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"richtext_credits_text"
+text = "\"Quirky Dog\"
+by Kevin MacLeod
+
+\"Hidden Agenda\"
+by Kevin MacLeod
+
+\"Intuit256\"
+by Kevin MacLeod
+
+\"Holiday Weasel\"
+by Kevin MacLeod
+
+\"Silly Fun\"
+by Kevin MacLeod
+
+www.incompetech.com
+
+
+\"Crystal Caverns\" 
+by Darren Curtis
+
+www.darrencurtismusic.com
+
+Creative Commons CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+
+\"Spook2\"
+by PeriTune
+
+www.peritune.com
+
+Creative Commons CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+
+Music promoted by www.chosic.com"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=994059880]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="LicensesTitleLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer5" unique_id=1574140234]
+layout_mode = 2
+theme_type_variation = &"richtext_credits_header"
+text = "Licenses"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LicensesLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/VBoxContainer5" unique_id=1736355672]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"richtext_credits_text"
+text = "Assets by Kenney.nl https://kenney.nl
+
+Additional sound effects sourced from Freesound.org
+
+Placeholder icons made by 
+Delapouite
+Lorc
+Felbrigg
+sbed
+Skoll
+rihlsul
+Available on https://game-icons.net
+
+Fonts
+Winky Rough by Typofactur - licensed under the SIL Open Font License 1.1
+Noto Sans by Google - licensed under the SIL Open Font License 1.1
+
+This game uses Godot Engine, available under the following license:
+
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the \"Software\"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE."
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BottomSpacer" type="Control" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=2084409913]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1557561076]
+layout_mode = 2
+texture = ExtResource("6")
+expand_mode = 3
+flip_h = true
+flip_v = true
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=44461541]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=1183402482]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_behavior_recursive = 1
+
+[node name="ButtonPromptsContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=144706523]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="Button" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/ButtonPromptsContainer" unique_id=1068726521]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="Back" type="Button" parent="RootCanvasLayer/Root/MarginContainer/ButtonPromptsContainer/Button" unique_id=614139385]
+custom_minimum_size = Vector2(250, 128)
+layout_mode = 2
+focus_mode = 1
+mouse_behavior_recursive = 2
+text = "Back"
+
+[node name="Prompt" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/ButtonPromptsContainer" unique_id=1340031011]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="BackButtonPrompt" parent="RootCanvasLayer/Root/MarginContainer/ButtonPromptsContainer/Prompt" unique_id=1422320100 instance=ExtResource("7")]
+layout_mode = 2
+ActionName = "ui_cancel"
+Description = "Back"
+LocalizedDescription = ExtResource("8")
+
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/ButtonPromptsContainer/Button/Back" to="." method="CloseCreditsUI"]

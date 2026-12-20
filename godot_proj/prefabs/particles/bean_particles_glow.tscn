@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bie52dlgoevk6"]
+
+[ext_resource type="PackedScene" uid="uid://dx7ophtbm8ms2" path="res://prefabs/particles/bean_particles_base.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cnhyqj2abbm26" path="res://assets/textures/bean_particle.png" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4lvtr"]
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9137255, 0.36078432, 0.29411766, 1)
+albedo_texture = ExtResource("2")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_1gg4t"]
+material = SubResource("StandardMaterial3D_4lvtr")
+size = Vector2(0.3, 0.3)
+
+[node name="BeanParticlesGlow" unique_id=1265987914 instance=ExtResource("1")]
+draw_pass_1 = SubResource("QuadMesh_1gg4t")

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://rv18knynjuta"]
+
+[ext_resource type="Texture2D" uid="uid://l3xp6eanosr6" path="res://assets/sprites/achievements/underdog_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://crj5jlt7xwgt5" path="res://assets/icons/axe_balloon.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://jq5y8rnoyyhg" path="res://assets/models/character/customisations/axes/axe_balloon.tscn" id="3"]
+[ext_resource type="Resource" uid="uid://b8wjvv8d43211" path="res://data/stats/stats_finish_game.tres" id="4"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="5"]
+
+[resource]
+script = ExtResource("5")
+PersistentId = "COSMETIC_PICKAXE_BALLOON"
+ForceDisplayId = 2
+SlotType = 9
+Requirement = ExtResource("4")
+MeshScene = ExtResource("3")
+Texture = null
+Icon = ExtResource("2")
+Mask = null
+Emission = null
+Normal = null
+Name = "Pickaxe {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

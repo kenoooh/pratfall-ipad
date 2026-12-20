@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://v6owpuqov1lq"]
+
+[ext_resource type="PackedScene" uid="uid://c7sbp27vldtmk" path="res://assets/models/character/customisations/axes/axe_scifi.glb" id="1"]
+
+[node name="AxeScifi" type="Node3D" unique_id=711102452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03458196, 0)
+
+[node name="axe_scifi2" parent="." unique_id=1446239995 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0.2149196, 0)

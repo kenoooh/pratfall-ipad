@@ -1,0 +1,174 @@
+[gd_scene format=3 uid="uid://by7h46u2d1sk3"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://byid7njxt51jh" path="res://data/localization/localized_strings/Silly Beans Pack.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bxl8crj7v6uy5" path="res://data/localization/localized_strings/Open2.tres" id="5"]
+[ext_resource type="Script" uid="uid://c4yu275whs2kp" path="res://scripts/ui/hud/ButtonPromptOptions.cs" id="6"]
+[ext_resource type="AudioStream" uid="uid://dlbffl3b2fn0" path="res://assets/audio/items/open_package_01.wav" id="7"]
+[ext_resource type="AudioStream" uid="uid://csur2hfdonxvi" path="res://assets/audio/items/open_package_02.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://ckidiahti55a" path="res://assets/audio/items/open_package_03.wav" id="9"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="10"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://d3ho112hjoovo" path="res://scripts/gameplay/interaction/interactables/InteractableTreasureChestComponent.cs" id="13"]
+[ext_resource type="Resource" uid="uid://e8bijlplh456" path="res://prefabs/chests/drop_pool_food_rare.tres" id="14"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="15"]
+[ext_resource type="Script" uid="uid://cepsup7w64kno" path="res://scripts/gameplay/components/PickaxeHittableComponent.cs" id="16"]
+[ext_resource type="PackedScene" uid="uid://b8b8bn4533nwo" path="res://prefabs/particles/fuse_sparks.tscn" id="17"]
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="18"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="19"]
+[ext_resource type="PackedScene" uid="uid://bjkqhvt0m3xe1" path="res://assets/models/jelly_bean_package.glb" id="20"]
+[ext_resource type="Script" uid="uid://cklfglkyd4l23" path="res://scripts/gameplay/components/ChunkPhysicsObjectComponent.cs" id="21"]
+
+[sub_resource type="Resource" id="Resource_v423v"]
+script = ExtResource("6")
+LocalizedDescription = ExtResource("5")
+ActionName = "interact"
+metadata/_custom_type_script = "uid://c4yu275whs2kp"
+
+[sub_resource type="Resource" id="Resource_q4ksm"]
+script = ExtResource("10")
+AudioStreams = [ExtResource("7"), ExtResource("8"), ExtResource("9")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_jjo44"]
+points = PackedVector3Array(-0.25457978, -0.27505496, -0.19263014, -0.25457978, -0.27505496, 0.19263011, -0.25457978, -0.12222743, -0.19263014, 0.25724357, -0.27505496, -0.19263014, 0.25724357, -0.27505496, 0.19263011, -0.25457978, -0.12222743, 0.19263011, 0.25724357, -0.12222743, -0.19263014, -0.25457978, 0.18034953, -0.123203345, 0.25724357, -0.12222743, 0.19263011, -0.25457978, 0.18034953, 0.12316561, 0.25724357, 0.18034953, -0.123203345, -0.25457978, 0.5110911, -1.4901161e-08, 0.25724357, 0.18034953, 0.12316561, 0.25724357, 0.5110911, -1.4901161e-08)
+
+[sub_resource type="Curve" id="Curve_o8jdi"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -346.37222), 0.0, 0.0, 0, 0, Vector2(1, 360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_enyoa"]
+curve = SubResource("Curve_o8jdi")
+
+[sub_resource type="Gradient" id="Gradient_ns0xv"]
+colors = PackedColorArray(0.5864862, 0.30299369, 0.34521818, 1, 1, 0.91550314, 0.69763833, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_evos7"]
+gradient = SubResource("Gradient_ns0xv")
+
+[sub_resource type="Curve" id="Curve_d7fhl"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.17566574, 0, 0, Vector2(0.29120883, 1.5399224), 0.07533063, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_bc70j"]
+curve = SubResource("Curve_d7fhl")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_cgn8s"]
+angle_min = -9.9999895
+angle_max = 10.0000105
+angle_curve = SubResource("CurveTexture_enyoa")
+direction = Vector3(0, 0, 0)
+spread = 180.0
+initial_velocity_min = 1.0
+initial_velocity_max = 1.5
+gravity = Vector3(0, 0, 0)
+damping_min = 2.0
+damping_max = 2.2
+damping_curve = SubResource("CurveTexture_bc70j")
+scale_min = 0.04
+scale_max = 0.06
+scale_over_velocity_max = 673.14
+color = Color(0.95083266, 0.9097262, 0.8157265, 1)
+color_initial_ramp = SubResource("GradientTexture1D_evos7")
+anim_offset_max = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o8jdi"]
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1.8247963, 1.8247963, 1.8247963, 1)
+albedo_texture = ExtResource("18")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_ns0xv"]
+material = SubResource("StandardMaterial3D_o8jdi")
+
+[node name="InteractableFoodChestRare" type="RigidBody3D" unique_id=1469011810]
+collision_layer = 9
+collision_mask = 45
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1480290919]
+script = ExtResource("2")
+
+[node name="OpenInteractableComponent" type="Node3D" parent="." unique_id=1215483280 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+LocalizedInteractableName = ExtResource("4")
+EnsureInteractionOnlyOnce = true
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = SubResource("Resource_v423v")
+InteractSound = SubResource("Resource_q4ksm")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="OpenInteractableComponent" unique_id=1280137883]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="OpenInteractableComponent/Area3D" unique_id=1099182724]
+shape = SubResource("ConvexPolygonShape3D_jjo44")
+
+[node name="Node3D" type="Node3D" parent="OpenInteractableComponent" unique_id=421610591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.351415, 0)
+
+[node name="SocketTransform" type="Node3D" parent="OpenInteractableComponent/Node3D" unique_id=1149763080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.21695e-09, 0.328063, -0.098563)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=893424960]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=576302231]
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="InteractableTreasureChestComponent" type="Node" parent="." unique_id=1723186424 node_paths=PackedStringArray("OpenChestInteractable", "OpenParticles")]
+script = ExtResource("13")
+OpenChestInteractable = NodePath("../OpenInteractableComponent")
+DropPool = ExtResource("14")
+OpenParticles = NodePath("../OpeningParticleEffect")
+DisableSettings = 32
+metadata/_custom_type_script = "uid://d3ho112hjoovo"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=1176229972]
+script = ExtResource("15")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="PickaxeHittableComponent" type="Node" parent="." unique_id=2142288870]
+script = ExtResource("16")
+metadata/_custom_type_script = "uid://cepsup7w64kno"
+
+[node name="OpeningParticleEffect" parent="." unique_id=887059176 instance=ExtResource("17")]
+emitting = false
+amount = 8
+lifetime = 0.54
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_cgn8s")
+draw_pass_1 = SubResource("QuadMesh_ns0xv")
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=727497862]
+script = ExtResource("19")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[node name="jelly_bean_package2" parent="." unique_id=1506162544 instance=ExtResource("20")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1857855141]
+shape = SubResource("ConvexPolygonShape3D_jjo44")
+
+[node name="ChunkPhysicsObjectComponent" type="Node3D" parent="." unique_id=1229049748]
+script = ExtResource("21")
+metadata/_custom_type_script = "uid://cklfglkyd4l23"
+
+[editable path="jelly_bean_package2"]

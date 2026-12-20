@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bid6beiec3sxb"]
+
+[ext_resource type="Texture2D" uid="uid://67330fexld0e" path="res://assets/textures/mint_leaves_01.png" id="1"]
+
+[resource]
+resource_name = "mint_leaves_material"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(0.1265856, 0.3459121, 0.26957548, 1)
+albedo_texture = ExtResource("1")
+backlight_enabled = true
+backlight = Color(0.3515629, 0.3515629, 0.35156286, 1)

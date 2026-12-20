@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://yxnm1vmxxs35"]
+
+[ext_resource type="Texture2D" uid="uid://dn6x2ghn4klby" path="res://assets/models/dogpark/Bush01_leaf_alpha02.png" id="1"]
+
+[resource]
+resource_name = "Leaves2"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0.52227175, 0.7675836, 0.45718658, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.5

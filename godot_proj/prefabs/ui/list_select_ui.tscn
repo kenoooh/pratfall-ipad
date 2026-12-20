@@ -1,0 +1,119 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://uuwav4wa58j6" path="res://scripts/ui/dialog/ListSelectUIViewController.cs" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/ui_controls/list_select_entry_ui.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://d2po3i30bnfli" path="res://assets/sprites/ui_border_end_center.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="5"]
+
+[node name="ListSelectUI" type="Node" unique_id=112402720 node_paths=PackedStringArray("TitleLabel", "ScrollContainer", "ListControl", "CloseButton", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+TitleLabel = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/Label")
+ScrollContainer = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/ScrollContainer")
+ListControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/ScrollContainer/VBoxContainer")
+CloseButton = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/CloseButton")
+EntryPrefab = ExtResource("2")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/CloseButton")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1597510445]
+layer = 20
+
+[node name="Root" type="MarginContainer" parent="RootCanvasLayer" unique_id=1605793517]
+texture_filter = 4
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=2115687660]
+layout_mode = 2
+color = Color(0.043137256, 0.09411765, 0.10980392, 0.5019608)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=401205440]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1736436867]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="TextureRect3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1338711661]
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 3
+flip_h = true
+flip_v = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1206082084]
+layout_mode = 2
+theme_override_constants/margin_top = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=314255197]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer" unique_id=540614775]
+layout_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=629921392]
+layout_mode = 2
+texture = ExtResource("4")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=707479034]
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 180
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer" unique_id=1160568461]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=1355250448]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "§Title"
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=1144499021]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="ScrollContainer" type="ScrollContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1409354450]
+custom_minimum_size = Vector2(1300, 1300)
+layout_mode = 2
+follow_focus = true
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/ScrollContainer" unique_id=1083073676]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseButton" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=1873056887]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Close"
+
+[node name="TextureRect4" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1842980669]
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 3
+flip_h = true
+
+[node name="ColorRect3" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1396691316]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/CloseButton" to="." method="Hide"]

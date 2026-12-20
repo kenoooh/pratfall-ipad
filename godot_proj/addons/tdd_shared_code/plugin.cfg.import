@@ -1,0 +1,14 @@
+[remap]
+
+importer="gdk_packaging.config_file"
+type="Resource"
+uid="uid://dye7sd2om65ht"
+path="res://.godot/imported/plugin.cfg-2ecf49fa27fd89ac38dc0e2c683d8c94.res"
+
+[deps]
+
+source_file="res://addons/tdd_shared_code/plugin.cfg"
+dest_files=["res://.godot/imported/plugin.cfg-2ecf49fa27fd89ac38dc0e2c683d8c94.res"]
+
+[params]
+

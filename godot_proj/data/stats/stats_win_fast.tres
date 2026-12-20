@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://3cle8tus4ii5"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Resource" uid="uid://ck05xjtovnidi" path="res://data/gameplay_tags/stats_gameplay_win.tres" id="2"]
+[ext_resource type="Script" uid="uid://b5fujtt2ggl4m" path="res://scripts/stats/StatsRuntimeBehavior_TimeUntilWin.cs" id="3"]
+[ext_resource type="Texture2D" uid="uid://b03fkijjkjqu2" path="res://assets/sprites/achievements/Zoomies.png" id="4"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_8lvil"]
+script = ExtResource("1")
+SteamAchievementId = "WIN_FAST"
+Ps5TrophyId = 22
+GdkAchievementId = "22"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_ogll0"]
+script = ExtResource("3")
+MaxSecondsUntilWin = 3600.0
+EventTag = ExtResource("2")
+ToDisqualify = []
+IsSpecificEntity = false
+metadata/_custom_type_script = "uid://b5fujtt2ggl4m"
+
+[resource]
+script = ExtResource("5")
+PersistentId = "ID_STATS_WIN_FAST"
+Name = "Zoomies"
+Description = "Finish the game within 1 hour"
+Icon = ExtResource("4")
+BehaviorType = SubResource("Resource_ogll0")
+Achievement = SubResource("Resource_8lvil")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

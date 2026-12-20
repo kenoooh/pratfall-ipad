@@ -1,0 +1,261 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://baqrxpd72jb7r" path="res://scripts/ui/touch/TouchLayoutEditor.cs" id="1"]
+[ext_resource type="StyleBox" uid="uid://beymp1u77tqks" path="res://data/themes/panel_darkbox.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://dj7g2meb0pr56" path="res://prefabs/ui_controls/slider_ui.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://c5o2akb8dqjm5" path="res://prefabs/ui_controls/toggle_ui.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://tekdanl6n01h" path="res://assets/sprites/ui_arrow_l.svg" id="6"]
+
+[node name="TouchLayoutEditorUI" type="Node" unique_id=1133025661 node_paths=PackedStringArray("PanelColumn", "Panel", "Content", "SelectedLabel", "ScaleSlider", "OpacitySlider", "HideToggle", "ActionOption", "AddButton", "RemoveButton", "CancelButton", "ResetButton", "ConfirmButton", "NudgeLeftButton", "NudgeRightButton", "NudgeUpButton", "NudgeDownButton", "CollapseButton", "CollapseIcon", "SelectionFrame", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+PanelColumn = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn")
+Panel = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel")
+Content = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content")
+SelectedLabel = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/SelectedLabel")
+ScaleSlider = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values/ScaleSlider")
+OpacitySlider = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values/OpacitySlider")
+HideToggle = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values/HideToggle")
+ActionOption = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values/ActionOption")
+AddButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values/CustomButtonActions/AddButton")
+RemoveButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values/CustomButtonActions/RemoveButton")
+CancelButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Actions/CancelButton")
+ResetButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Actions/ResetButton")
+ConfirmButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Actions/ConfirmButton")
+NudgeLeftButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge/LeftButton")
+NudgeRightButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge/RightButton")
+NudgeUpButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge/UpButton")
+NudgeDownButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge/DownButton")
+CollapseButton = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/CollapseButton")
+CollapseIcon = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/CollapseButton/Icon")
+SelectionFrame = NodePath("RootCanvasLayer/Root/SelectionFrame")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Actions/ConfirmButton")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=662926228]
+layer = 100001
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=1284940758]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="SelectionFrame" type="ReferenceRect" parent="RootCanvasLayer/Root" unique_id=743725703]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.2, 1)
+border_width = 6.0
+editor_only = false
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=565265696]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 48
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 48
+theme_override_constants/margin_bottom = 48
+
+[node name="PanelColumn" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=984846458]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="Panel" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn" unique_id=660015264]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = ExtResource("2")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel" unique_id=1468468982]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Actions" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer" unique_id=1183644624]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="CancelButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Actions" unique_id=742515748]
+custom_minimum_size = Vector2(440, 112)
+layout_mode = 2
+text = "Cancel"
+
+[node name="ResetButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Actions" unique_id=794702681]
+custom_minimum_size = Vector2(440, 112)
+layout_mode = 2
+text = "Reset Layout"
+
+[node name="ConfirmButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Actions" unique_id=843077007]
+custom_minimum_size = Vector2(440, 112)
+layout_mode = 2
+text = "Confirm"
+
+[node name="SelectedLabel" type="Label" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer" unique_id=1594519113]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "§Jump"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Content" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer" unique_id=907361302]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Values" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content" unique_id=112353825]
+custom_minimum_size = Vector2(1100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ScaleSlider" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values" unique_id=843294370 instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="OpacitySlider" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values" unique_id=1716238288 instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="HideToggle" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values" unique_id=1094181760 instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="ActionOption" type="OptionButton" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values"]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+text = "Action"
+
+[node name="CustomButtonActions" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="AddButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values/CustomButtonActions"]
+custom_minimum_size = Vector2(320, 96)
+layout_mode = 2
+text = "Add Button"
+
+[node name="RemoveButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Values/CustomButtonActions"]
+custom_minimum_size = Vector2(320, 96)
+layout_mode = 2
+text = "Remove Button"
+
+[node name="Nudge" type="GridContainer" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content" unique_id=1811836007]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 3
+
+[node name="Empty1" type="Control" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge" unique_id=1577184732]
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="UpButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge" unique_id=1099206055]
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+
+[node name="Icon" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge/UpButton" unique_id=730400982]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.5707964
+pivot_offset_ratio = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Empty2" type="Control" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge" unique_id=1916617041]
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="LeftButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge" unique_id=1898960182]
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("6")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Empty3" type="Control" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge" unique_id=1944344137]
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="RightButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge" unique_id=663880911]
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("5")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Empty4" type="Control" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge" unique_id=615247778]
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DownButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge" unique_id=219101815]
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+theme_type_variation = &"button_icon_only"
+
+[node name="Icon" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/Panel/VBoxContainer/Content/Nudge/DownButton" unique_id=1821356371]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 1.5707964
+pivot_offset_ratio = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CollapseButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn" unique_id=1202451056]
+custom_minimum_size = Vector2(200, 72)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"button_icon_only"
+
+[node name="Icon" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/PanelColumn/CollapseButton" unique_id=1127369455]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = 4.0
+offset_right = -64.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.5707964
+pivot_offset_ratio = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5

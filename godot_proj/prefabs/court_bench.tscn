@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bv5ahcjxi3q0d"]
+
+[ext_resource type="PackedScene" uid="uid://cmblo2ysbppib" path="res://assets/models/court/court_bench.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w4n2d"]
+size = Vector3(2.203125, 0.10140991, 0.55371094)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_o2edt"]
+height = 0.4583435
+radius = 0.036132813
+
+[node name="CourtBench" type="StaticBody3D" unique_id=479158045]
+
+[node name="court_bench" parent="." unique_id=673068380 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1023275154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46768078, 0)
+shape = SubResource("BoxShape3D_w4n2d")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1297899855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0718786, 0.22444153, 0.3200407)
+shape = SubResource("CylinderShape3D_o2edt")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=180593216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0733234, 0.22444153, 0.3200407)
+shape = SubResource("CylinderShape3D_o2edt")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=776437949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0718786, 0.22444153, -0.31790137)
+shape = SubResource("CylinderShape3D_o2edt")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=1268171930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0733234, 0.22444153, -0.31790137)
+shape = SubResource("CylinderShape3D_o2edt")

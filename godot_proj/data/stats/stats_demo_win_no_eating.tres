@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://cmr2nkdceq3ai"]
+
+[ext_resource type="Resource" uid="uid://b8jgdwxrxfrjl" path="res://data/gameplay_tags/demo_win.tres" id="1"]
+[ext_resource type="Resource" uid="uid://cf2tvrcmkh16f" path="res://data/stats/stats_tmp_any_player_ate.tres" id="2"]
+[ext_resource type="Script" uid="uid://cvi7eopaj2gu1" path="res://scripts/stats/StatsRuntimeBehavior_DemoBoolProgression.cs" id="3"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="4"]
+
+[sub_resource type="Resource" id="Resource_4fx7n"]
+script = ExtResource("3")
+EventTag = ExtResource("1")
+ToDisqualify = [ExtResource("2")]
+IsSpecificEntity = false
+metadata/_custom_type_script = "uid://cvi7eopaj2gu1"
+
+[resource]
+script = ExtResource("4")
+PersistentId = "ID_STATS_DEMO_WIN_NO_EATING"
+Name = "Complete the demo without eating anything"
+Description = "Complete the demo without eating anything"
+Icon = null
+BehaviorType = SubResource("Resource_4fx7n")
+CanUnlockInDemo = true
+Achievement = null
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://bnc5v8yfhmvgn"]
+
+[ext_resource type="PackedScene" uid="uid://bfe41o5tqrq65" path="res://prefabs/interactable_grenade_base.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://bd1rknhy0fjtm" path="res://data/localization/localized_strings/Pocket Bubble.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://dxrsp541hdm1j" path="res://assets/icons/interactable_grenade_bubble.png" id="3"]
+[ext_resource type="Script" uid="uid://jmpagadpx55y" path="res://scripts/gameplay/components/LightBlinkComponent.cs" id="4"]
+[ext_resource type="AudioStream" uid="uid://dp46svs6qhwak" path="res://assets/audio/items/beep_soft.wav" id="5"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="6"]
+[ext_resource type="Script" uid="uid://bhim8ygxivgnn" path="res://scripts/gameplay/components/InteractableSpinComponent.cs" id="7"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="8"]
+[ext_resource type="Script" uid="uid://crur3rwxp0nbp" path="res://scripts/gameplay/interaction/interactables/InteractableBubbleBombComponent.cs" id="9"]
+[ext_resource type="PackedScene" uid="uid://cnltnjj22b2tq" path="res://prefabs/procedural/structure_water_bubble_big.tscn" id="10"]
+[ext_resource type="AudioStream" uid="uid://dtf3k0cn51qbx" path="res://assets/audio/items/bubble_bomb_grow.wav" id="11"]
+[ext_resource type="PackedScene" uid="uid://dn6t4fd8ptkgo" path="res://assets/models/bubble_bomb.glb" id="12"]
+[ext_resource type="Material" uid="uid://bxsyuc7hxdpfs" path="res://assets/models/bubble_bomb_water_material.tres" id="13"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ly4qn"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_edf1p"]
+radius = 0.15830304
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6ukoo"]
+size = Vector3(0.37304688, 0.091552734, 0.059570313)
+
+[sub_resource type="Curve" id="Curve_knu18"]
+_data = [Vector2(0, 0), 0.0, 9.46846, 0, 0, Vector2(0.20204084, 1), 0.0, 0.0, 0, 0, Vector2(0.494898, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Resource" id="Resource_xvvtk"]
+script = ExtResource("6")
+AudioStreams = [ExtResource("5")]
+UnitSize = 8.0
+Volume = -1.0
+PitchRange = Vector2(1.8, 1.8)
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_qyaja"]
+script = ExtResource("8")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_u3e36"]
+script = ExtResource("6")
+AudioStreams = [ExtResource("11")]
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="PocketBubble" unique_id=595711779 instance=ExtResource("1")]
+mass = 3.0
+physics_material_override = SubResource("PhysicsMaterial_ly4qn")
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1025293333]
+LocalizedInteractableName = ExtResource("2")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(78338050) index="0" unique_id=38716952]
+shape = SubResource("SphereShape3D_edf1p")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(78338050) index="1" unique_id=1102654649]
+shape = SubResource("BoxShape3D_6ukoo")
+
+[node name="SocketTransform" parent="InteractableComponent/Node3D" parent_id_path=PackedInt32Array(1749410437) index="0" unique_id=987574801]
+transform = Transform3D(0.0805961, 0.06878751, -0.99437034, 0.85247153, 0.5122165, 0.10452845, 0.5165233, -0.85609704, -0.017356744, 0.032, -0.088, -0.021)
+
+[node name="IconComponent" parent="." index="3" unique_id=1041615204]
+Icon = ExtResource("3")
+
+[node name="ExplosionComponent" parent="." index="8" unique_id=221414003]
+DetonationRadius = 0.0
+DetonationDamage = 0.0
+
+[node name="LightBlinkComponent" type="Node" parent="." index="10" unique_id=1388219839 node_paths=PackedStringArray("Light")]
+script = ExtResource("4")
+Light = NodePath("../OmniLight3D")
+BlinkInterval = 0.18
+BlinkCurve = SubResource("Curve_knu18")
+Enabled = false
+IntervalDecreasePerSecond = 0.1
+BeepSound = SubResource("Resource_xvvtk")
+metadata/_custom_type_script = "uid://jmpagadpx55y"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="11" unique_id=1521305925]
+transform = Transform3D(0.9130347, 0.3996392, 0.08158534, -0.40774092, 0.88901633, 0.20832033, 0.010722269, -0.22346938, 0.974652, -0.0003549531, 0.00045491755, 0.1787901)
+visible = false
+light_color = Color(9.62615e-08, 0.42900166, 0.6386001, 1)
+light_energy = 1.5
+light_size = 0.073
+omni_range = 1.0
+
+[node name="InteractableSpinComponent" type="Node" parent="." index="12" unique_id=146177337 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("7")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+SpinVelocity = Vector3(5, 5, 5)
+Randomize = 3.0
+SpinActivation = SubResource("Resource_qyaja")
+metadata/_custom_type_script = "uid://bhim8ygxivgnn"
+
+[node name="InteractableBubbleBombComponent" type="Node" parent="." index="14" unique_id=2046290227]
+script = ExtResource("9")
+BubbleScene = ExtResource("10")
+ExplosionClip = SubResource("Resource_u3e36")
+
+[node name="bubble_bomb2" parent="." index="16" unique_id=1904918366 instance=ExtResource("12")]
+
+[node name="bubble_bomb" parent="bubble_bomb2" index="0" unique_id=74825752]
+surface_material_override/1 = ExtResource("13")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="17" unique_id=685923888]
+shape = SubResource("SphereShape3D_edf1p")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." index="18" unique_id=400953291]
+shape = SubResource("BoxShape3D_6ukoo")
+
+[editable path="bubble_bomb2"]

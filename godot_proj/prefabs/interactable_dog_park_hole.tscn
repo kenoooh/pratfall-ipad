@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://coong1pvtwe58"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://bo1n0qkfaxs4t" path="res://data/localization/localized_strings/loc_interactable_dog_park_hole.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dkc11osop2y5o" path="res://data/button_prompts/Open.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://1uhsoh587koc" path="res://assets/models/dog_hole.glb" id="6"]
+[ext_resource type="PackedScene" uid="uid://b4bp5y6x632sk" path="res://assets/models/dog_hole_closed.glb" id="7"]
+[ext_resource type="Script" uid="uid://dttdh0nl7xujb" path="res://scripts/gameplay/components/HudMarkerComponent.cs" id="8"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="9"]
+[ext_resource type="Texture2D" uid="uid://cxphc4f6u5afq" path="res://assets/sprites/marker_dog.svg" id="10"]
+[ext_resource type="Script" uid="uid://cph5po5tvr4mi" path="res://scripts/gameplay/interaction/interactables/InteractableDogHoleComponent.cs" id="11"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4153d"]
+radius = 0.9914168
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_rg6s4"]
+points = PackedVector3Array(-0.038775146, -0.071027055, -0.7166999, -0.201163, -0.071027055, -0.6844903, -0.058582067, 0.22159962, -0.62074494, 0.15958565, -0.071027055, -0.6971585, -0.17261767, 0.2476245, -0.5793711, -0.37316304, -0.071027055, -0.6133327, -0.055086732, 0.29871744, -0.5641423, 0.127545, 0.17693636, -0.6107721, 0.33231395, 0.17716599, -0.5098307, 0.36581093, -0.071027055, -0.58947873, -0.15994704, 0.3032335, -0.5343585, -0.31024686, 0.24754794, -0.5193993, -0.51079226, -0.071027055, -0.4819337, -0.05100882, 0.31995833, -0.50026214, 0.30056447, 0.256427, -0.46320093, 0.11574823, 0.25719243, -0.5458138, 0.4534858, 0.16047946, -0.39568207, 0.48945874, -0.071027055, -0.46104464, -0.14742208, 0.31789166, -0.48476383, -0.28242975, 0.3032335, -0.4793731, -0.25694287, 0.31789166, -0.43732542, -0.42719525, 0.2112662, -0.42223138, -0.39049414, 0.28072965, -0.39298669, -0.63240105, -0.071027055, -0.33638406, 0.46571952, 0.25635046, 0.14514273, 0.48902184, 0.25635046, -0.031134069, 0.262407, 0.2711234, -0.40376815, 0.5784444, 0.2365639, -0.033290386, 0.5322767, 0.22971325, -0.1789748, 0.41896933, 0.22929226, -0.35983372, 0.5864546, 0.14895962, -0.18517411, 0.56737584, -0.071027055, -0.3220986, -0.5799709, 0.26702833, -0.12196785, -0.35175407, 0.3015113, -0.3574079, -0.59657377, 0.26702833, 0.014282823, -0.5105009, 0.28164816, 0.005388081, -0.6593443, 0.18080182, -0.12870628, -0.76566106, -0.071027055, -0.15323406, 0.47489482, 0.20567854, 0.30349535, 0.5542683, 0.2365639, 0.1673795, 0.63320476, 0.13261753, 0.18557316, 0.6514097, 0.13254099, -0.031673133, 0.72219044, -0.071027055, -0.004719496, 0.6553419, -0.071027055, -0.1641503, -0.6673545, 0.18003638, 0.01953876, -0.48355767, 0.12343229, 0.27222914, -0.45239085, 0.16514862, 0.2563265, -0.29480907, 0.095532104, 0.4441933, 0.024286687, 0.0952642, 0.53893536, -0.75604886, -0.071027055, 0.016169548, 0.026616931, 0.06590967, 0.5867781, 0.18070334, 0.100392625, 0.51009506, 0.19555855, 0.07226281, 0.5482344, 0.29750615, 0.084892526, 0.48718446, 0.5267424, 0.14214723, 0.3220933, 0.6072809, -0.071027055, 0.32371062, 0.71155876, -0.071027055, 0.18139535, -0.53773546, -0.071027055, 0.29837412, -0.343307, -0.071027055, 0.5307146, -0.31738317, 0.05844666, 0.4768073, -0.17087, 0.043941624, 0.56022877, 0.026325643, -0.071027055, 0.66009206, -0.19009441, -0.071027055, 0.6308473, 0.207501, -0.071027055, 0.607802, 0.32896417, -0.071027055, 0.53556615, 0.46790415, -0.071027055, 0.44351953)
+
+[node name="InteractableDogParkHole" type="StaticBody3D" unique_id=1100534106]
+collision_layer = 256
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1105036710]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=828167214 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("../SocketTransform")
+InteractableName = "Hole"
+LocalizedInteractableName = ExtResource("4")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("5")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=484973524]
+transform = Transform3D(-0.7071067, 0, -0.7071069, 0, 1, 0, 0.7071069, 0, -0.7071067, 0, 0, 0)
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1804655820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1685586, -0.35044116, -8.542582)
+shape = SubResource("SphereShape3D_4153d")
+
+[node name="SocketTransform" type="Node3D" parent="." unique_id=39712699]
+
+[node name="dog_hole2" parent="." unique_id=555271283 instance=ExtResource("6")]
+transform = Transform3D(0.7742818, 0, -0.7742819, 0, 1.0949999, 0, 0.7742819, 0, 0.7742818, 6.836504, -0.7020363, 5.2753334)
+
+[node name="dog_hole_closed2" parent="." unique_id=896618656 instance=ExtResource("7")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 6.836504, -0.7020363, 5.2753334)
+visible = false
+
+[node name="HudMarkerComponent" type="Node3D" parent="." unique_id=1358224110 node_paths=PackedStringArray("Control")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6578927, -0.121153116, 5.1808214)
+script = ExtResource("8")
+Control = NodePath("MarkerControl")
+MinDistance = 5.0
+metadata/_custom_type_script = "uid://dttdh0nl7xujb"
+
+[node name="MarkerControl" type="Control" parent="HudMarkerComponent" unique_id=970623923]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 3
+anchors_preset = 0
+offset_left = 200.0
+offset_top = 129.0
+offset_right = 264.0
+offset_bottom = 193.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="Circle" type="TextureRect" parent="HudMarkerComponent/MarkerControl" unique_id=1470599062]
+self_modulate = Color(0, 0, 0, 0.627451)
+custom_minimum_size = Vector2(136, 136)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -34.0
+offset_top = -34.0
+offset_right = 34.0
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("9")
+expand_mode = 1
+
+[node name="Icon" type="TextureRect" parent="HudMarkerComponent/MarkerControl" unique_id=111792321]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -19.0
+offset_top = -19.0
+offset_right = 19.0
+offset_bottom = 19.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("10")
+expand_mode = 1
+
+[node name="InteractableDogHoleComponent" type="Node" parent="." unique_id=1697941165 node_paths=PackedStringArray("InteractableUnlocked", "ShowOnLocked", "ShowOnUnLocked")]
+script = ExtResource("11")
+InteractableUnlocked = NodePath("../InteractableComponent")
+DisableIfDifficultyIsUnlocked = true
+ShowOnLocked = [NodePath("../dog_hole_closed2")]
+ShowOnUnLocked = [NodePath("../dog_hole2")]
+metadata/_custom_type_script = "uid://cph5po5tvr4mi"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1377734679]
+transform = Transform3D(0.7742818, 0, -0.7742819, 0, 1.0949999, 0, 0.7742819, 0, 0.7742818, 6.836504, -0.7020363, 5.2753334)
+shape = SubResource("ConvexPolygonShape3D_rg6s4")

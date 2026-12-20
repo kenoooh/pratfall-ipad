@@ -1,0 +1,139 @@
+[gd_scene format=3 uid="uid://lklbw4hobf3l"]
+
+[ext_resource type="PackedScene" uid="uid://kl85o3krghjn" path="res://prefabs/food/food_plant_base.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bekdn4e2q5q85" path="res://prefabs/food/interactable_food_berry.tscn" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://cmf5ni14cn7ql" path="res://data/localization/localized_strings/Pickup Cucumber.tres" id="4"]
+[ext_resource type="Resource" uid="uid://b1ayiplu8qv7y" path="res://data/localization/localized_strings/Pickup.tres" id="5"]
+[ext_resource type="Script" uid="uid://c4yu275whs2kp" path="res://scripts/ui/hud/ButtonPromptOptions.cs" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://c05c4hy5u7cf1" path="res://assets/models/cucumber_cucumber.res" id="7"]
+[ext_resource type="PackedScene" uid="uid://do61u3ritnuwd" path="res://assets/models/cucumber_vine_01.glb" id="8"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="9"]
+
+[sub_resource type="Resource" id="Resource_v6ygw"]
+script = ExtResource("6")
+LocalizedDescription = ExtResource("5")
+ActionName = "interact"
+metadata/_custom_type_script = "uid://c4yu275whs2kp"
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_aianv"]
+radius = 0.1352539
+height = 0.8718262
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_o58x0"]
+height = 0.927948
+radius = 0.29882813
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_aianv"]
+height = 1.5386963
+radius = 0.15527344
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_foa4j"]
+height = 0.9746094
+radius = 0.1875
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_lhh6m"]
+height = 0.6943512
+radius = 0.18603516
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_5fjda"]
+height = 0.52194214
+radius = 0.114746094
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_e3t2b"]
+height = 0.17402649
+radius = 0.33740234
+
+[node name="FoodPlantBerries" unique_id=2071720930 instance=ExtResource("1")]
+
+[node name="InteractablePickupItemComponent" parent="." index="7" unique_id=1047171153 node_paths=PackedStringArray("Interactables", "InteractableVisuals")]
+Interactables = [NodePath("../InteractableComponent4"), NodePath("../InteractableComponent5"), NodePath("../InteractableComponent6")]
+InteractableVisuals = [NodePath("../InteractableComponent4/MeshInstance3D"), NodePath("../InteractableComponent5/MeshInstance3D"), NodePath("../InteractableComponent6/MeshInstance3D")]
+ItemScene = ExtResource("2")
+
+[node name="InteractableComponent4" type="Node3D" parent="." index="8" unique_id=376421513 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(0.73682916, 0.49573267, 0.4597087, -0.5258423, 0.847598, -0.07118894, -0.42493874, -0.1892801, 0.885212, -0.18252216, 2.0885496, 0.2851123)
+script = ExtResource("3")
+LocalizedInteractableName = ExtResource("4")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = SubResource("Resource_v6ygw")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent4" index="0" unique_id=1923091722]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent4/Area3D" index="0" unique_id=1911680471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.014160156, 0)
+shape = SubResource("CapsuleShape3D_aianv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="InteractableComponent4" index="1" unique_id=702992557]
+mesh = ExtResource("7")
+
+[node name="InteractableComponent6" type="Node3D" parent="." index="9" unique_id=1406296676 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(-0.07411472, -0.17747828, 0.9813299, -0.3800075, 0.914819, 0.13674948, -0.9220094, -0.36277753, -0.1352447, 0.2548101, 2.0304735, 0.34705815)
+script = ExtResource("3")
+LocalizedInteractableName = ExtResource("4")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = SubResource("Resource_v6ygw")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent6" index="0" unique_id=591271075]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent6/Area3D" index="0" unique_id=63785563]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_aianv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="InteractableComponent6" index="1" unique_id=1530315525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
+mesh = ExtResource("7")
+
+[node name="InteractableComponent5" type="Node3D" parent="." index="10" unique_id=91437369 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(-0.57358116, -0.6166901, 0.5391642, -0.49653965, 0.78524446, 0.3699182, -0.6515005, -0.05553823, -0.7566125, 0.6018105, 2.1564307, 0.19744866)
+script = ExtResource("3")
+LocalizedInteractableName = ExtResource("4")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = SubResource("Resource_v6ygw")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent5" index="0" unique_id=2004842308]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent5/Area3D" index="0" unique_id=486061741]
+shape = SubResource("CapsuleShape3D_aianv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="InteractableComponent5" index="1" unique_id=1172558575]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0)
+mesh = ExtResource("7")
+
+[node name="cucumber_vine_012" parent="." index="11" unique_id=1835053712 instance=ExtResource("8")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="12" unique_id=2105554698]
+transform = Transform3D(0.9832454, 0.17941733, 0.03221762, -0.18228702, 0.9677666, 0.17377996, 0, -0.1767412, 0.98425746, 0.036119673, 0.32999596, -0.06367905)
+shape = SubResource("CylinderShape3D_o58x0")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." index="13" unique_id=1992044363]
+transform = Transform3D(0.79984176, -0.60021085, -2.220446e-16, 0.59675205, 0.7952326, 0.10720116, -0.06434331, -0.08574398, 0.99423736, -0.2824393, 1.2255954, -0.2817121)
+shape = SubResource("CylinderShape3D_aianv")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." index="14" unique_id=904950853]
+transform = Transform3D(0.98606145, 0.15106152, 0.069735244, -0.13467824, 0.9707883, -0.19857448, -0.09769513, 0.18641481, 0.9776017, -0.64647037, 2.1722221, -0.24027033)
+shape = SubResource("CylinderShape3D_foa4j")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." index="15" unique_id=2090258260]
+transform = Transform3D(0.7116688, 0.69974595, -0.062312122, -0.6956887, 0.6896413, -0.20102744, -0.09769513, 0.18641478, 0.97760165, -0.3664202, 2.7691526, -0.08109187)
+shape = SubResource("CylinderShape3D_lhh6m")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." index="16" unique_id=1843764892]
+transform = Transform3D(0.33373803, -0.9232482, -0.19034712, 0.94199514, 0.33424705, 0.030400716, 0.035555623, -0.18945202, 0.98124623, 0.041899897, 2.9387982, -0.007188983)
+shape = SubResource("CylinderShape3D_5fjda")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="." index="17" unique_id=1069676131]
+transform = Transform3D(-0.027657092, -0.012965274, 0.9995335, 0.97954285, 0.19903415, 0.029685784, -0.19932616, 0.97990704, 0.007195228, 0.096509695, 2.730832, 0.10330318)
+shape = SubResource("CylinderShape3D_e3t2b")
+
+[node name="ExtractableComponent" type="Node" parent="." index="18" unique_id=1640332339]
+script = ExtResource("9")
+Scene = ExtResource("2")
+
+[editable path="cucumber_vine_012"]

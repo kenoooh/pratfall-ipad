@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://cpqd22qxa57ys"]
+
+[ext_resource type="PackedScene" uid="uid://cjl4jsefy14h3" path="res://prefabs/procedural/enemy_bat.tscn" id="1"]
+[ext_resource type="Script" uid="uid://mlw2xkcfihqa" path="res://scripts/gameplay/components/ExplosionComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://cto1acaseeuft" path="res://scripts/gameplay/components/BatExplodeComponent.cs" id="3"]
+[ext_resource type="AudioStream" uid="uid://kanwgtgos4of" path="res://assets/audio/items/fuse_noise.wav" id="4"]
+[ext_resource type="PackedScene" uid="uid://b8b8bn4533nwo" path="res://prefabs/particles/fuse_sparks.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://bpq6x7n1tp375" path="res://assets/models/bat_bomb.glb" id="6"]
+
+[sub_resource type="Curve" id="Curve_vyug6"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -346.37222), 0.0, 0.0, 0, 0, Vector2(1, 360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_cntjy"]
+curve = SubResource("Curve_vyug6")
+
+[sub_resource type="Gradient" id="Gradient_ntvle"]
+offsets = PackedFloat32Array(0.13469388, 0.64081633, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 0.81666666, 0, 1, 0.84, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_j0osx"]
+gradient = SubResource("Gradient_ntvle")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_w6ssp"]
+angle_min = -9.9999895
+angle_max = 10.0000105
+angle_curve = SubResource("CurveTexture_cntjy")
+direction = Vector3(0, 0, 0)
+spread = 26.127
+initial_velocity_min = 1.4
+initial_velocity_max = 1.6999999
+gravity = Vector3(0, 0, 0)
+damping_min = 2.0
+damping_max = 2.2
+scale_min = 0.049999997
+scale_max = 0.08
+scale_over_velocity_max = 673.14
+color_ramp = SubResource("GradientTexture1D_j0osx")
+anim_offset_max = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2y1p"]
+albedo_color = Color(0.51646584, 0.15480271, 0.102680005, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xue7y"]
+material = SubResource("StandardMaterial3D_h2y1p")
+top_radius = 0.05
+bottom_radius = 0.06
+height = 0.401
+
+[node name="EnemyBatExplode" unique_id=1322948866 instance=ExtResource("1")]
+
+[node name="DestroyOnDeathComponent" parent="." index="4" unique_id=1804563166]
+Delay = 9.0
+
+[node name="BatFlyingMovementComponent" parent="." index="7" unique_id=303982229 node_paths=PackedStringArray("AnimationPlayer", "Meshes")]
+CanLooseTarget = false
+AggroDistance = 8.0
+AnimationPlayer = NodePath("../bat_bomb/AnimationPlayer")
+Meshes = [NodePath("../bat_bomb/bat_bomb_armature/Skeleton3D/bat_bomb")]
+
+[node name="OmniLight3D" parent="." index="8" unique_id=91434518]
+light_color = Color(1, 0.8144973, 0.02473035, 1)
+
+[node name="ExplosionComponent" type="Node3D" parent="." index="11" unique_id=1698582497]
+script = ExtResource("2")
+DetonationRadius = 4.0
+SetInvisibleOnExplosion = true
+metadata/_custom_type_script = "uid://mlw2xkcfihqa"
+
+[node name="BatExplodeComponent" type="Node" parent="." index="12" unique_id=203864707 node_paths=PackedStringArray("FuseAudioPlayer", "FuseParticles")]
+script = ExtResource("3")
+FuseAudioPlayer = NodePath("../FuseAudioPlayer")
+FuseParticles = NodePath("../FuseSparks")
+metadata/_custom_type_script = "uid://cto1acaseeuft"
+
+[node name="FuseAudioPlayer" type="AudioStreamPlayer3D" parent="." index="13" unique_id=2018090222]
+stream = ExtResource("4")
+volume_db = -6.0
+pitch_scale = 0.8
+bus = &"Effects"
+
+[node name="FuseSparks" parent="." index="14" unique_id=887059176 instance=ExtResource("5")]
+transform = Transform3D(-4.371139e-08, -0.029125536, 0.99957573, 0, -0.99957585, -0.02912554, 1.0000001, -1.2731177e-09, 4.3692847e-08, 0.2566056, -0.24267706, -0.08985967)
+emitting = false
+explosiveness = 0.18
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_w6ssp")
+
+[node name="bat_bomb" parent="." index="19" unique_id=1996249833 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 0.66046053, -0.75086075, 0, 0.75086075, 0.66046053, 0, -0.15467052, -0.13458726)
+
+[node name="Skeleton3D" parent="bat_bomb/bat_bomb_armature" parent_id_path=PackedInt32Array(1996249833, 1963112657) index="0" unique_id=1417688746]
+bones/0/position = Vector3(-3.6209147e-15, 0.06917345, 0.1289742)
+bones/1/rotation = Quaternion(-0.46725175, 0.35672423, 0.16631958, 0.7916828)
+bones/2/rotation = Quaternion(-0.46725157, -0.3567243, -0.16631967, 0.7916828)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="20" unique_id=1740932363]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, -0.23634863, -0.095155664)
+mesh = SubResource("CylinderMesh_xue7y")
+
+[editable path="bat_bomb"]

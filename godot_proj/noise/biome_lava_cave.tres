@@ -1,0 +1,256 @@
+[gd_resource type="Resource" script_class="BiomeConfig" format=3 uid="uid://c4yei7mjgjppy"]
+
+[ext_resource type="PackedScene" uid="uid://cf107pwj6b0oe" path="res://prefabs/particles_floaties_lava.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dc3yvrsavdv0u" path="res://assets/textures/lava_02_a.png" id="2"]
+[ext_resource type="Resource" uid="uid://dtndrt3rhlelv" path="res://materials/16_material_rock_ash.tres" id="3"]
+[ext_resource type="Environment" uid="uid://h0gh00c0qrjo" path="res://environments/environment_lava_cave.tres" id="4"]
+[ext_resource type="Resource" uid="uid://btar55mdso074" path="res://prefabs/chests/effects/food_instanced.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://bmt6spnupfdvs" path="res://prefabs/chests/interactable_food_chest_base.tscn" id="6"]
+[ext_resource type="Script" uid="uid://d0bd1ic46lx1u" path="res://scripts/gameplay/procedural/Generators/Generator_SpawnObject.cs" id="7"]
+[ext_resource type="Resource" uid="uid://dw5k72i3d3net" path="res://prefabs/chests/effects/food_rare_instanced.tres" id="8"]
+[ext_resource type="PackedScene" uid="uid://cqhp7s2ve4w1d" path="res://prefabs/chests/interactable_food_chest_rare.tscn" id="9"]
+[ext_resource type="Resource" uid="uid://b7dgor7wrl6ss" path="res://prefabs/chests/effects/chest_instanced_common.tres" id="10"]
+[ext_resource type="Resource" uid="uid://dhbnwap6y0nr8" path="res://materials/0_material_stone.tres" id="11"]
+[ext_resource type="PackedScene" uid="uid://bxf4hheltabw2" path="res://prefabs/chests/chest_normal_cave_common.tscn" id="12"]
+[ext_resource type="Resource" uid="uid://dhngx3dom7xxr" path="res://prefabs/chests/effects/chest_instanced_rare.tres" id="13"]
+[ext_resource type="PackedScene" uid="uid://cjqmjplti76aq" path="res://prefabs/chests/chest_normal_cave_rare.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://rc2tqur7p56f" path="res://prefabs/imposter_base.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://dkmgn6sxudekm" path="res://prefabs/procedural/lava_mine.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://bxorftfy8px78" path="res://prefabs/procedural/water_baloon_plant.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://cuv1tppk5d7as" path="res://prefabs/flagpole.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://doldvnqldcnw1" path="res://prefabs/flag_pole_solo.tscn" id="19"]
+[ext_resource type="Script" uid="uid://dw08rvdad5u8k" path="res://scripts/gameplay/procedural/Generators/Generator_SpawnFlagPole.cs" id="20"]
+[ext_resource type="PackedScene" uid="uid://d4gls1hr15mdq" path="res://prefabs/procedural/revive_crystal.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://x27tdmfe8thi" path="res://prefabs/procedural/checkpoint_crystal.tscn" id="22"]
+[ext_resource type="Resource" uid="uid://1bxqsqmfndu0" path="res://noise/landscape_lava_cave_flooring.tres" id="23"]
+[ext_resource type="Script" uid="uid://0nyy5ut7prox" path="res://scripts/gameplay/procedural/Generators/Generator_VoxelOverride.cs" id="24"]
+[ext_resource type="PackedScene" uid="uid://d0n6yhlxeqkfb" path="res://prefabs/procedural/spawner_bat_eat.tscn" id="25"]
+[ext_resource type="Resource" uid="uid://kosu7niqpuqq" path="res://materials/17_material_gold.tres" id="26"]
+[ext_resource type="Resource" uid="uid://cbs6x4htk1gtc" path="res://noise/noise_gold_patches.tres" id="27"]
+[ext_resource type="Script" uid="uid://c4ge0na2051mn" path="res://scripts/gameplay/procedural/Generators/Generator_GoldMaterial.cs" id="28"]
+[ext_resource type="PackedScene" uid="uid://qaxarxyfq68b" path="res://prefabs/procedural/gold_statue.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://cb5l6qgqopq7h" path="res://prefabs/procedural/gold_statue_A.tscn" id="30"]
+[ext_resource type="PackedScene" uid="uid://bumpwdy8hm7ll" path="res://prefabs/procedural/gold_statue_B.tscn" id="31"]
+[ext_resource type="PackedScene" uid="uid://c4ve1yygfiluh" path="res://prefabs/procedural/gold_statue_C.tscn" id="32"]
+[ext_resource type="Resource" uid="uid://dmpqw7cufalf0" path="res://noise/landscape_lava_cave_new.tres" id="33"]
+[ext_resource type="Script" uid="uid://dr06y8ehvo8jg" path="res://scripts/gameplay/procedural/Generators/BiomeConfig.cs" id="34"]
+
+[sub_resource type="Resource" id="Resource_1g1xg"]
+script = ExtResource("7")
+ObjectScene = ExtResource("6")
+RandomObjectScenes = null
+ImposterScene = null
+SingleplayerOverrideObjectScene = null
+Freeze = true
+FrequencySettings = 16
+InstancedObjectConfig = ExtResource("5")
+DepthRange = Vector2(-0.3, -0.1)
+MinYDepth = 5.0
+NoiseGraph = null
+Chance = 0.5
+MaterialToPlaceAround = null
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[sub_resource type="Resource" id="Resource_oclhc"]
+script = ExtResource("7")
+ObjectScene = ExtResource("9")
+RandomObjectScenes = null
+ImposterScene = null
+SingleplayerOverrideObjectScene = null
+Freeze = true
+FrequencySettings = 32
+InstancedObjectConfig = ExtResource("8")
+DepthRange = Vector2(-0.3, -0.1)
+MinYDepth = 5.0
+MaxDepthFromBottom = 20.0
+NoiseGraph = null
+Chance = 0.05
+MaterialToPlaceAround = null
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[sub_resource type="Resource" id="Resource_j8thq"]
+script = ExtResource("7")
+ObjectScene = ExtResource("12")
+RandomObjectScenes = null
+ImposterScene = null
+SingleplayerOverrideObjectScene = null
+Freeze = true
+FrequencySettings = 15
+InstancedObjectConfig = ExtResource("10")
+DepthRange = Vector2(-0.4, 0.2)
+MinYDepth = 5.0
+MaxDepthFromBottom = 20.0
+NoiseGraph = null
+Chance = 0.2
+RadiusToSetMaterial = 1
+MaterialToPlaceAround = ExtResource("11")
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[sub_resource type="Resource" id="Resource_4sgmy"]
+script = ExtResource("7")
+ObjectScene = ExtResource("14")
+RandomObjectScenes = null
+ImposterScene = null
+SingleplayerOverrideObjectScene = null
+Freeze = true
+FrequencySettings = 15
+InstancedObjectConfig = ExtResource("13")
+DepthRange = Vector2(-0.4, 0.2)
+MinYDepth = 5.0
+MaxDepthFromBottom = 20.0
+NoiseGraph = null
+Chance = 0.05
+RadiusToSetMaterial = 1
+MaterialToPlaceAround = ExtResource("11")
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[sub_resource type="Resource" id="Resource_hq54e"]
+script = ExtResource("7")
+ObjectScene = ExtResource("16")
+RandomObjectScenes = null
+UseImposter = true
+ImposterScene = ExtResource("15")
+SingleplayerOverrideObjectScene = null
+RandomRotationMultiplier = Vector3(0, 0, 0)
+RandomRotationAroundNormaAxis = Vector3(0, 1, 0)
+AlignWithNormal = true
+FrequencySettings = 104
+FrequencySettingIsBool = true
+InstancedObjectConfig = null
+DepthRange = Vector2(0.01, 0.2)
+MinYDepth = 5.0
+NoiseGraph = null
+Chance = 0.5
+MaterialToPlaceAround = null
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[sub_resource type="Resource" id="Resource_0u7m8"]
+script = ExtResource("7")
+ObjectScene = ExtResource("17")
+RandomObjectScenes = null
+ImposterScene = null
+SingleplayerOverrideObjectScene = null
+RandomRotationMultiplier = Vector3(0, 0, 0)
+RandomRotationAroundNormaAxis = Vector3(0, 1, 0)
+AlignWithNormal = true
+FrequencySettings = 107
+FrequencySettingIsBool = true
+InstancedObjectConfig = null
+DepthRange = Vector2(-0.1, -0.01)
+MinYDepth = 5.0
+NoiseGraph = null
+Chance = 2.0
+MaterialToPlaceAround = null
+NormalRestrictionVector = Vector3(0, 1, 0)
+NormalRestrictionDotRange = Vector2(0.5, 1)
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[sub_resource type="Resource" id="Resource_7d7iq"]
+script = ExtResource("20")
+FlagPoleScene = ExtResource("18")
+FlagPoleSoloScene = ExtResource("19")
+DiggableBottomLayerMaterial = ExtResource("3")
+RunForUninitializedChunks = true
+metadata/_custom_type_script = "uid://dw08rvdad5u8k"
+
+[sub_resource type="Resource" id="Resource_fiqph"]
+script = ExtResource("7")
+ObjectScene = ExtResource("21")
+RandomObjectScenes = null
+ImposterScene = null
+SingleplayerOverrideObjectScene = ExtResource("22")
+RandomRotationMultiplier = Vector3(0, 0, 0)
+RandomRotationAroundNormaAxis = Vector3(0, 1, 0)
+AlignWithNormal = true
+PushToSurfaceWithNormal = true
+FrequencySettings = 17
+InstancedObjectConfig = null
+DepthRange = Vector2(0, 0.25)
+MinYDepth = 5.0
+NoiseGraph = null
+Chance = 0.2
+MaterialToPlaceAround = null
+NormalRestrictionVector = Vector3(0, 1, 0)
+NormalRestrictionDotRange = Vector2(0.5, 1)
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[sub_resource type="Resource" id="Resource_0kbt3"]
+script = ExtResource("24")
+NoiseGraph = ExtResource("23")
+ValidRange = Vector2(0.1, 1)
+RunForUninitializedChunks = true
+
+[sub_resource type="Resource" id="Resource_qgthc"]
+script = ExtResource("7")
+ObjectScene = ExtResource("25")
+RandomObjectScenes = null
+UseImposter = true
+ImposterScene = ExtResource("15")
+SingleplayerOverrideObjectScene = null
+RandomRotation = false
+FrequencySettings = 22
+InstancedObjectConfig = null
+DepthRange = Vector2(0, 1)
+MinYDepth = 5.0
+NoiseGraph = null
+Chance = 0.005
+MaterialToPlaceAround = null
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[sub_resource type="Resource" id="Resource_p3eq6"]
+script = ExtResource("28")
+Material = ExtResource("26")
+MaxDepthFromBottom = 20.0
+MaxDistanceFromCenter = 100.0
+NoiseGraph = ExtResource("27")
+MaterialToPlaceAround = null
+OnlyInStandardAndProgressionMode = true
+RunForUninitializedChunks = true
+metadata/_custom_type_script = "uid://c4ge0na2051mn"
+
+[sub_resource type="Resource" id="Resource_7rvyn"]
+script = ExtResource("7")
+ObjectScene = ExtResource("29")
+RandomObjectScenes = [ExtResource("30"), ExtResource("31"), ExtResource("32")]
+ImposterScene = null
+SingleplayerOverrideObjectScene = null
+RandomRotationMultiplier = Vector3(0, 0, 0)
+RandomRotationAroundNormaAxis = Vector3(0, 1, 0)
+AlignWithNormal = true
+PushToSurfaceWithNormal = true
+InstancedObjectConfig = null
+DepthRange = Vector2(0, 0.25)
+MinYDepth = 5.0
+MaxDepthFromBottom = 20.0
+MaxDistanceFromCenter = 100.0
+NoiseGraph = null
+Chance = 0.1
+MaterialToPlaceAround = null
+NormalRestrictionVector = Vector3(0, 1, 0)
+NormalRestrictionDotRange = Vector2(0.5, 1)
+OnlyInStandardAndProgressionMode = true
+RunForEntitySpawn = true
+metadata/_custom_type_script = "uid://d0bd1ic46lx1u"
+
+[resource]
+script = ExtResource("34")
+Name = "Lava Cave"
+Generators = [SubResource("Resource_1g1xg"), SubResource("Resource_oclhc"), SubResource("Resource_j8thq"), SubResource("Resource_4sgmy"), SubResource("Resource_hq54e"), SubResource("Resource_0u7m8"), SubResource("Resource_7d7iq"), SubResource("Resource_fiqph"), SubResource("Resource_0kbt3"), SubResource("Resource_qgthc"), SubResource("Resource_p3eq6"), SubResource("Resource_7rvyn")]
+NoiseGraph = ExtResource("33")
+Environment = ExtResource("4")
+BackgroundTexture = ExtResource("2")
+BackgroundTextureColor = Color(0.72778493, 0.5751, 0.81, 1)
+FlareLightColor = Color(0.74178624, 0.60587895, 0.5121396, 1)
+AmbientLight = Color(0.4763733, 0.3808, 0.56, 1)
+AmbientParticlesScene = ExtResource("1")
+DefaultBiomeMaterial = ExtResource("3")
+MusicType = 4
+metadata/_custom_type_script = "uid://dr06y8ehvo8jg"

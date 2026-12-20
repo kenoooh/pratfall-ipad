@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://c5txvsg1w3lnw"]
+
+[ext_resource type="Texture2D" uid="uid://csxj6nhchvyvs" path="res://assets/textures/rubber_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://5mk7qjisiu0t" path="res://assets/textures/test_white.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://b0nmcthfaemty" path="res://prefabs/interactable_material_chunk_crystals.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://crkofucqo157c" path="res://assets/audio/pickaxe/hit_concrete_01.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://c53q1hijylbrj" path="res://assets/audio/pickaxe/hit_concrete_02.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://gxenb73gbej3" path="res://assets/audio/pickaxe/hit_concrete_03.wav" id="6"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="7"]
+[ext_resource type="Texture2D" uid="uid://ddumiulx0hrfd" path="res://assets/icons/interactable_material_chunk_crystals.png" id="8"]
+[ext_resource type="Resource" uid="uid://c4xx2tt76k68b" path="res://data/localization/localized_strings/Concrete.tres" id="9"]
+[ext_resource type="Texture2D" uid="uid://da3tiok1x4rr6" path="res://assets/textures/coral_02_n_crystal.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://q4ynaerpjxq5" path="res://assets/textures/rubber_r.png" id="11"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="12"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="13"]
+
+[sub_resource type="Resource" id="Resource_jtj5j"]
+script = ExtResource("7")
+AudioStreams = [ExtResource("4"), ExtResource("5"), ExtResource("6")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("13")
+MaterialId = 1
+Name = ExtResource("9")
+Icon = ExtResource("8")
+HitsNeededToBreak = 3
+HitClip = SubResource("Resource_jtj5j")
+DebugColor = Color(1, 0.966667, 0, 1)
+SpawnChunkOnBreaking = true
+SpawnChunkChance = 20
+MaterialChunkScene = ExtResource("3")
+ExtractorChunkScene = ExtResource("3")
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("12")
+ParticleColor = Color(0.27450982, 0.2784314, 0.27058825, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("1")
+AlbedoColor = Color(0.2754109, 0.27717358, 0.26910198, 1)
+AlbedoScale = 0.5
+EmissionTexture = ExtResource("2")
+NormalTexture = ExtResource("10")
+NormalDepth = 0.2
+NormalScale = 2.0
+RoughnessTexture = ExtResource("11")
+RoughnessScale = 0.6
+BacklightColor = Color(0.6162377, 0.6295059, 0.8210083, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

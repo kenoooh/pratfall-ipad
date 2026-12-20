@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://bt40ebjka7juv"]
+
+[ext_resource type="Script" uid="uid://eaoplwpmyhwe" path="res://scripts/ui/dialog/ListenInputUIViewController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdcc6bky8rrmd" path="res://assets/sprites/ui_border_panel.svg" id="2"]
+
+[node name="InputListenUI" type="Node" unique_id=309851463 node_paths=PackedStringArray("TitleLabel", "MessageLabel", "CancelButton", "DummyFocusControl", "RootLayer", "DefaultFocusControl")]
+script = ExtResource("1")
+TitleLabel = NodePath("RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer/Container/TitleLabel")
+MessageLabel = NodePath("RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer/Container/MessageLabel")
+CancelButton = NodePath("RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer/Container/ActionsContainer/CancelButton")
+DummyFocusControl = NodePath("RootCanvasLayer/DialogContainer/DummyFocus")
+RootLayer = NodePath("RootCanvasLayer")
+DefaultFocusControl = NodePath("RootCanvasLayer/DialogContainer/DummyFocus")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=735278921]
+layer = 100
+
+[node name="DialogContainer" type="MarginContainer" parent="RootCanvasLayer" unique_id=2081251665]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/DialogContainer" unique_id=1169942983]
+layout_mode = 2
+color = Color(0.043137256, 0.09411765, 0.10980392, 0.5019608)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/DialogContainer" unique_id=1356691672]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/DialogContainer/VBoxContainer" unique_id=1363553917]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer" unique_id=1851807242]
+layout_mode = 2
+texture = ExtResource("2")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer" unique_id=2074813720]
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="Container" type="VBoxContainer" parent="RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer" unique_id=315947683]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer/Container" unique_id=277786497]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Title"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer/Container" unique_id=891296411]
+layout_mode = 2
+text = "Text"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ActionsContainer" type="HBoxContainer" parent="RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer/Container" unique_id=83090464]
+layout_mode = 2
+alignment = 1
+
+[node name="CancelButton" type="Button" parent="RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer/Container/ActionsContainer" unique_id=1050601306]
+visible = false
+layout_mode = 2
+text = "Cancel"
+
+[node name="DummyFocus" type="Control" parent="RootCanvasLayer/DialogContainer" unique_id=106036018]
+layout_mode = 2
+focus_mode = 2
+
+[connection signal="pressed" from="RootCanvasLayer/DialogContainer/VBoxContainer/MarginContainer/MarginContainer/Container/ActionsContainer/CancelButton" to="." method="OnCancelButtonClicked"]

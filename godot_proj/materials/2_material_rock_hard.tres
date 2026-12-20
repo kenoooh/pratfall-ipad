@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://bky8uc06uncgw"]
+
+[ext_resource type="Texture2D" uid="uid://duyqsj1g0fk12" path="res://assets/textures/ice_03_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://5mk7qjisiu0t" path="res://assets/textures/test_white.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://blifcp0lyhcxl" path="res://prefabs/interactable_material_chunk_rock_hard.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://dw0h1nt4iib2w" path="res://assets/audio/pickaxe/weapon-axe-hit-01-153372_short.wav" id="4"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="5"]
+[ext_resource type="Texture2D" uid="uid://dffigxod5f53" path="res://assets/icons/interactable_material_chunk_rock_hard.png" id="6"]
+[ext_resource type="Resource" uid="uid://cyhh3ujgkqg46" path="res://data/localization/localized_strings/Hard Rock.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://d4mj43vg8pj1w" path="res://assets/textures/Rock01_norm.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dgju7sf5kgsnx" path="res://assets/textures/grunge_01_r.png" id="9"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="10"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="11"]
+
+[sub_resource type="Resource" id="Resource_1w0ag"]
+script = ExtResource("5")
+AudioStreams = [ExtResource("4")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("11")
+MaterialId = 2
+Name = ExtResource("7")
+Icon = ExtResource("6")
+DestructibleByPickaxe = false
+HitsNeededToBreak = 2
+HitClip = SubResource("Resource_1w0ag")
+DebugColor = Color(0.51, 0.289, 0, 1)
+MaterialChunkScene = null
+ExtractorChunkScene = ExtResource("3")
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("10")
+ParticleColor = Color(0.22, 0.17281, 0.14739999, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("1")
+AlbedoColor = Color(0.22, 0.17281, 0.14739999, 1)
+AlbedoScale = 0.1
+EmissionTexture = ExtResource("2")
+NormalTexture = ExtResource("8")
+NormalDepth = 0.1
+NormalScale = 0.1
+RoughnessTexture = ExtResource("9")
+BacklightColor = Color(0.37296665, 0.3464346, 0.37922764, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

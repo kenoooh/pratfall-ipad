@@ -1,0 +1,250 @@
+[gd_scene format=3 uid="uid://c431lytaa2bx6"]
+
+[ext_resource type="Script" uid="uid://d1qc7mmolhhm2" path="res://scripts/ui/hud/FlareBarUIController.cs" id="1"]
+[ext_resource type="StyleBox" uid="uid://1atwxewb67rm" path="res://data/styleboxes/bar_border_stylebox.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://bs523qi576dyr" path="res://data/styleboxes/fill_bar_stylebox.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://cexlvkfnkh8fu" path="res://assets/sprites/glowstick.svg" id="4"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="5"]
+
+[node name="FlareBar" type="PanelContainer" unique_id=1909059035]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(80, 0)
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -254.0
+offset_right = 80.0
+grow_vertical = 0
+pivot_offset = Vector2(0, 210)
+
+[node name="FlareBarUIController" type="Node" parent="." unique_id=1068203630 node_paths=PackedStringArray("ProgressBar", "Flare1", "Flare2", "Flare3")]
+script = ExtResource("1")
+ProgressBar = NodePath("../VBoxContainer/BarBorder/MarginContainer2/ProgressBarMask")
+Flare1 = NodePath("../VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask4/FlareContainer3/BarColorFill_Flare1")
+Flare2 = NodePath("../VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask3/FlareContainer3/BarColorFill_Flare2")
+Flare3 = NodePath("../VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask2/FlareContainer3/BarColorFill_Flare3")
+metadata/_custom_type_script = "uid://d1qc7mmolhhm2"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1957737670]
+layout_mode = 2
+alignment = 2
+
+[node name="BarBorder" type="PanelContainer" parent="VBoxContainer" unique_id=279584607]
+custom_minimum_size = Vector2(80, 190)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("2")
+
+[node name="MarginContainer2" type="MarginContainer" parent="VBoxContainer/BarBorder" unique_id=2043145606]
+layout_mode = 2
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 7
+theme_override_constants/margin_bottom = 7
+
+[node name="FlareContainer4" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2" unique_id=752547866]
+visible = false
+custom_minimum_size = Vector2(48, 148)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="BarColorFill" type="Panel" parent="VBoxContainer/BarBorder/MarginContainer2/FlareContainer4" unique_id=167647584]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2/FlareContainer4/BarColorFill" unique_id=353751951]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -48.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/BarBorder/MarginContainer2/FlareContainer4/BarColorFill/MarginContainer" unique_id=610401097]
+self_modulate = Color(0.21960784, 0.16470589, 0, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="FullBarReference" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2" unique_id=1986676868]
+custom_minimum_size = Vector2(48, 148)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="BarBackground" type="Control" parent="VBoxContainer/BarBorder/MarginContainer2" unique_id=1541065307]
+visible = false
+clip_contents = true
+custom_minimum_size = Vector2(48, 156)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="FlareContainer3" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2/BarBackground" unique_id=1481500804]
+custom_minimum_size = Vector2(48, 156)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -48.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+
+[node name="BarColorFill" type="Panel" parent="VBoxContainer/BarBorder/MarginContainer2/BarBackground/FlareContainer3" unique_id=1815578085]
+self_modulate = Color(0.3, 0.20100002, 0.0029999972, 1)
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3")
+
+[node name="ProgressBarMask" type="Control" parent="VBoxContainer/BarBorder/MarginContainer2" unique_id=2003933315]
+clip_contents = true
+custom_minimum_size = Vector2(48, 156)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="FlareContainer3" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2/ProgressBarMask" unique_id=1641355084]
+custom_minimum_size = Vector2(48, 156)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -48.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+
+[node name="BarColorFill" type="Panel" parent="VBoxContainer/BarBorder/MarginContainer2/ProgressBarMask/FlareContainer3" unique_id=1658008716]
+self_modulate = Color(0.57, 0.40070996, 0.0056999945, 1)
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3")
+
+[node name="SeparateFlares" type="VBoxContainer" parent="VBoxContainer/BarBorder/MarginContainer2" unique_id=1542537964]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BarMask2" type="Control" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares" unique_id=408982227]
+clip_contents = true
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="FlareContainer3" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask2" unique_id=1337181032]
+custom_minimum_size = Vector2(48, 156)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -24.0
+offset_right = 24.0
+offset_bottom = 148.0
+grow_horizontal = 2
+size_flags_vertical = 8
+
+[node name="BarColorFill_Flare3" type="Panel" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask2/FlareContainer3" unique_id=96475101]
+self_modulate = Color(0.9607843, 0.79607844, 0.14509805, 1)
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3")
+
+[node name="BarMask3" type="Control" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares" unique_id=437468775]
+clip_contents = true
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="FlareContainer3" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask3" unique_id=630419359]
+custom_minimum_size = Vector2(48, 156)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = -74.0
+offset_right = 24.0
+offset_bottom = 74.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 8
+
+[node name="BarColorFill_Flare2" type="Panel" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask3/FlareContainer3" unique_id=273200925]
+self_modulate = Color(0.9607843, 0.79607844, 0.14509805, 1)
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3")
+
+[node name="BarMask4" type="Control" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares" unique_id=1027589641]
+clip_contents = true
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="FlareContainer3" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask4" unique_id=1486047236]
+custom_minimum_size = Vector2(48, 156)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -48.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+
+[node name="BarColorFill_Flare1" type="Panel" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask4/FlareContainer3" unique_id=1988816592]
+self_modulate = Color(0.9607843, 0.79607844, 0.14509805, 1)
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask4/FlareContainer3/BarColorFill_Flare1" unique_id=497993539]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -48.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/BarBorder/MarginContainer2/SeparateFlares/BarMask4/FlareContainer3/BarColorFill_Flare1/MarginContainer" unique_id=1298773545]
+self_modulate = Color(0.5686275, 0.4, 0.003921569, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="ButtonPrompt" parent="VBoxContainer" unique_id=421382944 instance=ExtResource("5")]
+layout_mode = 2
+ActionName = "throw_flare"

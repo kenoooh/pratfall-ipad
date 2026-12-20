@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cfqroacocxp8n"]
+
+[ext_resource type="Shader" uid="uid://c3f4ixapn7gdw" path="res://shaders/outline2.gdshader" id="1"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w4h34"]
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/step_count = 3
+shader_parameter/thickness = 15.30000021308716
+shader_parameter/edge_color = Color(1, 1, 1, 1)
+shader_parameter/fade_start = 100.0
+shader_parameter/fade_length = 200.0
+
+[resource]
+next_pass = SubResource("ShaderMaterial_w4h34")
+transparency = 1
+albedo_color = Color(1, 1, 1, 0)
+stencil_mode = 3
+stencil_flags = 2
+stencil_color = Color(1, 1, 1, 1)

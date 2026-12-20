@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://dxm8aomru2bxm"]
+
+[ext_resource type="Script" uid="uid://baf3cch3bt531" path="res://addons/tdd_shared_code/ecs/Node3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://wl003j17dq2x" path="res://scripts/gameplay/components/ParticleComponent.cs" id="2"]
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="3"]
+
+[sub_resource type="Curve" id="Curve_2hgwq"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.50770694), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_xk5y7"]
+texture_mode = 1
+curve = SubResource("Curve_2hgwq")
+
+[sub_resource type="Gradient" id="Gradient_pg5kb"]
+colors = PackedColorArray(0.5383981, 0.4526767, 0.9394407, 1, 1, 0.91269344, 0.76603323, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_2hgwq"]
+gradient = SubResource("Gradient_pg5kb")
+
+[sub_resource type="Gradient" id="Gradient_pd477"]
+offsets = PackedFloat32Array(0.79029465, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_w1ype"]
+gradient = SubResource("Gradient_pd477")
+
+[sub_resource type="Curve" id="Curve_h54wg"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_203bo"]
+curve = SubResource("Curve_h54wg")
+
+[sub_resource type="Curve" id="Curve_aiapw"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0.63939106), 0.0, 1.2960142, 0, 0, Vector2(0.08455285, 0.1495719), 0.0, 0.0, 0, 0, Vector2(1, 0.060513735), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_iqnbv"]
+width = 512
+curve = SubResource("Curve_aiapw")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_oty5f"]
+lifetime_randomness = 0.67
+emission_shape = 1
+emission_sphere_radius = 0.2
+angle_min = 1.0728835e-05
+angle_max = 1.0728835e-05
+direction = Vector3(0, 1, 0)
+spread = 180.0
+initial_velocity_min = 2.0
+initial_velocity_max = 3.0
+angular_velocity_min = -720.0
+angular_velocity_max = 719.99994
+angular_velocity_curve = SubResource("CurveTexture_xk5y7")
+gravity = Vector3(0, -2, 0)
+damping_min = 4.0
+damping_max = 5.0
+scale_min = 0.5
+scale_curve = SubResource("CurveTexture_iqnbv")
+color_ramp = SubResource("GradientTexture1D_w1ype")
+color_initial_ramp = SubResource("GradientTexture1D_2hgwq")
+emission_curve = SubResource("CurveTexture_203bo")
+hue_variation_min = -0.08000002
+hue_variation_max = 0.079999976
+anim_offset_max = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q3fpq"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+specular_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.92448765, 0, 0.16156623, 1)
+albedo_texture = ExtResource("3")
+albedo_texture_force_srgb = true
+texture_repeat = false
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_d0d77"]
+material = SubResource("StandardMaterial3D_q3fpq")
+
+[node name="BatHitParticleEffect" type="Node3D" unique_id=1351894979]
+script = ExtResource("1")
+
+[node name="ParticleComponent" type="Node" parent="." unique_id=1993137523 node_paths=PackedStringArray("Particles3D")]
+script = ExtResource("2")
+Particles3D = NodePath("../HitParticles")
+LifeTime = 2.0
+metadata/_custom_type_script = "uid://wl003j17dq2x"
+
+[node name="HitParticles" type="GPUParticles3D" parent="." unique_id=2013011324]
+emitting = false
+amount = 16
+lifetime = 2.0
+one_shot = true
+explosiveness = 1.0
+randomness = 0.29
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_oty5f")
+draw_pass_1 = SubResource("QuadMesh_d0d77")

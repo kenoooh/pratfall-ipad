@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cjqmjplti76aq"]
+
+[ext_resource type="PackedScene" uid="uid://3qpewijh2hql" path="res://prefabs/chests/interactable_treasure_chest_base.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://du8862m0apsq3" path="res://data/localization/localized_strings/Package (Rare).tres" id="2"]
+[ext_resource type="Resource" uid="uid://b28v7yiadapp2" path="res://prefabs/chests/drop_pool_rare.tres" id="3"]
+[ext_resource type="Material" uid="uid://i5yhid0xnt2n" path="res://assets/models/package_rough_rare_material.tres" id="4"]
+
+[node name="InteractableTreasureChestBase" unique_id=442333482 instance=ExtResource("1")]
+
+[node name="OpenInteractableComponent" parent="." index="1" unique_id=1726032119]
+InteractableName = "Package (Rare)"
+LocalizedInteractableName = ExtResource("2")
+
+[node name="InteractableTreasureChestComponent" parent="." index="5" unique_id=1315738196]
+DropPool = ExtResource("3")
+
+[node name="crate_01" parent="package" parent_id_path=PackedInt32Array(373954134) index="0" unique_id=418422009]
+surface_material_override/0 = ExtResource("4")
+
+[editable path="package"]

@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bv6523npajkt7"]
+
+[ext_resource type="Texture2D" uid="uid://ip3g1s2gw6cb" path="res://assets/textures/chest_decals_01.png" id="1"]
+
+[resource]
+resource_name = "lunchbox_decals"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")

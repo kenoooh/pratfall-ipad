@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dxwuam7178ejq"]
+
+[ext_resource type="PackedScene" uid="uid://bn30plo0f6p63" path="res://assets/models/court/gumball.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3of8d"]
+size = Vector3(0.62, 0.598, 0.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r6wqv"]
+size = Vector3(0.575, 0.58, 0.575)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hccf1"]
+size = Vector3(0.585, 0.964, 0.585)
+
+[node name="DogRamp" type="StaticBody3D" unique_id=212569359]
+
+[node name="gumball2" parent="." unique_id=1345407948 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2110293022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.29188746, 0)
+shape = SubResource("BoxShape3D_3of8d")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1676079697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8662855, 0)
+shape = SubResource("BoxShape3D_r6wqv")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1726074065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6333294, 0)
+shape = SubResource("BoxShape3D_hccf1")

@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dsujylwbuu34m"]
+
+[ext_resource type="Texture2D" uid="uid://chqg4l6q727ms" path="res://assets/models/environment/coral_poison01_rock_test02.png" id="1"]
+
+[resource]
+resource_name = "Rock"
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1")
+texture_filter = 2
+texture_repeat = false

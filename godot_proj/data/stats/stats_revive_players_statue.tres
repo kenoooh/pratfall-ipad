@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://djwk0xv6i6yc3"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Resource" uid="uid://mntu7b4k6or" path="res://data/gameplay_tags/stats_gameplay_revived_player_statue.tres" id="2"]
+[ext_resource type="Script" uid="uid://bb2vs2xb1cnf1" path="res://scripts/stats/StatsRuntimeBehavior_GetRevivedIndirectlyCount.cs" id="3"]
+[ext_resource type="Texture2D" uid="uid://dedgyagl0ohtd" path="res://assets/sprites/achievements/A dog's life.png" id="4"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_hvcmj"]
+script = ExtResource("1")
+SteamAchievementId = "REVIVE_PLAYERS_STATUE"
+Ps5TrophyId = 20
+GdkAchievementId = "20"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_dp4tv"]
+script = ExtResource("3")
+EventTag = ExtResource("2")
+MinValue = 5
+
+[resource]
+script = ExtResource("5")
+PersistentId = "ID_STATS_REVIVE_PLAYERS_STATUE"
+Name = "A dog's life"
+Description = "Get revived by an idol 5 times"
+Icon = ExtResource("4")
+BehaviorType = SubResource("Resource_dp4tv")
+Achievement = SubResource("Resource_hvcmj")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

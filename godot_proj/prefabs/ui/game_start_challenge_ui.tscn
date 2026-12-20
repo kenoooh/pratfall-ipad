@@ -1,0 +1,375 @@
+[gd_scene format=3 uid="uid://d2mmiy617hrmy"]
+
+[ext_resource type="Script" uid="uid://bfmuhrs83vgpt" path="res://scripts/ui/hud/GameStartChallengeUIController.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://cukbqiwed8dei" path="res://prefabs/ui/leaderboard_entry.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d2po3i30bnfli" path="res://assets/sprites/ui_border_end_center.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://bvo5h805en7d5" path="res://assets/sprites/challenge.svg" id="6"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="7"]
+[ext_resource type="Texture2D" uid="uid://dpeqs0dxuqx8d" path="res://assets/sprites/quit.svg" id="8"]
+[ext_resource type="Texture2D" uid="uid://d1yvbg3d5jpm3" path="res://assets/sprites/ui_border_end_right.svg" id="9"]
+[ext_resource type="Texture2D" uid="uid://c8hihx0744mcr" path="res://assets/sprites/ui_border_slim_right.png" id="10"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="11"]
+[ext_resource type="Texture2D" uid="uid://bmjndxnwk1mt0" path="res://assets/sprites/globe_icon.svg" id="12"]
+[ext_resource type="Texture2D" uid="uid://ch3rjlkv0rf36" path="res://assets/sprites/marker_player.svg" id="13"]
+[ext_resource type="Texture2D" uid="uid://naxkf00vrgy4" path="res://assets/sprites/friends_icon.svg" id="14"]
+[ext_resource type="Texture2D" uid="uid://dephyyw56f2pf" path="res://assets/sprites/previous_week_icon.svg" id="15"]
+[ext_resource type="Script" uid="uid://c033ml8kfp3ve" path="res://scripts/ui/controls/LocalizedTabBar.cs" id="16"]
+[ext_resource type="Resource" uid="uid://dp1sphmmu3uf2" path="res://data/localization/localized_strings/Top.tres" id="17"]
+[ext_resource type="Resource" uid="uid://d4mb0pvlp8q77" path="res://data/localization/localized_strings/Your Rank.tres" id="18"]
+[ext_resource type="Resource" uid="uid://61kuono5hill" path="res://data/localization/localized_strings/Friends.tres" id="19"]
+[ext_resource type="Resource" uid="uid://crtyo4hsh21v1" path="res://data/localization/localized_strings/Previous Week.tres" id="20"]
+[ext_resource type="Shader" uid="uid://cqgiwky5lkau5" path="res://shaders/loading_dots.gdshader" id="21"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y4uq0"]
+shader = ExtResource("21")
+shader_parameter/radius = 0.07000000262648
+shader_parameter/ring_radius = 0.60000002524012
+shader_parameter/speed = 1.0
+shader_parameter/count = 12
+shader_parameter/fade_power = 1.400000019
+shader_parameter/circle_color = Color(1, 1, 1, 1)
+
+[node name="GameStartChallengeUI" type="Node" unique_id=255608202 node_paths=PackedStringArray("SeedCountdownLabel", "LeaderboardScrollContainer", "LeaderboardControl", "LeaderboardLoading", "LeaderboardEntriesRoot", "LeaderboardTabBar", "StartButton", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+SeedCountdownLabel = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge/MarginContainer/VBoxContainer/Label")
+LeaderboardEntryPrefab = ExtResource("2")
+LeaderboardScrollContainer = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer")
+LeaderboardControl = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard")
+LeaderboardLoading = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/Loading")
+LeaderboardEntriesRoot = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3/PanelContainer2/LeaderboardContent")
+LeaderboardTabBar = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/TabBarContainer/LeaderboardTabBar")
+StartButton = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge/MarginContainer/VBoxContainer/StartGameButton")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge/MarginContainer/VBoxContainer/StartGameButton")
+metadata/_custom_type_script = "uid://b1taq4ln8u0gd"
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1361405804]
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=676671352]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=174001602]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0429, 0.09434335, 0.11, 0.5019608)
+
+[node name="MenuContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1189703668]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/MenuContainer" unique_id=2103587581]
+layout_mode = 2
+size_flags_horizontal = 0
+texture = ExtResource("3")
+expand_mode = 3
+flip_v = true
+
+[node name="Spacer1" type="Control" parent="RootCanvasLayer/Root/MenuContainer" unique_id=923971230]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MenuContainer" unique_id=1771111446]
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=1486164795]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="VBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=1315024975]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer" unique_id=1822289600]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="MarginContainerGameMode" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1858404697]
+custom_minimum_size = Vector2(400, 600)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode" unique_id=918417320]
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode" unique_id=884870554]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer" unique_id=1667829250]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=363860122]
+custom_minimum_size = Vector2(0, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=1318022298]
+visible = false
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Weekly Challenge"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer" unique_id=1652536781]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 32
+
+[node name="WeeklyChallenge" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1293174310]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge" unique_id=1177110264]
+layout_mode = 2
+theme_type_variation = &"panel_darkbox"
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge" unique_id=2135293589]
+layout_mode = 2
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge/MarginContainer" unique_id=645767557]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="StartGameButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge/MarginContainer/VBoxContainer" unique_id=695331081]
+custom_minimum_size = Vector2(0, 192)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Start"
+icon = ExtResource("7")
+alignment = 0
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge/MarginContainer/VBoxContainer" unique_id=1062333246]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "§06:12:34:55"
+horizontal_alignment = 1
+
+[node name="CloseButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer" unique_id=606801174]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Close"
+icon = ExtResource("8")
+alignment = 0
+
+[node name="MarginContainerDescription" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer" unique_id=470826642]
+custom_minimum_size = Vector2(400, 600)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerDescription" unique_id=730142304]
+layout_mode = 2
+texture = ExtResource("9")
+expand_mode = 3
+flip_h = true
+flip_v = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerDescription" unique_id=126082700]
+layout_mode = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 148
+
+[node name="ChallengeDescription" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerDescription/MarginContainer" unique_id=1653679086]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerDescription/MarginContainer/ChallengeDescription" unique_id=1219881888]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Weekly Challenge"
+horizontal_alignment = 1
+
+[node name="Title2" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerDescription/MarginContainer/ChallengeDescription" unique_id=1540950630]
+custom_minimum_size = Vector2(558, 0)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+text = "One short biome.
+Cave stays the same for one week."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="HBoxLeaderboard" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer" unique_id=1695102456]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard" unique_id=371792481]
+layout_mode = 2
+texture = ExtResource("10")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard" unique_id=946129930]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer" unique_id=1127793641]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer" unique_id=322844621]
+layout_mode = 2
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="VBoxContainerLeaderboards" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer" unique_id=192638280]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="TabBarContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards" unique_id=332443862]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+size_flags_vertical = 0
+focus_behavior_recursive = 1
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="PrevButtonPrompt" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/TabBarContainer" unique_id=1422320100 instance=ExtResource("11")]
+layout_mode = 2
+ActionName = "ui_tab_prev"
+
+[node name="LeaderboardTabBar" type="TabBar" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/TabBarContainer" unique_id=153302572]
+layout_mode = 2
+current_tab = 0
+tab_alignment = 1
+clip_tabs = false
+close_with_middle_mouse = false
+scrolling_enabled = false
+tab_count = 4
+tab_0/title = "Top"
+tab_0/icon = ExtResource("12")
+tab_1/title = "Your Rank"
+tab_1/icon = ExtResource("13")
+tab_2/title = "Friends"
+tab_2/icon = ExtResource("14")
+tab_3/title = "Previous Week"
+tab_3/icon = ExtResource("15")
+script = ExtResource("16")
+TabTitles = [ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20")]
+metadata/_custom_type_script = "uid://c033ml8kfp3ve"
+
+[node name="NextButtonPrompt" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/TabBarContainer" unique_id=1752507044 instance=ExtResource("11")]
+layout_mode = 2
+ActionName = "ui_tab_next"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards" unique_id=925095503]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer" unique_id=1902874722]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2" unique_id=1723099079]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3" unique_id=652753813]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3/PanelContainer" unique_id=1318135184]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="LeaderboardEntry" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3/PanelContainer/VBoxContainer" unique_id=1607844810]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="RankLabel" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3/PanelContainer/VBoxContainer/LeaderboardEntry" unique_id=1244160893]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list"
+text = "Rank"
+
+[node name="NameLabel" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3/PanelContainer/VBoxContainer/LeaderboardEntry" unique_id=90447104]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list"
+text = "Name"
+
+[node name="TimeLabel" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3/PanelContainer/VBoxContainer/LeaderboardEntry" unique_id=2029518235]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list"
+text = "Time"
+
+[node name="GroupSizeLabel" type="Label" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3/PanelContainer/VBoxContainer/LeaderboardEntry" unique_id=463845579]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_list"
+text = "Players"
+
+[node name="PanelContainer2" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3" unique_id=1404383703]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"options_group"
+
+[node name="LeaderboardContent" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2/VBoxContainer3/PanelContainer2" unique_id=1791536655]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Loading" type="ColorRect" parent="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/ScrollContainer/MarginContainer2" unique_id=1694434607]
+material = SubResource("ShaderMaterial_y4uq0")
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/WeeklyChallenge/MarginContainer/VBoxContainer/StartGameButton" to="." method="OnStartGameClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/VBoxContainer/MarginContainerGameMode/MarginContainer/VBoxContainer/VBoxContainer/CloseButton" to="." method="OnCloseButtonClicked"]
+[connection signal="tab_selected" from="RootCanvasLayer/Root/MarginContainer/VBoxContainer/HBoxLeaderboard/MarginContainer/MarginContainer/VBoxContainerLeaderboards/TabBarContainer/LeaderboardTabBar" to="." method="SetTabActive"]

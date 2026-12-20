@@ -1,0 +1,176 @@
+[gd_scene format=3 uid="uid://bqtprobappfpt"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://dcwmw0v83ltsd" path="res://data/localization/localized_strings/Beam Blaster.tres" id="4"]
+[ext_resource type="Resource" uid="uid://ymldhn60kyvi" path="res://data/button_prompts/Shoot.tres" id="5"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="6"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="7"]
+[ext_resource type="Texture2D" uid="uid://14tniyynsv47" path="res://assets/icons/interactable_laser_gun.png" id="8"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="9"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="10"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="11"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://c2013ibrmg10e" path="res://scripts/gameplay/interaction/interactables/InteractableLaserGunComponent.cs" id="14"]
+[ext_resource type="AudioStream" uid="uid://ci8g2yiwx6crv" path="res://assets/audio/items/laser_shot.wav" id="15"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="16"]
+[ext_resource type="AudioStream" uid="uid://31ts4qw7xeuh" path="res://assets/audio/items/laser_bounce_01.wav" id="17"]
+[ext_resource type="AudioStream" uid="uid://bpg08eejdu8t6" path="res://assets/audio/items/laser_bounce_02.wav" id="18"]
+[ext_resource type="AudioStream" uid="uid://buaciby10tt1l" path="res://assets/audio/items/laser_bounce_03.wav" id="19"]
+[ext_resource type="AudioStream" uid="uid://bm30extvvclab" path="res://assets/audio/items/laser_shot_empty.wav" id="20"]
+[ext_resource type="PackedScene" uid="uid://citvsworsvtxr" path="res://prefabs/laser_line.tscn" id="21"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="22"]
+[ext_resource type="PackedScene" uid="uid://coma2h3t45jan" path="res://assets/models/beam_blaster.glb" id="23"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="24"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="25"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="26"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_84geo"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_m5y15"]
+points = PackedVector3Array(0.0010728687, -0.12159438, -0.1980041, 0.0058660656, -0.12159438, -0.1980041, 4.0486455e-05, -0.12148847, -0.053259432, -0.0045560673, -0.11929971, -0.18332985, -0.08397569, -0.0863977, -0.1980041, -0.04808815, -0.049753614, -0.49892974, -0.0011639595, -0.069170035, -0.49892974, 0.09089005, -0.0863977, -0.1980041, 0.011470422, -0.11929971, -0.18332985, 0.011052549, -0.1191232, -0.06752032, 0.0048582703, -0.12148847, -0.053328305, 0.0027689263, -0.067757934, -0.5023744, 0.0022035688, -0.12032349, -0.047403514, -0.06325432, -0.08805692, 0.113117754, -0.08200925, -0.08202018, 0.11442673, -0.08518013, -0.08615058, -0.05229491, -0.0883756, -0.08057277, -0.1991064, -0.049882524, -0.045976236, -0.5023744, -0.021885328, -0.021899872, -0.5476373, -8.672476e-06, -0.030972637, -0.5476373, 0.09428215, -0.08300865, -0.1980041, 0.0900543, -0.08615058, -0.053948343, 0.08486782, -0.088551156, -0.067727, 0.08528569, -0.08872767, -0.18332985, 0.045170307, -0.038033158, -0.5081614, 0.061172217, -0.061226953, 0.110844254, -8.672476e-06, -0.08657421, 0.110844254, 0.021867976, -0.021899872, -0.5476373, -0.057330415, -0.08265562, 0.12937653, -0.0750038, -0.07499497, 0.13688588, -0.08803147, -0.0632745, 0.113117754, -0.121583864, -0.00036529452, -0.051468194, -0.08945714, -0.08029035, -0.05112374, -0.121583864, -0.00036529452, -0.1991064, -0.05882983, 0.0050713047, -0.5081614, -0.03095553, -1.2271106e-05, -0.5476373, -0.020287596, -0.020311259, -0.5496352, -8.672476e-06, -0.028713271, -0.5496352, 0.020270243, -0.020311259, -0.5496352, 0.12950604, 0.0020352826, -0.1980041, 0.12719545, -0.0035778284, -0.18332985, 0.0966173, -0.07739554, -0.18332985, 0.09639607, -0.077289626, -0.06752032, 0.09347099, -0.082726225, -0.05387947, 0.030938193, -1.2271106e-05, -0.5476373, 0.10885839, 0.18839765, -0.5081614, 0.104581386, -0.013956793, 0.11415112, 0.09819046, -0.014486328, 0.12613857, 0.059033707, -0.0590735, 0.113600016, -8.672476e-06, -0.08353819, 0.113600016, -0.044818938, -0.0687111, 0.13475019, -0.05941976, 0.05940198, 0.13840157, -0.07355355, 0.07352302, 0.13240784, -0.082672924, -0.05734367, 0.12937653, -0.058141574, -0.058155626, 0.14274186, -0.0838282, 0.06409723, 0.11415112, -0.121166, 0.0044358596, -0.046232283, -0.121583864, 0.009272315, -0.051468194, -0.121583864, 0.009272315, -0.1991064, -0.121166, 0.0044358596, -0.20434228, 0.05623153, 0.21021464, -0.5081614, -0.021885328, 0.02187533, -0.5476373, -0.0883756, 0.08947978, -0.1991064, -0.028694123, -1.2271106e-05, -0.5496352, 0.028676778, -1.2271106e-05, -0.5496352, 0.12950604, 0.0020352826, -0.052570492, 0.115101844, 0.21925211, -0.5081614, 0.12719545, -0.0035778284, -0.06731364, 0.11183263, -1.2271106e-05, 0.11484009, 0.10399145, -1.2271106e-05, 0.13240784, 0.0840075, -1.2271106e-05, 0.13840157, 0.000286296, -0.009226248, 0.15383363, -8.672476e-06, 0.083513655, 0.113600016, -0.010824099, -0.0007183254, 0.15369588, -0.008538112, 0.002282396, 0.15383363, -0.0050722584, 0.003694497, 0.15397143, -0.0013360232, 0.003235571, 0.15410924, -0.059223115, 0.07966567, 0.12613857, -0.06411464, 0.08379608, 0.11415112, -0.079108745, 0.079065524, 0.11484009, -0.079674095, 0.05919016, 0.12613857, -0.0031795576, -0.01067365, 0.15369588, -0.0068912134, -0.010179415, 0.15362698, -0.009865455, -0.007884748, 0.15355808, -0.011315703, -0.0044250935, 0.15362698, -0.080436096, 0.13025427, -0.12504616, 0.073634535, 0.23640916, -0.5081614, -0.075274184, 0.13653815, -0.13703358, -0.020287596, 0.020251416, -0.5496352, -0.07824843, 0.13530254, -0.12504616, 0.020270243, 0.020251416, -0.5496352, 0.115101844, 0.21925211, -0.41322657, 0.1285228, 0.009272315, -0.051468194, 0.10777685, 0.23026651, -0.5081614, 0.104581386, 0.01393225, 0.11415112, 0.11188179, 0.20968509, -0.32090962, 0.09216823, 0.21699274, -0.20131099, 0.08865322, 0.22355902, -0.19924417, 0.09819046, 0.014461793, 0.12613857, 0.059033707, 0.059048958, 0.113600016, 0.0016382188, 0.00094089657, 0.15417808, 0.0030638874, -0.002554059, 0.15410924, 0.0025722831, -0.006260827, 0.15404034, 0.061172217, 0.061167113, 0.110844254, -8.672476e-06, 0.086514376, 0.110844254, 0.07813276, 0.21988755, -0.18146974, 0.080541655, 0.22648913, -0.19924417, -0.05605223, 0.14448121, -0.101002425, -0.06713804, 0.1398919, -0.10424042, -0.075274184, 0.13653815, -0.11298984, 0.073634535, 0.23640916, -0.41322657, 0.08658846, 0.23905686, -0.5081614, -8.672476e-06, 0.028653435, -0.5496352, 0.10777685, 0.23026651, -0.41322657, 0.11308624, 0.21395671, -0.34440222, 0.0862689, 0.21695742, -0.18146974, 0.105638355, 0.22507703, -0.34495336, 0.08658846, 0.23902154, -0.41322657, 0.07365911, 0.22373554, -0.20131099, 0.07132396, 0.23125497, -0.34440222, 0.08658846, 0.23905686, -0.49906754)
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("11")
+Tags = [ExtResource("10")]
+
+[sub_resource type="Resource" id="Resource_g5ijt"]
+script = ExtResource("16")
+AudioStreams = [ExtResource("15")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_sl3if"]
+script = ExtResource("16")
+AudioStreams = [ExtResource("17"), ExtResource("18"), ExtResource("19")]
+PitchRange = Vector2(1, 1.1)
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_dnjqe"]
+script = ExtResource("16")
+AudioStreams = [ExtResource("20")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_jtfsm"]
+script = ExtResource("16")
+AudioStreams = []
+PitchRange = Vector2(1, 1.1)
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_itw3f"]
+script = ExtResource("25")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_wwm4i"]
+script = ExtResource("25")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="BeamBlaster" type="RigidBody3D" unique_id=493663149]
+collision_layer = 8
+collision_mask = 45
+physics_material_override = SubResource("PhysicsMaterial_84geo")
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=422836245]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1053844743 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+IsGun = true
+InteractableName = "Beam Blaster"
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+HoldingButtonPrompts = [ExtResource("5")]
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=947220932]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=2011542435]
+transform = Transform3D(-0.9238794, 0.38268372, 0, -0.38268372, -0.9238794, 0, 0, 0, 1, 0, 0.128, 0.057)
+shape = SubResource("ConvexPolygonShape3D_m5y15")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=251363603]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=2107112731]
+transform = Transform3D(0.9335804, 0.35836792, 0, -0.35836795, 0.93358034, 0, 0, 0, 1.0000004, 0.005, -0.039, -0.253)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1116313869]
+script = ExtResource("6")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=861122133]
+script = ExtResource("7")
+Icon = ExtResource("8")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=74622630]
+script = ExtResource("9")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=621102522]
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=1260090984]
+script = ExtResource("13")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="InteractableLaserGunComponent" type="Node" parent="." unique_id=960972313 node_paths=PackedStringArray("Interactable", "AmmoLabel", "LaserBeamOrigin", "AmmoNodes")]
+script = ExtResource("14")
+Interactable = NodePath("../InteractableComponent")
+AmmoLabel = NodePath("../AmmoLabel")
+ShootAudio = SubResource("Resource_g5ijt")
+LaserAudio = SubResource("Resource_sl3if")
+EmptyAudio = SubResource("Resource_dnjqe")
+HitAudio = SubResource("Resource_jtfsm")
+LaserLineScene = ExtResource("21")
+LaserBeamOrigin = NodePath("../Origin")
+AmmoNodes = [NodePath("../beam_blaster/battery_01"), NodePath("../beam_blaster/battery_02"), NodePath("../beam_blaster/battery_03")]
+Bounces = 5
+BeamLifetime = 0.4
+ExplosionRadius = 3.0
+metadata/_custom_type_script = "uid://c2013ibrmg10e"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=1029129171]
+script = ExtResource("22")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="AmmoLabel" type="Label3D" parent="." unique_id=1039733886]
+transform = Transform3D(-1, 0, -8.74228e-08, -6.18172e-08, 0.707107, 0.707107, 6.18172e-08, 0.707107, -0.707107, 0, 0.13609368, -0.104414)
+visible = false
+text = "3"
+
+[node name="Origin" type="Node3D" parent="." unique_id=830506204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13083129, 0.22069025)
+
+[node name="beam_blaster" parent="." unique_id=1818983968 instance=ExtResource("23")]
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=1652720547 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("24")
+InteractableComponent = NodePath("../InteractableComponent")
+ActivationStrategy = SubResource("Resource_itw3f")
+ResetStrategy = SubResource("Resource_wwm4i")
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=487474340]
+transform = Transform3D(-0.9238794, 0.38268372, 0, -0.38268372, -0.9238794, 0, 0, 0, 1, 0, 0.128, 0.057)
+shape = SubResource("ConvexPolygonShape3D_m5y15")
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=1310795961]
+script = ExtResource("26")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="beam_blaster"]

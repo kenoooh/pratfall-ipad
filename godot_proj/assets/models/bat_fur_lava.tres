@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://4yuqiypejij7"]
+
+[ext_resource type="Texture2D" uid="uid://c0rfqyafdl5b5" path="res://assets/models/bat_bomb_bat_bomb_fur_diff-bat_fur_alpha.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://betcchclyi55g" path="res://assets/models/bat_bomb_bat_body_rough.png" id="2"]
+
+[resource]
+resource_name = "bat_fur_lava"
+transparency = 4
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1")
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1

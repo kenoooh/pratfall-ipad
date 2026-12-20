@@ -1,0 +1,26 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://df4eqehbaglxh"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://ca3ojkvrke7m1" path="res://assets/textures/coral_01_a.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b36xsuxfiy5n1" path="res://assets/textures/coral_01_n.png" id="3"]
+
+[resource]
+resource_name = "coral_root_material"
+cull_mode = 2
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.8
+emission_enabled = true
+emission_energy_multiplier = 0.15
+emission_texture = ExtResource("1")
+backlight_enabled = true
+backlight = Color(0.78, 0.28912, 0.2808, 1)
+detail_enabled = true
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("2")
+detail_normal = ExtResource("3")
+uv2_scale = Vector3(1.5, 1.5, 1.5)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 7.999996
+uv2_world_triplanar = true

@@ -1,0 +1,1262 @@
+[gd_scene format=3 uid="uid://sbxyu2s5hm8x"]
+
+[ext_resource type="Script" uid="uid://dopgelnqom3pk" path="res://scripts/ui/hud/RescueVictoryUIViewController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://c8hihx0744mcr" path="res://assets/sprites/ui_border_slim_right.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://beijqywbl1hhw" path="res://assets/sprites/eat_circle.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://byai87q8mns3y" path="res://assets/sprites/ui_graphic_glow.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://pwb2u6lxn06y" path="res://assets/sprites/check.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://yabuooobwdao" path="res://assets/icons/interactable_gun_foam.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bijg5ear8kvii" path="res://assets/icons/interactable_food_squeakers.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://d2q6dvnqpn138" path="res://assets/icons/digging_mine.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="9"]
+[ext_resource type="Texture2D" uid="uid://t2l8clg6yfed" path="res://assets/sprites/lock.svg" id="10"]
+[ext_resource type="Texture2D" uid="uid://odg5a8xtggkg" path="res://assets/sprites/unlocked.svg" id="11"]
+[ext_resource type="Texture2D" uid="uid://bok6l04jdv3yg" path="res://assets/sprites/ui_border_slim_left.png" id="12"]
+[ext_resource type="AudioStream" uid="uid://dbxg6nc6x8shu" path="res://assets/audio/ui_sounds/reward_plop.wav" id="13"]
+[ext_resource type="AudioStream" uid="uid://dnm86b4405xof" path="res://assets/audio/ui_sounds/reward_hidden_plop.wav" id="14"]
+[ext_resource type="AudioStream" uid="uid://ogyiexauit77" path="res://assets/audio/ui_sounds/check_stamp.wav" id="15"]
+[ext_resource type="AudioStream" uid="uid://da4kbwiwhj2yv" path="res://assets/audio/ui_sounds/unlock.wav" id="16"]
+[ext_resource type="AudioStream" uid="uid://bcllmxglnw7j0" path="res://assets/audio/ui_sounds/victory_jingle.wav" id="17"]
+
+[sub_resource type="Animation" id="Animation_s0cjb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon/Check:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.5, 1.5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon/Check:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder/TextureRect:self_modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder2/TextureRect2:self_modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.2508182, 0.2508181, 0.25081804, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder3/TextureRect3:self_modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder/TextureRect:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder2/TextureRect2:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder3/TextureRect3:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon:self_modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.3019608, 0.4117647, 0.4392157, 1)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Lock:rotation")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Lock:self_modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Unlocked:self_modulate")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Unlocked:rotation")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Unlocked:scale")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder/TextureRect:scale")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.5, 1.5)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder/TextureRect:self_modulate")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder2/TextureRect2:scale")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder2/TextureRect2:self_modulate")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder3/TextureRect3:scale")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder3/TextureRect3:self_modulate")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/HBoxContainer/TitleLabel:self_modulate")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/HBoxContainer/MessageLabel:self_modulate")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/HBoxContainer/TitleLabel:self_modulate")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/24/type = "value"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/HBoxContainer/MessageLabel:self_modulate")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("Root/HBoxContainer/MarginContainer/ButtonContainer/OkButton:visible")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/26/type = "value"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon/Glow:self_modulate")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0.9688333, 0.83, 0)]
+}
+tracks/27/type = "value"
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/path = NodePath("AudioStreamPlayerRewards:playing")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/28/type = "value"
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/path = NodePath("AudioStreamPlayerCheck:playing")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/29/type = "value"
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/path = NodePath("AudioStreamPlayerJingle:playing")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/30/type = "value"
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/path = NodePath("AudioStreamPlayerLock:playing")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/31/type = "value"
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/path = NodePath("AudioStreamPlayerRewardsHidden:playing")
+tracks/31/interp = 1
+tracks/31/loop_wrap = true
+tracks/31/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_k2hpk"]
+resource_name = "rescue_success"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon/Check:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.2, 1.4000001, 1.5, 1.6000001),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.5, 1.5), Vector2(0.9, 0.9), Vector2(1.07, 1.07), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon/Check:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1.2, 1.4000001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.19999999, 0.40000004, 1.3666668, 1.4333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(0.30359998, 0.41044664, 0.44, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder/TextureRect:self_modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.19999999, 0.40000004, 1.7999998, 1.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 1), Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder2/TextureRect2:self_modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.3, 0.5, 2.1999998, 2.2999997),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 1), Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder3/TextureRect3:self_modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.39999998, 0.6, 2.6, 2.6999998),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 1), Color(1, 1, 1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder/TextureRect:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(1.7999998, 1.9, 2.1999998),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder2/TextureRect2:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(2.1999998, 2.2999997, 2.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder3/TextureRect3:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(2.6, 2.6999998, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/HBoxContainer/TitleLabel:self_modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(1.3666668, 1.4000001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/HBoxContainer/MessageLabel:self_modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(1.3666668, 1.4000001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Root/HBoxContainer/MarginContainer/ButtonContainer/OkButton:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 1.9666666, 1.9999999),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon/Glow:self_modulate")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.19999999, 1.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 0.9688333, 0.83, 0), Color(1, 0.9688333, 0.83, 0.5686275)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("AudioStreamPlayerRewards:playing")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(-0.033333335, 1.7666668, 1.8000001, 2.2, 2.6000001),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, false, true, true, true]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("AudioStreamPlayerCheck:playing")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(-0.033333335, 1.3666668, 1.4000001),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("AudioStreamPlayerJingle:playing")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 0.33333334, 0.36666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+
+[sub_resource type="Animation" id="Animation_wupt8"]
+resource_name = "rescue_unlock"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.1, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.30359998, 0.41271996, 0.44, 0), Color(0.3019608, 0.4117647, 0.4392157, 1), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Lock:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.4, 0.8, 0.9333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.08726646, -0.17453292]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Lock:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.20000002, 0.9, 0.9333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Unlocked:self_modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.9, 0.9333334, 1, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Unlocked:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.4, 0.8, 0.9333333, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.08726646, -0.17453292, 0.08726646]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon/Unlocked:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(1.0000001, 1.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.5, 1.5)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder/TextureRect:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(1.4, 1.5, 1.5666667, 1.6333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.5, 1.5), Vector2(0.9, 0.9), Vector2(1.07, 1.07), Vector2(1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder/TextureRect:self_modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(1.4, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder2/TextureRect2:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(1.6, 1.7, 1.7666668, 1.8333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.5, 1.5), Vector2(0.9, 0.9), Vector2(1.07, 1.07), Vector2(1, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder2/TextureRect2:self_modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(1.6, 1.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder3/TextureRect3:scale")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(1.8000001, 1.9000001, 1.9666668, 2.0333335),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.5, 1.5), Vector2(0.9, 0.9), Vector2(1.07, 1.07), Vector2(1, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder3/TextureRect3:self_modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(1.8000001, 1.9000001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/HBoxContainer/TitleLabel:self_modulate")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.9, 0.9333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/HBoxContainer/MessageLabel:self_modulate")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.9, 0.9333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Root/HBoxContainer/MarginContainer/ButtonContainer/OkButton:visible")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 1.9666667, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("AudioStreamPlayerLock:playing")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.8, 0.8333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("AudioStreamPlayerRewardsHidden:playing")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(-0.033333335, 1.3666668, 1.4000001, 1.6000001, 1.8000001),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, false, true, true, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wupt8"]
+_data = {
+&"RESET": SubResource("Animation_s0cjb"),
+&"rescue_success": SubResource("Animation_k2hpk"),
+&"rescue_unlock": SubResource("Animation_wupt8")
+}
+
+[node name="RescueVictoryUI" type="Node" unique_id=866852308 node_paths=PackedStringArray("RescueSuccessControl", "RescueUnlockControl", "AnimationPlayer", "Glow", "OldTitle", "OldRescueIcon", "OldRewards", "NextTitle", "NextRescueIcon", "NextRewards", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+RescueSuccessControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success")
+RescueUnlockControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock")
+AnimationPlayer = NodePath("RootCanvasLayer/AnimationPlayer")
+SuccessAnimation = &"rescue_success"
+UnlockAnimation = &"rescue_unlock"
+Glow = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon/Glow")
+OldTitle = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/HBoxContainer/TitleLabel")
+OldRescueIcon = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon")
+OldRewards = [NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder/TextureRect"), NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder2/TextureRect2"), NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder3/TextureRect3")]
+NextTitle = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/HBoxContainer/TitleLabel")
+NextRescueIcon = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon")
+NextRewards = [NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder/TextureRect"), NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder2/TextureRect2"), NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder3/TextureRect3")]
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/ButtonContainer/OkButton")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1132596338]
+layer = 100
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=1746196898]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=1916150863]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.043137256, 0.09411765, 0.10980392, 0.5019608)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=694501547]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -1
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1672575472]
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1424998930]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=1379813063]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="Control" type="Control" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=1431782589]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=1869652756]
+z_index = 2
+layout_mode = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 256
+
+[node name="Success" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer" unique_id=1356924404]
+layout_mode = 2
+theme_override_constants/separation = 128
+
+[node name="RescueSuccessful" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success" unique_id=2114539074]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_top = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful" unique_id=1323179162]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer" unique_id=89446697]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="OldRescueIcon" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer" unique_id=627934173]
+custom_minimum_size = Vector2(0, 384)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+texture = ExtResource("3")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Glow" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon" unique_id=94310805]
+self_modulate = Color(1, 0.9688333, 0.83, 0)
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(4, 4)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("4")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Check" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/MarginContainer/OldRescueIcon" unique_id=573054802]
+custom_minimum_size = Vector2(0, 384)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.5, 1.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+size_flags_vertical = 3
+texture = ExtResource("5")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer" unique_id=190212876]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/HBoxContainer" unique_id=1908436059]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Rescue 2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RescueSuccessful/VBoxContainer/HBoxContainer" unique_id=1633650838]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"headline_large"
+text = "Successful!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardsSuccessful" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success" unique_id=126383499]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+theme_override_constants/margin_bottom = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful" unique_id=45304479]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureHolder" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer" unique_id=509392914]
+self_modulate = Color(0, 0, 0, 0)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder" unique_id=539131154]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureHolder2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer" unique_id=865208327]
+self_modulate = Color(0, 0, 0, 0)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder2" unique_id=2043857416]
+self_modulate = Color(0.2508182, 0.2508181, 0.25081804, 1)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+texture = ExtResource("7")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureHolder3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer" unique_id=1164146616]
+self_modulate = Color(0, 0, 0, 0)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Success/RewardsSuccessful/HBoxContainer/TextureHolder3" unique_id=1113112718]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+texture = ExtResource("8")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="Unlock" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer" unique_id=1961667525]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 128
+
+[node name="RescueUnlocked" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock" unique_id=379731851]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_top = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked" unique_id=1176854892]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer" unique_id=1247986055]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="NewRescueIcon" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer" unique_id=1176257598]
+self_modulate = Color(0.3019608, 0.4117647, 0.4392157, 1)
+custom_minimum_size = Vector2(0, 384)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+texture = ExtResource("9")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Lock" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon" unique_id=695029957]
+custom_minimum_size = Vector2(0, 384)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+size_flags_vertical = 3
+texture = ExtResource("10")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Unlocked" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/MarginContainer/NewRescueIcon" unique_id=1901103503]
+custom_minimum_size = Vector2(0, 384)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+size_flags_vertical = 3
+texture = ExtResource("11")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer" unique_id=1141986899]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/HBoxContainer" unique_id=1326477652]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Rescue 3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RescueUnlocked/VBoxContainer/HBoxContainer" unique_id=215315869]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"headline_large"
+text = "Unlocked"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardsUnlocked" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock" unique_id=945584328]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked" unique_id=1549038212]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureHolder" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer" unique_id=409894383]
+self_modulate = Color(0, 0, 0, 0)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder" unique_id=351149069]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.5, 1.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureHolder2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer" unique_id=1058592575]
+self_modulate = Color(0, 0, 0, 0)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder2" unique_id=333895926]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+texture = ExtResource("7")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureHolder3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer" unique_id=991588813]
+self_modulate = Color(0, 0, 0, 0)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("6")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainer/Unlock/RewardsUnlocked/HBoxContainer/TextureHolder3" unique_id=1744539203]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+texture = ExtResource("8")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="ButtonContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=1424639979]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 64
+
+[node name="OkButton" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/ButtonContainer" unique_id=1566419835]
+visible = false
+custom_minimum_size = Vector2(400, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Continue"
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=196051184]
+layout_mode = 2
+texture = ExtResource("12")
+expand_mode = 3
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="RootCanvasLayer" unique_id=883241509]
+libraries/ = SubResource("AnimationLibrary_wupt8")
+
+[node name="AudioStreamPlayerRewards" type="AudioStreamPlayer" parent="RootCanvasLayer" unique_id=1800026464]
+stream = ExtResource("13")
+volume_db = 1.0
+bus = &"UI"
+
+[node name="AudioStreamPlayerRewardsHidden" type="AudioStreamPlayer" parent="RootCanvasLayer" unique_id=123667368]
+stream = ExtResource("14")
+volume_db = 1.0
+bus = &"UI"
+
+[node name="AudioStreamPlayerCheck" type="AudioStreamPlayer" parent="RootCanvasLayer" unique_id=2073966429]
+stream = ExtResource("15")
+volume_db = 1.0
+bus = &"UI"
+
+[node name="AudioStreamPlayerLock" type="AudioStreamPlayer" parent="RootCanvasLayer" unique_id=1868817516]
+stream = ExtResource("16")
+bus = &"UI"
+
+[node name="AudioStreamPlayerJingle" type="AudioStreamPlayer" parent="RootCanvasLayer" unique_id=132737347]
+stream = ExtResource("17")
+volume_db = 3.0
+bus = &"UI"
+
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/ButtonContainer/OkButton" to="." method="OnContinuePressed"]

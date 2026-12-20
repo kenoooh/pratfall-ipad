@@ -1,0 +1,37 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://degfy6r6qkp4j"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3artk"]
+render_priority = 1
+no_depth_test = true
+shading_mode = 0
+specular_mode = 2
+disable_ambient_light = true
+disable_fog = true
+disable_specular_occlusion = true
+albedo_color = Color(0.4454878, 0.4454878, 0.4454878, 1)
+texture_filter = 0
+disable_receive_shadows = true
+distance_fade_mode = 3
+distance_fade_min_distance = 4.0
+distance_fade_max_distance = 20.0
+stencil_mode = 3
+stencil_flags = 1
+stencil_compare = 5
+
+[resource]
+next_pass = SubResource("StandardMaterial3D_3artk")
+transparency = 1
+blend_mode = 1
+shading_mode = 0
+specular_mode = 2
+disable_ambient_light = true
+disable_fog = true
+disable_specular_occlusion = true
+albedo_color = Color(1, 1, 1, 0)
+texture_filter = 0
+disable_receive_shadows = true
+proximity_fade_distance = 0.01
+distance_fade_max_distance = 5.0
+stencil_mode = 3
+stencil_flags = 2
+stencil_color = Color(0.77675414, 0.7767542, 0.7767541, 1)

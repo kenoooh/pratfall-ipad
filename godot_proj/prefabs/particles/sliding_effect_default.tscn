@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://mn7roachfjrp"]
+
+[ext_resource type="Script" uid="uid://ci2ofrlbf5w6c" path="res://scripts/gameplay/components/SlidingEffect.cs" id="1"]
+[ext_resource type="AudioStream" uid="uid://4tf5xvrbwsxf" path="res://assets/audio/player/sliding.wav" id="2"]
+[ext_resource type="Texture2D" uid="uid://dvkrpurf0hlrg" path="res://assets/textures/smoke_cartoon_atlas.png" id="3"]
+
+[sub_resource type="Curve" id="Curve_308vg"]
+_data = [Vector2(0, 0), 0.0, 2.7369864, 0, 0, Vector2(0.2509225, 0.5015337), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_5x205"]
+curve = SubResource("Curve_308vg")
+
+[sub_resource type="Curve" id="Curve_j74k7"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0.26027393), 0.0, 0.0, 0, 0, Vector2(1, 1.5205479), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_2ylxo"]
+width = 512
+curve = SubResource("Curve_j74k7")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_efa36"]
+angle_min = -229.5
+angle_max = 213.60002
+direction = Vector3(1, 1, 1)
+initial_velocity_min = 0.099999994
+initial_velocity_max = 0.14999999
+angular_velocity_min = -5.000016
+angular_velocity_max = 4.999984
+gravity = Vector3(0, 0.02, 0)
+damping_min = 0.1
+damping_max = 0.2
+scale_min = 0.79999995
+scale_curve = SubResource("CurveTexture_2ylxo")
+alpha_curve = SubResource("CurveTexture_5x205")
+anim_offset_max = 1.0
+collision_mode = 1
+collision_friction = 0.5
+collision_bounce = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_snokm"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("3")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_gcnlg"]
+material = SubResource("StandardMaterial3D_snokm")
+
+[node name="SlidingEffectDefault" type="Node3D" unique_id=67007967 node_paths=PackedStringArray("AudioPlayer", "Particles")]
+script = ExtResource("1")
+AudioPlayer = NodePath("SlidingAudioPlayer")
+Particles = NodePath("SlidingParticles")
+
+[node name="SlidingAudioPlayer" type="AudioStreamPlayer3D" parent="." unique_id=745225753]
+stream = ExtResource("2")
+volume_db = -25.0
+bus = &"Effects"
+
+[node name="SlidingParticles" type="GPUParticles3D" parent="." unique_id=1816551969]
+emitting = false
+amount = 10
+randomness = 0.29
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_efa36")
+draw_pass_1 = SubResource("QuadMesh_gcnlg")

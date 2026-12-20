@@ -1,0 +1,50 @@
+[gd_resource type="Resource" format=3 uid="uid://cie6jfoddhyke"]
+
+[ext_resource type="Script" uid="uid://b71arcu6158ml" path="res://addons/tdd_noise_graph/NoiseNodeResource_Master.cs" id="1"]
+[ext_resource type="Script" uid="uid://cehy7ccb133xr" path="res://addons/tdd_noise_graph/NoiseNodeResource_Const.cs" id="2"]
+[ext_resource type="Script" uid="uid://0u05h5rw020n" path="res://scripts/gameplay/procedural/NoiseGraphResource.cs" id="3"]
+
+[sub_resource type="Resource" id="Resource_dqix5"]
+script = ExtResource("1")
+TypeName = "Master"
+Position = Vector2(680, 1460)
+Id = "7967d71f-5727-4f6a-b0cc-6583a1ad7419"
+
+[sub_resource type="Resource" id="Resource_tyr8s"]
+script = ExtResource("2")
+Value = 1.0
+CoordCurveY = null
+TypeName = "Const"
+Position = Vector2(320, 1460)
+Id = "b652a4bb-5cb9-4c2c-97e0-9ed6795500d9"
+
+[resource]
+script = ExtResource("3")
+Nodes = [SubResource("Resource_dqix5"), SubResource("Resource_tyr8s")]
+Connections = [{
+"from": "@GraphNode@22763",
+"from_slot": "0",
+"to": "@GraphNode@22769",
+"to_slot": "1"
+}, {
+"from": "@GraphNode@23064",
+"from_slot": "0",
+"to": "@GraphNode@23070",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@22950",
+"from_slot": "0",
+"to": "@GraphNode@22944",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@23515",
+"from_slot": "0",
+"to": "@GraphNode@23509",
+"to_slot": "0"
+}, {
+"from": "b652a4bb-5cb9-4c2c-97e0-9ed6795500d9",
+"from_slot": "0",
+"to": "7967d71f-5727-4f6a-b0cc-6583a1ad7419",
+"to_slot": "0"
+}]
+metadata/_custom_type_script = "uid://0u05h5rw020n"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LocalizedString" format=3 uid="uid://dplealpec5m4b"]
+
+[ext_resource type="Script" uid="uid://ccn8kwyxsifh1" path="res://addons/tdd_shared_code/localization/LocalizedString.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Value = &""
+MultilineValue = "{dot} [b]Obsessed[/b]
+Worm attacks more often"
+metadata/_custom_type_script = "uid://ccn8kwyxsifh1"

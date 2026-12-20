@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://6wxg16xe7k0i"]
+
+[ext_resource type="PackedScene" uid="uid://dup4xd3k8u55o" path="res://assets/models/character/customisations/axes/axe_squeakyhammer.glb" id="1"]
+
+[node name="AxeSqueakyhammer" type="Node3D" unique_id=711102452]
+
+[node name="axe_squeakyhammer" parent="." unique_id=1505811049 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2864044, 0)

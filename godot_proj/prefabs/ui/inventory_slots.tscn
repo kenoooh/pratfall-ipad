@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://c6pw7wyne71fx"]
+
+[ext_resource type="Script" uid="uid://c0pur7hhyen4p" path="res://scripts/ui/hud/InventoryUIController.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://u5fuofxthuvm" path="res://prefabs/ui/inventory_slot.tscn" id="2"]
+[ext_resource type="StyleBox" uid="uid://fam6uxvmbwva" path="res://data/styleboxes/button_prompt_stylebox.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://byjhfllbgnhw2" path="res://assets/sprites/hand.svg" id="4"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="5"]
+
+[node name="InventorySlots" type="HBoxContainer" unique_id=1747806313]
+texture_filter = 4
+texture_repeat = 1
+custom_minimum_size = Vector2(763, 320)
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -878.0
+offset_top = -370.0
+offset_right = -100.0
+offset_bottom = -50.0
+grow_horizontal = 0
+grow_vertical = 0
+pivot_offset = Vector2(763, 255)
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="InventoryUIController" type="Node" parent="." unique_id=699183895 node_paths=PackedStringArray("HandSlotSpacer", "Slots")]
+script = ExtResource("1")
+HandSlotSpacer = NodePath("../HandSlotSpacer")
+Slots = [NodePath("../InventorySlot2"), NodePath("../InventorySlot3"), NodePath("../InventorySlot4"), NodePath("../InventorySlot")]
+
+[node name="InventorySlot" parent="." unique_id=162738268 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="ButtonPrompt" parent="InventorySlot" index="1" unique_id=1777074994]
+visible = false
+
+[node name="MarginContainer" type="MarginContainer" parent="InventorySlot" unique_id=1697296862]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/margin_left = -8
+theme_override_constants/margin_top = -8
+theme_override_constants/margin_right = -8
+theme_override_constants/margin_bottom = -8
+
+[node name="Panel" type="Panel" parent="InventorySlot/MarginContainer" unique_id=1342775575]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3")
+
+[node name="TextureRect" type="TextureRect" parent="InventorySlot/MarginContainer" unique_id=647446166]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="HandSlotSpacer" type="Control" parent="." unique_id=1802870762]
+visible = false
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+
+[node name="CenterContainer2" type="VBoxContainer" parent="." unique_id=1640677309]
+layout_mode = 2
+alignment = 2
+
+[node name="ButtonPrompt" parent="CenterContainer2" unique_id=372822847 instance=ExtResource("5")]
+layout_mode = 2
+size_flags_vertical = 8
+ActionName = "item_select_previous"
+
+[node name="Spacer" type="Control" parent="CenterContainer2" unique_id=1867534516]
+custom_minimum_size = Vector2(0, 104)
+layout_mode = 2
+
+[node name="InventorySlot2" parent="." unique_id=804832382 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="ButtonPrompt" parent="InventorySlot2" index="1" unique_id=1777074994]
+ActionName = "item_select_1"
+
+[node name="Space0" type="Control" parent="." unique_id=246063888]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="InventorySlot3" parent="." unique_id=1529815201 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="ButtonPrompt" parent="InventorySlot3" index="1" unique_id=1777074994]
+ActionName = "item_select_2"
+
+[node name="Space1" type="Control" parent="." unique_id=1880550794]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="InventorySlot4" parent="." unique_id=1324543459 instance=ExtResource("2")]
+layout_mode = 2
+
+[node name="ButtonPrompt" parent="InventorySlot4" index="1" unique_id=1777074994]
+ActionName = "item_select_3"
+
+[node name="CenterContainer" type="VBoxContainer" parent="." unique_id=1697210434]
+layout_mode = 2
+alignment = 2
+
+[node name="ButtonPrompt" parent="CenterContainer" unique_id=1244010121 instance=ExtResource("5")]
+layout_mode = 2
+ActionName = "item_select_next"
+
+[node name="Spacer" type="Control" parent="CenterContainer" unique_id=594485843]
+custom_minimum_size = Vector2(0, 104)
+layout_mode = 2
+
+[editable path="InventorySlot"]
+[editable path="InventorySlot2"]
+[editable path="InventorySlot3"]
+[editable path="InventorySlot4"]

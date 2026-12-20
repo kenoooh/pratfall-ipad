@@ -1,0 +1,479 @@
+[gd_scene format=3 uid="uid://cia3q83yv08tg"]
+
+[ext_resource type="Script" uid="uid://brdcvwwktkopw" path="res://scripts/ui/main_menu/MainMenuUIViewController.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://bthidnpp4hbg4" path="res://prefabs/ui/options_ui.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://c0xm7yvr1m4n3" path="res://prefabs/ui/credits_ui.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://5twpx1frp71" path="res://prefabs/ui/mod_ui.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://d1d0aellminaj" path="res://prefabs/ui/host_ui.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://buupl6644avhq" path="res://prefabs/ui/join_ui.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://ttulfd2wo4n8" path="res://assets/sprites/pratfall_logo_2_crop.svg" id="7"]
+[ext_resource type="Texture2D" uid="uid://cv8yt21wv0tby" path="res://assets/sprites/pratfall_logo_korean.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://clq18lbdegdxk" path="res://assets/sprites/pratfall_logo_chinese.png" id="9"]
+[ext_resource type="Script" uid="uid://ddb5rnc3whvwa" path="res://scripts/ui/main_menu/MainMenuDogAnimationController.cs" id="10"]
+[ext_resource type="Texture2D" uid="uid://cv6fu5ibu3k3q" path="res://assets/sprites/hand_pet.svg" id="11"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="13"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="14"]
+[ext_resource type="Resource" uid="uid://cvb028e04abt1" path="res://data/localization/localized_strings/Pet.tres" id="15"]
+[ext_resource type="Texture2D" uid="uid://dk4a06l2a2plu" path="res://assets/sprites/ui_border_menu.svg" id="16"]
+[ext_resource type="Texture2D" uid="uid://cnsb664oyjfwl" path="res://assets/sprites/host_game.svg" id="17"]
+[ext_resource type="Texture2D" uid="uid://dbiabov1b3nca" path="res://assets/sprites/join.svg" id="18"]
+[ext_resource type="Texture2D" uid="uid://ch3rjlkv0rf36" path="res://assets/sprites/marker_player.svg" id="19"]
+[ext_resource type="Texture2D" uid="uid://cdv50jp1ng0hm" path="res://assets/sprites/options.svg" id="20"]
+[ext_resource type="Texture2D" uid="uid://bo7ux3hvgvvya" path="res://assets/sprites/pickaxe.svg" id="21"]
+[ext_resource type="Texture2D" uid="uid://diq2db1qnqu68" path="res://assets/sprites/heart.svg" id="22"]
+[ext_resource type="Texture2D" uid="uid://dpeqs0dxuqx8d" path="res://assets/sprites/quit.svg" id="23"]
+[ext_resource type="Texture2D" uid="uid://6yr5kkeuxhnn" path="res://assets/sprites/discord.svg" id="24"]
+[ext_resource type="Texture2D" uid="uid://bdvp6gw77orw4" path="res://assets/sprites/menu_info_orderandchaos.png" id="25"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i33hw"]
+content_margin_left = 32.0
+content_margin_top = 32.0
+content_margin_right = 32.0
+content_margin_bottom = 32.0
+bg_color = Color(0.031000001, 0.08849999, 0.1, 0.78431374)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+corner_detail = 2
+expand_margin_left = 32.0
+expand_margin_top = 32.0
+expand_margin_right = 32.0
+expand_margin_bottom = 32.0
+
+[node name="MainMenuUI" type="Node" unique_id=1290791022 node_paths=PackedStringArray("HostButton", "JoinButton", "ModButton", "DiscordButton", "QuitButton", "VersionLabel", "NatLabel", "CopyAnalyticsIdButton", "DemoInfoBox", "HalloweenInfoBox", "HalloweenInfoTextureRect", "PetButtonPromptRoot", "LogoTexture", "HostButtonInfoBoxRoot", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+OptionsUiPrefab = ExtResource("2")
+CreditsUiPrefab = ExtResource("3")
+ModUiPrefab = ExtResource("4")
+HostUiPrefab = ExtResource("5")
+JoinUiPrefab = ExtResource("6")
+HostButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/HostButton")
+JoinButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/JoinButton")
+ModButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/ModButton")
+DiscordButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/DiscordButton")
+QuitButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/QuitButton")
+VersionLabel = NodePath("RootCanvasLayer/Root/VersionContainer/VersionLabel")
+NatLabel = NodePath("RootCanvasLayer/Root/NatContainer/NatLabel")
+CopyAnalyticsIdButton = NodePath("RootCanvasLayer/Root/VersionContainer/VersionLabel/CopyAnalyticsIdButton")
+DemoInfoBox = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo")
+HalloweenInfoBox = NodePath("RootCanvasLayer/Root/MarginContainer/HalloweenInfo")
+HalloweenInfoTextureRect = NodePath("RootCanvasLayer/Root/MarginContainer/HalloweenInfo/VBoxContainer/MarginContainer/MarginContainer/ContentContainer/TextureRect")
+HalloweenInfoTexturePath = "res://assets/sprites/halloween_update.png"
+PetButtonPromptRoot = NodePath("RootCanvasLayer/Root/MarginContainer/PetButtonPrompt")
+LogoTexture = NodePath("RootCanvasLayer/Root/HBoxContainerLogo/Logo")
+LogoTextures = {
+"en": ExtResource("7"),
+"ko": ExtResource("8"),
+"zh_Hans": ExtResource("9")
+}
+HostButtonInfoBoxRoot = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/HBoxContainerHostInfo/HostInfoBox")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/HostButton")
+
+[node name="MainMenuDogAnimationController" type="Node" parent="." unique_id=707057721 node_paths=PackedStringArray("HostButton", "LocalButton", "JoinButton", "QuitButton", "PetControl", "PetIcon")]
+script = ExtResource("10")
+HostButton = NodePath("../RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/HostButton")
+LocalButton = NodePath("../RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/LocalButton")
+JoinButton = NodePath("../RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/JoinButton")
+QuitButton = NodePath("../RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/QuitButton")
+PetControl = NodePath("../RootCanvasLayer/Root/MarginContainer2/PetArea")
+PetIcon = NodePath("../RootCanvasLayer/Root/MarginContainer2/PetArea/PetIcon")
+metadata/_custom_type_script = "uid://ddb5rnc3whvwa"
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1085243495]
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=1101799683]
+texture_filter = 4
+texture_repeat = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=647535875]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_bottom = 250
+
+[node name="PetArea" type="Control" parent="RootCanvasLayer/Root/MarginContainer2" unique_id=1286233430]
+custom_minimum_size = Vector2(700, 700)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="PetIcon" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer2/PetArea" unique_id=423732205]
+visible = false
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("11")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="HBoxContainerBorders" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=377432198]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainerBorders" unique_id=828768150]
+layout_mode = 2
+texture = ExtResource("12")
+expand_mode = 3
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/HBoxContainerBorders" unique_id=1431816046]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect5" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainerBorders" unique_id=1185948439]
+layout_mode = 2
+texture = ExtResource("13")
+expand_mode = 3
+
+[node name="HBoxContainerLogo" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1855277621]
+custom_minimum_size = Vector2(0, 700)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 512.0
+grow_horizontal = 2
+size_flags_vertical = 0
+alignment = 1
+
+[node name="Logo" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainerLogo" unique_id=413437594]
+texture_filter = 4
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=1537814456]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="PetButtonPrompt" parent="RootCanvasLayer/Root/MarginContainer" unique_id=1422320100 instance=ExtResource("14")]
+layout_mode = 2
+size_flags_vertical = 8
+ActionName = "look_up"
+LocalizedDescription = ExtResource("15")
+ShowOnKeyboard = false
+
+[node name="HBoxContainerMenu" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=1780475143]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu" unique_id=299792869]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+alignment = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer" unique_id=1318269386]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer" unique_id=1058711356]
+layout_mode = 2
+texture = ExtResource("16")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer" unique_id=1721816694]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="ButtonsContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer" unique_id=561992060]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="HostButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=1886586833]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Host Game"
+icon = ExtResource("17")
+alignment = 0
+
+[node name="JoinButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=1346519413]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Join Game"
+icon = ExtResource("18")
+alignment = 0
+
+[node name="Spacer4" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=449073736]
+layout_mode = 2
+
+[node name="LocalButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=1530208556]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Play Offline"
+icon = ExtResource("19")
+alignment = 0
+expand_icon = true
+
+[node name="OptionsButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=1189319438]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Options"
+icon = ExtResource("20")
+alignment = 0
+expand_icon = true
+
+[node name="ModButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=1793671741]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Mods"
+icon = ExtResource("21")
+alignment = 0
+expand_icon = true
+
+[node name="CreditsButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=1751921280]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Credits"
+icon = ExtResource("22")
+alignment = 0
+expand_icon = true
+
+[node name="QuitButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=1290174412]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+theme_type_variation = &"button_quit"
+text = "Quit Game"
+icon = ExtResource("23")
+alignment = 0
+expand_icon = true
+
+[node name="Spacer3" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=345281204]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="DiscordButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer" unique_id=1908419634]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+theme_type_variation = &"button_discord"
+text = "Discord"
+icon = ExtResource("24")
+alignment = 0
+expand_icon = true
+
+[node name="Control" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu" unique_id=1172000743]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+
+[node name="HBoxContainerHostInfo" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu" unique_id=1329478998]
+layout_mode = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="HostInfoBox" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/HBoxContainerHostInfo" unique_id=630685612]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/HBoxContainerHostInfo/HostInfoBox" unique_id=419408207]
+layout_mode = 2
+theme_type_variation = &"panel_darkbox"
+theme_override_styles/panel = SubResource("StyleBoxFlat_i33hw")
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/HBoxContainerHostInfo/HostInfoBox" unique_id=1897177828]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_type_variation = &"label_list_value"
+theme_override_font_sizes/font_size = 48
+text = "Ideally, the player with the best PC and internet connection should host"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Control" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/HBoxContainerHostInfo" unique_id=331722484]
+custom_minimum_size = Vector2(0, 500)
+layout_mode = 2
+
+[node name="HBoxContainerInfo" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=214947449]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 0
+alignment = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo" unique_id=1987714682]
+custom_minimum_size = Vector2(1100, 0)
+layout_mode = 2
+alignment = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo/VBoxContainer" unique_id=837875113]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo/VBoxContainer/MarginContainer" unique_id=509949660]
+layout_mode = 2
+texture = ExtResource("16")
+flip_h = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo/VBoxContainer/MarginContainer" unique_id=206707380]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="ContentContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo/VBoxContainer/MarginContainer/MarginContainer" unique_id=456301761]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo/VBoxContainer/MarginContainer/MarginContainer/ContentContainer" unique_id=1560680460]
+layout_mode = 2
+texture = ExtResource("25")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="RichTextLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo/VBoxContainer/MarginContainer/MarginContainer/ContentContainer" unique_id=1904562361]
+clip_contents = false
+custom_minimum_size = Vector2(0, 380)
+layout_mode = 2
+bbcode_enabled = true
+text = "[font_size=92][b][color=EFE69C]Beans & Gadgets[/color][/b][/font_size]
+[b]Update[/b]
+[font_size=48]
+Silly Beans!
+Taste all 12  [b][color=EFE69C]Silly Bean[/color][/b] flavors! Every flavor comes with its own silly effect!
+
+Go Go Gadgets!
+Introducing 3 brand new high tech items: The [b][color=EFE69C]Grapple Hook, Nail Gun [/color][/b]and the [b][color=EFE69C]Pocket Bubble![/color][/b]
+
+Choose Your Weapon!
+The third [b][color=EFE69C]gumball machine[/color][/b] just got a refill of all new [b][color=EFE69C]pickaxes![/color][/b] 
+[/font_size]"
+fit_content = true
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainerInfo" unique_id=290319526]
+visible = false
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="HalloweenInfo" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=12971772]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 0
+alignment = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HalloweenInfo" unique_id=1247124676]
+custom_minimum_size = Vector2(1100, 0)
+layout_mode = 2
+alignment = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HalloweenInfo/VBoxContainer" unique_id=2047466112]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HalloweenInfo/VBoxContainer/MarginContainer" unique_id=1121088858]
+layout_mode = 2
+texture = ExtResource("16")
+flip_h = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HalloweenInfo/VBoxContainer/MarginContainer" unique_id=604046697]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="ContentContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HalloweenInfo/VBoxContainer/MarginContainer/MarginContainer" unique_id=815778709]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HalloweenInfo/VBoxContainer/MarginContainer/MarginContainer/ContentContainer" unique_id=907709566]
+layout_mode = 2
+expand_mode = 5
+stretch_mode = 4
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HalloweenInfo" unique_id=2105201181]
+visible = false
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="VersionContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=990287871]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -147.0
+offset_top = -69.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 0
+grow_vertical = 0
+alignment = 2
+
+[node name="VersionLabel" type="Label" parent="RootCanvasLayer/Root/VersionContainer" unique_id=171044479]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"label_list"
+theme_override_font_sizes/font_size = 36
+text = "§version"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="CopyAnalyticsIdButton" type="TextureButton" parent="RootCanvasLayer/Root/VersionContainer/VersionLabel" unique_id=1855288516]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+
+[node name="NatContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=2127430346]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -74.0
+offset_right = 270.0
+offset_bottom = -20.0
+grow_vertical = 0
+
+[node name="NatLabel" type="Label" parent="RootCanvasLayer/Root/NatContainer" unique_id=1976488775]
+auto_translate_mode = 2
+layout_mode = 2
+size_flags_vertical = 8
+theme_type_variation = &"label_list"
+vertical_alignment = 2
+
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/HostButton" to="." method="OnHostButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/JoinButton" to="." method="OnJoinButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/LocalButton" to="." method="OnLocalModeButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/OptionsButton" to="." method="OnOptionsButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/ModButton" to="." method="OnModButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/CreditsButton" to="." method="OnCreditsButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/QuitButton" to="." method="OnQuitButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainerMenu/VBoxContainer/MarginContainer/MarginContainer/ButtonsContainer/DiscordButton" to="." method="OnDiscordButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/VersionContainer/VersionLabel/CopyAnalyticsIdButton" to="." method="OnCopyAnalyticsIdButtonClicked"]

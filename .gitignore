@@ -1,0 +1,48 @@
+# Ferramentas locais portáteis e caches de build
+_tools/
+build/
+builds/
+ilspy_out/
+Pratfall/
+
+# Godot 4.6 Mono caches
+.godot/
+godot_proj/.godot/
+godot_proj/.mono/
+godot_proj/data_Pratfall*/
+godot_proj/.autoconverted/
+
+# .NET / C# build outputs
+bin/
+obj/
+*.user
+
+# Logs, screenshots temporários e diagnósticos locais
+*.tmp
+*.log
+*.err
+*.out
+*.exit
+*.pid
+_diag*.txt
+_q*.txt
+_r.txt
+_s.txt
+_scan*.txt
+_status*.txt
+_gdre_help.txt
+_godot_release.json
+_ilspy_versions.json
+_serve.ps1
+_shot_*.png
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+
+# Garantir que o workflow do GitHub Actions nunca seja ignorado
+!.github/
+!.github/workflows/
+!.github/workflows/build-ipad-ipa.yml

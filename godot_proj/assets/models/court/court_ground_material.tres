@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cnh31s00ntop6"]
+
+[ext_resource type="Texture2D" uid="uid://du3w4pxnrfoch" path="res://assets/textures/snow_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dgju7sf5kgsnx" path="res://assets/textures/grunge_01_r.png" id="2"]
+
+[resource]
+resource_name = "court_ground_material"
+albedo_color = Color(0.39470738, 0.3754798, 0.3310134, 1)
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+detail_blend_mode = 3
+uv1_scale = Vector3(0.052, 0.052, 0.052)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 24.251463
+uv1_world_triplanar = true
+uv2_triplanar_sharpness = 16.0
+uv2_world_triplanar = true

@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://bxorftfy8px78"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://dkf26iss4chgw" path="res://scripts/gameplay/procedural/ChunkEntityComponent.cs" id="4"]
+[ext_resource type="Script" uid="uid://bahlinrvpwpxi" path="res://scripts/gameplay/components/HitPointsComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="6"]
+[ext_resource type="Resource" uid="uid://crbumhs3x051v" path="res://data/gameplay_tags/harvestable_stone.tres" id="7"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="8"]
+[ext_resource type="Script" uid="uid://ctaw0rhfejfp4" path="res://scripts/gameplay/components/DeathComponent.cs" id="9"]
+[ext_resource type="AudioStream" uid="uid://b4bxqvw4h0unt" path="res://assets/audio/pickaxe/hit_root_01.wav" id="10"]
+[ext_resource type="AudioStream" uid="uid://c4bfbnuiegla0" path="res://assets/audio/pickaxe/hit_root_02.wav" id="11"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="12"]
+[ext_resource type="Script" uid="uid://muvwpxh0dcwi" path="res://scripts/gameplay/components/DestroyOnDeathComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="14"]
+[ext_resource type="Resource" uid="uid://bvka64tb55ujx" path="res://data/localization/localized_strings/Splash Berry.tres" id="15"]
+[ext_resource type="Resource" uid="uid://b6508idk4tsqv" path="res://data/button_prompts/Pickup.tres" id="16"]
+[ext_resource type="PackedScene" uid="uid://bfjp8i5otyjhj" path="res://assets/models/splash_berry.glb" id="17"]
+[ext_resource type="Script" uid="uid://c7wxj1s2nntmx" path="res://scripts/gameplay/interaction/interactables/InteractablePickupItemComponent.cs" id="18"]
+[ext_resource type="PackedScene" uid="uid://jtc2h4usplyr" path="res://prefabs/interactable_grenade_water.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://y3aqyjxgmunk" path="res://assets/models/splash_berry_bush_01.glb" id="20"]
+
+[sub_resource type="Resource" id="Resource_6idjx"]
+script = ExtResource("8")
+Tags = [ExtResource("7")]
+metadata/_custom_type_script = "uid://dbevscd5ip5os"
+
+[sub_resource type="Resource" id="Resource_qiiag"]
+script = ExtResource("12")
+AudioStreams = [ExtResource("10"), ExtResource("11")]
+Volume = -2.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_hev35"]
+radius = 0.23284183
+
+[node name="WaterBaloonPlant" type="StaticBody3D" unique_id=1796973941]
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1902811541]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=295266654]
+script = ExtResource("3")
+SyncVelocities = false
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="ChunkEntityComponent" type="Node" parent="." unique_id=1211221777]
+script = ExtResource("4")
+metadata/_custom_type_script = "uid://dkf26iss4chgw"
+
+[node name="HitPointsComponent" type="Node" parent="." unique_id=920944995]
+script = ExtResource("5")
+MaxHitPoints = 10
+StartHitPoints = 10
+TimeUntilDeath = 0.0
+metadata/_custom_type_script = "uid://bahlinrvpwpxi"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=1986234211]
+script = ExtResource("6")
+Tags = SubResource("Resource_6idjx")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="DeathComponent" type="Node" parent="." unique_id=1391139878]
+script = ExtResource("9")
+CanResurrect = false
+DeathClip = SubResource("Resource_qiiag")
+metadata/_custom_type_script = "uid://ctaw0rhfejfp4"
+
+[node name="DestroyOnDeathComponent" type="Node" parent="." unique_id=1953453966 node_paths=PackedStringArray("DisableNodesOnDeath")]
+script = ExtResource("13")
+Delay = 0.0
+DisableNodesOnDeath = []
+metadata/_custom_type_script = "uid://muvwpxh0dcwi"
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=530773396 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(0.8637345, -0.32201555, 0.387645, 0.07311296, 0.8411514, 0.5358346, -0.49861524, -0.43447697, 0.7500749, -0.2709113, 1.2777083, -0.266412)
+script = ExtResource("14")
+LocalizedInteractableName = ExtResource("15")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("16")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=1185208021]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1918960896]
+shape = SubResource("SphereShape3D_hev35")
+
+[node name="splash_berry1" parent="InteractableComponent" unique_id=469527218 instance=ExtResource("17")]
+
+[node name="InteractableComponent2" type="Node3D" parent="." unique_id=541718316 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(0.5715693, 0.6965713, 0.43370166, -0.7836641, 0.6200912, 0.036847055, -0.24326791, -0.36093703, 0.90030295, 0.61800617, 1.0609676, -0.26736096)
+script = ExtResource("14")
+LocalizedInteractableName = ExtResource("15")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("16")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent2" unique_id=1742486799]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent2/Area3D" unique_id=1984317468]
+shape = SubResource("SphereShape3D_hev35")
+
+[node name="splash_berry2" parent="InteractableComponent2" unique_id=1352294104 instance=ExtResource("17")]
+
+[node name="InteractableComponent3" type="Node3D" parent="." unique_id=119479376 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(0.99864686, -0.051435977, 0.007670638, 0.042426273, 0.7204993, -0.6921567, 0.030075068, 0.69154555, 0.7217065, -0.04728316, 1.3780916, 0.63486284)
+script = ExtResource("14")
+LocalizedInteractableName = ExtResource("15")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("16")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent3" unique_id=1651046943]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent3/Area3D" unique_id=1801701566]
+shape = SubResource("SphereShape3D_hev35")
+
+[node name="splash_berry3" parent="InteractableComponent3" unique_id=1255340725 instance=ExtResource("17")]
+
+[node name="InteractablePickupItemComponent" type="Node" parent="." unique_id=1541083326 node_paths=PackedStringArray("Interactables", "InteractableVisuals")]
+script = ExtResource("18")
+Interactables = [NodePath("../InteractableComponent"), NodePath("../InteractableComponent2"), NodePath("../InteractableComponent3")]
+InteractableVisuals = [NodePath("../InteractableComponent/splash_berry1"), NodePath("../InteractableComponent2/splash_berry2"), NodePath("../InteractableComponent3/splash_berry3")]
+ItemScene = ExtResource("19")
+metadata/_custom_type_script = "uid://c7wxj1s2nntmx"
+
+[node name="splash_berry_bush_012" parent="." unique_id=1764824263 instance=ExtResource("20")]

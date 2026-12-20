@@ -1,0 +1,1000 @@
+[gd_scene format=3 uid="uid://dkyjhb22fdl6j"]
+
+[ext_resource type="Script" uid="uid://db73yojlgf61c" path="res://scripts/ui/hud/PlayerHudController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://dvvp332a5cj5w" path="res://assets/sprites/dog_happy.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://br2504tanguht" path="res://assets/sprites/custom.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://bvo5h805en7d5" path="res://assets/sprites/challenge.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://b8yogecq58qfv" path="res://assets/sprites/gold_coin.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://cgmfyttvf3cur" path="res://assets/sprites/gold_nugget.svg" id="6"]
+[ext_resource type="PackedScene" uid="uid://cd5t4o235m6b0" path="res://prefabs/ui/touch_controls_ui.tscn" id="7"]
+[ext_resource type="Script" uid="uid://goel7d8pdyvf" path="res://scripts/ui/hud/HudMarkerUIController.cs" id="8"]
+[ext_resource type="Shader" uid="uid://lq3cuitwb0en" path="res://shaders/vignette.gdshader" id="9"]
+[ext_resource type="Texture2D" uid="uid://8ha53y3h5c6d" path="res://assets/sprites/White1x1.png" id="10"]
+[ext_resource type="PackedScene" uid="uid://c6pw7wyne71fx" path="res://prefabs/ui/inventory_slots.tscn" id="11"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="12"]
+[ext_resource type="Texture2D" uid="uid://beijqywbl1hhw" path="res://assets/sprites/eat_circle.svg" id="13"]
+[ext_resource type="Texture2D" uid="uid://vphqbrr5rl5h" path="res://assets/sprites/eat.svg" id="14"]
+[ext_resource type="Texture2D" uid="uid://drb3v571kirgk" path="res://assets/sprites/throw_circle.svg" id="15"]
+[ext_resource type="Texture2D" uid="uid://dteahhqv67spd" path="res://assets/sprites/throw.svg" id="16"]
+[ext_resource type="Texture2D" uid="uid://byjhfllbgnhw2" path="res://assets/sprites/hand.svg" id="17"]
+[ext_resource type="StyleBox" uid="uid://fam6uxvmbwva" path="res://data/styleboxes/button_prompt_stylebox.tres" id="18"]
+[ext_resource type="Texture2D" uid="uid://b7y1ypdub0ckp" path="res://assets/sprites/customization_icon.svg" id="19"]
+[ext_resource type="PackedScene" uid="uid://bja4gnx4tnsk4" path="res://prefabs/ui/depth_bar.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://saoc0hnjywbs" path="res://prefabs/ui/hit_points_bar.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://b4p7afmmmslup" path="res://prefabs/ui/armor_bar.tscn" id="22"]
+[ext_resource type="Script" uid="uid://j2bxvlo3tes4" path="res://scripts/ui/hud/PlayerBuffBarController.cs" id="23"]
+[ext_resource type="PackedScene" uid="uid://ch5m30lj00drw" path="res://prefabs/ui_controls/buff_bar_control.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://cjjfq04a0yffp" path="res://prefabs/ui/speedrun_ui.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://cjt2qcnj3erns" path="res://prefabs/ui/boss_health_bar.tscn" id="26"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="27"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="28"]
+[ext_resource type="PackedScene" uid="uid://c431lytaa2bx6" path="res://prefabs/ui/flare_bar.tscn" id="29"]
+[ext_resource type="Texture2D" uid="uid://bo7ux3hvgvvya" path="res://assets/sprites/pickaxe.svg" id="30"]
+[ext_resource type="Texture2D" uid="uid://ds1llvv0kut5r" path="res://assets/sprites/squeaky_toy.svg" id="31"]
+[ext_resource type="Texture2D" uid="uid://q6qex16uibw8" path="res://assets/sprites/catch.svg" id="32"]
+[ext_resource type="PackedScene" uid="uid://bw7oo48t76ta4" path="res://prefabs/ui/button_prompt_bar.tscn" id="33"]
+[ext_resource type="Resource" uid="uid://dtd1kj71sojsp" path="res://data/localization/localized_strings/Catch Player.tres" id="34"]
+[ext_resource type="Texture2D" uid="uid://c1qinjolvjg2d" path="res://assets/textures/disconnect_icon.svg" id="35"]
+[ext_resource type="Texture2D" uid="uid://cdcc6bky8rrmd" path="res://assets/sprites/ui_border_panel.svg" id="36"]
+[ext_resource type="Texture2D" uid="uid://cqq834du0c1fy" path="res://assets/sprites/circle_filled.svg" id="37"]
+[ext_resource type="Script" uid="uid://djexsa5240lmd" path="res://scripts/ui/hud/PlayerEmoteUIController.cs" id="38"]
+[ext_resource type="PackedScene" uid="uid://dpkclcj32xa6c" path="res://prefabs/ui/emote_button.tscn" id="39"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qby5v"]
+shader = ExtResource("9")
+shader_parameter/outerRadius = 0.226
+shader_parameter/MainAlpha = 0.0
+shader_parameter/Color = Vector3(0, 0, 0)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_y4gng"]
+blend_mode = 1
+light_mode = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y4gng"]
+shader = ExtResource("9")
+shader_parameter/outerRadius = 1.852
+shader_parameter/MainAlpha = 0.3
+shader_parameter/Color = Vector3(1, 0, 0)
+
+[node name="PlayerHud" type="Node" unique_id=299987951 node_paths=PackedStringArray("RootLayer", "RootControl", "Crosshair", "FadeOverlay", "SpectatorRoot", "SpectatorNameLabel", "SpectatorButtonPrompts", "InteractionLabel", "InteractionDetailLabel", "InteractionButtonPrompt", "CatchButtonPromptParent", "InteractionPanel", "InteractionDetailPanel", "FpsLabel", "CountdownLabel", "ThrowPowerProgressBar", "PrimaryActionProgressBar", "InteractProgressBar", "Vignette", "DamageVignette", "PlayerHealthBar", "ArmorHealthBar", "BossHealthBar", "BuffBar", "NetworkProblemIndicator", "SpeakingListAnchor", "LateJoinToastControl", "LateJoinProgressBar", "GoldCountLabel", "GoldCountControl", "GoldCoinIcon", "ModeIcon", "HideOnTouchControls")]
+script = ExtResource("1")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+Crosshair = NodePath("RootCanvasLayer/Root/Hud/Crosshair")
+FadeOverlay = NodePath("RootCanvasLayer/FadeOverlay")
+SpectatorRoot = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator")
+SpectatorNameLabel = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer/NameLabel")
+SpectatorButtonPrompts = [NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer/PrevButtonPrompt"), NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer/NextButtonPrompt")]
+InteractionLabel = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/InteractionPanel/PanelContainer/HBoxContainer/InteractionLabel")
+InteractionDetailLabel = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/DetailBox/MarginContainer/PanelContainer/HBoxContainer/MarginContainer2/InteractionLabel")
+InteractionButtonPrompt = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/InteractionButtonPrompt")
+CatchButtonPromptParent = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/MarginContainer")
+InteractionPanel = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/InteractionPanel")
+InteractionDetailPanel = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/DetailBox")
+FpsLabel = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/FpsLabel")
+CountdownLabel = NodePath("RootCanvasLayer/Root/Hud/CountdownLabel")
+ThrowPowerProgressBar = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles/ThrowPowerBar")
+PrimaryActionProgressBar = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles/PrimaryActionBar")
+InteractProgressBar = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles/InteractBar")
+Vignette = NodePath("RootCanvasLayer/Root/Hud/Vignette")
+DamageVignette = NodePath("RootCanvasLayer/Root/Hud/DamageVignette")
+PlayerHealthBar = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer2/HitPointsBarBox")
+ArmorHealthBar = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer2/ArmorBar")
+BossHealthBar = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/BossHealthBar")
+BuffBar = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer3/PlayerBuffBar")
+NetworkProblemIndicator = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/DisconnectIcon")
+SpeakingListAnchor = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer/SpeakingListAnchor")
+LateJoinToastControl = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer")
+LateJoinProgressBar = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer/MarginContainer/VBoxContainer/ProgressBar")
+GoldCountLabel = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer/GoldCoinsBox/Label")
+GoldCountControl = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer/GoldCoinsBox")
+GoldCoinIcon = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer/GoldCoinsBox/TextureRect")
+ModeIcon = NodePath("RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer/GameModeIcon")
+StandardIcon = ExtResource("2")
+CustomIcon = ExtResource("3")
+ChallengeIcon = ExtResource("4")
+CoinIcon = ExtResource("5")
+ClumpIcon = ExtResource("6")
+TouchControlsPrefab = ExtResource("7")
+HideOnTouchControls = [NodePath("RootCanvasLayer/Root/Hud/MarginContainer/InventorySlots"), NodePath("RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer")]
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1753140319]
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=590394747]
+texture_filter = 4
+texture_repeat = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Hud" type="Control" parent="RootCanvasLayer/Root" unique_id=1118461822]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HudMarkerUIController" type="Control" parent="RootCanvasLayer/Root/Hud" unique_id=939013721]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("8")
+
+[node name="Vignette" type="TextureRect" parent="RootCanvasLayer/Root/Hud" unique_id=111388253]
+material = SubResource("ShaderMaterial_qby5v")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10")
+
+[node name="CountdownLabel" type="Label" parent="RootCanvasLayer/Root/Hud" unique_id=1352457425]
+auto_translate_mode = 2
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -142.5
+offset_right = 75.0
+offset_bottom = 130.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 0.686275)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 50
+theme_override_font_sizes/font_size = 200
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/Hud" unique_id=569393255]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 50
+
+[node name="InventorySlots" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=870011870 instance=ExtResource("11")]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+
+[node name="ProgressCircles" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=1869544903]
+custom_minimum_size = Vector2(0, 800)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="PrimaryActionBar" type="TextureProgressBar" parent="RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles" unique_id=1893060797]
+texture_filter = 4
+texture_repeat = 1
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+max_value = 1.0
+step = 0.01
+value = 0.88
+fill_mode = 4
+nine_patch_stretch = true
+texture_under = ExtResource("12")
+texture_progress = ExtResource("13")
+tint_under = Color(0, 0, 0, 0.54901963)
+tint_progress = Color(0.95144814, 0.67808485, 0.49268222, 1)
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles/PrimaryActionBar" unique_id=833684580]
+self_modulate = Color(0.9529412, 0.6784314, 0.49411765, 1)
+texture_filter = 4
+texture_repeat = 1
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 0
+offset_left = 50.0
+offset_top = 50.0
+offset_right = 130.0
+offset_bottom = 130.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("14")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="ThrowPowerBar" type="TextureProgressBar" parent="RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles" unique_id=852758239]
+texture_filter = 4
+texture_repeat = 1
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+max_value = 1.0
+step = 0.01
+value = 0.88
+fill_mode = 4
+nine_patch_stretch = true
+texture_under = ExtResource("15")
+texture_progress = ExtResource("15")
+tint_under = Color(1, 1, 1, 0.3137255)
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles/ThrowPowerBar" unique_id=946300069]
+texture_filter = 4
+texture_repeat = 1
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 0
+offset_left = 49.0
+offset_top = 50.0
+offset_right = 129.14996
+offset_bottom = 130.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("16")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="InteractBar" type="TextureProgressBar" parent="RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles" unique_id=2018728206]
+texture_filter = 4
+texture_repeat = 1
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+max_value = 1.0
+step = 0.01
+value = 0.88
+fill_mode = 4
+nine_patch_stretch = true
+texture_under = ExtResource("12")
+texture_progress = ExtResource("13")
+tint_under = Color(0, 0, 0, 0.54901963)
+tint_progress = Color(0.17254902, 0.85882354, 0.61960787, 1)
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/ProgressCircles/InteractBar" unique_id=812686395]
+self_modulate = Color(0.17199999, 0.86, 0.61920005, 1)
+texture_filter = 4
+texture_repeat = 1
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 0
+offset_left = 49.0
+offset_top = 50.0
+offset_right = 129.14996
+offset_bottom = 130.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("17")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="DetailBox" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=1803031876]
+custom_minimum_size = Vector2(0, 800)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/DetailBox" unique_id=702679134]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/margin_top = 32
+
+[node name="PanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/DetailBox/MarginContainer" unique_id=398400308]
+layout_mode = 2
+theme_override_styles/panel = ExtResource("18")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/DetailBox/MarginContainer/PanelContainer" unique_id=1162943215]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/DetailBox/MarginContainer/PanelContainer/HBoxContainer" unique_id=788287991]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_bottom = 10
+
+[node name="InteractionLabel" type="Label" parent="RootCanvasLayer/Root/Hud/MarginContainer/DetailBox/MarginContainer/PanelContainer/HBoxContainer/MarginContainer2" unique_id=563578006]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"label_prompt"
+theme_override_font_sizes/font_size = 92
+text = "34/34"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/DetailBox/MarginContainer/PanelContainer/HBoxContainer" unique_id=191425589]
+layout_mode = 2
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/DetailBox/MarginContainer/PanelContainer/HBoxContainer/MarginContainer" unique_id=625163657]
+layout_mode = 2
+texture = ExtResource("19")
+expand_mode = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=292653617]
+custom_minimum_size = Vector2(350, 500)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_constants/separation = 100
+alignment = 2
+
+[node name="TopRightContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer" unique_id=61658140]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_constants/separation = 16
+
+[node name="DepthBar" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer" unique_id=886934128 instance=ExtResource("20")]
+custom_minimum_size = Vector2(288, 500)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+
+[node name="GoldCoinsBox" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer" unique_id=2106614920]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_vertical = 0
+alignment = 2
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer/GoldCoinsBox" unique_id=191998033]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9607843, 0.79607844, 0.14509805, 1)
+theme_override_font_sizes/font_size = 80
+text = "100"
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer/GoldCoinsBox" unique_id=673479845]
+self_modulate = Color(0.9607843, 0.79607844, 0.14509805, 1)
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GameModeIcon" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer" unique_id=341904790]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+size_flags_horizontal = 8
+texture = ExtResource("2")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="SpeakingListAnchor" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer/TopRightContainer" unique_id=1867898935]
+layout_mode = 2
+size_flags_horizontal = 8
+mouse_filter = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=581315968]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/separation = 50
+
+[node name="HitPointsBarBox" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer2" unique_id=17494264 instance=ExtResource("21")]
+auto_translate_mode = 2
+custom_minimum_size = Vector2(80, 1000)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="ArmorBar" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer2" unique_id=705397234 instance=ExtResource("22")]
+visible = false
+custom_minimum_size = Vector2(80, 500)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=1279216175]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/separation = 50
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer3" unique_id=867841971]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="PlayerBuffBar" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/HBoxContainer3" unique_id=1630121969]
+layout_mode = 2
+script = ExtResource("23")
+BuffBarControlScene = ExtResource("24")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=1630196776]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/separation = 16
+
+[node name="SpeedrunUI" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2" unique_id=1463821474 instance=ExtResource("25")]
+visible = false
+custom_minimum_size = Vector2(270, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="BossHealthBar" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2" unique_id=1238030437 instance=ExtResource("26")]
+visible = false
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="Spectator" type="CenterContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2" unique_id=2093843263]
+visible = false
+custom_minimum_size = Vector2(800, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator" unique_id=293538133]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="NowWatching" type="MarginContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer" unique_id=1549224861]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+focus_mode = 1
+mouse_filter = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/NowWatching" unique_id=341840575]
+layout_mode = 2
+theme_override_styles/panel = ExtResource("18")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/NowWatching" unique_id=1146343665]
+layout_mode = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/NowWatching/HBoxContainer" unique_id=1312206065]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="TitleLabel" type="Label" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/NowWatching/HBoxContainer" unique_id=690344769]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Now Watching"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Spacer3" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/NowWatching/HBoxContainer" unique_id=1610095782]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Name" type="MarginContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer" unique_id=2125525401]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="SpectatorPanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name" unique_id=843978618]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("18")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name" unique_id=1320260917]
+layout_mode = 2
+alignment = 1
+
+[node name="Spacer0" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=759897859]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=1901240822]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("27")
+expand_mode = 4
+stretch_mode = 4
+flip_h = true
+
+[node name="PrevButtonPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=443100834 instance=ExtResource("28")]
+layout_mode = 2
+ActionName = "spectator_previous"
+
+[node name="Spacer1" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=1839721118]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=517828714]
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Player 1"
+horizontal_alignment = 1
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=1867125115]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="NextButtonPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=565930963 instance=ExtResource("28")]
+layout_mode = 2
+ActionName = "spectator_next"
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=1703010986]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("27")
+expand_mode = 4
+stretch_mode = 4
+
+[node name="Spacer3" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer2/Spectator/VBoxContainer/Name/HBoxContainer" unique_id=1206628499]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="ToolsContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=740443168]
+custom_minimum_size = Vector2(500, 300)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="FlareBar" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer" unique_id=341304041 instance=ExtResource("29")]
+layout_mode = 2
+
+[node name="Space0" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer" unique_id=524222577]
+custom_minimum_size = Vector2(4, 0)
+layout_mode = 2
+
+[node name="PickaxeFakeSlot" type="VBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer" unique_id=1662879634]
+custom_minimum_size = Vector2(100, 200)
+layout_mode = 2
+size_flags_vertical = 8
+alignment = 2
+metadata/_custom_type_script = "uid://dkq8s7g5cxsls"
+
+[node name="Icon" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer/PickaxeFakeSlot" unique_id=1781448293]
+texture_filter = 4
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("30")
+expand_mode = 2
+
+[node name="ButtonPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer/PickaxeFakeSlot" unique_id=936905414 instance=ExtResource("28")]
+layout_mode = 2
+size_flags_vertical = 8
+ActionName = "use_pickaxe"
+
+[node name="Space1" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer" unique_id=443435639]
+visible = false
+custom_minimum_size = Vector2(4, 0)
+layout_mode = 2
+
+[node name="HornFakeSlot" type="VBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer" unique_id=2028261793]
+custom_minimum_size = Vector2(100, 216)
+layout_mode = 2
+size_flags_vertical = 8
+alignment = 2
+metadata/_custom_type_script = "uid://dkq8s7g5cxsls"
+
+[node name="Icon2" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer/HornFakeSlot" unique_id=445027104]
+texture_filter = 4
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("31")
+expand_mode = 2
+
+[node name="ButtonPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer/HornFakeSlot" unique_id=2103167773 instance=ExtResource("28")]
+layout_mode = 2
+size_flags_vertical = 8
+ActionName = "honk"
+
+[node name="Space2" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer" unique_id=1999670179]
+visible = false
+custom_minimum_size = Vector2(4, 0)
+layout_mode = 2
+
+[node name="CatchFakeSlot2" type="VBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer" unique_id=1452271315]
+custom_minimum_size = Vector2(100, 216)
+layout_mode = 2
+size_flags_vertical = 8
+alignment = 2
+metadata/_custom_type_script = "uid://dkq8s7g5cxsls"
+
+[node name="Icon3" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer/CatchFakeSlot2" unique_id=761974254]
+texture_filter = 4
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("32")
+expand_mode = 2
+
+[node name="ButtonPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/ToolsContainer/CatchFakeSlot2" unique_id=371511919 instance=ExtResource("28")]
+layout_mode = 2
+size_flags_vertical = 8
+ActionName = "catch"
+FallbackActionName = &"catch_toggle"
+
+[node name="FpsLabel" type="Label" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=1156041169]
+auto_translate_mode = 2
+custom_minimum_size = Vector2(250, 105)
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+
+[node name="ButtonPromptBar" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=47291251 instance=ExtResource("33")]
+custom_minimum_size = Vector2(600, 600)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=2101188980]
+custom_minimum_size = Vector2(0, 800)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 20
+alignment = 2
+
+[node name="InteractionPanel" type="CenterContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer" unique_id=844913192]
+auto_translate_mode = 2
+custom_minimum_size = Vector2(150, 100)
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/InteractionPanel" unique_id=923780655]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("18")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/InteractionPanel/PanelContainer" unique_id=1068072408]
+layout_mode = 2
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/InteractionPanel/PanelContainer/HBoxContainer" unique_id=1414158750]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+
+[node name="InteractionLabel" type="Label" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/InteractionPanel/PanelContainer/HBoxContainer" unique_id=493333142]
+layout_mode = 2
+theme_type_variation = &"label_prompt"
+theme_override_font_sizes/font_size = 60
+text = "Interaction"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/InteractionPanel/PanelContainer/HBoxContainer" unique_id=1763183458]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+
+[node name="InteractionButtonPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer" unique_id=464340777 instance=ExtResource("28")]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer" unique_id=1095690363]
+layout_mode = 2
+
+[node name="CatchButtonPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/MarginContainer" unique_id=1422320100 instance=ExtResource("28")]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+ActionName = "catch"
+LocalizedDescription = ExtResource("34")
+
+[node name="ToggleCatchButtonPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/VBoxContainer/MarginContainer" unique_id=259598740 node_paths=PackedStringArray("Spacers") instance=ExtResource("28")]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+ActionName = "catch_toggle"
+LocalizedDescription = ExtResource("34")
+Spacers = [NodePath("../CatchButtonPrompt/MarginContainer/HBoxContainer/Spacer1"), NodePath("../CatchButtonPrompt/MarginContainer/HBoxContainer/Spacer2"), NodePath("../CatchButtonPrompt/MarginContainer/HBoxContainer/Spacer3")]
+
+[node name="DisconnectIcon" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=722716019]
+self_modulate = Color(0.9998619, 0.35395092, 0.28700382, 1)
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+texture = ExtResource("35")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="LateJoinContainer" type="MarginContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer" unique_id=1907602412]
+visible = false
+z_index = 4096
+z_as_relative = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer" unique_id=725851686]
+layout_mode = 2
+texture = ExtResource("36")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer" unique_id=1973061056]
+layout_mode = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer/MarginContainer" unique_id=818883269]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer/MarginContainer/VBoxContainer" unique_id=1130468941]
+layout_mode = 2
+text = "A player wants to join the game."
+
+[node name="ProgressBar" type="ProgressBar" parent="RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer/MarginContainer/VBoxContainer" unique_id=2070521332]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+max_value = 1.0
+show_percentage = false
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer/MarginContainer/VBoxContainer" unique_id=452147148]
+layout_mode = 2
+alignment = 1
+
+[node name="AcceptPrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=147548258 instance=ExtResource("28")]
+layout_mode = 2
+ActionName = "ui_accept_late_join"
+Description = "Accept"
+
+[node name="DeclinePrompt" parent="RootCanvasLayer/Root/Hud/MarginContainer/LateJoinContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1241767614 instance=ExtResource("28")]
+layout_mode = 2
+ActionName = "ui_decline_late_join"
+Description = "Decline"
+ShowOnGamepad = false
+
+[node name="Crosshair" type="TextureRect" parent="RootCanvasLayer/Root/Hud" unique_id=1055742873]
+material = SubResource("CanvasItemMaterial_y4gng")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(5, 5)
+texture = ExtResource("37")
+expand_mode = 1
+
+[node name="DamageVignette" type="TextureRect" parent="RootCanvasLayer/Root/Hud" unique_id=287317296]
+visible = false
+material = SubResource("ShaderMaterial_y4gng")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10")
+
+[node name="Emotes" type="Control" parent="RootCanvasLayer/Root" unique_id=80184738 node_paths=PackedStringArray("EmoteButtons")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("38")
+EmoteButtons = [NodePath("Control/EmoteButton1"), NodePath("Control/EmoteButton2"), NodePath("Control/EmoteButton3"), NodePath("Control/EmoteButton4"), NodePath("Control/EmoteButton5"), NodePath("Control/EmoteButton6"), NodePath("Control/EmoteButton7"), NodePath("Control/EmoteButton8")]
+MaxDistance = 800.0
+MinDistance = 300.0
+
+[node name="Control" type="Control" parent="RootCanvasLayer/Root/Emotes" unique_id=1111627893]
+custom_minimum_size = Vector2(2000, 2000)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1000.0
+offset_top = -1000.0
+offset_right = 1000.0
+offset_bottom = 1000.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="EmoteButton1" parent="RootCanvasLayer/Root/Emotes/Control" unique_id=826318465 instance=ExtResource("39")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -820.0
+offset_right = 300.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+EmoteType = 1
+
+[node name="Label" parent="RootCanvasLayer/Root/Emotes/Control/EmoteButton1/Texture" parent_id_path=PackedInt32Array(826318465, 207452252) index="0" unique_id=4732161]
+text = "Point"
+
+[node name="EmoteButton2" parent="RootCanvasLayer/Root/Emotes/Control" unique_id=430304931 instance=ExtResource("39")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -820.0
+offset_right = 300.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.7853982
+EmoteType = 2
+
+[node name="Label" parent="RootCanvasLayer/Root/Emotes/Control/EmoteButton2/Texture" parent_id_path=PackedInt32Array(430304931, 207452252) index="0" unique_id=4732161]
+rotation = -0.7853982
+text = "Think"
+
+[node name="EmoteButton3" parent="RootCanvasLayer/Root/Emotes/Control" unique_id=1855870912 instance=ExtResource("39")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -820.0
+offset_right = 300.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 1.5707964
+EmoteType = 4
+
+[node name="Label" parent="RootCanvasLayer/Root/Emotes/Control/EmoteButton3/Texture" parent_id_path=PackedInt32Array(1855870912, 207452252) index="0" unique_id=4732161]
+rotation = -1.5707964
+text = "No"
+
+[node name="EmoteButton4" parent="RootCanvasLayer/Root/Emotes/Control" unique_id=405038119 instance=ExtResource("39")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -820.0
+offset_right = 300.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 2.3561945
+EmoteType = 7
+
+[node name="Label" parent="RootCanvasLayer/Root/Emotes/Control/EmoteButton4/Texture" parent_id_path=PackedInt32Array(405038119, 207452252) index="0" unique_id=4732161]
+rotation = -2.3631759
+text = "Rude"
+
+[node name="EmoteButton5" parent="RootCanvasLayer/Root/Emotes/Control" unique_id=506918669 instance=ExtResource("39")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -820.0
+offset_right = 300.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 3.1415927
+EmoteType = 8
+
+[node name="Label" parent="RootCanvasLayer/Root/Emotes/Control/EmoteButton5/Texture" parent_id_path=PackedInt32Array(506918669, 207452252) index="0" unique_id=4732161]
+rotation = 3.1415927
+text = "Sit"
+
+[node name="EmoteButton6" parent="RootCanvasLayer/Root/Emotes/Control" unique_id=1429483599 instance=ExtResource("39")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -820.0
+offset_right = 300.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 3.9269907
+EmoteType = 6
+
+[node name="Label" parent="RootCanvasLayer/Root/Emotes/Control/EmoteButton6/Texture" parent_id_path=PackedInt32Array(1429483599, 207452252) index="0" unique_id=4732161]
+rotation = 2.3387413
+text = "Dance"
+
+[node name="EmoteButton7" parent="RootCanvasLayer/Root/Emotes/Control" unique_id=1614519750 instance=ExtResource("39")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -820.0
+offset_right = 300.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 4.712389
+EmoteType = 3
+
+[node name="Label" parent="RootCanvasLayer/Root/Emotes/Control/EmoteButton7/Texture" parent_id_path=PackedInt32Array(1614519750, 207452252) index="0" unique_id=4732161]
+rotation = 1.5707964
+text = "Yes"
+
+[node name="EmoteButton8" parent="RootCanvasLayer/Root/Emotes/Control" unique_id=1496598008 instance=ExtResource("39")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -820.0
+offset_right = 300.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 5.497787
+EmoteType = 5
+
+[node name="Label" parent="RootCanvasLayer/Root/Emotes/Control/EmoteButton8/Texture" parent_id_path=PackedInt32Array(1496598008, 207452252) index="0" unique_id=4732161]
+rotation = 0.7853982
+text = "Cry"
+
+[node name="FadeOverlay" type="ColorRect" parent="RootCanvasLayer" unique_id=1653181182]
+visible = false
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[editable path="RootCanvasLayer/Root/Emotes/Control/EmoteButton1"]
+[editable path="RootCanvasLayer/Root/Emotes/Control/EmoteButton2"]
+[editable path="RootCanvasLayer/Root/Emotes/Control/EmoteButton3"]
+[editable path="RootCanvasLayer/Root/Emotes/Control/EmoteButton4"]
+[editable path="RootCanvasLayer/Root/Emotes/Control/EmoteButton5"]
+[editable path="RootCanvasLayer/Root/Emotes/Control/EmoteButton6"]
+[editable path="RootCanvasLayer/Root/Emotes/Control/EmoteButton7"]
+[editable path="RootCanvasLayer/Root/Emotes/Control/EmoteButton8"]

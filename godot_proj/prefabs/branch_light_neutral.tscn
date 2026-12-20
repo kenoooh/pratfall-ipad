@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://3h5qwj2iu42d"]
+
+[ext_resource type="PackedScene" uid="uid://2gudckbdafm8" path="res://prefabs/branch_light.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cqq834du0c1fy" path="res://assets/sprites/circle_filled.svg" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_65dh3"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.56456596, 0.54097444, 0.48590446, 1)
+albedo_texture = ExtResource("2")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_gq55w"]
+material = SubResource("StandardMaterial3D_65dh3")
+
+[node name="BranchLight" unique_id=525941347 instance=ExtResource("1")]
+
+[node name="OmniLight3D" parent="." index="2" unique_id=187728433]
+light_color = Color(1, 1, 1, 1)
+light_energy = 1.5
+
+[node name="GPUParticles_Grow" parent="." index="5" unique_id=968836710]
+draw_pass_1 = SubResource("QuadMesh_gq55w")

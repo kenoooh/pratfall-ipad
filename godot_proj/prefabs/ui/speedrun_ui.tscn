@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cjjfq04a0yffp"]
+
+[ext_resource type="Script" uid="uid://di205ilbhy7o5" path="res://scripts/ui/hud/SpeedrunUIController.cs" id="1"]
+[ext_resource type="FontFile" uid="uid://cr44xhdtxltge" path="res://data/fonts/Roboto/Roboto-Bold.ttf" id="2"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8300e"]
+font_size = 60
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[node name="SpeedrunUI" type="MarginContainer" unique_id=802276110]
+offset_right = 200.0
+offset_bottom = 120.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_right = 20
+
+[node name="Controller" type="Control" parent="." unique_id=1463821474 node_paths=PackedStringArray("Root", "Text")]
+physics_interpolation_mode = 0
+layout_mode = 2
+script = ExtResource("1")
+Root = NodePath("..")
+Text = NodePath("../Label")
+metadata/_custom_type_script = "uid://di205ilbhy7o5"
+
+[node name="Label" type="Label" parent="." unique_id=1813914125]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2")
+text = "§00:00:00:000"
+label_settings = SubResource("LabelSettings_8300e")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://kosu7niqpuqq"]
+
+[ext_resource type="Texture2D" uid="uid://d3t2okhydsl0f" path="res://assets/textures/gold_02_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://d4gii6ijre271" path="res://assets/textures/gold_02_e.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://b25vtxvfilj4c" path="res://prefabs/interactable_material_chunk_gold.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://cu3likknxbbtp" path="res://assets/audio/pickaxe/hit_gold_01.wav" id="4"]
+[ext_resource type="AudioStream" uid="uid://cp48447xja63s" path="res://assets/audio/pickaxe/hit_gold_02.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://dlx7xj0i0ito3" path="res://assets/audio/pickaxe/hit_gold_03.wav" id="6"]
+[ext_resource type="AudioStream" uid="uid://barks87va6bh" path="res://assets/audio/pickaxe/hit_gold_04.wav" id="7"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="8"]
+[ext_resource type="Texture2D" uid="uid://orskydohyccp" path="res://assets/icons/interactable_material_chunk_rock_ash.png" id="9"]
+[ext_resource type="Resource" uid="uid://bhgvsigivhlmi" path="res://data/localization/localized_strings/Gold.tres" id="10"]
+[ext_resource type="Texture2D" uid="uid://cfxn6faax48nw" path="res://assets/textures/gold_02_n.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://dgju7sf5kgsnx" path="res://assets/textures/grunge_01_r.png" id="12"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="13"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="14"]
+
+[sub_resource type="Resource" id="Resource_j1lup"]
+script = ExtResource("8")
+AudioStreams = [ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("14")
+MaterialId = 17
+Name = ExtResource("10")
+Icon = ExtResource("9")
+HitClip = SubResource("Resource_j1lup")
+DebugColor = Color(0.37, 0.37, 0.37, 1)
+MaterialChunkScene = null
+ExtractorChunkScene = ExtResource("3")
+SpawnGoldOnDestruction = true
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("13")
+ParticleColor = Color(0.39034876, 0.30411133, 0.15780717, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("1")
+AlbedoColor = Color(1, 0.9175, 0.66999996, 1)
+AlbedoScale = 0.4
+EmissionColor = Color(0.99999934, 0.87617403, 0.58937055, 1)
+EmissionTexture = ExtResource("2")
+EmissionScale = 0.4
+NormalTexture = ExtResource("11")
+NormalDepth = 0.2
+NormalScale = 0.4
+RoughnessTexture = ExtResource("12")
+RoughnessScale = 0.4
+BacklightColor = Color(0.22, 0.17889667, 0.09020001, 1)
+NoiseScale = Vector4(0.1, 0.1, 0.1, 0.05)
+NoiseColor = Color(0.8438544, 0.60945415, 0.21135268, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

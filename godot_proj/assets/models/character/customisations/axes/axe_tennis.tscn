@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://1kp6o4v5gjxf"]
+
+[ext_resource type="PackedScene" uid="uid://dofiktt2jkk7" path="res://assets/models/character/customisations/axes/tennis_axe.glb" id="1"]
+
+[node name="AxeTennis" type="Node3D" unique_id=711102452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03458196, 0)
+
+[node name="tennis_axe2" parent="." unique_id=32275913 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25793558, 0)

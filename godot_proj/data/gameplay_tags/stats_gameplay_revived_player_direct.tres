@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="GameplayTag" format=3 uid="uid://laeo2wbk12ut"]
+
+[ext_resource type="Script" uid="uid://c6evwgjchhydk" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTag.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Tag = "stats.gameplay.revived_player_direct"
+metadata/_custom_type_script = "uid://c6evwgjchhydk"

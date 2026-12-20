@@ -1,0 +1,25 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b6idlbpsk23ew"]
+
+[ext_resource type="Texture2D" uid="uid://dacdwy38dlcny" path="res://assets/models/environment/BouncyMushroom_diff2.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c54t7qaplqtq3" path="res://assets/models/environment/BouncyMushroom_Ucupaint Mushroom_Paint Roughness.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://tul274aby7x" path="res://assets/models/environment/BouncyMushroom_Ucupaint Mushroom_Paint Normal.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://q4ynaerpjxq5" path="res://assets/textures/rubber_r.png" id="4"]
+
+[resource]
+resource_name = "BouncyMushroom"
+cull_mode = 2
+albedo_color = Color(0.92149377, 0.663634, 0.42363915, 1)
+albedo_texture = ExtResource("1")
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("4")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.63
+normal_texture = ExtResource("3")
+backlight_enabled = true
+backlight = Color(0.5602547, 0.44333735, 0.29659465, 1)
+detail_blend_mode = 3
+detail_uv_layer = 1
+uv2_scale = Vector3(0.85, 0.85, 0.85)
+uv2_triplanar_sharpness = 34.296715

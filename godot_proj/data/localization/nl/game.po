@@ -1,0 +1,3303 @@
+# LANGUAGE translation for Pratfall for the following files:
+# res://scripts/localization/Localization.cs
+# res://addons/tdd_networking/helper/NetworkLocalization.cs
+# res://addons/tdd_shared_code/localization/Localization.cs
+# res://data/localization/pot_generation_config.tres
+# res://prefabs/ui/main_menu_ui.tscn
+# res://prefabs/ui/character_editor_ui.tscn
+# res://prefabs/ui/game_over_ui.tscn
+# res://prefabs/ui/options_ui.tscn
+# res://prefabs/ui/pause_ui.tscn
+# res://prefabs/ui/player_hud.tscn
+# res://prefabs/ui/story_panel_ui.tscn
+# res://prefabs/dogpark_sign.tscn
+# res://prefabs/ui/demo_endscreen_ui.tscn
+# res://prefabs/ui/game_customizer_ui.tscn
+# res://prefabs/ui/end_run_gif_capture_ui.tscn
+# res://scenes/intro.tscn
+# res://prefabs/ui_controls/input_remapping_control.tscn
+#
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Pratfall\n"
+"PO-Revision-Date: 2026-08-14 10:53+0000\n"
+"Last-Translator: Robert <robert@quadhead.games>\n"
+"Language-Team: Dutch <https://weblate.teamdomdom.de/projects/pratfall/game/"
+"nl/>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+msgid "Go to Park"
+msgstr "Naar het park gaan"
+
+msgid "This will abort the run and you will not get rewards or gold!"
+msgstr ""
+
+msgid "Back To Main Menu"
+msgstr "Terug naar het hoofdmenu"
+
+#. TRANSLATORS: Finish Rescue.tres
+msgid "Finish Rescue"
+msgstr "Reddingsactie voltooien"
+
+msgid "Finish rescue and go back to the park?"
+msgstr "Reddingsactie voltooien en terug naar het park gaan?"
+
+msgid "Steam In-Game Voice"
+msgstr "Steam In-Game Spraak"
+
+msgid "Change settings here:"
+msgstr "Pas je instellingen hier aan:"
+
+msgid "Kick Player \"{0}\"?"
+msgstr "Speler \"{0}\" verwijderen?"
+
+msgid ""
+"Return to the main menu?\n"
+"The run will end and all players will be disconnected."
+msgstr ""
+"Terug naar het hoofdmenu?\n"
+"De sessie wordt beëindigd en alle spelers gaan terug naar het hoofdmenu."
+
+msgid "Lobby not public"
+msgstr ""
+
+msgid "Search Party"
+msgstr ""
+
+msgid "Lobby codes require a public lobby. Make this lobby public?"
+msgstr ""
+
+msgid "Enter Lobby Code"
+msgstr ""
+
+msgid "[color=red]{0}[/color] triggered [color=green]{1}[/color]"
+msgstr "[color=red]{0}[/color] heeft [color=green]{1}[/color] geactiveerd"
+
+msgid "Chaos Tricks connection lost or couldn't connect"
+msgstr ""
+"De verbinding met Chaos Tricks is verbroken of kon niet tot stand worden "
+"gebracht."
+
+msgid "Unlocked achievement \"{0}\""
+msgstr "Prestatie \"{0}\" ontgrendeld"
+
+msgid "Unlocked trophy \"{0}\""
+msgstr ""
+
+msgid "Unlocked Creator Code [color=green]{0}[/color]"
+msgstr "Makercode [color=green]{0}[/color] ontgrendeld"
+
+msgid "Block Player"
+msgstr ""
+
+msgid "Do you want to block this player?"
+msgstr ""
+
+msgid "Unblock Player"
+msgstr ""
+
+msgid "Do you want to unblock this player?"
+msgstr ""
+
+msgid "Listening for input"
+msgstr "Wachten op invoer"
+
+msgid "Press any key. Press Escape to cancel."
+msgstr "Druk op een toets. Druk op 'Escape' om te annuleren."
+
+msgid "Press any button. Press Menu to cancel."
+msgstr "Druk op een willekeurige toets. Druk op 'Menu' om te annuleren."
+
+msgid "Press any button. Press the OPTIONS button to cancel."
+msgstr ""
+"Druk op een willekeurige toets. Druk op de options-toets om te annuleren."
+
+msgid "Duplicates found"
+msgstr "Toets is al in gebruik"
+
+msgid "This input is also mapped in the following actions: "
+msgstr "Deze toets wordt ook al gebruikt voor: "
+
+msgid "Going to the park"
+msgstr "Onderweg naar het park"
+
+msgid "Generating new cave"
+msgstr "Nieuwe grot genereren"
+
+msgid "Loading weekly challenge cave"
+msgstr "Wekelijkse uitdaging laden"
+
+msgid "Heading Out. The pup will miss you!"
+msgstr "Erop uit gaan. De pup zal je missen!"
+
+msgid "Creating search party"
+msgstr "Een zoekteam samenstellen.."
+
+msgid "Joining search party"
+msgstr "Deelnemen aan een zoekteam.."
+
+msgid "Compiling shaders"
+msgstr "Shaders worden gecompileerd"
+
+#. TRANSLATORS: Pickup.tres
+msgid "Pick Up"
+msgstr "Oppakken"
+
+msgid "Throw (hold)"
+msgstr "Gooien (vasthouden)"
+
+msgid "Use (hold)"
+msgstr "Gebruiken (vasthouden)"
+
+msgid "Yourself"
+msgstr "Jezelf"
+
+msgid "Bastet's Yarn of Binding"
+msgstr "Bastets Bindgaren"
+
+msgid "Goblin"
+msgstr "Kobold"
+
+msgid "Nose Color"
+msgstr "Neus kleur"
+
+msgid "Shirt Color"
+msgstr "Shirt kleur"
+
+msgid "Unlocked by \"{0}\""
+msgstr "Ontgrendeld door \"{0}\""
+
+msgid "Preset {0}"
+msgstr ""
+
+msgid "Pulled from Gumball Machine"
+msgstr ""
+
+msgid "Unlocked during the Halloween event"
+msgstr ""
+
+#. TRANSLATORS: UI Reset Category.tres
+msgid "Reset All Settings"
+msgstr "Standaardinstellingen herstellen"
+
+msgid "All settings in this category will be restored to their default values."
+msgstr ""
+"Alle instellingen in deze categorie worden teruggezet naar de "
+"standaardwaarden."
+
+msgid "Enabled"
+msgstr "Ingeschakeld"
+
+msgid "Disabled"
+msgstr "Uitgeschakeld"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "On"
+msgstr "Aan"
+
+msgid "Depth Units"
+msgstr "Diepte-eenheden"
+
+msgid "Feet"
+msgstr "Voet (Ft)"
+
+msgid "Meters"
+msgstr "Meters (m)"
+
+msgid "Small"
+msgstr "Klein"
+
+msgid "Medium"
+msgstr "Normaal"
+
+msgid "Big"
+msgstr "Groot"
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "LanguageName"
+msgstr "Nederlands"
+
+msgid "Field of View"
+msgstr "Gezichtsveld"
+
+msgid "Screenshake Intensity"
+msgstr "Schermschud-intensiteit"
+
+msgid "Vibration"
+msgstr "Trilfunctie"
+
+msgid "Name Tag Size"
+msgstr "Grootte naamtag"
+
+msgid "Lobby Mode"
+msgstr "Lobbymodus"
+
+msgid "Crossplay"
+msgstr ""
+
+msgid "Invite Only"
+msgstr "Alleen op uitnodiging"
+
+msgid "Open For Friends"
+msgstr "Open voor vrienden"
+
+msgid "Public"
+msgstr "Openbaar"
+
+msgid "Data Collection"
+msgstr "Gegevensverzameling"
+
+msgid "Connect"
+msgstr "Koppelen"
+
+msgid "Connecting"
+msgstr "Koppelen…"
+
+msgid "Disconnect"
+msgstr "Ontkoppelen"
+
+msgid "Speedrun Timer (LiveSplit)"
+msgstr "Speedrun-timer (LiveSplit)"
+
+msgid "Blocked Players"
+msgstr ""
+
+msgid "Manage"
+msgstr ""
+
+msgid "Output Device"
+msgstr ""
+
+msgid "Master Volume"
+msgstr "Hoofdvolume"
+
+msgid "Music Volume"
+msgstr "Muziekvolume"
+
+msgid "Environment Volume"
+msgstr "Omgevingsvolume"
+
+msgid "Voice Volume"
+msgstr "Spraakvolume"
+
+msgid "Effects Volume"
+msgstr "Effectvolume"
+
+msgid "UI Volume"
+msgstr "UI-volume"
+
+msgid "Voice Change Effects"
+msgstr "Stemveranderingseffecten"
+
+#. TRANSLATORS: Open.tres
+#. Open2.tres
+#. Open3.tres
+msgid "Open"
+msgstr "Openen"
+
+#. TRANSLATORS: Input Action
+msgid "Push To Talk"
+msgstr ""
+
+msgid "Push To Mute"
+msgstr ""
+
+msgid "Voice Chat"
+msgstr ""
+
+msgid "Voice Settings"
+msgstr "Spraakinstellingen"
+
+msgid "Open Steam Voice Settings"
+msgstr "Steam spraakinstellingen openen"
+
+msgid "Window Mode"
+msgstr "Venstermodus"
+
+msgid "Fullscreen"
+msgstr "Volledig scherm"
+
+msgid "Borderless"
+msgstr "Vensterloos"
+
+msgid "Window"
+msgstr "Venster"
+
+msgid "VSync"
+msgstr "Verticale synchronisatie (V-sync)"
+
+msgid "Max FPS"
+msgstr "Maximale FPS"
+
+msgid "Resolution Scale"
+msgstr "Resolutie schaal"
+
+msgid "UI Scale"
+msgstr "UI-schaal"
+
+msgid "Brightness"
+msgstr "Helderheid"
+
+msgid "Antialiasing"
+msgstr "Anti-alising"
+
+msgid "None"
+msgstr "Geen"
+
+msgid "Foliage Density"
+msgstr "Dichtheid begroeiing"
+
+msgid "Package Lights"
+msgstr ""
+
+msgid "Low"
+msgstr "Laag"
+
+msgid "High"
+msgstr "Hoog"
+
+msgid "Very High"
+msgstr ""
+
+msgid "Shadow Quality"
+msgstr "Schaduwkwaliteit"
+
+msgid "Ambient Occlusion"
+msgstr ""
+
+msgid "Volumetric Fog"
+msgstr ""
+
+msgid "Player Light Shadows"
+msgstr ""
+
+msgid "Own Only"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "Mesh Detail"
+msgstr ""
+
+msgid "Anisotropic Filtering"
+msgstr ""
+
+msgid "Dynamic Resolution"
+msgstr "Dynamische Resolutie"
+
+msgid "Mouse Sensitivity"
+msgstr "Muis sensitiviteit"
+
+msgid "Controller Camera Sensitivity"
+msgstr "Cameragevoeligheid controller"
+
+msgid "Controller Vertical Sensitivity"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Controller Vertical Sensitivity"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Controller Vertical Sensitivity"
+msgstr ""
+
+msgid "Controller Response Curve"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Controller Response Curve"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Controller Response Curve"
+msgstr ""
+
+msgid "Linear"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Linear"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Linear"
+msgstr ""
+
+msgid "Exponential"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Exponential"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Exponential"
+msgstr ""
+
+msgid "Controller Acceleration"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Controller Acceleration"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Controller Acceleration"
+msgstr ""
+
+msgid "Stick Deadzone"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Stick Deadzone"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Stick Deadzone"
+msgstr ""
+
+msgid "Touch Camera Sensitivity"
+msgstr ""
+
+msgid "Joy-Con 2 Mouse Controls"
+msgstr "Muisbesturing (Joy-Con 2)"
+
+msgid "Joy-Con 2 (R)"
+msgstr "Joy-Con 2 (R)"
+
+msgid "Joy-Con 2 (L)"
+msgstr "Joy-Con 2 (L)"
+
+msgid "Joy-Con 2 Mouse Sensitivity"
+msgstr "Muis sensitiviteit (Joy-Con 2)"
+
+msgid "Invert X Axis"
+msgstr "X-as omkeren"
+
+msgid "Invert Y Axis"
+msgstr "Y-as omkeren"
+
+msgid "Auto Open Packages"
+msgstr ""
+
+msgid "Custom Layout"
+msgstr ""
+
+msgid "Scale"
+msgstr ""
+
+msgid "Opacity"
+msgstr ""
+
+msgid "Visible"
+msgstr ""
+
+msgid "Double Tap Mode"
+msgstr ""
+
+#. TRANSLATORS: Input Action
+msgid "Sprint"
+msgstr "Rennen"
+
+#. TRANSLATORS: Input Action
+msgid "Jump"
+msgstr "Springen"
+
+#. TRANSLATORS: Input Action
+msgid "Throw Glowstick"
+msgstr "Glowstick gooien"
+
+msgid "Dab"
+msgstr "Dab"
+
+msgid "Cry"
+msgstr "Huilen"
+
+msgid "Dance"
+msgstr "Dansen"
+
+msgid "Rude"
+msgstr "Brutaal"
+
+msgid "Party"
+msgstr "Party"
+
+msgid "No"
+msgstr "Nee"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Greet"
+msgstr "Groeten"
+
+msgid "Sit"
+msgstr "Zitten"
+
+#. TRANSLATORS: Megaphone.tres
+msgid "Megaphone"
+msgstr "Megafoon"
+
+#. TRANSLATORS: Squeakers.tres
+msgid "Squeakers"
+msgstr "Stemverhogers"
+
+#. TRANSLATORS: Deep Dish Pizza.tres
+msgid "Deep Dish Pizza"
+msgstr "Dikke-bodempizza"
+
+#. TRANSLATORS: Standard.tres
+msgid "Standard"
+msgstr "Standaard"
+
+#. TRANSLATORS: Weekly Challenge.tres
+msgid "Weekly Challenge"
+msgstr "Wekelijkse uitdaging"
+
+msgid "Steam Workshop"
+msgstr ""
+
+msgid ""
+"[p]Pratfall is a game where you fall, dig, explode and rescue your dog! "
+"Navigate deadly caves solo or with friends in this chaotic co-op adventure. "
+"Team up with friends and watch your step on this journey full of traps, "
+"hazards, and the most deadly force of all: gravity. Will you jump into the "
+"unknown to rescue your dog?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]RESCUE YOUR DOG[\\/b]"
+"[\\/p][p]Wait, why is there even a construction site in this dog park? Your "
+"best friend fell down a hole and needs your help! Grab a helmet, a pickaxe, "
+"and some friends to head after your buddy.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]DON'T FALL (TOO MUCH)[\\/b][\\/p][p]There’s a huge system of caves "
+"down there, and this rescue mission might be tougher than expected! "
+"Luckily, [i]someone[\\/i] ordered a bunch of items that are scattered and "
+"buried all over the place. Find food to recover from injuries, use ziplines "
+"to cross crevasses, or create your own path with your pickaxe, drill, and "
+"magic beans. Don't forget to light the way with flares, it's dark down there!"
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]GO DOWN TOGETHER[\\/b][\\/p][p]Turns out, it's "
+"not only you who is missing their best bud! All the dogs are gone! Watch out "
+"for your friends, catch them if they fall. Too clumsy to catch? Revive them "
+"if they're down. Or don't. Feed them weird stuff, toss them a bomb, and see "
+"what happens.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]FEATURES[\\/b][\\/p]"
+"[list][*][p]Online co-op for up to 4 friends or offline singleplayer (4 "
+"players tested, but more is possible, try it out!)[\\/p][\\/*][*][p]Voice "
+"proximity chat[\\/p][\\/*][*][p]Dogs[\\/p][\\/*][*][p]Every run is different "
+"with 3 procedurally generated biomes[\\/p][\\/*][*][p]Destructible terrain, "
+"interactive items, and explosive chaos[\\/p][\\/*][*][p]Cosmetics[\\/p][\\/*]"
+"[*][p]Full key remapping and gamepad support[\\/p][\\/*][*][p]Fall damage is "
+"included[\\/p][\\/*][*][p]Mistakenly spelled as &quot;Prattfall&quot;[\\/p]"
+"[\\/*][\\/list]"
+msgstr ""
+"[p]Pratfall is een spel waarin je valt, graaft, explodeert en je hond redt! "
+"Navigeer alleen of met vrienden door dodelijke grotten in dit chaotische "
+"coöperatieve avontuur. Werk samen met je vrienden en let goed op waar je "
+"loopt tijdens deze reis die vol zit met vallen, gevaren en de dodelijkste "
+"kracht van allemaal: de zwaartekracht. Durf jij de sprong in het onbekende "
+"te wagen om je hond te redden?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]RED JE HOND[\\/b][\\/p]"
+"[p]Wacht eens, waarom is er eigenlijk een bouwplaats in dit hondenpark? Je "
+"beste vriend is in een gat gevallen en heeft jouw hulp nodig![/p] Pak een "
+"helm, een houweel en neem wat vrienden mee om achter je maatje aan te gaan."
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]VAL NIET (TE VEEL)[\\/b][\\/p][p]Er is een "
+"enorm grottenstelsel daaronder, en deze reddingsmissie zou wel eens lastiger "
+"kunnen zijn dan je denkt! Gelukkig heeft [i]iemand[\\/i] een heleboel "
+"spullen besteld die overal verspreid en begraven liggen. Zoek voedsel om te "
+"herstellen van je verwondingen, gebruik ziplines om over kloven heen te "
+"gaan, of creëer je eigen pad met je houweel, boor en magische bonen! Vergeet "
+"niet de weg te verlichten met fakkels, het is heel erg donker daarbeneden!"
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]GA SAMEN NAAR BENEDEN[\\/b][\\/p][p]Het blijkt "
+"dat niet alleen jij je beste vriend mist! Iedereen is zijn trouwe viervoeter "
+"kwijt Let op je vrienden, vang ze op als ze vallen. Te onhandig om ze op te "
+"vangen? Breng ze weer tot leven. Of niet. Geef ze vreemde dingen te eten, of "
+"gooi een bom naar ze en kijk wat er gebeurt.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]FUNCTIES[\\/b][\\/p][list][*][p]Online co-op voor maximaal 4 vrienden "
+"of offline single-player (het spel is voor 4 spelers getest, maar meer is "
+"mogelijk, probeer het maar!)[\\/p][\\/*][*][p]In-game spraak op basis van "
+"afstand[\\/p][\\/*][*][p]Honden[\\/p][\\/*][*][p]Elke sessie is anders met 3 "
+"willekeurig gegenereerde biomen[\\/p][\\/*][*][p]Vernietigbaar terrein, "
+"interactieve objecten en explosieve chaos[\\/p][\\/*][*][p]Skins[\\/p][\\/*]"
+"[*][p]Volledige toetsaanpassing en controller-ondersteuning[\\/p][\\/*][*]"
+"[p]Valschade is inbegrepen[\\/p][\\/*][*][p]Soms fout gespeld als "
+"\"Prattfall\"[\\/p][\\/*][\\/list]"
+
+msgid ""
+"A co-op game where you fall, dig, and explode your way down a dangerous cave "
+"system to find your lost dog.\\r\\nCatch your friends and watch your step on "
+"this journey full of traps, hazards, and the most deadly force of all: "
+"gravity.\\r\\nWill you jump into the unknown to rescue your dog?"
+msgstr ""
+"Een coöperatief spel waarin je vallend, gravend en exploderend je weg "
+"probeert te vinden door een gevaarlijk grottenstelsel om je vermiste hond te "
+"redden.\\r\\nVang je vrienden op en let goed op waar je loopt tijdens deze "
+"reis vol vallen, gevaren en de dodelijkste kracht van allemaal: de "
+"zwaartekracht.\\r\\nDurf jij de sprong in het onbekende te wagen om je hond "
+"te redden?"
+
+msgid ""
+"[p]The [b]Pratfall - Supporter Pack[\\/b] is for those who wish to "
+"[b]support us[\\/b] even more in developing our games and also show it off "
+"to their friends.\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"timeline_1&quot;][\\/img][\\/p][p]It includes:[\\/p][p]- Fan #1 Hat (jiggly)"
+"[\\/p][p]- Fan #1 Shirt[\\/p][p]- Tracker Hat (Players Caught)[\\/p][p]- "
+"Tracker Hat (Deaths)[\\/p][p]- Tracker Hat (Dog Rescues)[\\/p][p]- This Is "
+"Fine Shirt\\r\\n[\\/p][p][\\/p][p]These are purely cosmetic additions.[\\/p]"
+"[p][\\/p][p][b]Thank you very much! &lt;3[\\/b][\\/p]"
+msgstr ""
+"[p]Het [b]Pratfall - Supporter Pack[/b] is voor degenen die ons nog meer "
+"willen [b]steunen[/b] bij de ontwikkeling van onze spellen en dat ook aan "
+"hun vrienden willen laten zien.\\r\\n[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/timeline_1&quot;][\\/img][\\/p][p]Inbegrepen:"
+"[\\/p][p]- #1 Fan Pet (wiebelend)[\\/p][p]- #1 Fan Shirt[\\/p][p]- Tracker-"
+"pet (Aantal Spelers Gevangen)[\\/p][p]- Tracker-pet (Aantal keer dood gegaan)"
+"[\\/p][p]- Tracker-pet (Aantal geredde honden)[\\/p][p]- 'Dit is oke' "
+"Shirt\\r\\n[\\/p][p][\\/p][p]Dit zijn puur cosmetische toevoegingen.[\\/p][p]"
+"[\\/p][p][b]Hartelijk bedankt![/p] <3[\\/b][\\/p]"
+
+msgid ""
+"The Pratfall - Supporter Pack is for those who wish to support us even more "
+"in developing our games and also show it off to their friends."
+msgstr ""
+"Het Pratfall - Supporter Pack is voor diegenen die ons nog meer willen "
+"steunen bij de ontwikkeling van onze spellen en dit ook willen laten zien "
+"aan hun vrienden."
+
+msgid "Preset"
+msgstr "Voorinstelling"
+
+#. TRANSLATORS: Custom.tres
+msgid "Custom"
+msgstr "Aangepast"
+
+#. TRANSLATORS: Default.tres
+msgid "Default"
+msgstr "Standaard"
+
+#. TRANSLATORS: Moon.tres
+msgid "Moon"
+msgstr "Maan"
+
+#. TRANSLATORS: Hardcore.tres
+msgid "Hardcore"
+msgstr "Hardcore"
+
+#. TRANSLATORS: Peaceful.tres
+msgid "Peaceful"
+msgstr "Vredig"
+
+msgid "Easy"
+msgstr "Makkelijk"
+
+#. TRANSLATORS: Infinite.tres
+msgid "Infinite"
+msgstr "Oneindig"
+
+#. TRANSLATORS: Survival.tres
+msgid "Survival"
+msgstr "Overleving"
+
+#. TRANSLATORS: Wild West.tres
+msgid "Wild West"
+msgstr "Wilde westen"
+
+#. TRANSLATORS: Volcano.tres
+msgid "Volcano"
+msgstr "Vulkaan"
+
+#. TRANSLATORS: Bouncy Castle.tres
+msgid "Bouncy Castle"
+msgstr "Springkasteel"
+
+msgid "Summit"
+msgstr "Bijeenkomst"
+
+#. TRANSLATORS: General.tres
+msgid "General"
+msgstr "Algemeen"
+
+#. TRANSLATORS: Player.tres
+msgid "Player"
+msgstr "Speler"
+
+#. TRANSLATORS: Items.tres
+msgid "Items"
+msgstr "Voorwerpen"
+
+#. TRANSLATORS: Enemies.tres
+msgid "Enemies"
+msgstr "Vijanden"
+
+#. TRANSLATORS: Cave.tres
+msgid "Cave"
+msgstr "Grot"
+
+msgid "Cave Generation"
+msgstr "Grot generatie"
+
+msgid "All Biomes"
+msgstr "Alle biomen"
+
+msgid "Dirt Biome"
+msgstr "Aardebioom"
+
+msgid "Ice Biome"
+msgstr "Ijsbioom"
+
+msgid "Lava Biome"
+msgstr "Lavabioom"
+
+msgid "Biome Length"
+msgstr "Bioom lengte"
+
+msgid "Very Short"
+msgstr "Erg kort"
+
+msgid "Short"
+msgstr "Kort"
+
+msgid "Long"
+msgstr "Lang"
+
+msgid "Very Long"
+msgstr "Erg lang"
+
+msgid "Fixed Seed"
+msgstr "Vaste seed"
+
+msgid "Seed"
+msgstr "Seed"
+
+msgid "Inverted"
+msgstr "Omgekeerd"
+
+msgid "Reverse"
+msgstr "Achteruit"
+
+msgid "Bottom-Up"
+msgstr "Van beneden naar boven"
+
+msgid "Hydrant Retries"
+msgstr "Brandkraan pogingen"
+
+msgid "Disable Direct Revive"
+msgstr "Direct reanimeren uitschakelen"
+
+msgid "Disable Hydrant Revive/Checkpoint"
+msgstr "Brandkraan-respawn/checkpoint uitzetten"
+
+msgid "Explosion Radius"
+msgstr "Explosie radius"
+
+msgid "Explosion Damage"
+msgstr "Explosie schade"
+
+msgid "Low Gravity"
+msgstr "Lage zwaartekracht"
+
+msgid "Fall Damage"
+msgstr "Valschade"
+
+msgid "Fall Ragdoll"
+msgstr "Ragdoll bij vallen"
+
+msgid "Health Drain"
+msgstr "Gezondheidsverlies"
+
+msgid "Disable Ragdoll When Hit by Items"
+msgstr "Ragdoll bij het raken van voorwerpen uitschakelen"
+
+msgid "Disable Jump"
+msgstr "Springen uitschakelen"
+
+msgid "Disable Glowsticks"
+msgstr "Glowsticks uitschakelen"
+
+msgid "Disable Pickaxe"
+msgstr "Pikhouweel uitschakelen"
+
+msgid "High Speed Pickaxe"
+msgstr "Snel pikhouweel"
+
+msgid "Pickaxe Strength"
+msgstr "Pikhouweel sterkte"
+
+msgid "Package Amount"
+msgstr "Hoeveelheid pakketten"
+
+msgid "Snack Box Amount"
+msgstr "Hoeveelheid snackdozen"
+
+msgid "Silly Beans Pack Amount"
+msgstr ""
+
+msgid "Revive/Checkpoint Idol Amount"
+msgstr "Respawn/Checkpoint (afgod) hoeveelheid"
+
+msgid "Infinite Ammo"
+msgstr "Oneindige munitie"
+
+msgid "Active Items"
+msgstr "Actieve voorwerpen"
+
+msgid "Disable All"
+msgstr "Alles uitschakelen"
+
+msgid "Enable All"
+msgstr "Alles inschakelen"
+
+msgid "Active Food"
+msgstr "Actief eten"
+
+msgid "Enemy Amount"
+msgstr "Hoeveelheid vijanden"
+
+msgid "Worm"
+msgstr "Worm"
+
+msgid "Bonk Bat"
+msgstr "Knuppelvleermuis"
+
+msgid "Boom Bat"
+msgstr "Knallende vleermuis"
+
+msgid "Bite Bat"
+msgstr "Bijtende vleermuis"
+
+msgid "Swap Materials"
+msgstr "Materialen wisselen"
+
+#. TRANSLATORS: Dirt.tres
+msgid "Dirt"
+msgstr "Aarde"
+
+#. TRANSLATORS: Concrete.tres
+msgid "Concrete"
+msgstr "Cement"
+
+#. TRANSLATORS: Hard Rock.tres
+msgid "Hard Rock"
+msgstr "Hard gesteente"
+
+#. TRANSLATORS: Ice.tres
+msgid "Ice"
+msgstr "Ijs"
+
+#. TRANSLATORS: Snow.tres
+msgid "Snow"
+msgstr "Sneeuw"
+
+#. TRANSLATORS: Hard Ice.tres
+msgid "Hard Ice"
+msgstr "Hard ijs"
+
+#. TRANSLATORS: Lava.tres
+msgid "Lava"
+msgstr "Lava"
+
+#. TRANSLATORS: Obsidian.tres
+msgid "Obsidian"
+msgstr "Obsidiaan"
+
+#. TRANSLATORS: Crust.tres
+msgid "Crust"
+msgstr "Korst"
+
+#. TRANSLATORS: Ash Crust.tres
+msgid "Ash Crust"
+msgstr "Askorst"
+
+#. TRANSLATORS: Vine.tres
+msgid "Vine"
+msgstr "Liaan"
+
+#. TRANSLATORS: Foam.tres
+msgid "Foam"
+msgstr "Schuim"
+
+#. TRANSLATORS: Cheese.tres
+msgid "Cheese"
+msgstr "Kaas"
+
+#. TRANSLATORS: Pop.tres
+msgid "Pop"
+msgstr "Plop"
+
+#. TRANSLATORS: Cloud.tres
+msgid "Cloud"
+msgstr "Wolk"
+
+#. TRANSLATORS: Carpet.tres
+msgid "Carpet"
+msgstr "Tapijt"
+
+msgid "Active Hazards"
+msgstr "Actieve gevaren"
+
+#. TRANSLATORS: Bonk Shroom.tres
+msgid "Bonk Shroom"
+msgstr "Knuppelpaddenstoel"
+
+#. TRANSLATORS: Mine Trap.tres
+msgid "Mine Trap"
+msgstr "Mijnval"
+
+#. TRANSLATORS: Drill Trap.tres
+msgid "Drill Trap"
+msgstr "Boorval"
+
+#. TRANSLATORS: Lava Bubble.tres
+msgid "Lava Bubble"
+msgstr "Lava bubbel"
+
+msgid "Active Plants"
+msgstr "Actieve planten"
+
+#. TRANSLATORS: Cucumber.tres
+msgid "Cucumber"
+msgstr "Komkommer"
+
+#. TRANSLATORS: Wild Mint.tres
+msgid "Wild Mint"
+msgstr "Wilde munt"
+
+#. TRANSLATORS: Splash Berry.tres
+msgid "Splash Berry"
+msgstr "Spatbes"
+
+msgid "Clod Chance"
+msgstr "Klomp kans"
+
+msgid "Customize"
+msgstr "Aanpassen"
+
+msgid "View"
+msgstr "Bekijken"
+
+msgid "Only the host can customize"
+msgstr "Alleen de host kan dingen aanpassen"
+
+msgid ""
+"Play how you like.\n"
+"Achievements are disabled."
+msgstr ""
+"Speel zoals je wilt.\n"
+"\n"
+"Prestaties zijn uitgeschakeld."
+
+msgid ""
+"Play how you like.\n"
+"Trophies are disabled."
+msgstr ""
+
+msgid "Trophies"
+msgstr ""
+
+msgid "Quality Preset"
+msgstr ""
+
+msgid "Auto-detect"
+msgstr ""
+
+msgid "Uncapped Framerate"
+msgstr ""
+
+msgid "Performance Overlay"
+msgstr ""
+
+msgid "Detailed"
+msgstr ""
+
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+
+msgctxt "PlayStation"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+
+msgctxt "Nintendo"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+
+msgid "You have been removed from the session by the host."
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "You have been removed from the session by the host."
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "You have been removed from the session by the host."
+msgstr ""
+
+msgid "Top Dog"
+msgstr ""
+
+msgid "Your dog is your everything."
+msgstr ""
+
+msgid "Show Timer"
+msgstr "Timer tonen"
+
+msgid "Remove all ragdolling"
+msgstr "Geen ragdoll-effecten"
+
+msgid "Disable camera movement on ragdoll"
+msgstr "Camerabeweging bij ragdoll uitschakelen"
+
+msgid "Permanent Freeze Pop Effect"
+msgstr "Permanent Ijslolly‑effect"
+
+msgid "Swap Material Around Player"
+msgstr "Materiaal rond de speler wisselen"
+
+msgid "Starting Health"
+msgstr "Gezondheid bij start"
+
+msgid "Disable Damage From Lava"
+msgstr "Schade door lava uitschakelen"
+
+msgid "Disable Damage From Enemies"
+msgstr "Schade door vijanden uitschakelen"
+
+msgid "Disable All Damage"
+msgstr "Alle schade uitschakelen"
+
+msgid "Player Light Intensity"
+msgstr "Spelerlicht‑intensiteit"
+
+msgid "Double Jump"
+msgstr "Double Jump"
+
+msgid "Pickaxe Range"
+msgstr "Pikhouweel bereik"
+
+msgid "Glowstick Light Intensity"
+msgstr "Glowstick‑lichtintensiteit"
+
+msgid "Disable Ragdoll On Fall"
+msgstr "Ragdoll bij vallen uitschakelen"
+
+msgid "Disable Ragdoll On Item Hit"
+msgstr "Ragdoll bij het raken van een voorwerp uitschakelen"
+
+msgid "Disable Ragdoll On Explosion"
+msgstr "Ragdoll bij een explosie uitschakelen"
+
+msgid "Disable All Ragdoll"
+msgstr "Alle ragdoll uitschakelen"
+
+msgid "Music"
+msgstr "Muziek"
+
+msgid "Room Code"
+msgstr "Lobby code"
+
+msgid "Moderate"
+msgstr "Gemiddeld"
+
+msgid "Strict"
+msgstr "Strikt"
+
+msgid "Max Players"
+msgstr "Maximaal aantal spelers"
+
+msgid "Show Room Code"
+msgstr "Lobby code tonen"
+
+msgid "Lobby is full"
+msgstr "Lobby is vol"
+
+msgid "Server unreachable"
+msgstr "Server is onbereikbaar"
+
+msgid "Done"
+msgstr "Klaar"
+
+msgid "A player wants to join the game."
+msgstr "Een speler wil het spel joinen"
+
+#. TRANSLATORS: Accept.tres
+msgid "Accept"
+msgstr "Accepteren"
+
+msgid "Decline"
+msgstr "Weigeren"
+
+msgid "Accept join"
+msgstr "Toestaan"
+
+msgid "This will reload the cave at the last hydrant."
+msgstr "Dit herlaadt de grot bij de laatste brandkraan."
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Singleplayer Bonus"
+msgstr ""
+
+msgid "- Fan #1 Pickaxe"
+msgstr ""
+
+msgid "Only the host can start the game"
+msgstr ""
+
+msgid ""
+"Input a country code to change the flag\n"
+"(e.g. USA = US, Brazil = BR, Germany = DE)"
+msgstr ""
+
+msgid "Play only with Steam players"
+msgstr ""
+
+msgid "Play with players on Steam and other platforms"
+msgstr ""
+
+msgid "Walking their dog"
+msgstr ""
+
+msgid "In menu"
+msgstr ""
+
+msgid "Rescuing their dog"
+msgstr ""
+
+msgid "Rescuing their dog depth: %depth%"
+msgstr ""
+
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+
+msgctxt "PlayStation"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+
+msgctxt "Nintendo"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+
+msgid "Sign in to {0} to see the leaderboard."
+msgstr ""
+
+msgid "Sign in"
+msgstr ""
+
+msgid ""
+"Couldn't sign in to {0}. Achievements and the leaderboard are unavailable."
+msgstr ""
+
+msgid "Your progress was restored from the cloud."
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Your progress was restored from the cloud."
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Your progress was restored from the cloud."
+msgstr ""
+
+msgid "Buy"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Buy"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Buy"
+msgstr ""
+
+msgid "Restore Purchases"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Restore Purchases"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Restore Purchases"
+msgstr ""
+
+msgid "Purchase failed. Please try again."
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Purchase failed. Please try again."
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Purchase failed. Please try again."
+msgstr ""
+
+msgid "Purchase pending"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Purchase pending"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Purchase pending"
+msgstr ""
+
+msgid "Thank you for your support!"
+msgstr ""
+
+msgid "Touch Controls"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Touch Controls"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Touch Controls"
+msgstr ""
+
+msgid "Button Size"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Button Size"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Button Size"
+msgstr ""
+
+msgid "Button Opacity"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Button Opacity"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Button Opacity"
+msgstr ""
+
+msgid "Edit Layout"
+msgstr ""
+
+msgid "Reset Layout"
+msgstr ""
+
+msgid "Pickaxe"
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+#. TRANSLATORS: Flare2.tres
+msgid "Flare"
+msgstr "Lichtkogel"
+
+#. TRANSLATORS: Input Action
+msgid "Interact"
+msgstr "Interactie"
+
+#. TRANSLATORS: Use.tres
+msgid "Use"
+msgstr "Gebruiken"
+
+#. TRANSLATORS: Input Action
+msgid "Emote"
+msgstr "Emote"
+
+msgid "Next Item"
+msgstr ""
+
+msgid "Hide Button"
+msgstr ""
+
+msgctxt "PlayStation"
+msgid "Hide Button"
+msgstr ""
+
+msgctxt "Nintendo"
+msgid "Hide Button"
+msgstr ""
+
+msgid "Discard Changes?"
+msgstr ""
+
+msgid "Your changes to the layout will be lost."
+msgstr ""
+
+msgid "Higher settings can make your device warm and drain the battery faster."
+msgstr ""
+
+msgid "Network Error"
+msgstr "Netwerk Error"
+
+msgid "Failed to create lobby"
+msgstr "Aanmaken lobby mislukt"
+
+msgid "Failed to find lobby"
+msgstr "Geen lobby gevonden"
+
+msgid "Failed to join lobby"
+msgstr "Deelnemen aan lobby mislukt"
+
+msgid "Connection failed"
+msgstr "Verbinding mislukt"
+
+msgid ""
+"You don't have permission to communicate with other players. This may be "
+"restricted by your account or family settings."
+msgstr ""
+
+msgid "Game version mismatch"
+msgstr "Gameversies komen niet overeen"
+
+msgid "Game version mismatch. Please restart Steam and update the game."
+msgstr "Gameversies komen niet overeen."
+
+msgid "Game already in progress"
+msgstr "Spel is al begonnen"
+
+msgid ""
+"Your connection to the lobby was lost. This can happen due to temporary "
+"network issues."
+msgstr ""
+"De verbinding met de lobby is verbroken. Dit kan gebeuren door tijdelijke "
+"netwerkproblemen."
+
+msgid "Voice Chat Enabled"
+msgstr ""
+
+msgid "Noise Reduction"
+msgstr ""
+
+msgid "Always Use Relay Server"
+msgstr "Altijd relay‑server gebruiken"
+
+msgid "OK"
+msgstr "OKE"
+
+msgid "CANCEL"
+msgstr "ANNULEREN"
+
+msgid "YES"
+msgstr "JA"
+
+msgid "NO"
+msgstr "NEE"
+
+msgid "ACCEPT"
+msgstr "ACCEPTEREN"
+
+msgid "CONFIRM"
+msgstr "BEVESTIGEN"
+
+msgid "DECLINE"
+msgstr "WEIGEREN"
+
+msgid "Quit"
+msgstr "Afsluiten"
+
+msgid "Do you really want to quit the game?"
+msgstr "Weet je zeker dat je het spel wilt afsluiten?"
+
+msgid ""
+"We collect anonymous gameplay data and crash reports.\n"
+"\n"
+"Analytics help us improve gameplay.\n"
+"Crash reports help us fix technical issues.\n"
+"\n"
+"All data is processed on our own servers.\n"
+"No personal data is collected or shared.\n"
+"\n"
+"You can change this setting at any time."
+msgstr ""
+"Wij verzamelen anonieme gameplaygegevens en crashrapporten. Analyses helpens "
+"ons om de gameplay te verbeteren."
+
+#. TRANSLATORS: Air Horn.tres
+msgid "Air Horn"
+msgstr "Luchthoorn"
+
+#. TRANSLATORS: American Football.tres
+msgid "American Football"
+msgstr ""
+
+#. TRANSLATORS: Arch Bean.tres
+msgid "Arch Bean"
+msgstr "Boogboon"
+
+#. TRANSLATORS: Audio.tres
+msgid "Audio"
+msgstr "Geluid"
+
+#. TRANSLATORS: Ball.tres
+msgid "Ball"
+msgstr "Bal"
+
+#. TRANSLATORS: Basketball.tres
+msgid "Basketball"
+msgstr ""
+
+#. TRANSLATORS: Beach Ball.tres
+msgid "Beach Ball"
+msgstr ""
+
+#. TRANSLATORS: Beam Blaster.tres
+msgid "Beam Blaster"
+msgstr "Laserblaster"
+
+#. TRANSLATORS: Blow Bubble Once.tres
+msgid "Blow Bubble (Hold)"
+msgstr ""
+
+#. TRANSLATORS: Bomb.tres
+msgid "Bomb"
+msgstr "Bom"
+
+#. TRANSLATORS: Boom Stick.tres
+msgid "Boom Stick"
+msgstr "Knalstok"
+
+#. TRANSLATORS: Bouncy Ball.tres
+msgid "Bouncy Ball"
+msgstr ""
+
+#. TRANSLATORS: Cabbage.tres
+msgid "Cabbage"
+msgstr ""
+
+#. TRANSLATORS: Camera.tres
+msgid "Camera"
+msgstr "Camera"
+
+#. TRANSLATORS: Canned Tuna.tres
+msgid "Canned Tuna"
+msgstr "Tonijn in blik"
+
+#. TRANSLATORS: Capsule.tres
+msgid "Capsule"
+msgstr ""
+
+#. TRANSLATORS: Catch Player.tres
+msgid "Catch Player"
+msgstr "Speler vangen"
+
+#. TRANSLATORS: Character Editor.tres
+msgid "Character Editor"
+msgstr "Personage-editor"
+
+#. TRANSLATORS: Checkpoint.tres
+msgid "Checkpoint"
+msgstr "Checkpoint"
+
+#. TRANSLATORS: Cheese Piece.tres
+msgid "Cheese Piece"
+msgstr "Stukje kaas"
+
+#. TRANSLATORS: Clod.tres
+msgid "Clod"
+msgstr "Klodder"
+
+#. TRANSLATORS: Cloud Bit.tres
+msgid "Cloud Bit"
+msgstr "Wolkje"
+
+#. TRANSLATORS: Cloud Bomb.tres
+msgid "Cloud Bomb"
+msgstr "Wolkbom"
+
+#. TRANSLATORS: Cluster Bomb.tres
+msgid "Cluster Bomb"
+msgstr "Clusterbom"
+
+#. TRANSLATORS: Color Balloon.tres
+msgid "Color Balloon"
+msgstr ""
+
+#. TRANSLATORS: Coming Soon.tres
+msgid "Coming Soon"
+msgstr ""
+
+#. TRANSLATORS: Continous Bomb.tres
+msgid "Pop Frog"
+msgstr "Knalpad"
+
+#. TRANSLATORS: Controls.tres
+msgid "Controls"
+msgstr "Besturing"
+
+#. TRANSLATORS: Crown.tres
+msgid "Crown"
+msgstr "Kroon"
+
+#. TRANSLATORS: Custom Mode (Locked).tres
+msgid "Custom Mode (Locked)"
+msgstr ""
+
+#. TRANSLATORS: Custom Mode.tres
+msgid "Custom Mode"
+msgstr ""
+
+#. TRANSLATORS: Dingus.tres
+msgid "Dingus"
+msgstr "Dinges"
+
+#. TRANSLATORS: Dinosaur.tres
+msgid "Dinosaur"
+msgstr ""
+
+#. TRANSLATORS: Drill Launcher.tres
+#. Drill Launcher2.tres
+msgid "Drill Launcher"
+msgstr "Boorwerper"
+
+#. TRANSLATORS: Drill.tres
+msgid "Drill"
+msgstr "Boor"
+
+#. TRANSLATORS: Eat (hold).tres
+#. Eat (Hold)2.tres
+msgid "Eat (hold)"
+msgstr "Eten (ingedrukt houden)"
+
+#. TRANSLATORS: Extractor.tres
+msgid "Extractor"
+msgstr "Grondstofzuiger"
+
+#. TRANSLATORS: Feed.tres
+msgid "Feed"
+msgstr "Voeren"
+
+#. TRANSLATORS: Finish Dirt Cave To Unlock.tres
+msgid "Finish Dirt Cave To Unlock"
+msgstr ""
+
+#. TRANSLATORS: Finish Ice Cave To Unlock.tres
+msgid "Finish Ice Cave To Unlock"
+msgstr ""
+
+#. TRANSLATORS: Fireworks.tres
+msgid "Fireworks"
+msgstr ""
+
+#. TRANSLATORS: Flag.tres
+msgid "Flag"
+msgstr ""
+
+#. TRANSLATORS: Flare Gun.tres
+msgid "Flare Gun"
+msgstr "Seinpistool"
+
+#. TRANSLATORS: Flare.tres
+msgid "Glowstick"
+msgstr "Glowstick"
+
+#. TRANSLATORS: Flashlight.tres
+msgid "Flashlight"
+msgstr "Zaklamp"
+
+#. TRANSLATORS: Foam Berry.tres
+msgid "Foam Jar"
+msgstr "Schuim pot"
+
+#. TRANSLATORS: Foam Cannon.tres
+msgid "Foam Cannon"
+msgstr "Schuimkanon"
+
+#. TRANSLATORS: Football.tres
+msgid "Football"
+msgstr ""
+
+#. TRANSLATORS: Freeze Pop.tres
+msgid "Freeze Pop"
+msgstr "Ijslolly"
+
+#. TRANSLATORS: Friends.tres
+msgid "Friends"
+msgstr "Vrienden"
+
+#. TRANSLATORS: Frisbee.tres
+msgid "Frisbee"
+msgstr "Frisbee"
+
+#. TRANSLATORS: Game.tres
+msgid "Game"
+msgstr "Spel"
+
+#. TRANSLATORS: Get Rewards.tres
+msgid "Get Rewards"
+msgstr "Beloningen ophalen"
+
+#. TRANSLATORS: Gold Bean.tres
+msgid "Gold Bean"
+msgstr ""
+
+#. TRANSLATORS: Gold Rock.tres
+msgid "Gold Rock"
+msgstr ""
+
+#. TRANSLATORS: Gold.tres
+msgid "Gold"
+msgstr ""
+
+#. TRANSLATORS: Gomb.tres
+msgid "Beach Bomb"
+msgstr "Strandbom"
+
+#. TRANSLATORS: Grape Juice.tres
+msgid "Grape Juice"
+msgstr "Druivensap"
+
+#. TRANSLATORS: Graphics.tres
+msgid "Graphics"
+msgstr "Grafisch"
+
+#. TRANSLATORS: Grapple Hook.tres
+msgid "Grapple Hook"
+msgstr ""
+
+#. TRANSLATORS: Grenade.tres
+msgid "Grenade"
+msgstr "Granaat"
+
+#. TRANSLATORS: Gumball Machine (Locked).tres
+msgid "Gumball Machine (Locked)"
+msgstr ""
+
+#. TRANSLATORS: Gumball Machine.tres
+msgid "Gumball Machine"
+msgstr ""
+
+#. TRANSLATORS: Gumball.tres
+msgid "Gumball"
+msgstr ""
+
+#. TRANSLATORS: Ham.tres
+msgid "Ham"
+msgstr "Ham"
+
+#. TRANSLATORS: Hydrant.tres
+msgid "Hydrant"
+msgstr "Brandkraan"
+
+#. TRANSLATORS: Idol of the Ninth.tres
+msgid "Idol of the Ninth"
+msgstr "De negende afgod"
+
+#. TRANSLATORS: Ignite.tres
+msgid "Ignite"
+msgstr ""
+
+#. TRANSLATORS: Insert Coins (100).tres
+msgid "Insert Coins (100)"
+msgstr ""
+
+#. TRANSLATORS: Insert Coins (300).tres
+msgid "Insert Coins (300)"
+msgstr ""
+
+#. TRANSLATORS: Insert Coins (500).tres
+msgid "Insert Coins (500)"
+msgstr ""
+
+#. TRANSLATORS: Invite Friends.tres
+msgid "Invite Friends"
+msgstr "Vrienden uitnodigen"
+
+#. TRANSLATORS: Lantern.tres
+msgid "Lantern"
+msgstr "Lantaarn"
+
+#. TRANSLATORS: Launch.tres
+msgid "Launch"
+msgstr "Lanceren"
+
+#. TRANSLATORS: loc_interactable_dog_park_hole.tres
+msgid "Hole"
+msgstr "Hol"
+
+#. TRANSLATORS: loc_reset.tres
+msgid "Reset Selected Setting"
+msgstr "Geselecteerde instelling resetten"
+
+#. TRANSLATORS: Long Range Warp.tres
+msgid "Long Range Warp"
+msgstr "Langeafstandswarp"
+
+#. TRANSLATORS: Milk.tres
+msgid "Milk"
+msgstr "Melk"
+
+#. TRANSLATORS: Nail Gun.tres
+msgid "Nail Gun"
+msgstr ""
+
+#. TRANSLATORS: new_resource.tres
+msgid "Skip"
+msgstr "Overslaan"
+
+#. TRANSLATORS: Next.tres
+msgid "Next"
+msgstr "Volgende"
+
+#. TRANSLATORS: Normal Description.tres
+msgid ""
+"{dot} [b]Basic[/b]\n"
+"The normal Pratfall experience"
+msgstr ""
+
+#. TRANSLATORS: Normal.tres
+msgid "Normal"
+msgstr ""
+
+#. TRANSLATORS: Package (Rare).tres
+msgid "Package (Rare)"
+msgstr "Pakket (Zeldzaam)"
+
+#. TRANSLATORS: Package.tres
+msgid "Package"
+msgstr "Pakket"
+
+#. TRANSLATORS: Peaceful Description.tres
+msgid ""
+"{dot} [b]Carefree[/b]\n"
+"Worm does not appear\n"
+"Bats do not appear\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+
+#. TRANSLATORS: Peaceful Mode Penalty.tres
+msgid "Peaceful Mode Penalty"
+msgstr ""
+
+#. TRANSLATORS: Pet.tres
+msgid "Pet"
+msgstr "Huisdier"
+
+#. TRANSLATORS: Pickup Cucumber.tres
+msgid "Pickup Cucumber"
+msgstr "Komkommer oppakken"
+
+#. TRANSLATORS: Pickup Wild Mint.tres
+msgid "Pickup Wild Mint"
+msgstr "Wilde munt oppakken"
+
+#. TRANSLATORS: Plunger.tres
+msgid "Plunger"
+msgstr ""
+
+#. TRANSLATORS: Pocket Bubble.tres
+msgid "Pocket Bubble"
+msgstr ""
+
+#. TRANSLATORS: Points Counter.tres
+msgid "Points Counter"
+msgstr ""
+
+#. TRANSLATORS: Poop Bag.tres
+msgid "Poop Bag"
+msgstr ""
+
+#. TRANSLATORS: Pop Rock.tres
+msgid "Pop Rock"
+msgstr "Knalsteen"
+
+#. TRANSLATORS: Previous Week.tres
+msgid "Previous Week"
+msgstr "Vorige week"
+
+#. TRANSLATORS: Previous.tres
+msgid "Previous"
+msgstr "Vorige"
+
+#. TRANSLATORS: Puppy Description.tres
+msgid ""
+"{dot} [b]Pampered[/b]\n"
+"Worm attacks less often\n"
+"Bats appear less often\n"
+"Explosion damage is 25% lower\n"
+"Retry run 3 times from last hydrant\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+
+#. TRANSLATORS: Puppy Mode Penalty.tres
+msgid "Puppy Mode Penalty"
+msgstr ""
+
+#. TRANSLATORS: Puppy.tres
+msgid "Puppy"
+msgstr ""
+
+#. TRANSLATORS: Rescue 1 Description.tres
+msgid ""
+"{dot} [b]Hungry[/b]\n"
+"Health is draining constantly\n"
+"Increased amount of snack boxes"
+msgstr ""
+
+#. TRANSLATORS: Rescue 1.tres
+msgid "Rescue 1"
+msgstr ""
+
+#. TRANSLATORS: Rescue 2 Description.tres
+msgid ""
+"{dot} [b]Fragile[/b]\n"
+"Fall damage is 50% higher"
+msgstr ""
+
+#. TRANSLATORS: Rescue 2.tres
+msgid "Rescue 2"
+msgstr ""
+
+#. TRANSLATORS: Rescue 3 Description.tres
+msgid ""
+"{dot} [b]Abysmal[/b]\n"
+"Cave is 50% deeper"
+msgstr ""
+
+#. TRANSLATORS: Rescue 3.tres
+msgid "Rescue 3"
+msgstr ""
+
+#. TRANSLATORS: Rescue 4 Description.tres
+msgid ""
+"{dot} [b]Obsessed[/b]\n"
+"Worm attacks more often"
+msgstr ""
+
+#. TRANSLATORS: Rescue 4.tres
+msgid "Rescue 4"
+msgstr ""
+
+#. TRANSLATORS: Rescue 5 Description.tres
+msgid ""
+"{dot} [b]Stoked[/b]\n"
+"Concrete is Lava\n"
+"Hard Ice is Lava\n"
+"Ash Crust is Lava"
+msgstr ""
+
+#. TRANSLATORS: Rescue 5.tres
+msgid "Rescue 5"
+msgstr ""
+
+#. TRANSLATORS: Rescue 6 Description.tres
+msgid ""
+"{dot} [b]Hardened[/b]\n"
+"Foam is Concrete"
+msgstr ""
+
+#. TRANSLATORS: Rescue 6.tres
+msgid "Rescue 6"
+msgstr ""
+
+#. TRANSLATORS: Rescue 7 Description.tres
+msgid ""
+"{dot} [b]Relentless[/b]\n"
+"No revive idols or direct revives"
+msgstr ""
+
+#. TRANSLATORS: Rescue 7.tres
+msgid "Rescue 7"
+msgstr ""
+
+#. TRANSLATORS: Rescue Mode (Locked).tres
+msgid "Rescue Mode (Locked)"
+msgstr ""
+
+#. TRANSLATORS: Rescue Mode.tres
+msgid "Rescue Mode"
+msgstr ""
+
+#. TRANSLATORS: Rescue The Dog Once.tres
+msgid "Rescue The Dog in Normal Mode"
+msgstr ""
+
+#. TRANSLATORS: Rescue.tres
+msgid "Rescue"
+msgstr ""
+
+#. TRANSLATORS: Revive (Hold).tres
+msgid "Revive (Hold)"
+msgstr "Reanimere (Vasthouden)"
+
+#. TRANSLATORS: Revive All Players.tres
+msgid "Revive All Players"
+msgstr "Breng alle spelers weer tot leven"
+
+#. TRANSLATORS: Revive Random Player.tres
+msgid "Revive Random Player"
+msgstr "Breng een willekeurige speler weer tot leven"
+
+#. TRANSLATORS: Revive.tres
+msgid "Revive"
+msgstr "Reanimeren"
+
+#. TRANSLATORS: Rotate.tres
+msgid "Rotate"
+msgstr ""
+
+#. TRANSLATORS: Select Game Mode.tres
+msgid "Select Game Mode"
+msgstr "Spelmodus selecteren"
+
+#. TRANSLATORS: Set Checkpoint.tres
+msgid "Set Checkpoint"
+msgstr "Checkpoint instellen"
+
+#. TRANSLATORS: Shoot.tres
+msgid "Shoot"
+msgstr "Schieten"
+
+#. TRANSLATORS: Silly Bean.tres
+msgid "Silly Bean"
+msgstr ""
+
+#. TRANSLATORS: Silly Beans Pack.tres
+msgid "Silly Beans Pack"
+msgstr ""
+
+#. TRANSLATORS: Snack Box (Rare).tres
+msgid "Snack Box (Rare)"
+msgstr ""
+
+#. TRANSLATORS: Snack Box.tres
+msgid "Snack Box"
+msgstr "Snackdoos"
+
+#. TRANSLATORS: Soda Can.tres
+msgid "Soda Can"
+msgstr ""
+
+#. TRANSLATORS: Sprout Pod.tres
+msgid "Sprout Pod"
+msgstr "Groeibom"
+
+#. TRANSLATORS: Start Game.tres
+msgid "Start Game"
+msgstr "Spel starten"
+
+#. TRANSLATORS: Start Timer.tres
+msgid "Start Timer"
+msgstr "Timer starten"
+
+#. TRANSLATORS: Start.tres
+#. Start2.tres
+msgid "Start"
+msgstr "Starten"
+
+#. TRANSLATORS: Tasty Bomb.tres
+msgid "Cheese Bomb"
+msgstr "Kaasbom"
+
+#. TRANSLATORS: Tennis Ball.tres
+msgid "Tennis Ball"
+msgstr "Tennisbal"
+
+#. TRANSLATORS: Thumper.tres
+msgid "Thumper"
+msgstr ""
+
+#. TRANSLATORS: Time Bomb.tres
+msgid "Time Bomb"
+msgstr "Tijdbom"
+
+#. TRANSLATORS: Toggle.tres
+msgid "Toggle"
+msgstr "Schakelen"
+
+#. TRANSLATORS: Top.tres
+msgid "Top"
+msgstr "Top"
+
+#. TRANSLATORS: Toy Car.tres
+msgid "Toy Car"
+msgstr ""
+
+#. TRANSLATORS: Trashcan.tres
+msgid "Trashcan"
+msgstr ""
+
+#. TRANSLATORS: Treasure.tres
+msgid "Treasure"
+msgstr ""
+
+#. TRANSLATORS: Trine Bean.tres
+msgid "Trine Bean"
+msgstr "Drie takkige boon"
+
+#. TRANSLATORS: UI Back.tres
+msgid "Back"
+msgstr "Terug"
+
+#. TRANSLATORS: Weekly Challenge Mode (Locked).tres
+msgid "Weekly Challenge Mode (Locked)"
+msgstr ""
+
+#. TRANSLATORS: Weekly Challenge Mode.tres
+msgid "Weekly Challenge Mode"
+msgstr ""
+
+#. TRANSLATORS: Whistle.tres
+msgid "Whistle"
+msgstr ""
+
+#. TRANSLATORS: Your Best Friend.tres
+msgid "Your Best Friend"
+msgstr "Je beste vriend"
+
+#. TRANSLATORS: Your Rank.tres
+msgid "Your Rank"
+msgstr "Jouw rang"
+
+#. TRANSLATORS: Zipline Launcher.tres
+msgid "Zipline Launcher"
+msgstr "Zipline-werper"
+
+#. TRANSLATORS: Zipline.tres
+msgid "Zipline"
+msgstr "Zipline"
+
+#. TRANSLATORS: cosmetic_default_ears.tres
+msgid "Default Ears"
+msgstr "Standaard Oren"
+
+#. TRANSLATORS: cosmetic_default_eyebrows.tres
+msgid "Default Eyebrows"
+msgstr "Standaard Wenkbrauwen"
+
+#. TRANSLATORS: cosmetic_default_eyelids.tres
+msgid "Default Eyelids"
+msgstr "Standaard Wimpers"
+
+#. TRANSLATORS: cosmetic_default_eyes.tres
+msgid "Default Eyes"
+msgstr "Standaard Ogen"
+
+#. TRANSLATORS: cosmetic_default_hat.tres
+msgid "Default Hat"
+msgstr "Standaard Hoed"
+
+#. TRANSLATORS: cosmetic_default_nose.tres
+msgid "Default Nose"
+msgstr "Standaard Neus"
+
+#. TRANSLATORS: cosmetic_default_pickaxe.tres
+msgid "Default Pickaxe"
+msgstr ""
+
+#. TRANSLATORS: cosmetic_default_shirt.tres
+msgid "Default Shirt"
+msgstr "Standaard Shirt"
+
+#. TRANSLATORS: cosmetic_default_teeth.tres
+msgid "Default Teeth"
+msgstr "Standaard Tanden"
+
+#. TRANSLATORS: cosmetic_ears_02.tres
+#. cosmetic_ears_03.tres
+#. cosmetic_ears_04.tres
+#. cosmetic_ears_05.tres
+#. cosmetic_ears_06.tres
+#. cosmetic_ears_07.tres
+#. cosmetic_ears_08.tres
+#. cosmetic_ears_09.tres
+#. cosmetic_ears_10.tres
+#. cosmetic_ears_11.tres
+#. cosmetic_ears_12.tres
+#. cosmetic_ears_13.tres
+#. cosmetic_ears_14.tres
+#. cosmetic_ears_15.tres
+msgid "Ears {0}"
+msgstr "Oren {0}"
+
+#. TRANSLATORS: cosmetic_eyebrows_02.tres
+#. cosmetic_eyebrows_03.tres
+#. cosmetic_eyebrows_04.tres
+#. cosmetic_eyebrows_05.tres
+#. cosmetic_eyebrows_06.tres
+#. cosmetic_eyebrows_07.tres
+#. cosmetic_eyebrows_08.tres
+#. cosmetic_eyebrows_09.tres
+#. cosmetic_eyebrows_10.tres
+#. cosmetic_eyebrows_11.tres
+#. cosmetic_eyebrows_12.tres
+#. cosmetic_eyebrows_13.tres
+#. cosmetic_eyebrows_14.tres
+msgid "Eyebrows {0}"
+msgstr "Wenkbrauwen {0}"
+
+#. TRANSLATORS: cosmetic_eyelids_02.tres
+#. cosmetic_eyelids_03.tres
+#. cosmetic_eyelids_04.tres
+#. cosmetic_eyelids_05.tres
+#. cosmetic_eyelids_06.tres
+#. cosmetic_eyelids_07.tres
+#. cosmetic_eyelids_08.tres
+#. cosmetic_eyelids_09.tres
+#. cosmetic_eyelids_10.tres
+#. cosmetic_eyelids_11.tres
+#. cosmetic_eyelids_12.tres
+#. cosmetic_eyelids_13.tres
+#. cosmetic_eyelids_14.tres
+#. cosmetic_eyelids_15.tres
+#. cosmetic_eyelids_16.tres
+msgid "Eyelids {0}"
+msgstr "Wimpers {0}"
+
+#. TRANSLATORS: cosmetic_eyes_02.tres
+#. cosmetic_eyes_03.tres
+#. cosmetic_eyes_04.tres
+#. cosmetic_eyes_05.tres
+#. cosmetic_eyes_06.tres
+#. cosmetic_eyes_07.tres
+#. cosmetic_eyes_08.tres
+#. cosmetic_eyes_09.tres
+#. cosmetic_eyes_10.tres
+#. cosmetic_eyes_11.tres
+#. cosmetic_eyes_12.tres
+#. cosmetic_eyes_13.tres
+#. cosmetic_eyes_14.tres
+#. cosmetic_eyes_15.tres
+#. cosmetic_eyes_16.tres
+#. cosmetic_eyes_17.tres
+#. cosmetic_eyes_18.tres
+#. cosmetic_eyes_19.tres
+#. cosmetic_eyes_20.tres
+#. cosmetic_eyes_21.tres
+msgid "Eyes {0}"
+msgstr "Ogen {0}"
+
+#. TRANSLATORS: cosmetic_hat_02.tres
+#. cosmetic_hat_03.tres
+#. cosmetic_hat_04.tres
+#. cosmetic_hat_05.tres
+#. cosmetic_hat_06.tres
+#. cosmetic_hat_07.tres
+#. cosmetic_hat_08.tres
+#. cosmetic_hat_09.tres
+#. cosmetic_hat_10.tres
+#. cosmetic_hat_11_clown.tres
+#. cosmetic_hat_12_lumber.tres
+#. cosmetic_hat_13_pixel.tres
+#. cosmetic_hat_14_king.tres
+#. cosmetic_hat_15_skater.tres
+#. cosmetic_hat_16_magic.tres
+#. cosmetic_hat_17_pirate.tres
+#. cosmetic_hat_18_reaper.tres
+#. cosmetic_hat_19_hair01.tres
+#. cosmetic_hat_20_jester.tres
+#. cosmetic_hat_21_bowler.tres
+#. cosmetic_hat_22_sprout.tres
+#. cosmetic_hat_23_halo.tres
+#. cosmetic_hat_24_bunny.tres
+#. cosmetic_hat_25_horns.tres
+#. cosmetic_hat_26_referee.tres
+#. cosmetic_hat_27_hair_homer.tres
+#. cosmetic_hat_28_hair_pigtails.tres
+#. cosmetic_hat_29_hair_ponytail.tres
+#. cosmetic_hat_30_hair_spacebuns.tres
+#. cosmetic_hat_31_hair_mohawk.tres
+#. cosmetic_hat_32_franken.tres
+msgid "Hat {0}"
+msgstr "Hoed {0}"
+
+#. TRANSLATORS: cosmetic_hat_demo.tres
+msgid "DEMOlition Crew Hat"
+msgstr "DEMO-sloopteam pet"
+
+#. TRANSLATORS: cosmetic_hat_headphones_nin.tres
+#. cosmetic_hat_headphones_ps.tres
+#. cosmetic_hat_headphones_xbox.tres
+msgid "Pre-Order Headset"
+msgstr ""
+
+#. TRANSLATORS: cosmetic_hat_supporter.tres
+msgid "Fan #1 Hat"
+msgstr "#1 Fan pet"
+
+#. TRANSLATORS: cosmetic_hat_supporter_dog.tres
+msgid "Dog Plushie Hat"
+msgstr ""
+
+#. TRANSLATORS: cosmetic_hat_tracker_caught.tres
+msgid "Tracker Hat (Players Caught)"
+msgstr "Tracker-pet (Gevangen spelers)"
+
+#. TRANSLATORS: cosmetic_hat_tracker_deaths.tres
+msgid "Tracker Hat (Deaths)"
+msgstr "Tracker-pet (Sterfgevallen)"
+
+#. TRANSLATORS: cosmetic_hat_tracker_wins.tres
+msgid "Tracker Hat (Dog Rescues)"
+msgstr "Tracker-pet (Geredde honden)"
+
+#. TRANSLATORS: cosmetic_nose_02.tres
+#. cosmetic_nose_03.tres
+#. cosmetic_nose_04.tres
+#. cosmetic_nose_05.tres
+#. cosmetic_nose_06.tres
+#. cosmetic_nose_07.tres
+#. cosmetic_nose_08.tres
+#. cosmetic_nose_09.tres
+#. cosmetic_nose_10.tres
+#. cosmetic_nose_11.tres
+#. cosmetic_nose_12.tres
+#. cosmetic_nose_13.tres
+#. cosmetic_nose_14.tres
+#. cosmetic_nose_15.tres
+#. cosmetic_nose_16.tres
+#. cosmetic_nose_17.tres
+#. cosmetic_nose_18.tres
+#. cosmetic_nose_19.tres
+msgid "Nose {0}"
+msgstr "Neus {0}"
+
+#. TRANSLATORS: cosmetic_pickaxe_02_balloon.tres
+#. cosmetic_pickaxe_03_axe.tres
+#. cosmetic_pickaxe_04_pixel.tres
+#. cosmetic_pickaxe_05_king.tres
+#. cosmetic_pickaxe_06_squeakyhammer.tres
+#. cosmetic_pickaxe_07_magical.tres
+#. cosmetic_pickaxe_08_anker.tres
+#. cosmetic_pickaxe_09_scythe.tres
+#. cosmetic_pickaxe_10.tres
+#. cosmetic_pickaxe_11_mjolnir.tres
+#. cosmetic_pickaxe_12_tennis.tres
+#. cosmetic_pickaxe_13_duster.tres
+#. cosmetic_pickaxe_14_laser.tres
+#. cosmetic_pickaxe_15_ice.tres
+#. cosmetic_pickaxe_16_cardboard.tres
+#. cosmetic_pickaxe_17_marshmallow.tres
+#. cosmetic_pickaxe_18_sword.tres
+#. cosmetic_pickaxe_19_pan.tres
+#. cosmetic_pickaxe_20_crowbar.tres
+#. cosmetic_pickaxe_21_lolly.tres
+#. cosmetic_pickaxe_22_scifi.tres
+#. cosmetic_pickaxe_23_cleaver.tres
+#. cosmetic_pickaxe_supporter.tres
+msgid "Pickaxe {0}"
+msgstr ""
+
+#. TRANSLATORS: cosmetic_shirt_02.tres
+#. cosmetic_shirt_03.tres
+#. cosmetic_shirt_04.tres
+#. cosmetic_shirt_05.tres
+#. cosmetic_shirt_06.tres
+#. cosmetic_shirt_07.tres
+#. cosmetic_shirt_08.tres
+#. cosmetic_shirt_10.tres
+#. cosmetic_shirt_11.tres
+#. cosmetic_shirt_12.tres
+#. cosmetic_shirt_13.tres
+#. cosmetic_shirt_14.tres
+#. cosmetic_shirt_15_clown.tres
+#. cosmetic_shirt_16_lumber.tres
+#. cosmetic_shirt_17_pixel.tres
+#. cosmetic_shirt_18_king.tres
+#. cosmetic_shirt_19_flames.tres
+#. cosmetic_shirt_20_magic.tres
+#. cosmetic_shirt_21_pirate.tres
+#. cosmetic_shirt_22_reaper.tres
+#. cosmetic_shirt_23.tres
+#. cosmetic_shirt_24.tres
+#. cosmetic_shirt_25.tres
+#. cosmetic_shirt_26.tres
+#. cosmetic_shirt_27.tres
+#. cosmetic_shirt_28.tres
+#. cosmetic_shirt_29.tres
+#. cosmetic_shirt_30.tres
+#. cosmetic_shirt_32.tres
+#. cosmetic_shirt_33_franken.tres
+#. cosmetic_shirt_34_pumpkin.tres
+msgid "Shirt {0}"
+msgstr "Shirt {0}"
+
+#. TRANSLATORS: cosmetic_shirt_09.tres
+msgid "Avatar Shirt"
+msgstr "Avatar shirt"
+
+#. TRANSLATORS: cosmetic_shirt_31.tres
+msgid "Flag Shirt"
+msgstr ""
+
+#. TRANSLATORS: cosmetic_shirt_creator_badger.tres
+msgid "Badger Pride Shirt"
+msgstr "Badger Pride Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_be_kinder.tres
+msgid "Be Kinder Shirt"
+msgstr "Be Kinder Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_moogle.tres
+msgid "Alaric Shirt"
+msgstr ""
+
+#. TRANSLATORS: cosmetic_shirt_creator_ourda.tres
+msgid "Ourda Shirt"
+msgstr "Ourda Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_demo.tres
+msgid "DEMOlition Crew Shirt"
+msgstr "DEMO-sloopteam shirt"
+
+#. TRANSLATORS: cosmetic_shirt_supporter.tres
+msgid "Fan #1 Shirt"
+msgstr "#1 Fan shirt"
+
+#. TRANSLATORS: cosmetic_shirt_supporter_fine.tres
+msgid "This Is Fine Shirt"
+msgstr "Dit is oke' shirt"
+
+#. TRANSLATORS: cosmetic_teeth_02.tres
+#. cosmetic_teeth_03.tres
+#. cosmetic_teeth_04.tres
+#. cosmetic_teeth_05.tres
+#. cosmetic_teeth_06.tres
+#. cosmetic_teeth_07.tres
+#. cosmetic_teeth_08.tres
+#. cosmetic_teeth_09.tres
+#. cosmetic_teeth_10.tres
+#. cosmetic_teeth_11.tres
+#. cosmetic_teeth_12.tres
+#. cosmetic_teeth_13.tres
+#. cosmetic_teeth_14.tres
+#. cosmetic_teeth_15.tres
+msgid "Teeth {0}"
+msgstr "Tanden {0}"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "A ball for a friend"
+msgstr "Een bal voor een vriend"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "Bring your dog a ball"
+msgstr "Breng de hond een bal"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Good aim"
+msgstr "Goed gemikt!"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Hit a bat with something"
+msgstr "Raak een vleermuis met iets"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Fetch!"
+msgstr "Vang!"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Catch another player 50 times"
+msgstr "Vang 50 keer een andere speler"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Good job!"
+msgstr "Goed gedaan!"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Finish a challenge run"
+msgstr "Voltooi een uitdagingsronde"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Cheese Strings"
+msgstr "Kaasstengels"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Use a Sprout Pod on cheese"
+msgstr "Gebruik een groeibom op een stuk kaas"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Golden Retriever"
+msgstr ""
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Collect 20000 gold coins"
+msgstr ""
+
+#. TRANSLATORS: stats_demo_win_fast.tres
+msgid "Complete the demo within 25mins"
+msgstr "Voltooid de demo binnen 25 minuten"
+
+#. TRANSLATORS: stats_demo_win_no_eating.tres
+msgid "Complete the demo without eating anything"
+msgstr "Voltooi de demo zonder iets te eten"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Hobbyist shoveler"
+msgstr "Hobby-graver"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Descend 2000m in total"
+msgstr "Daal in totaal 2000m af"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Professional digger"
+msgstr "Professionele graver"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Descend 5000m in total"
+msgstr "Daal in totaal 5000m af"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Master caver"
+msgstr "Meester-grottenverkenner"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Descend 10000m in total"
+msgstr "Daal in totaal 10000m af"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Boom"
+msgstr "Kaboem"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Die from an explosion 50 times"
+msgstr "Sterf 50 keer door een explosie"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Pupsicle"
+msgstr "Ijshondje"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Eat 5 Freeze Pops in a single run"
+msgstr "Eet 5 ijslolly's in 1 ronde"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Hair of the dog"
+msgstr "Een haartje van de hond"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Drink 5 Grape Juices in a single run"
+msgstr "Drink 5 druivensappen in 1 ronde"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Parkour"
+msgstr "Parkour"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Save a bad fall with foam"
+msgstr "Voorkom een harde val met schuim"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Walk (under) the park"
+msgstr "Een blokje (onder)om het park"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Finish Dirt Cave"
+msgstr "Voltooi de moddergrot"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Cold nose"
+msgstr "Koude neus"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Finish Ice Cave"
+msgstr "Voltooi de ijsgrot"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Hot Dog"
+msgstr "Hotdog"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Finish Lava Cave"
+msgstr "Voltooi de lavagrot"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Ruff day"
+msgstr "Hondsmoe"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Reach the end of the last cave with less than 5% health"
+msgstr ""
+"Bereik het einde van de laatste grot met minder dan 5% van je gezondheid."
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Underdog"
+msgstr "Underdog"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Rescue the dog in normal mode"
+msgstr ""
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Digging for treasure"
+msgstr ""
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Finish a run with treasure"
+msgstr ""
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Flump"
+msgstr "Plof"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Stick a Boom Stick to a player"
+msgstr "Plak een knalstok op een speler"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "All the treats"
+msgstr "Al het lekkers"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "Heal yourself by 500HP in one session"
+msgstr "Genees jezelf voor 500HP in 1 sessie"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Who ordered all of this?"
+msgstr "Wie heeft dit allemaal besteld?"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Open 50 packages in a single run"
+msgstr "Open 50 pakketten in 1 ronde"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Hungry Rescue"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Finish Rescue 1"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Fragile Rescue"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Finish Rescue 2"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Abysmal Rescue"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Finish Rescue 3"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Obsessed Rescue"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Finish Rescue 4"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Stoked Rescue"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Finish Rescue 5"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Hardened Rescue"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Finish Rescue 6"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Relentless Rescue"
+msgstr ""
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Finish Rescue 7"
+msgstr ""
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Retriever"
+msgstr "Retriever"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Revive other players directly 25 times"
+msgstr "Reanimeer 25 keer een andere speler"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "A dog's life"
+msgstr "Een hondenleven"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "Get revived by an idol 5 times"
+msgstr "Word 5 keer tot leven gewekt door een afgod"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "It's dark down there"
+msgstr "Het is donker daar beneden"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "Throw 1000 Glowsticks"
+msgstr "Gooi 1000 glowsticks"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Zoomies"
+msgstr "Zoomies"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Finish the game within 1 hour"
+msgstr "Voltooi het spel binnen 1 uur"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Deworming"
+msgstr ""
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Chase off the worm 10 times"
+msgstr ""
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Nice try"
+msgstr "Goed geprobeerd"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Try to damage the worm"
+msgstr "Probeer de worm schade toe te brengen"
+
+#. TRANSLATORS: Input Action
+msgid "Move Left"
+msgstr "Naar Links"
+
+#. TRANSLATORS: Input Action
+msgid "Move Right"
+msgstr "Naar Rechts"
+
+#. TRANSLATORS: Input Action
+msgid "Move Forward"
+msgstr "Vooruit"
+
+#. TRANSLATORS: Input Action
+msgid "Move Backward"
+msgstr "Achteruit"
+
+#. TRANSLATORS: Input Action
+msgid "Use / Eat (hold)"
+msgstr "Gebruiken / Eten (Vasthouden)"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint Toggle"
+msgstr "Rennen (Aan/Uit)"
+
+#. TRANSLATORS: Input Action
+msgid "Drop / Throw (hold)"
+msgstr "Laten vallen / Gooien (Vasthouden)"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Previous Player"
+msgstr "Vorige speler bekijken"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Next Player"
+msgstr "Volgende speler bekijken"
+
+#. TRANSLATORS: Input Action
+msgid "Look Left"
+msgstr "Naar links kijken"
+
+#. TRANSLATORS: Input Action
+msgid "Look Right"
+msgstr "Naar rechts kijken"
+
+#. TRANSLATORS: Input Action
+msgid "Look Up"
+msgstr "Omhoog kijken"
+
+#. TRANSLATORS: Input Action
+msgid "Look Down"
+msgstr "Omlaag kijken"
+
+#. TRANSLATORS: Input Action
+msgid "Catch (hold)"
+msgstr "Vangen (Vasthouden)"
+
+#. TRANSLATORS: Input Action
+msgid "Catch Toggle"
+msgstr "Vangen (Aan/Uit)"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Next"
+msgstr "Volgende voorwerp selecteren"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Previous"
+msgstr "Vorige voorwerp selecteren"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 1"
+msgstr "Voorwerp 1 selecteren"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 2"
+msgstr "Voorwerp 2 selecteren"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 3"
+msgstr "Voorwerp 3 selecteren"
+
+#. TRANSLATORS: Input Action
+msgid "Item Stash"
+msgstr "Voorwerpen opbergen"
+
+#. TRANSLATORS: Input Action
+msgid "Use Pickaxe"
+msgstr "Pikhouweel gebruiken"
+
+#. TRANSLATORS: Input Action
+msgid "Ping A Point"
+msgstr "Een punt pingen"
+
+#. TRANSLATORS: Input Action
+msgid "Squeeze Dog Toy"
+msgstr "In hondenspeeltje knijpen"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom In"
+msgstr "Inzoomen (Toeschouwen)"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom Out"
+msgstr "Uitzoomen (Toeschouwen)"
+
+#. TRANSLATORS: Input Action
+msgid "Hide Hud"
+msgstr ""
+
+msgid "Host Game"
+msgstr "Spel hosten"
+
+msgid "Join Game"
+msgstr ""
+
+msgid "Play Offline"
+msgstr "Offline spelen"
+
+msgid "Options"
+msgstr "Opties"
+
+msgid "Mods"
+msgstr ""
+
+msgid "Credits"
+msgstr "Credits"
+
+msgid "Quit Game"
+msgstr "Spel afsluiten"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid ""
+"Ideally, the player with the best PC and internet connection should host"
+msgstr ""
+"Het beste is als de speler met de beste PC en internetverbinding de host is."
+
+msgid ""
+"[font_size=92][b][color=EFE69C]Beans & Gadgets[/color][/b][/font_size]\n"
+"[b]Update[/b]\n"
+"[font_size=48]\n"
+"Silly Beans!\n"
+"Taste all 12  [b][color=EFE69C]Silly Bean[/color][/b] flavors! Every flavor "
+"comes with its own silly effect!\n"
+"\n"
+"Go Go Gadgets!\n"
+"Introducing 3 brand new high tech items: The [b][color=EFE69C]Grapple Hook, "
+"Nail Gun [/color][/b]and the [b][color=EFE69C]Pocket Bubble![/color][/b]\n"
+"\n"
+"Choose Your Weapon!\n"
+"The third [b][color=EFE69C]gumball machine[/color][/b] just got a refill of "
+"all new [b][color=EFE69C]pickaxes![/color][/b] \n"
+"[/font_size]"
+msgstr ""
+
+msgid "Save Current"
+msgstr ""
+
+msgid "§Cosmetic Name"
+msgstr "§Cosmetic Name"
+
+msgid "§Achievement Name"
+msgstr "§Achievement Name"
+
+msgid "§Achievement text goes here. This tells you how to unlock something."
+msgstr "§Achievement text goes here. This tells you how to unlock something."
+
+msgid "§10/50"
+msgstr "§10/50"
+
+msgid "Not In Demo!"
+msgstr "Niet beschikbaar in de demo!"
+
+msgid "Enter Code"
+msgstr ""
+
+msgid "CODE"
+msgstr "CODE"
+
+msgid "Apply"
+msgstr "Toepassen"
+
+msgid "Good Luck Next Time"
+msgstr "Succes de volgende keer!"
+
+msgid "Congratulations"
+msgstr "Gefeliciteerd!"
+
+msgid "You Reached"
+msgstr "Behaalde diepte"
+
+msgid "§123 m"
+msgstr "§123 m"
+
+msgid "§404 ft"
+msgstr "§404 ft"
+
+msgid "Mode"
+msgstr "Modus"
+
+msgid "§Standard"
+msgstr "§Standard"
+
+msgid "Time"
+msgstr "Tijd"
+
+msgid "§00:24:33.000"
+msgstr "§00:24:33.000"
+
+msgid "Weekly Rank"
+msgstr "Wekelijkse rang"
+
+msgid "§1212"
+msgstr "§1212"
+
+msgid "Weekly Best"
+msgstr "Wekelijkse topscore"
+
+msgid "Numbers"
+msgstr "Statistieken"
+
+msgid "Deaths"
+msgstr "Sterfgevallen"
+
+msgid "Players Caught"
+msgstr "Spelers gevangen"
+
+msgid "Players Revived Directly"
+msgstr "Direct gereanimeerde spelers"
+
+msgid "Total Damage Taken"
+msgstr "Totale hoeveelheid opgelopen schade"
+
+msgid "Total Amount Healed"
+msgstr "Totale hoeveelheid schade genezen"
+
+msgid "Packages Opened"
+msgstr "Pakketten geopend"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Gold Collected"
+msgstr ""
+
+msgid "Treasures Collected"
+msgstr ""
+
+msgid "Rescue Bonus"
+msgstr ""
+
+msgid "Gold Coins"
+msgstr ""
+
+msgid "§100"
+msgstr "§100"
+
+msgid "Achievements"
+msgstr "Prestaties"
+
+msgid "Quick Restart"
+msgstr "Opnieuw starten"
+
+msgid "Main Menu"
+msgstr "Hoofdmenu"
+
+msgid "Login Twitch"
+msgstr "Inloggen op Twitch"
+
+msgid "Login Youtube"
+msgstr "Inloggen op YouTube"
+
+msgid "Login Discord"
+msgstr "Inloggen op Discord"
+
+msgid "Players"
+msgstr "Spelers"
+
+msgid "§3/16"
+msgstr "§3/16"
+
+msgid "Voice Input Device"
+msgstr ""
+
+msgid "Lobby Code"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "$LOBBY"
+msgstr "$LOBBY"
+
+msgid "Continue"
+msgstr "Doorgaan"
+
+msgid "Wishlist!"
+msgstr "Toevoegen aan verlanglijst!"
+
+msgid "Unstuck"
+msgstr "Resetten (positie)"
+
+msgid "100"
+msgstr "100"
+
+msgid "Now Watching"
+msgstr "Nu aan het bekijken"
+
+msgid "Point"
+msgstr "Wijzen"
+
+msgid "Think"
+msgstr "Denken"
+
+msgid "PARK RULES"
+msgstr "PARKREGELS"
+
+msgid ""
+"Keep your friends close!\n"
+"Use your squeaky toy to call \n"
+"for your dog and other players"
+msgstr ""
+"Houd je vrienden dichtbij je! Gebruik je piepspeeltje om je hond en andere "
+"spelers te roepen."
+
+msgid ""
+"Keep the park clean!\n"
+"Dig through the ground and destroy\n"
+"obstacles with your pickaxe"
+msgstr ""
+"Houd het park schoon! Begin met graven en vernietig obstakels met je "
+"pikhouweel."
+
+msgid ""
+"Lookout for other visitors!\n"
+"Talk to each other and find the best way down.\n"
+"Catch your friends when they fall"
+msgstr ""
+"Let op de andere bezoekers. Praat met elkaar en zoek de beste weg naar "
+"beneden. Vang je vrienden op als ze vallen!"
+
+msgid ""
+"Safety First!\n"
+"Beware of sudden drops and\n"
+"use glowsticks to light your way"
+msgstr ""
+"Veiligheid voorop! Pas op voor plotselinge hoogteverschillen en gebruik "
+"glowsticks om de weg te verlichten."
+
+msgid "Thanks for playing!"
+msgstr "Bedankt voor het spelen!"
+
+msgid ""
+"At launch, the full game will include\n"
+"\n"
+"[ul]\n"
+"More biomes\n"
+"[ul]Ice Cave and Lava Cave for now[/ul]\n"
+"More materials & hazards\n"
+"[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+"More items\n"
+"Achievements & Cosmetics\n"
+"[/ul]"
+msgstr ""
+"Bij de lancering bevat het volledige spel het volgende:\n"
+"\n"
+"[ul]\n"
+"Meer biomen\n"
+"[ul]Voorlopig de ijs- en lavagrot[/ul]\n"
+"Meer materialen en gevaren\n"
+"[ul]IJs, lava, mijnen graven, explosieven, obsidiaan, enz...[/ul]\n"
+"Meerdere voorwerpen\n"
+"Prestaties en cosmetische items\n"
+"[/ul]"
+
+msgid "Wishlist Pratfall on Steam!"
+msgstr "Voeg Pratfall toe aan je verlangijst op Steam!"
+
+msgid "Exporting"
+msgstr "Exporteren"
+
+msgid ""
+"[color=yellow]Warning: Mods can run custom code on your computer. Only "
+"install mods from creators you trust. The developers of this game are not "
+"responsible for mods or their behavior.[/color]"
+msgstr ""
+
+msgid "Open Steam Workshop"
+msgstr ""
+
+msgid ""
+"[color=orange][b]Health and Safety Warning[/b][/color]\n"
+"\n"
+"This game includes flashing lights, visual effects, or patterns that may "
+"trigger seizures in individuals with photosensitive epilepsy.\n"
+"\n"
+"If you experience any discomfort while playing, please stop immediately and "
+"seek medical advice."
+msgstr ""
+"[color=orange][b]Gezondheids- en veiligheidswaarschuwing[/b][/color]\n"
+"\n"
+"Dit spel bevat knipperende lichten, visuele effecten of patronen die "
+"epileptische aanvallen kunnen uitlokken bij personen met lichtgevoelige "
+"epilepsie.\n"
+"\n"
+"Als u tijdens het spelen ongemak ervaart, stop dan onmiddellijk en raadpleeg "
+"een arts."
+
+msgid "§Binding"
+msgstr "§Binding"
+
+msgid "Restore"
+msgstr "Herstellen"
+
+msgid "Successful!"
+msgstr ""
+
+msgid "Unlocked"
+msgstr ""
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid ""
+"Multiple biomes.\n"
+"Generates a new\n"
+"cave every run."
+msgstr ""
+"Meerdere biomen.\n"
+"Genereert bij elke\n"
+"ronde een nieuwe\n"
+"grot."
+
+msgid "Rescue Effects:"
+msgstr ""
+
+msgid ""
+"[b]Persistent[/b]\n"
+"Previous rescue effects remain"
+msgstr ""
+
+msgid "Rewards"
+msgstr ""
+
+msgid "§This is a notification"
+msgstr "§This is a notification"
+
+msgid "Cosmetic Unlocked"
+msgstr ""
+
+msgid ""
+"Beans & Gadgets\n"
+"Update"
+msgstr ""
+
+msgid "Network Selection"
+msgstr ""
+
+msgid "Choose how the game connects to other players."
+msgstr ""
+
+msgid "Steam"
+msgstr "Steam"
+
+msgid "Recommended"
+msgstr ""
+
+msgid "Best choice for most players."
+msgstr ""
+
+msgid "EOS"
+msgstr "EOS"
+
+msgid "Alternative"
+msgstr ""
+
+msgid "Try this if Steam connections aren't working."
+msgstr ""
+
+msgid "Failed to Connect to Servers"
+msgstr ""
+
+msgid "Join A Game"
+msgstr ""
+
+msgid "How do you want to join?"
+msgstr ""
+
+msgid "Join a Steam friend"
+msgstr ""
+
+msgid "Open Friends List"
+msgstr ""
+
+msgid "Join anyone with a lobby code"
+msgstr ""
+
+msgid "Join"
+msgstr "Deelnemen"
+
+msgid "Edit"
+msgstr ""
+
+msgid "§Button Options"
+msgstr "§Button Options"
+
+msgid "Unblock"
+msgstr ""
+
+msgid "Report Player"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Send Report"
+msgstr ""
+
+msgid "Pratfall"
+msgstr "Pratfall"
+
+#~ msgid ""
+#~ "Your feedback helps us a lot! Please share it via the survey or Discord <3"
+#~ msgstr ""
+#~ "Jouw feedback helpt ons enorm! Vul alsjeblieft onze enquête in of deel je "
+#~ "mening in onze Discord <3"
+
+#~ msgid "OPEN SURVEY"
+#~ msgstr "ENQUÊTE OPENEN"
+
+#~ msgid ""
+#~ "a game by\n"
+#~ "Quad Head"
+#~ msgstr "Een spel van Quad Head"
+
+#~ msgid "Player 1"
+#~ msgstr "Speler 1"
+
+#~ msgid "Game Mode"
+#~ msgstr "Spelmodus"
+
+#~ msgid "§06:12:34:55"
+#~ msgstr "§06:12:34:55"
+
+#~ msgid ""
+#~ "Multiple biomes.\n"
+#~ "Generates a new cave every run."
+#~ msgstr ""
+#~ "Meerdere biomen.\n"
+#~ "Genereert bij elke\n"
+#~ "ronde een nieuwe\n"
+#~ "grot."
+
+#~ msgid ""
+#~ "One short biome.\n"
+#~ "Cave stays the same for one week."
+#~ msgstr ""
+#~ "Eén tijdelijke bioom.\n"
+#~ "De grot blijft een week lang hetzelfde."
+
+#~ msgid "Rank"
+#~ msgstr "Rang"
+
+#~ msgid "Name"
+#~ msgstr "Naam"
+
+#~ msgid "Give Us Feedback!"
+#~ msgstr "Geef ons feedback!"
+
+#~ msgid "Enter Creator Code"
+#~ msgstr "Makercode invoeren"
+
+#~ msgid "Lobby Name"
+#~ msgstr "Lobbynaam"
+
+#~ msgid "Finish the game"
+#~ msgstr "Voltooi het spel"
+
+#~ msgid ""
+#~ "[font_size=128][b][color=EFE69C]Update[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]New Game Mode[/b][/font_size]"
+#~ msgstr ""
+#~ "[font_size=128][b][color=EFE69C]Update[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]Nieuwe spelmodus[/b][/font_size]"
+
+#~ msgid ""
+#~ "Unlock [b][color=EFE69C]Demo exclusive[/color][/b][br]cosmetics for the "
+#~ "full game\n"
+#~ "[font_size=42]\n"
+#~ "DEMOlition Crew Shirt\n"
+#~ "[b][color=5BBBD1]Complete the demo within 25 minutes[/color][/b]\n"
+#~ "\n"
+#~ "DEMOlition Crew Hat\n"
+#~ "[b][color=5BBBD1]Complete the demo without eating anything[/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "Ontgrendel [b][color=EFE69C]Exclusieve demo outfits[/color][/b][br] voor "
+#~ "de volledige game\n"
+#~ "[font_size=42]\n"
+#~ "DEMO-sloopteam shirt\n"
+#~ "[b][color=5BBBD1]Voltooi de demo binnen 25 minuten[/color][/b]\n"
+#~ "\n"
+#~ "DEMO-sloopteam pet\n"
+#~ "[b][color=5BBBD1]Voltooi de demo zonder iets te eten[/color][/b]\n"
+#~ "[/font_size]\""
+
+#~ msgid "Ragdoll When Hit by Items"
+#~ msgstr "Ragdoll als je geraakt wordt door voorwerpen"

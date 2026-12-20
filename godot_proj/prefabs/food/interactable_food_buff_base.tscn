@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://chul7u24tu81s"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://ti0bw8oxc8be" path="res://data/button_prompts/Eat (Hold)2.tres" id="4"]
+[ext_resource type="AudioStream" uid="uid://dpxp83rd61tj7" path="res://assets/audio/player/eat_01.wav" id="5"]
+[ext_resource type="AudioStream" uid="uid://bxig8n5rk43oh" path="res://assets/audio/player/eat_02.wav" id="6"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="7"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="8"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="9"]
+[ext_resource type="Texture2D" uid="uid://dkipnmods38qc" path="res://assets/icons/interactable_food_lolly.png" id="10"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://cmbh0ij7mxdcf" path="res://scripts/gameplay/interaction/interactables/InteractableHealthPotionComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="14"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="15"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="16"]
+[ext_resource type="Script" uid="uid://bktqw6eb5r51l" path="res://scripts/gameplay/interaction/interactables/InteractableActivatePlayerBuffComponent.cs" id="17"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="18"]
+[ext_resource type="PackedScene" uid="uid://cqwoho653gebh" path="res://assets/models/jelly_bean.glb" id="19"]
+
+[sub_resource type="Resource" id="Resource_abcdk"]
+script = ExtResource("7")
+AudioStreams = [ExtResource("5"), ExtResource("6")]
+Volume = 3.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_i4x3s"]
+points = PackedVector3Array(-0.038979527, -0.015233219, -0.10294444, 0.0050670183, 0.14532895, 0.1197163, 0.0050117816, 0.16328984, 0.112307176, 0.098812714, -0.07153106, -0.01513067, -0.05923569, -0.16361102, 0.08728697, -0.058941416, 0.18264475, -0.021861922, 0.062420495, 0.16948317, -0.03456847, 0.063207224, -0.19025384, 0.042487033, -0.070362255, -0.15325086, -0.059067104, -0.095118485, 0.097294666, 0.022378623, 0.07426346, -0.09100647, -0.07827167, 0.061966136, 0.13662146, 0.09870264, 0.069231, -0.13765964, 0.09357274, -0.05928372, 0.14508963, 0.10022143, 0.0049124556, 0.03500102, -0.1158272, 0.005045837, -0.16988106, -0.07977028, -0.07644554, 0.041066255, -0.08393652, -0.007789024, -0.13766517, 0.11924228, -0.101286784, -0.0776244, 0.009875625, 0.10034873, 0.073449396, 0.010045174, 0.005167028, 0.2130208, 0.036495943, -0.020986225, -0.20581307, -0.0027550934, 0.07407974, 0.02238383, -0.090651795, -0.0013738091, 0.175148, -0.059862617, 0.05623502, -0.18853292, -0.034685753, -0.070704475, -0.1288319, 0.09189339, -0.0013738091, -0.08552277, -0.1108217, 0.05639231, 0.18976125, 0.05506287, -0.065955654, -0.19025625, 0.036030132, 0.0051287226, -0.1786432, 0.10134685, -0.053351615, 0.19851258, 0.049233947, 0.09362792, -0.1420876, 0.010010366)
+
+[sub_resource type="Resource" id="Resource_vuclr"]
+script = ExtResource("14")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_j8ybp"]
+script = ExtResource("14")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="FoofBuff" type="RigidBody3D" unique_id=139524013]
+collision_layer = 8
+collision_mask = 45
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1571811302]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1308068775 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+InteractableName = "Food"
+PrimaryActionHoldDuration = 1.0
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+HoldingButtonPrompts = [ExtResource("4")]
+PrimaryActionSound = SubResource("Resource_abcdk")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=1382165212]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=738266012]
+shape = SubResource("ConvexPolygonShape3D_i4x3s")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=1556327840]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=1745849185]
+transform = Transform3D(-0.42365825, 0.20720755, -0.8818042, -0.3622796, 0.85347724, 0.37460658, 0.8302211, 0.47816485, -0.2865156, 0.048, 0.004, -0.047)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=655012321]
+script = ExtResource("8")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=91891281]
+script = ExtResource("9")
+Icon = ExtResource("10")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=49758751]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="InteractableHealthPotionComponent" type="Node" parent="." unique_id=2178757 node_paths=PackedStringArray("Interactable")]
+script = ExtResource("12")
+Interactable = NodePath("../InteractableComponent")
+HealthValue = 10
+metadata/_custom_type_script = "uid://cmbh0ij7mxdcf"
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=19812538 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("13")
+InteractableComponent = NodePath("../InteractableComponent")
+ActivationStrategy = SubResource("Resource_vuclr")
+ResetStrategy = SubResource("Resource_j8ybp")
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=1783864978]
+script = ExtResource("15")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=289978254]
+script = ExtResource("16")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="InteractableActivatePlayerBuffComponent" type="Node" parent="." unique_id=1863849674]
+script = ExtResource("17")
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=738978580]
+script = ExtResource("18")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[node name="jelly_bean2" parent="." unique_id=1621299951 instance=ExtResource("19")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=925445720]
+shape = SubResource("ConvexPolygonShape3D_i4x3s")
+
+[editable path="jelly_bean2"]

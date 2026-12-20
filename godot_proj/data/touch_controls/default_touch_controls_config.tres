@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="TouchControlsConfig" format=3 uid="uid://cerpbc2sb0etw"]
+
+[ext_resource type="Script" uid="uid://blwtma1ebvxej" path="res://scripts/ui/touch/TouchControlsConfigItem.cs" id="1"]
+[ext_resource type="Script" uid="uid://d0ahcy1v3a8ij" path="res://scripts/ui/touch/TouchControlsConfig.cs" id="2"]
+
+[sub_resource type="Resource" id="Resource_tc00"]
+script = ExtResource("1")
+Position = Vector2(0.92, 0.78)
+Scale = 0.8
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc01"]
+script = ExtResource("1")
+Position = Vector2(0.74, 0.83)
+Scale = 0.7
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc02"]
+script = ExtResource("1")
+Position = Vector2(0.93, 0.52)
+Scale = 0.6
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc03"]
+script = ExtResource("1")
+Position = Vector2(0.07, 0.4)
+Scale = 0.6
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc04"]
+script = ExtResource("1")
+Position = Vector2(0.93, 0.33)
+Scale = 0.5
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc06"]
+script = ExtResource("1")
+Position = Vector2(0.84, 0.89)
+Scale = 0.62
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc07"]
+script = ExtResource("1")
+Position = Vector2(0.89, 0.22)
+Scale = 0.4
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc08"]
+script = ExtResource("1")
+Position = Vector2(0.09, 0.09)
+Scale = 0.4
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc09"]
+script = ExtResource("1")
+Position = Vector2(0.8, 0.62)
+Scale = 0.8
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc10"]
+script = ExtResource("1")
+Position = Vector2(0.69, 0.62)
+Scale = 0.55
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc11"]
+script = ExtResource("1")
+Position = Vector2(0.75, 0.49)
+Scale = 0.45
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc13"]
+script = ExtResource("1")
+Position = Vector2(0.95, 0.22)
+Scale = 0.4
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc14"]
+script = ExtResource("1")
+Position = Vector2(0.12, 0.55)
+Scale = 0.7
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[sub_resource type="Resource" id="Resource_tc15"]
+script = ExtResource("1")
+Position = Vector2(0.88, 0.55)
+Scale = 0.7
+metadata/_custom_type_script = "uid://blwtma1ebvxej"
+
+[resource]
+script = ExtResource("2")
+Items = {
+0: SubResource("Resource_tc00"),
+1: SubResource("Resource_tc01"),
+2: SubResource("Resource_tc02"),
+3: SubResource("Resource_tc03"),
+4: SubResource("Resource_tc04"),
+6: SubResource("Resource_tc06"),
+7: SubResource("Resource_tc07"),
+8: SubResource("Resource_tc08"),
+9: SubResource("Resource_tc09"),
+10: SubResource("Resource_tc10"),
+11: SubResource("Resource_tc11"),
+13: SubResource("Resource_tc13"),
+14: SubResource("Resource_tc14"),
+15: SubResource("Resource_tc15")
+}
+metadata/_custom_type_script = "uid://d0ahcy1v3a8ij"

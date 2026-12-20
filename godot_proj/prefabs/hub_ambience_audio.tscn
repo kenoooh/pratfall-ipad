@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cofi8tbuxgro3"]
+
+[ext_resource type="AudioStream" uid="uid://dw4qm0sub05g1" path="res://assets/audio/ambience/ambience_town_square.mp3" id="1"]
+
+[node name="AudioStreamPlayer3D_Ambience" type="AudioStreamPlayer" unique_id=315971073]
+stream = ExtResource("1")
+volume_db = -16.242
+autoplay = true
+parameters/looping = true

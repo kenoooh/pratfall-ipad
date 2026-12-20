@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://befsf5ykcsaqh"]
+
+[ext_resource type="Texture2D" uid="uid://bons2123pgawv" path="res://assets/models/dogpark/park_sky_halloween.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://bd4cp0b8gelgh" path="res://prefabs/seasonal/pumpkin5.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://cvbcegl1hc2hn" path="res://prefabs/seasonal/pumpkin_carved4.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://cuflrixmrri5e" path="res://prefabs/seasonal/pumpkin_carved6.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://de7qce4pmavoy" path="res://prefabs/seasonal/pumpkin1.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dbsgbf3lo17us" path="res://prefabs/seasonal/pumpkin4.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://cnvcke7wnfiw7" path="res://prefabs/seasonal/pumpkin_carved2.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://ckydbfduqpvs4" path="res://prefabs/seasonal/pumpkin_carved3.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://8n1qy2mi3w0i" path="res://prefabs/seasonal/pumpkin_carved5.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://go6ggiorysct" path="res://prefabs/seasonal/candle1.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://cg4wt2scdkben" path="res://prefabs/seasonal/candle2.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://cnhwpvk2covjn" path="res://prefabs/seasonal/candle3.tscn" id="12"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_1acrt"]
+panorama = ExtResource("1")
+
+[sub_resource type="Sky" id="Sky_s8nbm"]
+sky_material = SubResource("PanoramaSkyMaterial_1acrt")
+
+[sub_resource type="Environment" id="Environment_vr8o3"]
+background_mode = 2
+background_color = Color(1, 1, 1, 1)
+sky = SubResource("Sky_s8nbm")
+ambient_light_source = 2
+ambient_light_color = Color(0.31380123, 0.47205395, 0.9299704, 1)
+ambient_light_energy = 0.11
+ssao_enabled = true
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.09980408, 0.05655811, 0.20261753, 1)
+fog_light_energy = 0.62
+fog_sun_scatter = 0.1
+fog_density = 1.0
+fog_sky_affect = 0.0
+fog_depth_begin = 0.0
+fog_depth_end = 75.1
+adjustment_enabled = true
+adjustment_brightness = 0.8
+adjustment_saturation = 1.3
+
+[node name="Halloween" type="Node3D" unique_id=2088377079]
+
+[node name="WorldEnvironment_Halloween" type="WorldEnvironment" parent="." unique_id=492755152]
+environment = SubResource("Environment_vr8o3")
+
+[node name="DirectionalLight3D_Halloween" type="DirectionalLight3D" parent="." unique_id=479773617]
+transform = Transform3D(1, 0, -2.1175824e-22, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.29464662, 0.8797796, -7.0529666)
+light_color = Color(0.76, 0.494, 0, 1)
+light_energy = 0.469
+shadow_bias = 0.05
+shadow_normal_bias = 5.0
+directional_shadow_mode = 1
+
+[node name="DirectionalLight3D_Halloween2" type="DirectionalLight3D" parent="." unique_id=422147658]
+transform = Transform3D(-0.9971985, -0.06536077, 0.036375508, 0.054777816, -0.306945, 0.9501496, -0.050937228, 0.94948024, 0.3096654, 16.225018, 2.867188, -4.0284977)
+light_color = Color(0.60154164, 0.68719786, 0.7137409, 1)
+light_energy = 0.467
+shadow_enabled = true
+shadow_bias = 0.05
+shadow_normal_bias = 5.0
+directional_shadow_mode = 1
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="." unique_id=1502180919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.533329, 2.6803355, -5.207278)
+light_color = Color(1, 0.8548333, 0.32999998, 1)
+omni_range = 1.686
+omni_attenuation = 0.068
+
+[node name="Pumpkins" type="Node3D" parent="." unique_id=1011430526]
+
+[node name="pumpkin13" parent="Pumpkins" unique_id=212569359 instance=ExtResource("2")]
+transform = Transform3D(0.2242801, -0.030997764, 0.6051154, 0.088454746, 0.6400022, 0, -0.59941745, 0.08284552, 0.22641207, 17.148792, 2.076655, -6.7407174)
+
+[node name="pumpkin_carved18" parent="Pumpkins" unique_id=88217220 instance=ExtResource("3")]
+transform = Transform3D(0.28102905, 0.05242511, 0.6334067, -0.08327978, 0.6896295, -0.020129042, -0.63009274, -0.06776657, 0.28516763, 14.8842, 2.8495798, -6.278583)
+
+[node name="pumpkin_carved23" parent="Pumpkins" unique_id=1224885163 instance=ExtResource("4")]
+transform = Transform3D(0.75941014, 0, 0.69577354, 0, 1.0299535, 0, -0.69577354, 0, 0.75941014, 16.088335, 2.075457, -6.1663885)
+
+[node name="pumpkin10" parent="Pumpkins" unique_id=527022024 instance=ExtResource("5")]
+transform = Transform3D(0.35024273, -0.07330203, -1.2952927, -0.13877615, 1.3318492, -0.112895444, 1.2899219, 0.16319005, 0.33955526, 16.441296, 2.242914, -8.949667)
+
+[node name="pumpkin11" parent="Pumpkins" unique_id=1839042415 instance=ExtResource("6")]
+transform = Transform3D(0.47594705, 0, -1.8805107, 0, 1.9398055, 0, 1.8805107, 0, 0.47594705, 14.481429, 1.968401, -5.922407)
+
+[node name="pumpkin_carved12" parent="Pumpkins" unique_id=976956418 instance=ExtResource("7")]
+transform = Transform3D(0.9942939, 0.027131492, -0.15497877, 0.00163314, 0.9897515, 0.18374944, 0.15732716, -0.18174264, 0.97754425, 17.94595, 2.091455, -6.3523245)
+
+[node name="pumpkin_carved13" parent="Pumpkins" unique_id=1536178527 instance=ExtResource("8")]
+transform = Transform3D(0.111957416, 0, 0.94705576, -0.08417139, 0.9498765, 0.009950427, -0.94330794, -0.08475751, 0.11151435, 17.01942, 2.1501722, -4.901459)
+
+[node name="pumpkin_carved14" parent="Pumpkins" unique_id=2084792261 instance=ExtResource("9")]
+transform = Transform3D(6.9279224e-05, -0.014215864, 0.6714686, -0.03146264, 0.6707313, 0.01420348, -0.6708819, -0.03145707, -0.0005965233, 15.827846, 2.0668888, -4.724922)
+
+[node name="Candles" type="Node3D" parent="." unique_id=52343369]
+
+[node name="candle" parent="Candles" unique_id=1864043992 instance=ExtResource("10")]
+transform = Transform3D(-0.21484998, 0.10002398, 0.74357116, 0.05668072, 0.77341205, -0.08766061, -0.74812424, 0.029871246, -0.22018388, 15.065301, 3.131941, -6.4323096)
+
+[node name="candle7" parent="Candles" unique_id=1279842354 instance=ExtResource("10")]
+transform = Transform3D(0.21459454, 0.008021692, 0.6529987, -0.0076130256, 0.68733513, -0.005941637, -0.65300375, -0.0053771064, 0.21466233, 17.775768, 2.1599314, -5.8306413)
+
+[node name="candle11" parent="Candles" unique_id=358293289 instance=ExtResource("10")]
+transform = Transform3D(-0.66131926, -0.17091173, -0.07725656, -0.16194482, 0.6631494, -0.08080509, 0.09462163, -0.05953813, -0.6782511, 16.932308, 2.5537035, -6.7449355)
+
+[node name="candle10" parent="Candles" unique_id=945551717 instance=ExtResource("10")]
+transform = Transform3D(-0.79819584, -0.02911518, -0.43857938, -0.033034403, 0.910618, -0.0003302975, 0.43830153, 0.015610515, -0.79872686, 17.638067, 2.1433516, -5.2579403)
+
+[node name="candle5" parent="Candles" unique_id=2112902498 instance=ExtResource("10")]
+transform = Transform3D(-0.33691117, -0.20299482, -2.0088277, 0.14866762, 2.0285795, -0.2299247, 2.0135763, -0.1837404, -0.3191406, 13.097344, 3.3675003, -10.645728)
+
+[node name="candle2" parent="Candles" unique_id=1364303515 instance=ExtResource("11")]
+transform = Transform3D(-0.3667289, 0.037327226, -0.6752632, 0.021905705, 0.76840675, 0.03057923, 0.67593926, -0.0046506226, -0.36735317, 16.145563, 2.7106209, -6.127602)
+
+[node name="candle8" parent="Candles" unique_id=954244877 instance=ExtResource("11")]
+transform = Transform3D(-0.077407636, -0.06951863, -0.6149006, -0.06826739, 0.6168696, -0.061147295, 0.6150408, 0.0597209, -0.08417716, 17.488443, 2.1477134, -5.112993)
+
+[node name="candle12" parent="Candles" unique_id=1894695405 instance=ExtResource("11")]
+transform = Transform3D(-0.20400852, -0.15310962, -0.6031762, -0.09809822, 0.6347372, -0.12794188, 0.6145249, 0.05049575, -0.22066474, 15.746532, 2.5635962, -4.586632)
+
+[node name="candle13" parent="Candles" unique_id=2007884808 instance=ExtResource("11")]
+transform = Transform3D(-0.20259891, 0.030351447, -0.6220256, 0.083793245, 0.6494944, 0.004399633, 0.61710274, -0.07822694, -0.2048126, 18.14845, 2.6246638, -6.5146856)
+
+[node name="candle9" parent="Candles" unique_id=1148099218 instance=ExtResource("11")]
+transform = Transform3D(0.5815219, -0.101610616, -0.4336147, 0.068502866, 0.72507346, -0.078039825, 0.44006103, 0.02140426, 0.5851516, 17.401974, 2.1431074, -5.282118)
+
+[node name="candle4" parent="Candles" unique_id=1927696968 instance=ExtResource("11")]
+transform = Transform3D(-1.0540061, 0.12742126, -1.4457474, 0.118405096, 1.7883643, 0.07129593, 1.4465138, -0.05354168, -1.0592837, 14.256793, 3.3614912, -10.596138)
+
+[node name="candle3" parent="Candles" unique_id=437014581 instance=ExtResource("12")]
+transform = Transform3D(1.0556934, -0.08884819, -0.1334907, 0.09955859, 1.0599965, 0.08183741, 0.12570538, -0.093355626, 1.05626, 13.838575, 3.7311647, -10.494924)
+
+[node name="candle6" parent="Candles" unique_id=1982910236 instance=ExtResource("12")]
+transform = Transform3D(0.6413963, -0.031912565, -0.47659677, 0.07982195, 0.7938738, 0.05426584, 0.47094738, -0.091092885, 0.6398929, 17.231062, 2.557606, -6.8099246)

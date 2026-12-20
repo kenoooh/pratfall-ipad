@@ -1,0 +1,61 @@
+[gd_resource type="Environment" format=3 uid="uid://bl7as7tos2ui8"]
+
+[ext_resource type="Texture2D" uid="uid://d37x2pfrhqlbm" path="res://assets/textures/Rubble01_rough.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b8a00f7rlj8uw" path="res://assets/terrain/sky_36_panorama.png" id="2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5kryw"]
+sky_top_color = Color(0.00352875, 0.201832, 0.348284, 1)
+sky_horizon_color = Color(0.204977, 0.472592, 0.584851, 1)
+sky_cover = ExtResource("2")
+ground_horizon_color = Color(0.541176, 0.741176, 0.92549, 1)
+use_debanding = false
+
+[sub_resource type="Sky" id="Sky_gbmpj"]
+sky_material = SubResource("ProceduralSkyMaterial_5kryw")
+
+[resource]
+background_mode = 1
+background_energy_multiplier = 1.01
+sky = SubResource("Sky_gbmpj")
+ambient_light_source = 2
+ambient_light_color = Color(0.1882353, 0.18039216, 0.47843137, 1)
+ambient_light_sky_contribution = 0.0
+ssao_enabled = true
+ssao_radius = 2.19
+ssao_intensity = 3.41
+ssao_sharpness = 1.0
+ssil_radius = 0.56
+ssil_intensity = 2.87
+sdfgi_read_sky_light = false
+sdfgi_bounce_feedback = 1.48
+sdfgi_min_cell_size = 0.01
+glow_enabled = true
+glow_levels/3 = 0.3
+glow_levels/4 = 0.5
+glow_levels/5 = 0.3
+glow_intensity = 0.37
+glow_strength = 0.5
+glow_bloom = 0.05
+glow_blend_mode = 0
+glow_map_strength = 0.16
+glow_map = ExtResource("1")
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_light_energy = 0.0
+fog_density = 0.0
+fog_sky_affect = 0.0
+fog_depth_curve = 1.41421
+fog_depth_begin = 0.0
+fog_depth_end = 2.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.2
+volumetric_fog_albedo = Color(0, 0, 0, 1)
+volumetric_fog_emission_energy = 0.09
+volumetric_fog_gi_inject = 0.0
+volumetric_fog_anisotropy = 0.0
+volumetric_fog_length = 8.0
+volumetric_fog_sky_affect = 0.0
+adjustment_enabled = true
+adjustment_brightness = 1.5
+adjustment_contrast = 1.05

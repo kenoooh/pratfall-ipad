@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://ckxh2jyys1xpf"]
+
+[ext_resource type="Texture2D" uid="uid://du3w4pxnrfoch" path="res://assets/textures/snow_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://5mk7qjisiu0t" path="res://assets/textures/test_white.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://dhlq70rsfgpay" path="res://prefabs/interactable_material_chunk_snow.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://bdxb4o5jie44l" path="res://assets/audio/kenney_impact-sounds/footstep_snow_000.ogg" id="4"]
+[ext_resource type="AudioStream" uid="uid://pnukaww2wgc2" path="res://assets/audio/kenney_impact-sounds/footstep_snow_001.ogg" id="5"]
+[ext_resource type="AudioStream" uid="uid://uf4rqkygahv2" path="res://assets/audio/kenney_impact-sounds/footstep_snow_003.ogg" id="6"]
+[ext_resource type="AudioStream" uid="uid://8k3ln80pwuo3" path="res://assets/audio/kenney_impact-sounds/footstep_snow_002.ogg" id="7"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="8"]
+[ext_resource type="Texture2D" uid="uid://4fqbtbgwepw5" path="res://assets/icons/interactable_material_chunk_snow.png" id="9"]
+[ext_resource type="Resource" uid="uid://bvx6ijpjxn5mh" path="res://data/localization/localized_strings/Snow.tres" id="10"]
+[ext_resource type="Texture2D" uid="uid://b7qscaha0a1g0" path="res://assets/textures/snow_n.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://8mv7ly5ul725" path="res://assets/textures/snow_r.png" id="12"]
+[ext_resource type="PackedScene" uid="uid://bdc8ek8vh68r6" path="res://prefabs/particles/sliding_effect_ice.tscn" id="13"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="14"]
+
+[sub_resource type="Resource" id="Resource_cx8pj"]
+script = ExtResource("8")
+AudioStreams = [ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("14")
+MaterialId = 12
+Name = ExtResource("10")
+Icon = ExtResource("9")
+Friction = 0.9
+MovementMultiplier = 0.4
+DiggableRadiusMultiplier = 2.0
+HitClip = SubResource("Resource_cx8pj")
+DebugColor = Color(0, 1, 0.983333, 1)
+SpawnChunkOnBreaking = true
+SpawnChunkChance = 20
+MaterialChunkScene = ExtResource("3")
+ExtractorChunkScene = ExtResource("3")
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("13")
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("1")
+AlbedoColor = Color(0.8835, 0.909075, 0.93, 1)
+AlbedoScale = 0.1
+EmissionTexture = ExtResource("2")
+NormalTexture = ExtResource("11")
+NormalDepth = 0.1
+NormalScale = 0.1
+RoughnessTexture = ExtResource("12")
+BacklightColor = Color(0.2546853, 0.45648092, 0.7410935, 1)
+NoiseScale = Vector4(0.01, 1, 1, 0)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

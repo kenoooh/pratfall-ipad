@@ -1,0 +1,180 @@
+[gd_scene format=3 uid="uid://dn837wi8dulw2"]
+
+[ext_resource type="Script" uid="uid://cxn30xmm014nh" path="res://scripts/ui/hud/DemoEndScreenUIController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dk4a06l2a2plu" path="res://assets/sprites/ui_border_menu.svg" id="4"]
+
+[node name="DemoEndscreenUI" type="Node" unique_id=603648430 node_paths=PackedStringArray("VideoPlayer", "ContinueButton", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+VideoPlayer = NodePath("RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/VideoStreamPlayer")
+FullVideoPath = "res://videos/pratfall_trailer_01_full.ogv"
+SmallVideoPath = "res://videos/pratfall_trailer_01_small.ogv"
+ContinueButton = NodePath("RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Continue")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Continue")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1845119188]
+layer = 2
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=227744247]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=1591482398]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.78431374)
+
+[node name="HBoxContainerBorders" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=4445674]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainerBorders" unique_id=837367919]
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 3
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/HBoxContainerBorders" unique_id=1465201958]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect5" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainerBorders" unique_id=1966799725]
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 3
+
+[node name="Control" type="Control" parent="RootCanvasLayer/Root" unique_id=1067107462]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/Control" unique_id=1634996704]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/Control/MarginContainer" unique_id=1779057623]
+layout_mode = 2
+theme_override_constants/separation = 64
+alignment = 1
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer" unique_id=243710552]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+volume_db = -80.0
+expand = true
+loop = true
+
+[node name="Summary" type="VBoxContainer" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer" unique_id=1120920219]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Summary" type="Control" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary" unique_id=112510789]
+custom_minimum_size = Vector2(1200, 1300)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Summary" unique_id=1844069090]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Summary" unique_id=1253952722]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Summary/MarginContainer" unique_id=437453332]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Summary/MarginContainer/VBoxContainer" unique_id=1197374207]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+theme_override_font_sizes/font_size = 100
+text = "Thanks for playing!"
+horizontal_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Summary/MarginContainer/VBoxContainer" unique_id=1876425031]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"richtext_credits_text"
+theme_override_colors/default_color = Color(0.047058824, 0.12156863, 0.14117648, 1)
+theme_override_constants/paragraph_separation = 20
+theme_override_font_sizes/normal_font_size = 56
+bbcode_enabled = true
+text = "At launch, the full game will include
+
+[ul]
+More biomes
+[ul]Ice Cave and Lava Cave for now[/ul]
+More materials & hazards
+[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]
+More items
+Achievements & Cosmetics
+[/ul]"
+fit_content = true
+autowrap_trim_flags = 128
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary" unique_id=422703461]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="WishlistButton" type="Button" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary" unique_id=1547429909]
+custom_minimum_size = Vector2(800, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"button_wishlist"
+text = "Wishlist Pratfall on Steam!"
+
+[node name="Continue" type="Button" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary" unique_id=1247929293]
+custom_minimum_size = Vector2(800, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Continue"
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary" unique_id=1338823891]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[connection signal="pressed" from="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/WishlistButton" to="." method="OnWishlistButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Continue" to="." method="OnContinueButtonClicked"]

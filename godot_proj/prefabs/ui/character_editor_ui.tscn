@@ -1,0 +1,606 @@
+[gd_scene format=3 uid="uid://df2qfcuxikqja"]
+
+[ext_resource type="Script" uid="uid://b1gmvhv37hr0i" path="res://scripts/ui/hud/CharacterEditorUIController.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://dfsbcs1rh61cr" path="res://prefabs/character_editor_camera.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://t2l8clg6yfed" path="res://assets/sprites/lock.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://odg5a8xtggkg" path="res://assets/sprites/unlocked.svg" id="4"]
+[ext_resource type="PackedScene" uid="uid://f0s5gdducaok" path="res://prefabs/ui_controls/character_editor_preset_control.tscn" id="5"]
+[ext_resource type="Resource" uid="uid://baoyxk5v43uhd" path="res://data/cosmetics/cosmetic_shirt_31.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://cr1bojv1w4mb3" path="res://assets/sprites/color_icon.svg" id="8"]
+[ext_resource type="Texture2D" uid="uid://dhw6ilhrojk4t" path="res://assets/sprites/head.svg" id="9"]
+[ext_resource type="Texture2D" uid="uid://cp4rbeetxmn6g" path="res://assets/sprites/hat.svg" id="10"]
+[ext_resource type="Texture2D" uid="uid://kph2vw0h0lre" path="res://assets/sprites/shirt.svg" id="11"]
+[ext_resource type="Texture2D" uid="uid://bo7ux3hvgvvya" path="res://assets/sprites/pickaxe.svg" id="12"]
+[ext_resource type="Texture2D" uid="uid://bfsd1ckaavn5w" path="res://assets/sprites/save_icon.svg" id="13"]
+[ext_resource type="PackedScene" uid="uid://13sq2dmosoqc" path="res://prefabs/ui_controls/cosmetic_color_slot_grid.tscn" id="14"]
+[ext_resource type="Resource" uid="uid://4hm62eemcyox" path="res://data/cosmetics/player_colors.tres" id="15"]
+[ext_resource type="Resource" uid="uid://dvt4j85pvm6qi" path="res://data/cosmetics/nose_colors.tres" id="16"]
+[ext_resource type="Texture2D" uid="uid://bb365batxqbqm" path="res://assets/sprites/nose_color.svg" id="17"]
+[ext_resource type="Resource" uid="uid://d3dqx62otrtty" path="res://data/cosmetics/shirt_colors.tres" id="18"]
+[ext_resource type="Resource" uid="uid://bmfp8yp6q1aco" path="res://data/cosmetics/pants_colors.tres" id="19"]
+[ext_resource type="Texture2D" uid="uid://cxorprmf6hu5t" path="res://assets/sprites/pants.svg" id="20"]
+[ext_resource type="Resource" uid="uid://dh7p7pmjbngql" path="res://data/cosmetics/shoe_colors.tres" id="21"]
+[ext_resource type="Texture2D" uid="uid://bdp4f1t3o3yxs" path="res://assets/sprites/shoes.svg" id="22"]
+[ext_resource type="PackedScene" uid="uid://71l0da8pqbic" path="res://prefabs/ui_controls/cosmetic_slot_grid.tscn" id="23"]
+[ext_resource type="Texture2D" uid="uid://b8x32ri3w8gku" path="res://assets/sprites/eyebrows.svg" id="24"]
+[ext_resource type="Texture2D" uid="uid://cyj17cxpe8rg1" path="res://assets/sprites/eyes.svg" id="25"]
+[ext_resource type="Texture2D" uid="uid://dsahqx1tre6g" path="res://assets/sprites/eyelids.svg" id="26"]
+[ext_resource type="Texture2D" uid="uid://k00swc6kxq6l" path="res://assets/sprites/ears.svg" id="27"]
+[ext_resource type="Texture2D" uid="uid://c6lvxo3tan8lo" path="res://assets/sprites/nose.svg" id="28"]
+[ext_resource type="Texture2D" uid="uid://bv8sslr4g6ypw" path="res://assets/sprites/teeth.svg" id="29"]
+[ext_resource type="Texture2D" uid="uid://dk4ae6xxkcwdg" path="res://assets/sprites/code.svg" id="30"]
+[ext_resource type="Texture2D" uid="uid://blm4w1rnjhjt2" path="res://assets/sprites/dice.svg" id="31"]
+[ext_resource type="Texture2D" uid="uid://pwb2u6lxn06y" path="res://assets/sprites/check.svg" id="32"]
+[ext_resource type="Texture2D" uid="uid://bok6l04jdv3yg" path="res://assets/sprites/ui_border_slim_left.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://c8hihx0744mcr" path="res://assets/sprites/ui_border_slim_right.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://cdcc6bky8rrmd" path="res://assets/sprites/ui_border_panel.svg" id="35"]
+[ext_resource type="Theme" uid="uid://bhhj3fgf7fjr1" path="res://data/themes/theme_default.tres" id="36"]
+
+[node name="CharacterEditorUI" type="Node" unique_id=877640720 node_paths=PackedStringArray("PlayerColorGrid", "NoseColorGrid", "ShirtColorGrid", "PantsColorGrid", "ShoeColorGrid", "CosmeticSlotGrids", "ScrollContainer", "FinishButton", "RandomizeButton", "CosmeticDetails", "CosmeticDetailsName", "CosmeticDetailsUnlocked", "CosmeticDetailsUnlockedByName", "CosmeticDetailsUnlockedBy", "CosmeticDetailsUnlockedContainer", "CosmeticDetailsNotInDemo", "CosmeticDetailsProgress", "CosmeticDetailsProgressLabel", "CreatorCodePanel", "CreatorCodeLineEdit", "CreatorCodeButton", "PresetParent", "CreatorCodeInDescription", "CreatePresetButton", "CharacterEditorTabBar", "CharacterEditorTabBarItems", "TabDefaultFocusContainer", "RootLayer", "RootControl")]
+script = ExtResource("1")
+CharacterEditorCameraScene = ExtResource("2")
+PlayerColorGrid = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors/VBoxContainer/PlayerColorGrid")
+NoseColorGrid = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors/VBoxContainer/NoseColorGrid")
+ShirtColorGrid = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/ShirtColorGrid")
+PantsColorGrid = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/PantsColorGrid")
+ShoeColorGrid = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/ShoeColorGrid")
+CosmeticSlotGrids = [NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Hats/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Hat"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Ears"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyebrows"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyes"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyelids"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Nose"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Teeth"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Shirts/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Shirt"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Pickaxes/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Pickaxe")]
+ScrollContainer = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer")
+FinishButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer2/CloseButton")
+RandomizeButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/RandomizeButton")
+CosmeticDetails = NodePath("RootCanvasLayer/Root/MarginContainer/Details")
+CosmeticDetailsName = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/HBoxContainer/Name")
+CosmeticDetailsUnlocked = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/HBoxContainer/TextureRectLock")
+LockedIcon = ExtResource("3")
+UnlockedIcon = ExtResource("4")
+CosmeticDetailsUnlockedByName = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/VBoxContainer/AchievementName")
+CosmeticDetailsUnlockedBy = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/VBoxContainer/AchievementText")
+CosmeticDetailsUnlockedContainer = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/VBoxContainer")
+CosmeticDetailsNotInDemo = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/NotInDemo")
+CosmeticDetailsProgress = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/ProgressBar")
+CosmeticDetailsProgressLabel = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/ProgressBar/ProgressNumbers")
+CreatorCodePanel = NodePath("RootCanvasLayer/Root/MarginContainer/Code")
+CreatorCodeLineEdit = NodePath("RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer/LineEdit")
+CreatorCodeButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/UnlockCodeButton")
+PresetControlScene = ExtResource("5")
+PresetParent = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets/PanelContainerPresets/VBoxContainer")
+CreatorCodeInDescription = NodePath("RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/UnlockCodeButton")
+CreatePresetButton = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets/PanelContainerPresets/VBoxContainer/AddPreset/Button")
+CharacterEditorTabBar = NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer/TabBar")
+CharacterEditorTabBarItems = [NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Hats"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Shirts"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Pickaxes"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets")]
+TabDefaultFocusContainer = [NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors/VBoxContainer/PlayerColorGrid/MarginContainer2/HBoxContainer/PanelContainer/GridContainer"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyebrows/MarginContainer2/HBoxContainer/GridContainer"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Hats/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Hat/MarginContainer2/HBoxContainer/GridContainer"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Shirts/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Shirt/MarginContainer2/HBoxContainer/GridContainer"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Pickaxes/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Pickaxe/MarginContainer2/HBoxContainer/GridContainer"), NodePath("RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets/PanelContainerPresets/VBoxContainer/AddPreset")]
+FlagCosmeticConfig = ExtResource("6")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1882802812]
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=1733705252]
+texture_filter = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=1573498397]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=732951858]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer" unique_id=1422140760]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2" unique_id=1111961532]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2" unique_id=994977476]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer" unique_id=419222308]
+custom_minimum_size = Vector2(1000, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 32
+
+[node name="TabBarContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=1054753807]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+size_flags_vertical = 0
+focus_behavior_recursive = 1
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="PrevButtonPrompt" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer" unique_id=1422320100 instance=ExtResource("7")]
+layout_mode = 2
+ActionName = "ui_tab_prev"
+
+[node name="TabBar" type="TabBar" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer" unique_id=1388736911]
+layout_mode = 2
+current_tab = 0
+tab_alignment = 1
+clip_tabs = false
+tab_count = 6
+tab_0/icon = ExtResource("8")
+tab_1/icon = ExtResource("9")
+tab_2/icon = ExtResource("10")
+tab_3/icon = ExtResource("11")
+tab_4/icon = ExtResource("12")
+tab_5/icon = ExtResource("13")
+
+[node name="NextButtonPrompt" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer" unique_id=439532076 instance=ExtResource("7")]
+layout_mode = 2
+ActionName = "ui_tab_next"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=1275893741]
+custom_minimum_size = Vector2(1294, 0)
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="Colors" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=431000680]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+
+[node name="PanelContainerColors" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors" unique_id=2090706009]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors" unique_id=230493522]
+layout_mode = 2
+
+[node name="PlayerColorGrid" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors/VBoxContainer" unique_id=1245685901 instance=ExtResource("14")]
+layout_mode = 2
+Colors = ExtResource("15")
+
+[node name="NoseColorGrid" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors/VBoxContainer" unique_id=156559934 instance=ExtResource("14")]
+layout_mode = 2
+Colors = ExtResource("16")
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors/VBoxContainer/NoseColorGrid/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(156559934, 1781612195) index="0" unique_id=1029077068]
+texture = ExtResource("17")
+
+[node name="PanelContainerColors2" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors" unique_id=1717902262]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2" unique_id=477694659]
+layout_mode = 2
+
+[node name="ShirtColorGrid" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer" unique_id=327188715 instance=ExtResource("14")]
+layout_mode = 2
+Colors = ExtResource("18")
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/ShirtColorGrid/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(327188715, 1781612195) index="0" unique_id=1029077068]
+texture = ExtResource("11")
+
+[node name="PantsColorGrid" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer" unique_id=1772051845 instance=ExtResource("14")]
+layout_mode = 2
+Colors = ExtResource("19")
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/PantsColorGrid/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(1772051845, 1781612195) index="0" unique_id=1029077068]
+texture = ExtResource("20")
+
+[node name="ShoeColorGrid" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer" unique_id=1829801579 instance=ExtResource("14")]
+layout_mode = 2
+Colors = ExtResource("21")
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/ShoeColorGrid/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(1829801579, 1781612195) index="0" unique_id=1029077068]
+texture = ExtResource("22")
+
+[node name="Face" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1701529689]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+
+[node name="PanelContainerEyes" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face" unique_id=919351993]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes" unique_id=2002647933]
+layout_mode = 2
+
+[node name="CosmeticSlotGrid_Eyebrows" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer" unique_id=560443498 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 5
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyebrows/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(560443498, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("24")
+
+[node name="CosmeticSlotGrid_Eyes" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer" unique_id=1399513700 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 7
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyes/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(1399513700, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("25")
+
+[node name="CosmeticSlotGrid_Eyelids" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer" unique_id=361641022 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 6
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyelids/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(361641022, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("26")
+
+[node name="PanelContainerFace" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face" unique_id=1199933677]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace" unique_id=1711664458]
+layout_mode = 2
+
+[node name="CosmeticSlotGrid_Ears" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer" unique_id=1577566151 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 4
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Ears/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(1577566151, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("27")
+
+[node name="CosmeticSlotGrid_Nose" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer" unique_id=408447246 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 2
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Nose/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(408447246, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("28")
+
+[node name="CosmeticSlotGrid_Teeth" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer" unique_id=1905752021 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 3
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Teeth/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(1905752021, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("29")
+
+[node name="Hats" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1504896004]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+
+[node name="PanelContainerClothes" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Hats" unique_id=1641670423]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Hats/PanelContainerClothes" unique_id=212578096]
+layout_mode = 2
+
+[node name="CosmeticSlotGrid_Hat" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Hats/PanelContainerClothes/VBoxContainer" unique_id=1600218617 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 1
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Hats/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Hat/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(1600218617, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("10")
+
+[node name="Shirts" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=451247936]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+
+[node name="PanelContainerClothes" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Shirts" unique_id=1445286381]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Shirts/PanelContainerClothes" unique_id=1146929666]
+layout_mode = 2
+
+[node name="CosmeticSlotGrid_Shirt" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Shirts/PanelContainerClothes/VBoxContainer" unique_id=361637842 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 8
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Shirts/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Shirt/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(361637842, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("11")
+
+[node name="Pickaxes" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1527673140]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+
+[node name="PanelContainerClothes" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Pickaxes" unique_id=772547165]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Pickaxes/PanelContainerClothes" unique_id=545753622]
+layout_mode = 2
+
+[node name="CosmeticSlotGrid_Pickaxe" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Pickaxes/PanelContainerClothes/VBoxContainer" unique_id=226685470 instance=ExtResource("23")]
+layout_mode = 2
+SlotType = 9
+
+[node name="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Pickaxes/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Pickaxe/MarginContainer2/HBoxContainer" parent_id_path=PackedInt32Array(226685470, 1828633599) index="0" unique_id=538731081]
+texture = ExtResource("12")
+
+[node name="Presets" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1763276421]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+
+[node name="PanelContainerPresets" type="PanelContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets" unique_id=1263301716]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets/PanelContainerPresets" unique_id=286161973]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="AddPreset" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets/PanelContainerPresets/VBoxContainer" unique_id=1218768632]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets/PanelContainerPresets/VBoxContainer/AddPreset" unique_id=1597971124]
+custom_minimum_size = Vector2(500, 128)
+layout_mode = 2
+text = "Save Current"
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets/PanelContainerPresets/VBoxContainer" unique_id=1053886279]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer" unique_id=654773889]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1107971456]
+custom_minimum_size = Vector2(16, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1734905173]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 16
+
+[node name="UnlockCodeButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer" unique_id=1267708316]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("30")
+icon_alignment = 1
+
+[node name="RandomizeButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer" unique_id=1829702862]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("31")
+icon_alignment = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1209461086]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer2" unique_id=575980456]
+custom_minimum_size = Vector2(500, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("32")
+icon_alignment = 1
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=118692066]
+custom_minimum_size = Vector2(16, 0)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer" unique_id=301466954]
+layout_mode = 2
+mouse_filter = 2
+mouse_behavior_recursive = 1
+texture = ExtResource("33")
+expand_mode = 3
+flip_v = true
+
+[node name="Control" type="Control" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer" unique_id=1898667507]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+mouse_behavior_recursive = 1
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/HBoxContainer" unique_id=908624035]
+layout_mode = 2
+mouse_filter = 2
+mouse_behavior_recursive = 1
+texture = ExtResource("34")
+expand_mode = 3
+flip_v = true
+
+[node name="Details" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=298763196]
+visible = false
+custom_minimum_size = Vector2(1000, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/Details" unique_id=1136734865]
+layout_mode = 2
+texture = ExtResource("35")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/Details" unique_id=470860942]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer" unique_id=957053521]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer" unique_id=802835577]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Name" type="Label" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/HBoxContainer" unique_id=397370341]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "§Cosmetic Name"
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1227949315]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRectLock" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1673062292]
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer" unique_id=1653761529]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="AchievementName" type="Label" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1751270796]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+theme_type_variation = &"label_list_value"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 48
+text = "§Achievement Name"
+autowrap_mode = 3
+
+[node name="AchievementText" type="Label" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/VBoxContainer" unique_id=166439249]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+theme_type_variation = &"label_list_value"
+theme_override_colors/font_color = Color(0.043137256, 0.101960786, 0.11764706, 1)
+theme_override_constants/line_spacing = -16
+theme_override_font_sizes/font_size = 40
+text = "§Achievement text goes here. This tells you how to unlock something."
+autowrap_mode = 3
+
+[node name="ProgressBar" type="ProgressBar" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer" unique_id=67824247]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+value = 29.0
+rounded = true
+show_percentage = false
+
+[node name="ProgressNumbers" type="Label" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/ProgressBar" unique_id=1293809720]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.54509807, 0.69803923, 0.7411765, 1)
+theme_override_font_sizes/font_size = 48
+text = "§10/50"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NotInDemo" type="Label" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer" unique_id=6360482]
+visible = false
+custom_minimum_size = Vector2(900, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.47843137, 0.4117647, 1)
+text = "Not In Demo!"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="UnlockCodeButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer" unique_id=350084827]
+custom_minimum_size = Vector2(300, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+icon = ExtResource("30")
+icon_alignment = 1
+
+[node name="Code" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer" unique_id=368493436]
+visible = false
+custom_minimum_size = Vector2(1000, 500)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer/Code" unique_id=970830293]
+layout_mode = 2
+texture = ExtResource("35")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer/Code" unique_id=1358326540]
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer" unique_id=45212791]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer" unique_id=2115402926]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Enter Code"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer" unique_id=1447202357]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="LineEdit" type="LineEdit" parent="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer" unique_id=1993332291]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+placeholder_text = "CODE"
+
+[node name="Spacer2" type="Control" parent="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer" unique_id=34049389]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer" unique_id=1533089217]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Apply" type="Button" parent="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer/HBoxContainer" unique_id=192652105]
+custom_minimum_size = Vector2(50, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("36")
+text = "Apply"
+
+[node name="Cancel" type="Button" parent="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1756881629]
+custom_minimum_size = Vector2(50, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("36")
+text = "Cancel"
+
+[connection signal="tab_selected" from="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/TabBarContainer/TabBar" to="." method="SetTabActive"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Presets/PanelContainerPresets/VBoxContainer/AddPreset/Button" to="." method="OnAddPresetClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/UnlockCodeButton" to="." method="ToggleCreatorCodePanel"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer/RandomizeButton" to="." method="OnRandomizeButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer2/CloseButton" to="." method="OnCloseButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/Details/MarginContainer/VBoxContainer/UnlockCodeButton" to="." method="ToggleCreatorCodePanel"]
+[connection signal="text_submitted" from="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer/LineEdit" to="." method="OnCreatorCodeLineEditSubmitted"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer/HBoxContainer/Apply" to="." method="OnApplyCreatorCodeClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer/Code/MarginContainer/VBoxContainer/HBoxContainer/Cancel" to="." method="OnCancelCreatorCodeClicked"]
+
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors/VBoxContainer/PlayerColorGrid"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors/VBoxContainer/NoseColorGrid"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/ShirtColorGrid"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/PantsColorGrid"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Colors/PanelContainerColors2/VBoxContainer/ShoeColorGrid"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyebrows"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyes"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerEyes/VBoxContainer/CosmeticSlotGrid_Eyelids"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Ears"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Nose"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Face/PanelContainerFace/VBoxContainer/CosmeticSlotGrid_Teeth"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Hats/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Hat"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Shirts/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Shirt"]
+[editable path="RootCanvasLayer/Root/MarginContainer/HBoxContainer/MarginContainer2/MarginContainer/VBoxContainer/ScrollContainer/Pickaxes/PanelContainerClothes/VBoxContainer/CosmeticSlotGrid_Pickaxe"]

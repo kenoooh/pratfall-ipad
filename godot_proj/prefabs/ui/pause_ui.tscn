@@ -1,0 +1,393 @@
+[gd_scene format=3 uid="uid://ixwjr1v1puwp"]
+
+[ext_resource type="Script" uid="uid://b1kxhaldn3xkv" path="res://scripts/ui/pause/PauseMenuUIViewController.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://bthidnpp4hbg4" path="res://prefabs/ui/options_ui.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://blfufpthpsq12" path="res://prefabs/ui/player_voice_ui.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://p5a41veyvskv" path="res://assets/sprites/show.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://d50jnpkveigf" path="res://assets/sprites/hide.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="7"]
+[ext_resource type="PackedScene" uid="uid://b2obowp86p8kd" path="res://prefabs/ui_controls/carousel_ui.tscn" id="8"]
+[ext_resource type="Texture2D" uid="uid://d2ei26gn1f71" path="res://assets/sprites/copy.svg" id="9"]
+[ext_resource type="Texture2D" uid="uid://dk4a06l2a2plu" path="res://assets/sprites/ui_border_menu.svg" id="10"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="11"]
+[ext_resource type="Texture2D" uid="uid://ch3rjlkv0rf36" path="res://assets/sprites/marker_player.svg" id="12"]
+[ext_resource type="Texture2D" uid="uid://cdv50jp1ng0hm" path="res://assets/sprites/options.svg" id="13"]
+[ext_resource type="Texture2D" uid="uid://yhay11u34m2w" path="res://assets/sprites/steam.svg" id="14"]
+[ext_resource type="Texture2D" uid="uid://cgtdcn8qk7xeo" path="res://assets/sprites/skull.svg" id="15"]
+[ext_resource type="Texture2D" uid="uid://lw5oh5vd831g" path="res://assets/sprites/dogpark_icon.svg" id="16"]
+[ext_resource type="Texture2D" uid="uid://tekdanl6n01h" path="res://assets/sprites/ui_arrow_l.svg" id="17"]
+[ext_resource type="Texture2D" uid="uid://dpeqs0dxuqx8d" path="res://assets/sprites/quit.svg" id="18"]
+[ext_resource type="Texture2D" uid="uid://6yr5kkeuxhnn" path="res://assets/sprites/discord.svg" id="19"]
+
+[node name="PauseUI" type="Node" unique_id=1525136240 node_paths=PackedStringArray("PlayerVoiceUiRoot", "PlayerVoiceUiPanel", "DebugMenuButton", "ContinueButton", "QuickRestartButton", "InviteButton", "WishlistButton", "KillSelfButton", "GoToParkButton", "MainMenuButton", "QuitGameButton", "DiscordButton", "CopyButton", "SteamVoiceRoot", "EosVoiceRoot", "EosDeviceCarousel", "RoomCodeUiNodes", "RoomCodeLabel", "ShowRoomCodeButton", "VersionLabel", "NatLabel", "PlayerNumber", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+OptionsUiPrefab = ExtResource("2")
+PlayerVoiceUiPrefab = ExtResource("3")
+PlayerVoiceUiRoot = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/ScrollContainer/PlayerVoiceContainer")
+PlayerVoiceUiPanel = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3")
+DebugMenuButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/DebugMenu")
+ContinueButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/ContinueButton")
+QuickRestartButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/QuickRestartButton")
+InviteButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/InviteButton")
+WishlistButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/WishlistButton")
+KillSelfButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/KillSelfButton")
+GoToParkButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/GoToParkButton")
+MainMenuButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/MainMenuButton")
+QuitGameButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/QuitButton")
+DiscordButton = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/DiscordButton")
+CopyButton = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2/CopyRoomCodeButton")
+SteamVoiceRoot = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/SteamVoiceSettingsButton")
+EosVoiceRoot = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/EosVoiceContainer")
+EosDeviceCarousel = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/EosVoiceContainer/VBoxContainer/DeviceCarousel")
+RoomCodeUiNodes = [NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/RoomCode"), NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2")]
+RoomCodeLabel = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer/RoomCodeLabel")
+ShowIcon = ExtResource("4")
+HideIcon = ExtResource("5")
+ShowRoomCodeButton = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2/ShowRoomCodeButton")
+VersionLabel = NodePath("RootCanvasLayer/Root/VersionContainer/VersionLabel")
+NatLabel = NodePath("RootCanvasLayer/Root/NatContainer/NatLabel")
+PlayerNumber = NodePath("RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer3/LabelPlayerNumber")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/ContinueButton")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=816010761]
+layer = 20
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=1433434451]
+texture_filter = 4
+texture_repeat = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=1296981609]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0429, 0.09434335, 0.11, 0.5019608)
+
+[node name="MenuContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1593241452]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/MenuContainer" unique_id=1600311702]
+layout_mode = 2
+size_flags_horizontal = 0
+texture = ExtResource("6")
+expand_mode = 3
+flip_v = true
+
+[node name="Spacer1" type="Control" parent="RootCanvasLayer/Root/MenuContainer" unique_id=737476859]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MenuContainer" unique_id=222403611]
+layout_mode = 2
+texture = ExtResource("7")
+expand_mode = 3
+
+[node name="MarginContainer3" type="MarginContainer" parent="RootCanvasLayer/Root/MenuContainer" unique_id=1930031261]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3" unique_id=1343071824]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3" unique_id=22588747]
+layout_mode = 2
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 84
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer" unique_id=742966423]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer" unique_id=1036114183]
+layout_mode = 2
+
+[node name="PlayersInLobby" type="Label" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1632482225]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"label_headline"
+text = "Players"
+
+[node name="LabelPlayerNumber" type="Label" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1440005687]
+visible = false
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "§3/16"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer" unique_id=179254089]
+custom_minimum_size = Vector2(1200, 190)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/scrollbar_h_separation = 0
+horizontal_scroll_mode = 0
+
+[node name="PlayerVoiceContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/ScrollContainer" unique_id=92539855]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SteamVoiceSettingsButton" type="Button" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer" unique_id=667067178]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Open Steam Voice Settings"
+
+[node name="EosVoiceContainer" type="PanelContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer" unique_id=1344286530]
+layout_mode = 2
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/EosVoiceContainer" unique_id=1733534606]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="InputDeviceTitle" type="Label" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/EosVoiceContainer/VBoxContainer" unique_id=291737981]
+visible = false
+layout_mode = 2
+text = "Voice Input Device"
+
+[node name="DeviceCarousel" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/EosVoiceContainer/VBoxContainer" unique_id=1107685738 instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="Spacer" type="Control" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer" unique_id=1245386504]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="RoomCode" type="Label" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer" unique_id=1890559213]
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Lobby Code"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer" unique_id=168629316]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="CopyRoomCodeButton" type="Button" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1668097060]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Copy"
+icon = ExtResource("9")
+alignment = 0
+
+[node name="ShowRoomCodeButton" type="Button" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1646851737]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+icon = ExtResource("4")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1831934863]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Panel" type="Panel" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer" unique_id=146794768]
+layout_mode = 2
+theme_type_variation = &"options_focus"
+
+[node name="RoomCodeLabel" type="Label" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer" unique_id=348684043]
+visible = false
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+text = "$LOBBY"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer" unique_id=667010024]
+layout_mode = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root" unique_id=4239921]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 0
+offset_right = 864.0
+offset_bottom = 1452.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 128
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/MarginContainer2" unique_id=118660543]
+layout_mode = 2
+texture = ExtResource("10")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/MarginContainer2" unique_id=43727324]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 148
+
+[node name="ButtonsContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer" unique_id=697111236]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="DebugMenu" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=1532801185]
+auto_translate_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+focus_neighbor_top = NodePath("../DiscordButton")
+text = "DebugMenu"
+icon = ExtResource("11")
+alignment = 0
+
+[node name="ContinueButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=1744756593]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+focus_neighbor_top = NodePath("../DiscordButton")
+text = "Continue"
+icon = ExtResource("11")
+alignment = 0
+
+[node name="QuickRestartButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=347403324]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+focus_neighbor_top = NodePath("../DiscordButton")
+text = "Quick Restart"
+icon = ExtResource("11")
+alignment = 0
+
+[node name="InviteButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=806807953]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Invite Friends"
+icon = ExtResource("12")
+alignment = 0
+
+[node name="OptionsButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=1411194656]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "Options"
+icon = ExtResource("13")
+alignment = 0
+
+[node name="WishlistButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=1257440396]
+visible = false
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+theme_type_variation = &"button_wishlist"
+text = "Wishlist!"
+icon = ExtResource("14")
+alignment = 0
+
+[node name="Spacer3" type="Control" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=404077072]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="KillSelfButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=858011671]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+theme_type_variation = &"button_quit"
+text = "Unstuck"
+icon = ExtResource("15")
+alignment = 0
+
+[node name="GoToParkButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=670875856]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+theme_type_variation = &"button_quit"
+text = "Go to Park"
+icon = ExtResource("16")
+alignment = 0
+
+[node name="MainMenuButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=488163209]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+theme_type_variation = &"button_quit"
+text = "Main Menu"
+icon = ExtResource("17")
+alignment = 0
+
+[node name="QuitButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=1528053259]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+theme_type_variation = &"button_quit"
+text = "Quit Game"
+icon = ExtResource("18")
+alignment = 0
+
+[node name="Spacer4" type="Control" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=1647335026]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="DiscordButton" type="Button" parent="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer" unique_id=291276499]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+focus_neighbor_bottom = NodePath("../ContinueButton")
+theme_type_variation = &"button_discord"
+text = "Discord"
+icon = ExtResource("19")
+alignment = 0
+
+[node name="VersionContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1590394580]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -270.0
+offset_top = -60.0
+offset_right = -20.0
+offset_bottom = -10.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/separation = 16
+alignment = 2
+
+[node name="VersionLabel" type="Label" parent="RootCanvasLayer/Root/VersionContainer" unique_id=937663872]
+auto_translate_mode = 2
+layout_mode = 2
+size_flags_vertical = 8
+theme_type_variation = &"label_list"
+text = "§version"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="NatContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=617879210]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -64.0
+offset_right = 270.0
+offset_bottom = -10.0
+grow_vertical = 0
+
+[node name="NatLabel" type="Label" parent="RootCanvasLayer/Root/NatContainer" unique_id=188471893]
+auto_translate_mode = 2
+layout_mode = 2
+size_flags_vertical = 8
+theme_type_variation = &"label_list"
+vertical_alignment = 2
+
+[connection signal="pressed" from="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/SteamVoiceSettingsButton" to="." method="OnSteamVoiceSettingsButtonPressed"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2/CopyRoomCodeButton" to="." method="OnCopyRoomCodeButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MenuContainer/MarginContainer3/MarginContainer/VBoxContainer/HBoxContainer2/ShowRoomCodeButton" to="." method="OnShowRoomCodeButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/DebugMenu" to="." method="OnDebugMenuButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/ContinueButton" to="." method="OnContinueButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/QuickRestartButton" to="." method="OnQuickRestartButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/InviteButton" to="." method="OnShowInviteOverlayButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/OptionsButton" to="." method="OnOptionsButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/WishlistButton" to="." method="OnWishlistButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/KillSelfButton" to="." method="OnKillSelfButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/GoToParkButton" to="." method="OnGoToParkClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/MainMenuButton" to="." method="OnBackToMainMenuButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/QuitButton" to="." method="OnQuitButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/MarginContainer2/MarginContainer/ButtonsContainer/DiscordButton" to="." method="OnDiscordButtonClicked"]

@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bdh6rf8vmav3a"]
+
+[ext_resource type="Texture2D" uid="uid://dkwe74hu78o8a" path="res://assets/models/character/customisations/hat_bunny_hat_bunny_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dva7o7s81w3ve" path="res://assets/models/character/customisations/hat_bunny_hat_bunny_norm.png" id="2"]
+
+[resource]
+resource_name = "hat_bunny"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.7175227
+normal_enabled = true
+normal_texture = ExtResource("2")

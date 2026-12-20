@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://7k1e2run0qkh"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="4"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="6"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="7"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="8"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="9"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="10"]
+[ext_resource type="Script" uid="uid://tkyas2spn51b" path="res://scripts/gameplay/interaction/interactables/InteractableGunComponent.cs" id="11"]
+[ext_resource type="PackedScene" uid="uid://3tohn5holaxg" path="res://prefabs/interactable_flare.tscn" id="12"]
+[ext_resource type="AudioStream" uid="uid://drm8nbyfp8wx7" path="res://assets/audio/186950__readeonly__toy_cannon_shot.wav" id="13"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="14"]
+[ext_resource type="AudioStream" uid="uid://l1khdja6bd54" path="res://assets/audio/kenney_rpg-audio/metalLatch.ogg" id="15"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="16"]
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="17"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="18"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="19"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_84geo"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_2qk2f"]
+points = PackedVector3Array(-0.0408089, -0.200434, 0.0366321, 0.0391788, -0.200434, 0.0366321, -0.0325545, 0.0675, 0.153114, 0.0731937, 0.0336127, 0.0239008, 0.0391788, -0.0137335, -0.263434, -0.0808341, 0.00625563, -0.0100718, 0.0311831, -0.16201, 0.154866, 0.0258475, 0.119642, -0.0434079, -0.0408089, -0.0137335, -0.263434, -0.0518449, -0.167971, 0.135001, 0.0498957, 0.06737, 0.140104, 0.0591992, -0.193761, 0.0566003, -0.055, 0.061947, -0.152402, 0.0458523, 0.0262761, -0.263434, -0.0608137, -0.193729, 0.056642, -0.02, 0.113204, 0.0587247, 0.0125162, -0.0337539, -0.263434, -0.0515862, 0.0675, 0.134062, -0.0141464, 0.0596121, -0.263434, 0.079204, -0.00041784, -0.0100718, 0.055, -0.16441, 0.129755, 0.0547029, 0.0644665, -0.161076, 0.0525257, -0.0470068, -0.19672, -0.02, 0.0939886, -0.158825, 0.0258475, 0.0996216, -0.163384, -0.0474824, 0.00625563, -0.263434, 0.0258475, 0.119642, 0.0632842, 0.0391788, -0.0737321, 0.163334, -0.0328283, -0.16201, 0.154867, -0.0808341, 0.00625563, 0.0299481, 0.079204, -0.00041784, 0.0299064, -0.0541402, -0.0470068, -0.190036)
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("8")
+Tags = [ExtResource("7")]
+
+[sub_resource type="Resource" id="Resource_fe20m"]
+script = ExtResource("14")
+AudioStreams = [ExtResource("13")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_sjfy4"]
+script = ExtResource("14")
+AudioStreams = [ExtResource("15")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Gradient" id="Gradient_ioyvy"]
+offsets = PackedFloat32Array(0.10650887, 0.8550296, 1)
+colors = PackedColorArray(0.9999996, 0.94882244, 0.85127586, 1, 0.8189053, 0.5034057, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_fe20m"]
+gradient = SubResource("Gradient_ioyvy")
+
+[sub_resource type="Curve" id="Curve_sjfy4"]
+_limits = [0.0, 8.0, 0.0, 1.0]
+_data = [Vector2(0, 8), 0.0, -1.1225972, 0, 0, Vector2(0.17930841, 0.9984169), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_u81sp"]
+curve = SubResource("Curve_sjfy4")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_mocq2"]
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 0, 0)
+spread = 62.967
+initial_velocity_min = 2.0
+initial_velocity_max = 4.0
+damping_min = 0.5
+damping_max = 0.8
+scale_min = 0.03
+scale_max = 0.06
+scale_curve = SubResource("CurveTexture_u81sp")
+color = Color(1.5720325, 1.4856685, 1.3252788, 1)
+color_ramp = SubResource("GradientTexture1D_fe20m")
+anim_offset_max = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ny578"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1.8247963, 1.8247963, 1.8247963, 1)
+albedo_texture = ExtResource("17")
+emission_energy_multiplier = 0.0
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_w21re"]
+material = SubResource("StandardMaterial3D_ny578")
+
+[sub_resource type="Resource" id="Resource_mocq2"]
+script = ExtResource("19")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_ny578"]
+script = ExtResource("19")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="InteractableGun" type="RigidBody3D" unique_id=616263481]
+collision_layer = 8
+collision_mask = 45
+physics_material_override = SubResource("PhysicsMaterial_84geo")
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1789029175]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1557484447 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+IsGun = true
+InteractableName = "Flare Gun"
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=428124121]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=340327903]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_2qk2f")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=456470121]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=49511384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.149161, -0.0699091)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=2049272164]
+script = ExtResource("4")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=1982425762]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=1534261243]
+script = ExtResource("6")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=2108122753]
+script = ExtResource("9")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1816274550]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_2qk2f")
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=1027918370]
+script = ExtResource("10")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="InteractableGunComponent" type="Node" parent="." unique_id=1894342765 node_paths=PackedStringArray("Interactable", "AmmoLabel", "AmmoNodes", "Origin", "ShootParticles")]
+script = ExtResource("11")
+Interactable = NodePath("../InteractableComponent")
+ProjectileScene = ExtResource("12")
+Power = 30.0
+AmmoLabel = NodePath("../AmmoLabel")
+AmmoNodes = []
+Origin = NodePath("../Origin")
+ShootAudio = SubResource("Resource_fe20m")
+EmptyAudio = SubResource("Resource_sjfy4")
+ShootParticles = NodePath("../ShootParticles")
+metadata/_custom_type_script = "uid://tkyas2spn51b"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=57233127]
+script = ExtResource("16")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="AmmoLabel" type="Label3D" parent="." unique_id=775180098]
+transform = Transform3D(-1, 0, -8.74228e-08, -6.18172e-08, 0.707107, 0.707107, 6.18172e-08, 0.707107, -0.707107, 0, 0.11583, -0.104414)
+text = "3"
+
+[node name="ShootParticles" type="GPUParticles3D" parent="." unique_id=2034232006]
+transform = Transform3D(-1, -7.642742e-15, 8.742278e-08, 0, -1, -8.742278e-08, 8.742278e-08, -8.742278e-08, 1, 0, 0, 0.25963587)
+emitting = false
+amount = 6
+amount_ratio = 0.7
+lifetime = 0.7
+one_shot = true
+speed_scale = 0.8
+explosiveness = 1.0
+randomness = 0.3
+process_material = SubResource("ParticleProcessMaterial_mocq2")
+draw_pass_1 = SubResource("QuadMesh_w21re")
+
+[node name="Origin" type="Node3D" parent="." unique_id=454332476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.26664075)
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=1849277271 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("18")
+InteractableComponent = NodePath("../InteractableComponent")
+ActivationStrategy = SubResource("Resource_mocq2")
+ResetStrategy = SubResource("Resource_ny578")
+metadata/_custom_type_script = "uid://ntnab1etp4et"

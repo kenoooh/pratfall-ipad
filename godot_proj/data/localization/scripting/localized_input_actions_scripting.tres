@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="LocalizationInputActionsScripting" format=3 uid="uid://cmvd1qj07ydk3"]
+
+[ext_resource type="Script" uid="uid://durgvnaww3sql" path="res://scripts/localization/LocalizationInputActionsScripting.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://durgvnaww3sql"

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cbyn83lcjfh07"]
+
+[ext_resource type="PackedScene" uid="uid://b6o657ecllwbg" path="res://assets/models/dogpark/ramp.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6k3hn"]
+size = Vector3(3.103, 0.156, 1)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_6k3hn"]
+height = 1.1916504
+radius = 0.068847656
+
+[node name="DogRamp" type="StaticBody3D" unique_id=212569359]
+
+[node name="ramp2" parent="." unique_id=5194784 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1382525194]
+transform = Transform3D(0.9185362, -0.39533713, 0, 0.39533713, 0.9185362, 0, 0, 0, 1, -1.4107935, 0.5969712, 0)
+shape = SubResource("BoxShape3D_6k3hn")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1356622758]
+transform = Transform3D(-0.9184465, 0.39554557, -8.742278e-08, 0.39554557, 0.9184465, 0, 8.029314e-08, -3.4579692e-08, -1, 1.411, 0.597, 0)
+shape = SubResource("BoxShape3D_6k3hn")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=850345386]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0.5272788, -0.38139716)
+shape = SubResource("CylinderShape3D_6k3hn")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=1725026364]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0.5272788, 0.38628057)
+shape = SubResource("CylinderShape3D_6k3hn")

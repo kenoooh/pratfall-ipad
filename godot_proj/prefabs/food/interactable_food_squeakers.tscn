@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://c1cuxre74cq6x"]
+
+[ext_resource type="PackedScene" uid="uid://bevayhvput8km" path="res://prefabs/food/interactable_food_base.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://dgf332ajqjajr" path="res://data/localization/localized_strings/Squeakers.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bijg5ear8kvii" path="res://assets/icons/interactable_food_squeakers.png" id="3"]
+[ext_resource type="Script" uid="uid://bck1m75a2apc3" path="res://scripts/gameplay/interaction/interactables/InteractableFoodVoiceModifierComponent.cs" id="4"]
+[ext_resource type="PackedScene" uid="uid://i78b05i5hb43" path="res://assets/models/squeakers.glb" id="5"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_j04d6"]
+points = PackedVector3Array(1.0809731, 0.018965125, 1.2592788, 0.6225319, 0.3308196, 0.19576478, 0.39514875, 0.4522363, 0.2720784, 0.44384086, 0.35893184, 0.88803864, 1.0336592, 0.018965125, 1.3522322, 1.0809731, -0.01902169, 1.2592788, 1.0625987, 0.018965125, -1.1841927, 0.42087293, 0.4384321, 0.11629534, -0.10394585, 0.4726907, -0.12211311, -0.14965224, 0.49717557, 0.19375658, -0.10417557, 0.35631204, 0.93824506, 0.31751692, 0.018965125, 1.4509234, 0.68753135, 0.018965125, 1.4061682, 1.0336592, -0.01902169, 1.3522322, 0.5566138, -0.4715382, 0.28785753, 0.57958174, -0.46035376, 0.17424774, 1.0625987, -0.01902169, -1.1841927, 1.0178113, 0.018965125, -1.2734164, 0.468876, 0.29474723, -0.6049548, -0.06467056, 0.28336126, -0.68069464, -0.9714472, 0.018965125, -1.4702253, -0.99510425, 0.43883508, 0.047440886, -1.0839905, 0.28809702, 0.68204904, -0.5933939, 0.31872833, 0.82234, -1.0784781, 0.018965125, 1.4377265, -0.74291563, 0.018965125, 1.4474807, -0.40115178, 0.018965125, 1.4558008, -0.05410528, 0.018965125, 1.4606779, 0.31751692, -0.01902169, 1.4509234, 0.68753135, -0.01902169, 1.4061682, -0.10417557, -0.37621853, 0.93824506, -0.14965224, -0.53219616, 0.19375658, -0.10394585, -0.5055953, -0.12211311, 1.0178113, -0.01902169, -1.2734164, 0.3588593, 0.018965125, -1.3414102, 0.026052952, 0.018965125, -1.3746898, -0.9714472, -0.01902169, -1.4702253, -1.0408106, 0.018965125, -1.3910427, -1.1793076, -0.010255516, -0.7383602, -1.2518865, -0.017510295, -0.0019048452, -1.2654376, -0.004915178, 0.8094299, -1.1469227, 0.018965125, 1.3473549, -1.0784781, -0.01902169, 1.4377265, -0.74291563, -0.01902169, 1.4474807, -0.40115178, -0.01902169, 1.4558008, -0.05410528, -0.01902169, 1.4606779, -1.1110927, -0.26699388, 0.83065987, -0.99510425, -0.47395647, 0.047440886, -0.98224217, -0.3788383, -0.27301908, -0.06467056, -0.29077342, -0.68069464, 0.3588593, -0.01902169, -1.3414102, 0.026052952, -0.01902169, -1.3746898, -1.0408106, -0.01902169, -1.3910427, -1.1469227, -0.01902169, 1.3473549)
+
+[node name="Squeakers" unique_id=139524013 instance=ExtResource("1")]
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1308068775]
+IsGun = true
+InteractableName = "Squeakers"
+LocalizedInteractableName = ExtResource("2")
+
+[node name="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(1382165212) index="0" unique_id=1908849168]
+transform = Transform3D(0.143, 0, 0, 0, 0.0039913035, -0.14294429, 0, 0.14294429, 0.0039913035, 0.019990113, -0.006305024, 0.005771501)
+shape = SubResource("ConvexPolygonShape3D_j04d6")
+
+[node name="SocketTransform" parent="InteractableComponent/Node3D" parent_id_path=PackedInt32Array(1556327840) index="0" unique_id=1745849185]
+transform = Transform3D(-0.80748045, -0.08664827, -0.5834958, -0.3622796, 0.85347724, 0.37460658, 0.46554142, 0.51387614, -0.7205571, 0.091, -0.013, 0)
+
+[node name="IconComponent" parent="." index="3" unique_id=91891281]
+Icon = ExtResource("3")
+
+[node name="InteractableFoodVoiceModifierComponent" type="Node" parent="." index="7" unique_id=1142141299]
+script = ExtResource("4")
+AudioBus = &"VoiceHighPitch"
+VoiceEffectType = 1
+metadata/_custom_type_script = "uid://bck1m75a2apc3"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="10" unique_id=972662775]
+transform = Transform3D(0.14301158, 0, 0, 0, 0.003991631, -0.14295587, 0, 0.14295587, 0.003991631, 0.019990113, -0.006305024, 0.005771501)
+shape = SubResource("ConvexPolygonShape3D_j04d6")
+
+[node name="squeakers" parent="." index="11" unique_id=909147939 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.18193744, 0)
+
+[editable path="squeakers"]

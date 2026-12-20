@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://dkn4a7ebql1sr"]
+
+[ext_resource type="Script" uid="uid://bqqkgcbtpqlsw" path="res://scripts/ui/controls/CosmeticItemEntry.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://t2l8clg6yfed" path="res://assets/sprites/lock.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cff4lnbradtw7" path="res://assets/sprites/circle_3D.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://odg5a8xtggkg" path="res://assets/sprites/unlocked.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://bwt4tx64pk4s3" path="res://assets/textures/cosmetic_button_marker.png" id="5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_spkmx"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0)
+border_width_left = 16
+border_width_top = 16
+border_width_right = 16
+border_width_bottom = 16
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 2
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+
+[node name="CosmeticItemEntry" type="Button" unique_id=1389275100 node_paths=PackedStringArray("SelectedControl", "NewControl", "SpecialMarker", "ItemIcon")]
+texture_filter = 4
+custom_minimum_size = Vector2(92, 92)
+offset_right = 80.0
+offset_bottom = 80.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_type_variation = &"button_cosmetic"
+text = "§0"
+script = ExtResource("1")
+SelectedControl = NodePath("Panel")
+NewControl = NodePath("NewlyUnlocked")
+LockedIcon = ExtResource("2")
+SpecialMarker = NodePath("SpecialMarker")
+ItemIcon = NodePath("Icon")
+
+[node name="Panel" type="Panel" parent="." unique_id=584380582]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_spkmx")
+
+[node name="LockedIcon" type="TextureRect" parent="." unique_id=254839410]
+visible = false
+self_modulate = Color(0.09411765, 0.17254902, 0.19607843, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.08984375
+offset_right = 0.08984375
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="NewlyUnlocked" type="TextureRect" parent="." unique_id=1446285105]
+visible = false
+self_modulate = Color(0.95686275, 0.7921569, 0.14117648, 1)
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 0
+offset_left = -24.0
+offset_top = -32.0
+offset_right = 56.0
+offset_bottom = 48.0
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 3
+
+[node name="UnlockedIcon" type="TextureRect" parent="NewlyUnlocked" unique_id=1760587009]
+self_modulate = Color(0.15294118, 0.1254902, 0, 1)
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 24.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="SpecialMarker" type="TextureRect" parent="." unique_id=565808819]
+visible = false
+layout_mode = 0
+offset_left = 51.0
+offset_top = 57.0
+offset_right = 99.0
+offset_bottom = 105.0
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="Icon" type="TextureRect" parent="." unique_id=1048749181]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5

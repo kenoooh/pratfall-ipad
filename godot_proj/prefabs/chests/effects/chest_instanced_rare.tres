@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="InstancedObjectConfig" format=3 uid="uid://dhngx3dom7xxr"]
+
+[ext_resource type="Resource" uid="uid://d1wi8rpoog4l4" path="res://prefabs/chests/effects/chest_digout_sound.tres" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://dx7qbkyiaxf36" path="res://prefabs/chests/effects/chest_no_light_mesh.tres" id="2"]
+[ext_resource type="Material" uid="uid://i5yhid0xnt2n" path="res://assets/models/package_rough_rare_material.tres" id="3"]
+[ext_resource type="QuadMesh" uid="uid://cgnecewb15tis" path="res://prefabs/chests/effects/sparkes_no_light_mesh_rare.tres" id="4"]
+[ext_resource type="Material" uid="uid://b6po3ywgk06q5" path="res://prefabs/chests/effects/sparkes_no_light_rare.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://cjqmjplti76aq" path="res://prefabs/chests/chest_normal_cave_rare.tscn" id="6"]
+[ext_resource type="Shape3D" uid="uid://ci7gdih43pvhb" path="res://prefabs/chests/effects/chest_no_light_shape.tres" id="7"]
+[ext_resource type="Script" uid="uid://d0cxi6y65aniv" path="res://scripts/gameplay/manager/InstancedObjectConfig.cs" id="8"]
+
+[resource]
+script = ExtResource("8")
+Mesh = ExtResource("2")
+OverrideMaterial = ExtResource("3")
+Shape = ExtResource("7")
+ProcessMaterial = ExtResource("5")
+ParticleDrawMesh = ExtResource("4")
+RealScene = ExtResource("6")
+IsChest = true
+DigOutSound = ExtResource("1")
+metadata/_custom_type_script = "uid://d0cxi6y65aniv"

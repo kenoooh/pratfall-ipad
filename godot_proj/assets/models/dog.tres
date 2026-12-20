@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ckf8yqocjupa3"]
+
+[ext_resource type="Texture2D" uid="uid://bwpmltxvxcmaf" path="res://assets/models/dog_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://emb3gas4mlmt" path="res://assets/models/dog_metal.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dyctvlq8ootqh" path="res://assets/models/dog_norm.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ctbumwiwanj6b" path="res://assets/models/dog_rough.png" id="4"]
+
+[resource]
+resource_name = "dog"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 4
+roughness_texture = ExtResource("4")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_texture = ExtResource("3")

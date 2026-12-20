@@ -1,0 +1,267 @@
+[gd_resource type="Resource" script_class="RandomWeightedDropPool" format=3 uid="uid://clnu81n6rukvo"]
+
+[ext_resource type="PackedScene" uid="uid://cljsnx1siqyhu" path="res://prefabs/interactable_grenade_bomb.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dp7mcdempm6dd" path="res://scripts/gameplay/interaction/interactables/RandomWeightedScene.cs" id="2"]
+[ext_resource type="PackedScene" uid="uid://bvjmn10fkb3c0" path="res://prefabs/interactable_grenade_bouncy.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dolqqm22ymu80" path="res://prefabs/interactable_bounce_spikes.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://c6bqxt4quivpv" path="res://prefabs/interactable_grenade_sticky.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://cl8cj3b24g68u" path="res://prefabs/interactable_drill_launcher.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://cxmxdmvvqqj0m" path="res://prefabs/interactable_grenade_branches.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://cn4ykhk32iled" path="res://prefabs/interactable_generate_bridge.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://caacpyfmqv1l7" path="res://prefabs/interactable_gun_flare_sticky.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://b1c5xq0nvoibt" path="res://prefabs/interactable_gun_foam.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://d1v5hea5saqhc" path="res://prefabs/interactable_grenade_foam.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://o4k80owuqi22" path="res://prefabs/interactable_hot_grenade.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://bqtprobappfpt" path="res://prefabs/interactable_laser_gun.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://cp51a02yskfbo" path="res://prefabs/interactable_grenade_tasty.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://mhvqdl7t3qdm" path="res://prefabs/interactable_grenade_branch_chameleon.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://b8qfn3uxyhxi0" path="res://prefabs/interactable_grenade_bouncy_continous.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://fysp1hx2yux6" path="res://prefabs/interactable_grenade_cloudy.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://cfwgw6ptvguev" path="res://prefabs/interactable_megaphone.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://bqsdppt3u24ef" path="res://prefabs/interactable_teleporter.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://c8211y5kdcj1t" path="res://prefabs/interactable_extractor.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://dnd0otyn6dr0d" path="res://prefabs/interactable_zipline_launcher.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://c0sgayfi562lv" path="res://prefabs/interactable_thumper.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://d3x2byjfr5f6n" path="res://prefabs/interactable_horn.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://dgny4cbaw5t1" path="res://prefabs/interactable_treasure.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://doq2a72i6oj5f" path="res://prefabs/interactable_grenade_gold.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://bnc5v8yfhmvgn" path="res://prefabs/interactable_grenade_bubble.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://x48s78h0aa1q" path="res://prefabs/interactable_grapple_hook.tscn" id="27"]
+[ext_resource type="PackedScene" uid="uid://brhmxa7hkck86" path="res://prefabs/interactable_gun_hitscan.tscn" id="28"]
+[ext_resource type="Script" uid="uid://bunety1pb8lpb" path="res://scripts/gameplay/interaction/interactables/RandomWeightedDropPool.cs" id="29"]
+
+[sub_resource type="Resource" id="Resource_1olpy"]
+script = ExtResource("2")
+Scene = ExtResource("1")
+WeightAdvantage = 20
+WeightDisadvantage = 150
+SettingsType = 308
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_dnsyq"]
+script = ExtResource("2")
+Scene = ExtResource("3")
+WeightAdvantage = 20
+WeightDisadvantage = 150
+SettingsType = 309
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_n02yf"]
+script = ExtResource("2")
+Scene = ExtResource("4")
+SettingsType = 300
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_2cjx1"]
+script = ExtResource("2")
+Scene = ExtResource("5")
+WeightDisadvantage = 150
+SettingsType = 310
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_nnrgm"]
+script = ExtResource("2")
+Scene = ExtResource("6")
+Weight = 50
+WeightAdvantage = 150
+WeightDisadvantage = 0
+SettingsType = 317
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_47bqg"]
+script = ExtResource("2")
+Scene = ExtResource("7")
+Weight = 50
+WeightAdvantage = 50
+WeightDisadvantage = 50
+SettingsType = 302
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_uqgoq"]
+script = ExtResource("2")
+Scene = ExtResource("8")
+Weight = 50
+WeightDisadvantage = 20
+SettingsType = 301
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_h36te"]
+script = ExtResource("2")
+Scene = ExtResource("9")
+WeightAdvantage = 50
+SettingsType = 316
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_7tpq6"]
+script = ExtResource("2")
+Scene = ExtResource("10")
+Weight = 20
+WeightAdvantage = 50
+WeightDisadvantage = 0
+SettingsType = 318
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_38d2t"]
+script = ExtResource("2")
+Scene = ExtResource("11")
+Weight = 50
+WeightDisadvantage = 0
+SettingsType = 304
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_tcklw"]
+script = ExtResource("2")
+Scene = ExtResource("12")
+WeightAdvantage = 0
+WeightDisadvantage = 150
+SettingsType = 311
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_661gs"]
+script = ExtResource("2")
+Scene = ExtResource("13")
+Weight = 20
+WeightAdvantage = 20
+WeightDisadvantage = 20
+SettingsType = 319
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_6pvq0"]
+script = ExtResource("2")
+Scene = ExtResource("14")
+Weight = 20
+WeightAdvantage = 20
+WeightDisadvantage = 20
+SettingsType = 305
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_jsfpb"]
+script = ExtResource("2")
+Scene = ExtResource("15")
+Weight = 50
+WeightAdvantage = 50
+WeightDisadvantage = 50
+SettingsType = 303
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_j4vvc"]
+script = ExtResource("2")
+Scene = ExtResource("16")
+Weight = 50
+WeightAdvantage = 0
+SettingsType = 312
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_d1imo"]
+script = ExtResource("2")
+Scene = ExtResource("17")
+Weight = 20
+WeightAdvantage = 20
+WeightDisadvantage = 5
+SettingsType = 306
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_igoi4"]
+script = ExtResource("2")
+Scene = ExtResource("18")
+Weight = 50
+WeightAdvantage = 50
+CanDropSingleplayer = false
+SettingsType = 315
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_13alq"]
+script = ExtResource("2")
+Scene = ExtResource("19")
+Weight = 20
+WeightAdvantage = 50
+WeightDisadvantage = 50
+CanDropSingleplayer = false
+SettingsType = 313
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_h0nyw"]
+script = ExtResource("2")
+Scene = ExtResource("20")
+Weight = 20
+WeightAdvantage = 20
+WeightDisadvantage = 20
+SettingsType = 314
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_x2msw"]
+script = ExtResource("2")
+Scene = ExtResource("21")
+Weight = 20
+WeightAdvantage = 50
+WeightDisadvantage = 0
+SettingsType = 320
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_px816"]
+script = ExtResource("2")
+Scene = ExtResource("22")
+Weight = 50
+WeightAdvantage = 50
+WeightDisadvantage = 50
+SettingsType = 321
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_xlien"]
+script = ExtResource("2")
+Scene = ExtResource("23")
+Weight = 50
+WeightAdvantage = 50
+WeightDisadvantage = 50
+SettingsType = 322
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_fvefl"]
+script = ExtResource("2")
+Scene = ExtResource("24")
+Weight = 20
+WeightAdvantage = 20
+WeightDisadvantage = 20
+OnlyDropAboveDepth = 500
+OnlyInStandardAndProgression = true
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_qkdui"]
+script = ExtResource("2")
+Scene = ExtResource("25")
+Weight = 20
+WeightAdvantage = 20
+WeightDisadvantage = 20
+OnlyInStandardAndProgression = true
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_c5s1k"]
+script = ExtResource("2")
+Scene = ExtResource("26")
+Weight = 50
+WeightDisadvantage = 0
+SettingsType = 323
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_kq6vk"]
+script = ExtResource("2")
+Scene = ExtResource("27")
+Weight = 20
+WeightAdvantage = 50
+WeightDisadvantage = 0
+SettingsType = 324
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_6sd28"]
+script = ExtResource("2")
+Scene = ExtResource("28")
+Weight = 20
+WeightAdvantage = 20
+WeightDisadvantage = 20
+SettingsType = 325
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[resource]
+script = ExtResource("29")
+Pool = [SubResource("Resource_1olpy"), SubResource("Resource_dnsyq"), SubResource("Resource_n02yf"), SubResource("Resource_2cjx1"), SubResource("Resource_nnrgm"), SubResource("Resource_47bqg"), SubResource("Resource_uqgoq"), SubResource("Resource_h36te"), SubResource("Resource_7tpq6"), SubResource("Resource_38d2t"), SubResource("Resource_tcklw"), SubResource("Resource_661gs"), SubResource("Resource_6pvq0"), SubResource("Resource_jsfpb"), SubResource("Resource_j4vvc"), SubResource("Resource_d1imo"), SubResource("Resource_igoi4"), SubResource("Resource_13alq"), SubResource("Resource_h0nyw"), SubResource("Resource_x2msw"), SubResource("Resource_px816"), SubResource("Resource_xlien"), SubResource("Resource_fvefl"), SubResource("Resource_qkdui"), SubResource("Resource_c5s1k"), SubResource("Resource_kq6vk"), SubResource("Resource_6sd28")]
+metadata/_custom_type_script = "uid://bunety1pb8lpb"

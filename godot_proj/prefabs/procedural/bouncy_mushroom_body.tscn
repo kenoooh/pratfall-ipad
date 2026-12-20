@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://dwt248w80puh7"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://dpd1nuvcmo16h" path="res://scripts/gameplay/components/PlayerDamageAreaComponent.cs" id="4"]
+[ext_resource type="AudioStream" uid="uid://bcfpcg0r0g275" path="res://assets/audio/540788__magnuswaker__boing-1.wav" id="5"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="6"]
+[ext_resource type="Script" uid="uid://bahlinrvpwpxi" path="res://scripts/gameplay/components/HitPointsComponent.cs" id="7"]
+[ext_resource type="Script" uid="uid://ctaw0rhfejfp4" path="res://scripts/gameplay/components/DeathComponent.cs" id="8"]
+[ext_resource type="Script" uid="uid://muvwpxh0dcwi" path="res://scripts/gameplay/components/DestroyOnDeathComponent.cs" id="9"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="10"]
+[ext_resource type="Resource" uid="uid://crbumhs3x051v" path="res://data/gameplay_tags/harvestable_stone.tres" id="11"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="12"]
+[ext_resource type="Script" uid="uid://clts3afct6rhx" path="res://scripts/gameplay/components/KnockbackOnHitComponent.cs" id="13"]
+[ext_resource type="PackedScene" uid="uid://q0enwkd7kcxu" path="res://assets/models/environment/BouncyMushroom.glb" id="14"]
+[ext_resource type="PackedScene" uid="uid://b6ce48kfdw35" path="res://prefabs/particles/gpu_particles_pop.tscn" id="15"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="16"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_tu8x5"]
+points = PackedVector3Array(-0.76641685, 0.11735266, -0.4521596, 1.128253, -0.2897959, 0.13032828, 1.093422, -0.22040612, 0.23404646, -0.11843803, -1.5315994, 0.23310572, -0.43138334, -0.32455426, 1.0319518, 0.12226419, -0.5316099, -1.1052743, 0.123871, 0.6165649, -0.00819993, -1.0433241, -0.6001114, -0.07649943, 0.39998072, -0.46316656, 1.0293388, 0.8468548, -0.4974616, -0.69783515, 0.053585727, -1.5204529, -0.24694727, 0.32659855, 0.2874796, -0.69061285, -0.7701611, 0.22351901, 0.33485204, -0.7670423, -0.53147936, -0.79442406, 0.25836903, 0.25373575, 0.70875156, 0.98231393, -0.6348583, 0.40442556, -0.80050963, -0.5314422, 0.7774542, -0.32544798, 0.2609854, -0.732233, 0.705987, 0.32628778, -0.1454352, -0.39258477, -1.4245178, -0.07661175, -0.18664607, -0.7033756, 1.0215498, -0.36067453, 0.5393965, 0.23369983, 0.22377154, -1.4166828, 0.29795238, 1.0107363, -0.5997678, -0.31573755, -1.0894004, -0.25518632, -0.042721014, -0.3593752, -0.66952735, -1.0070225, 0.8412861, -0.22357334, -0.6931941, 0.053974304, -0.2561662, -1.1123883, 0.8050156, 0.014833906, 0.53817147, -0.39267683, 0.25794876, 0.67865336, -0.3934875, 0.53488106, -0.21453194, 0.7763225, -0.5318051, 0.783022)
+
+[sub_resource type="Resource" id="Resource_kbucv"]
+script = ExtResource("6")
+AudioStreams = [ExtResource("5")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tu8x5"]
+radius = 0.7684326
+height = 1.5368652
+
+[sub_resource type="Resource" id="Resource_h00bd"]
+script = ExtResource("12")
+Tags = [ExtResource("11")]
+metadata/_custom_type_script = "uid://dbevscd5ip5os"
+
+[sub_resource type="Resource" id="Resource_ym1tj"]
+script = ExtResource("6")
+AudioStreams = [ExtResource("5")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="BouncyMushroomBody" type="RigidBody3D" unique_id=347697388]
+collision_mask = 45
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=108864866]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1820404611]
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=943313250]
+transform = Transform3D(0.727, 0, 0, 0, 0.727, 0, 0, 0, 0.727, 0, 0.44229722, 0)
+shape = SubResource("ConvexPolygonShape3D_tu8x5")
+
+[node name="PlayerDamageAreaComponent" type="Node" parent="." unique_id=660316416 node_paths=PackedStringArray("Trigger")]
+script = ExtResource("4")
+HitSound = SubResource("Resource_kbucv")
+Trigger = NodePath("../Area3D")
+Damage = 0
+DisableOnDamage = false
+metadata/_custom_type_script = "uid://dpd1nuvcmo16h"
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1222453150]
+collision_mask = 32
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2134565289]
+transform = Transform3D(1.05, 0, 0, 0, 1.05, 0, 0, 0, 1.05, 0, 0.109, 0)
+shape = SubResource("CapsuleShape3D_tu8x5")
+
+[node name="HitPointsComponent" type="Node" parent="." unique_id=1552593381]
+script = ExtResource("7")
+MaxHitPoints = 20
+StartHitPoints = 20
+TimeUntilDeath = 0.0
+IsNetworked = false
+metadata/_custom_type_script = "uid://bahlinrvpwpxi"
+
+[node name="DeathComponent" type="Node" parent="." unique_id=298036036]
+script = ExtResource("8")
+IsNetworked = false
+metadata/_custom_type_script = "uid://ctaw0rhfejfp4"
+
+[node name="DestroyOnDeathComponent" type="Node" parent="." unique_id=939498620 node_paths=PackedStringArray("Particles", "DisableNodesOnDeath")]
+script = ExtResource("9")
+Particles = NodePath("../GPUParticles_Pop")
+DisableNodesOnDeath = []
+metadata/_custom_type_script = "uid://muvwpxh0dcwi"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=1905501527]
+script = ExtResource("10")
+Tags = SubResource("Resource_h00bd")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="KnockbackOnHitComponent" type="Node" parent="." unique_id=106566289]
+script = ExtResource("13")
+HitSound = SubResource("Resource_ym1tj")
+metadata/_custom_type_script = "uid://clts3afct6rhx"
+
+[node name="BouncyMushroom" parent="." unique_id=2051009115 instance=ExtResource("14")]
+transform = Transform3D(0.727, 0, 0, 0, 0.727, 0, 0, 0, 0.727, 0, 0.44229722, 0)
+
+[node name="GPUParticles_Pop" parent="." unique_id=6255133 instance=ExtResource("15")]
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=798777106]
+script = ExtResource("16")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="BouncyMushroom"]

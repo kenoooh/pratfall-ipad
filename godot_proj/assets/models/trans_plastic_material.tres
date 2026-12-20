@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b8qetsse1vw0d"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+
+[resource]
+resource_name = "trans_plastic_material"
+transparency = 4
+cull_mode = 1
+albedo_color = Color(1, 1, 1, 0.23137255)
+albedo_texture = ExtResource("1")
+roughness = 0.33

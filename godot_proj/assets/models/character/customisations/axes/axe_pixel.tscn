@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ydbfyt2d42fo"]
+
+[ext_resource type="PackedScene" uid="uid://cf6y0kaavmx0y" path="res://assets/models/character/customisations/axe_pixel.glb" id="1"]
+
+[node name="AxePixel" type="Node3D" unique_id=711102452]
+
+[node name="axe_pixel" parent="." unique_id=375359213 instance=ExtResource("1")]

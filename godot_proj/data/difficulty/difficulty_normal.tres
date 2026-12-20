@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DifficultyMode" format=3 uid="uid://dkuo6j2q3pcaq"]
+
+[ext_resource type="Resource" uid="uid://bjg6y27itwjat" path="res://data/localization/localized_strings/Normal Description.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://dvvp332a5cj5w" path="res://assets/sprites/dog_happy.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://l3xp6eanosr6" path="res://assets/sprites/achievements/underdog_ingame.png" id="3"]
+[ext_resource type="Resource" uid="uid://ba5pbqb8fwvtk" path="res://data/localization/localized_strings/Normal.tres" id="4"]
+[ext_resource type="Resource" uid="uid://rv18knynjuta" path="res://data/cosmetics/cosmetic_pickaxe_02_balloon.tres" id="5"]
+[ext_resource type="Resource" uid="uid://s4gk4tnwu075" path="res://data/cosmetics/cosmetic_hat_11_clown.tres" id="6"]
+[ext_resource type="Resource" uid="uid://bkxc0iavigtoa" path="res://data/cosmetics/cosmetic_shirt_15_clown.tres" id="7"]
+[ext_resource type="Script" uid="uid://ciuwfqa3iphn8" path="res://scripts/gameplay/manager/DifficultyMode.cs" id="8"]
+
+[resource]
+script = ExtResource("8")
+Difficulty = 2
+Name = ExtResource("4")
+Description = ExtResource("1")
+Icon = ExtResource("3")
+HudIcon = ExtResource("2")
+Rewards = [ExtResource("5"), ExtResource("6"), ExtResource("7")]
+Settings = []
+GoldPercentageDescription = null
+GoldBonus = 200

@@ -1,0 +1,19 @@
+public enum TouchControlId
+{
+	Jump,
+	Pickaxe,
+	Interact,
+	Sprint,
+	Catch,
+	Talk,
+	ThrowFlare,
+	Emote,
+	Pause,
+	UseItem,
+	DropItem,
+	ItemNext,
+	ItemPrevious,
+	Ping,
+	SpectatePrevious,
+	SpectateNext
+}

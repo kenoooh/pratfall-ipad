@@ -1,0 +1,3608 @@
+# LANGUAGE translation for Pratfall for the following files:
+# res://scripts/localization/Localization.cs
+# res://data/localization/pot_generation_config.tres
+# res://prefabs/ui/main_menu_ui.tscn
+# res://prefabs/ui/character_editor_ui.tscn
+# res://prefabs/ui/game_over_ui.tscn
+# res://prefabs/ui/options_ui.tscn
+# res://prefabs/ui/pause_ui.tscn
+# res://prefabs/ui/credits_ui.tscn
+# res://prefabs/ui/player_hud.tscn
+# res://prefabs/ui/story_panel_ui.tscn
+# res://prefabs/dogpark_sign.tscn
+# res://scenes/intro.tscn
+#
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Pratfall\n"
+"PO-Revision-Date: 2026-09-16 13:33+0000\n"
+"Last-Translator: Robert <robert@quadhead.games>\n"
+"Language-Team: Korean <https://weblate.teamdomdom.de/projects/pratfall/game/"
+"ko/>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+msgid "Go to Park"
+msgstr "공원으로 가기"
+
+msgid "This will abort the run and you will not get rewards or gold!"
+msgstr "계속하면 회차가 취소되고 보상 및 금을 받을 수 없습니다!"
+
+msgid "Back To Main Menu"
+msgstr "메인 메뉴로 돌아가기"
+
+#. TRANSLATORS: Finish Rescue.tres
+msgid "Finish Rescue"
+msgstr "구조 완료"
+
+msgid "Finish rescue and go back to the park?"
+msgstr "구조를 끝내고 공원으로 돌아갈까요?"
+
+msgid "Steam In-Game Voice"
+msgstr "Steam 게임 내 음성"
+
+msgid "Change settings here:"
+msgstr "여기에서 설정 변경:"
+
+msgid "Kick Player \"{0}\"?"
+msgstr "플레이어 \"{0}\" 님을 추방할까요?"
+
+msgid ""
+"Return to the main menu?\n"
+"The run will end and all players will be disconnected."
+msgstr ""
+"메인 메뉴로 돌아갈까요?\n"
+"현재 회차가 종료되고 모든 플레이어의 연결이 끊어집니다."
+
+msgid "Lobby not public"
+msgstr "공개 대기실이 아닙니다"
+
+msgid "Search Party"
+msgstr "수색 파티"
+
+msgid "Lobby codes require a public lobby. Make this lobby public?"
+msgstr ""
+"로비 코드를 사용하려면 공개 대기실이 필요합니다. 공개 대기실로 바꿀까요?"
+
+msgid "Enter Lobby Code"
+msgstr "대기실 코드 입력"
+
+msgid "[color=red]{0}[/color] triggered [color=green]{1}[/color]"
+msgstr "[color=red]{0}[/color] 님이 [color=green]{1}[/color] 발동"
+
+msgid "Chaos Tricks connection lost or couldn't connect"
+msgstr "Chaos Tricks 연결이 끊어졌거나 연결할 수 없음"
+
+msgid "Unlocked achievement \"{0}\""
+msgstr "\"{0}\" 도전 과제 잠금 해제됨"
+
+msgid "Unlocked trophy \"{0}\""
+msgstr "\"{0}\" 트로피 잠금 해제됨"
+
+msgid "Unlocked Creator Code [color=green]{0}[/color]"
+msgstr "크리에이터 코드 [color=green]{0}[/color] 잠금 해제됨"
+
+msgid "Block Player"
+msgstr "플레이어 차단하기"
+
+msgid "Do you want to block this player?"
+msgstr "이 플레이어를 차단할까요?"
+
+msgid "Unblock Player"
+msgstr "플레이어 차단 해제하기"
+
+msgid "Do you want to unblock this player?"
+msgstr "이 플레이어를 차단 해제할까요?"
+
+msgid "Listening for input"
+msgstr "입력을 기다리는 중"
+
+msgid "Press any key. Press Escape to cancel."
+msgstr "아무 키나 누르세요. 취소하려면 ESC를 누르세요."
+
+msgid "Press any button. Press Menu to cancel."
+msgstr "아무 버튼이나 누르세요. 취소하려면 메뉴 버튼을 누르세요."
+
+msgid "Press any button. Press the OPTIONS button to cancel."
+msgstr "아무 버튼이나 누르세요. 취소하려면 옵션 버튼을 누르세요."
+
+msgid "Duplicates found"
+msgstr "중복 발견"
+
+msgid "This input is also mapped in the following actions: "
+msgstr "입력한 키 또는 버튼에 다음 행동도 할당되어 있습니다: "
+
+msgid "Going to the park"
+msgstr "공원에 가는 중"
+
+msgid "Generating new cave"
+msgstr "새 동굴 생성하는 중"
+
+msgid "Loading weekly challenge cave"
+msgstr "주간 도전 동굴 불러오는 중"
+
+msgid "Heading Out. The pup will miss you!"
+msgstr "밖으로 나갑니다. 강아지가 당신을 그리워할 거예요!"
+
+msgid "Creating search party"
+msgstr "수색 파티 생성하는 중"
+
+msgid "Joining search party"
+msgstr "수색 파티에 참가하는 중"
+
+msgid "Compiling shaders"
+msgstr "셰이더 컴파일 중"
+
+#. TRANSLATORS: Pickup.tres
+msgid "Pick Up"
+msgstr "줍기"
+
+msgid "Throw (hold)"
+msgstr "던지기 (길게 누르기)"
+
+msgid "Use (hold)"
+msgstr "사용하기 (길게 누르기)"
+
+msgid "Yourself"
+msgstr "나"
+
+msgid "Bastet's Yarn of Binding"
+msgstr "바스테트의 구속하는 실"
+
+msgid "Goblin"
+msgstr "Goblin"
+
+msgid "Nose Color"
+msgstr "코 색상"
+
+msgid "Shirt Color"
+msgstr "셔츠 색상"
+
+msgid "Unlocked by \"{0}\""
+msgstr "\"{0}\" 완료 시 잠금 해제됨"
+
+msgid "Preset {0}"
+msgstr "프리셋 {0}"
+
+msgid "Pulled from Gumball Machine"
+msgstr "사탕껌 자판기에서 뽑음"
+
+msgid "Unlocked during the Halloween event"
+msgstr "할로윈 이벤트 기간에 잠금 해제됨"
+
+#. TRANSLATORS: UI Reset Category.tres
+msgid "Reset All Settings"
+msgstr "모든 설정 초기화"
+
+msgid "All settings in this category will be restored to their default values."
+msgstr "이 카테고리의 모든 설정이 기본값으로 돌아갑니다."
+
+msgid "Enabled"
+msgstr "활성화됨"
+
+msgid "Disabled"
+msgstr "비활성화됨"
+
+msgid "Off"
+msgstr "꺼짐"
+
+msgid "On"
+msgstr "켜짐"
+
+msgid "Depth Units"
+msgstr "깊이 단위"
+
+msgid "Feet"
+msgstr "피트"
+
+msgid "Meters"
+msgstr "미터"
+
+msgid "Small"
+msgstr "작음"
+
+msgid "Medium"
+msgstr "보통"
+
+msgid "Big"
+msgstr "큼"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "LanguageName"
+msgstr "한국어"
+
+msgid "Field of View"
+msgstr "시야"
+
+msgid "Screenshake Intensity"
+msgstr "화면 떨림 강도"
+
+msgid "Vibration"
+msgstr "진동"
+
+msgid "Name Tag Size"
+msgstr "이름표 크기"
+
+msgid "Lobby Mode"
+msgstr "대기실 모드"
+
+msgid "Crossplay"
+msgstr "크로스플레이"
+
+msgid "Invite Only"
+msgstr "초대 전용"
+
+msgid "Open For Friends"
+msgstr "친구에게 개방"
+
+msgid "Public"
+msgstr "공개"
+
+msgid "Data Collection"
+msgstr "데이터 수집"
+
+msgid "Connect"
+msgstr "연결"
+
+msgid "Connecting"
+msgstr "연결하는 중"
+
+msgid "Disconnect"
+msgstr "연결 해제"
+
+msgid "Speedrun Timer (LiveSplit)"
+msgstr "스피드런 타이머 (LiveSplit)"
+
+msgid "Blocked Players"
+msgstr "차단한 플레이어"
+
+msgid "Manage"
+msgstr "관리"
+
+msgid "Output Device"
+msgstr "출력 장치"
+
+msgid "Master Volume"
+msgstr "마스터 볼륨"
+
+msgid "Music Volume"
+msgstr "음악 볼륨"
+
+msgid "Environment Volume"
+msgstr "환경 볼륨"
+
+msgid "Voice Volume"
+msgstr "음성 볼륨"
+
+msgid "Effects Volume"
+msgstr "효과음 볼륨"
+
+msgid "UI Volume"
+msgstr "UI 볼륨"
+
+msgid "Voice Change Effects"
+msgstr "음성 변조 효과"
+
+#. TRANSLATORS: Open.tres
+#. Open2.tres
+#. Open3.tres
+msgid "Open"
+msgstr "열기"
+
+#. TRANSLATORS: Input Action
+msgid "Push To Talk"
+msgstr "눌러서 말하기"
+
+msgid "Push To Mute"
+msgstr "눌러서 음소거"
+
+msgid "Voice Chat"
+msgstr "음성 채팅"
+
+msgid "Voice Settings"
+msgstr "음성 설정"
+
+msgid "Open Steam Voice Settings"
+msgstr "Steam 음성 설정 열기"
+
+msgid "Window Mode"
+msgstr "창 모드"
+
+msgid "Fullscreen"
+msgstr "전체 화면"
+
+msgid "Borderless"
+msgstr "테두리 없는 창"
+
+msgid "Window"
+msgstr "창"
+
+msgid "VSync"
+msgstr "수직 동기화"
+
+msgid "Max FPS"
+msgstr "최대 FPS"
+
+msgid "Resolution Scale"
+msgstr "해상도 스케일"
+
+msgid "UI Scale"
+msgstr "UI 스케일"
+
+msgid "Brightness"
+msgstr "밝기"
+
+msgid "Antialiasing"
+msgstr "안티에일리어싱"
+
+msgid "None"
+msgstr "없음"
+
+msgid "Foliage Density"
+msgstr "수풀 밀도"
+
+msgid "Package Lights"
+msgstr "상자 조명"
+
+msgid "Low"
+msgstr "낮음"
+
+msgid "High"
+msgstr "높음"
+
+msgid "Very High"
+msgstr "매우 높음"
+
+msgid "Shadow Quality"
+msgstr "그림자 품질"
+
+msgid "Ambient Occlusion"
+msgstr "앰비언트 오클루전"
+
+msgid "Volumetric Fog"
+msgstr "볼류메트릭 포그"
+
+msgid "Player Light Shadows"
+msgstr "플레이어 조명 그림자"
+
+msgid "Own Only"
+msgstr "본인 그림자만"
+
+msgid "All"
+msgstr "모두"
+
+msgid "Mesh Detail"
+msgstr "메시 세부 표현"
+
+msgid "Anisotropic Filtering"
+msgstr "이방성 필터링"
+
+msgid "Dynamic Resolution"
+msgstr "다이내믹 해상도"
+
+msgid "Mouse Sensitivity"
+msgstr "마우스 감도"
+
+msgid "Controller Camera Sensitivity"
+msgstr "컨트롤러 카메라 감도"
+
+msgid "Controller Vertical Sensitivity"
+msgstr "컨트롤러 수직 감도"
+
+msgctxt "PlayStation"
+msgid "Controller Vertical Sensitivity"
+msgstr "컨트롤러 수직 감도"
+
+msgctxt "Nintendo"
+msgid "Controller Vertical Sensitivity"
+msgstr "컨트롤러 수직 감도"
+
+msgid "Controller Response Curve"
+msgstr "컨트롤러 응답 곡선"
+
+msgctxt "PlayStation"
+msgid "Controller Response Curve"
+msgstr "컨트롤러 응답 곡선"
+
+msgctxt "Nintendo"
+msgid "Controller Response Curve"
+msgstr "컨트롤러 응답 곡선"
+
+msgid "Linear"
+msgstr "선형"
+
+msgctxt "PlayStation"
+msgid "Linear"
+msgstr "선형"
+
+msgctxt "Nintendo"
+msgid "Linear"
+msgstr "선형"
+
+msgid "Exponential"
+msgstr "지수형"
+
+msgctxt "PlayStation"
+msgid "Exponential"
+msgstr "지수형"
+
+msgctxt "Nintendo"
+msgid "Exponential"
+msgstr "지수형"
+
+msgid "Controller Acceleration"
+msgstr "컨트롤러 가속"
+
+msgctxt "PlayStation"
+msgid "Controller Acceleration"
+msgstr "컨트롤러 가속"
+
+msgctxt "Nintendo"
+msgid "Controller Acceleration"
+msgstr "컨트롤러 가속"
+
+msgid "Stick Deadzone"
+msgstr "스틱 데드존"
+
+msgctxt "PlayStation"
+msgid "Stick Deadzone"
+msgstr "스틱 데드존"
+
+msgctxt "Nintendo"
+msgid "Stick Deadzone"
+msgstr "스틱 데드존"
+
+msgid "Touch Camera Sensitivity"
+msgstr "터치 카메라 감도"
+
+msgid "Joy-Con 2 Mouse Controls"
+msgstr "마우스 조작 (Joy-Con 2)"
+
+msgid "Joy-Con 2 (R)"
+msgstr "Joy-Con 2 (R)"
+
+msgid "Joy-Con 2 (L)"
+msgstr "Joy-Con 2 (L)"
+
+msgid "Joy-Con 2 Mouse Sensitivity"
+msgstr "마우스 감도 (Joy-Con 2)"
+
+msgid "Invert X Axis"
+msgstr "X축 반전"
+
+msgid "Invert Y Axis"
+msgstr "Y축 반전"
+
+msgid "Auto Open Packages"
+msgstr "자동으로 상자 열기"
+
+msgid "Custom Layout"
+msgstr "커스텀 배치"
+
+msgid "Scale"
+msgstr "스케일"
+
+msgid "Opacity"
+msgstr "불투명도"
+
+msgid "Visible"
+msgstr "표시"
+
+msgid "Double Tap Mode"
+msgstr "두 번 누르기 모드"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint"
+msgstr "달리기"
+
+#. TRANSLATORS: Input Action
+msgid "Jump"
+msgstr "점프"
+
+#. TRANSLATORS: Input Action
+msgid "Throw Glowstick"
+msgstr "형광봉 던지기"
+
+msgid "Dab"
+msgstr "토닥토닥"
+
+msgid "Cry"
+msgstr "엉엉"
+
+msgid "Dance"
+msgstr "춤"
+
+msgid "Rude"
+msgstr "무례"
+
+msgid "Party"
+msgstr "파티"
+
+msgid "No"
+msgstr "아니요"
+
+msgid "Yes"
+msgstr "네"
+
+msgid "Greet"
+msgstr "안녕"
+
+msgid "Sit"
+msgstr "앉기"
+
+#. TRANSLATORS: Megaphone.tres
+msgid "Megaphone"
+msgstr "확성기"
+
+#. TRANSLATORS: Squeakers.tres
+msgid "Squeakers"
+msgstr "삑삑이"
+
+#. TRANSLATORS: Deep Dish Pizza.tres
+msgid "Deep Dish Pizza"
+msgstr "시카고 피자"
+
+#. TRANSLATORS: Standard.tres
+msgid "Standard"
+msgstr "일반"
+
+#. TRANSLATORS: Weekly Challenge.tres
+msgid "Weekly Challenge"
+msgstr "주간 도전"
+
+msgid "Steam Workshop"
+msgstr "Steam 창작마당"
+
+msgid ""
+"[p]Pratfall is a game where you fall, dig, explode and rescue your dog! "
+"Navigate deadly caves solo or with friends in this chaotic co-op adventure. "
+"Team up with friends and watch your step on this journey full of traps, "
+"hazards, and the most deadly force of all: gravity. Will you jump into the "
+"unknown to rescue your dog?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]RESCUE YOUR DOG[\\/b]"
+"[\\/p][p]Wait, why is there even a construction site in this dog park? Your "
+"best friend fell down a hole and needs your help! Grab a helmet, a pickaxe, "
+"and some friends to head after your buddy.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]DON'T FALL (TOO MUCH)[\\/b][\\/p][p]There’s a huge system of caves "
+"down there, and this rescue mission might be tougher than expected! "
+"Luckily, [i]someone[\\/i] ordered a bunch of items that are scattered and "
+"buried all over the place. Find food to recover from injuries, use ziplines "
+"to cross crevasses, or create your own path with your pickaxe, drill, and "
+"magic beans. Don't forget to light the way with flares, it's dark down there!"
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]GO DOWN TOGETHER[\\/b][\\/p][p]Turns out, it's "
+"not only you who is missing their best bud! All the dogs are gone! Watch out "
+"for your friends, catch them if they fall. Too clumsy to catch? Revive them "
+"if they're down. Or don't. Feed them weird stuff, toss them a bomb, and see "
+"what happens.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]FEATURES[\\/b][\\/p]"
+"[list][*][p]Online co-op for up to 4 friends or offline singleplayer (4 "
+"players tested, but more is possible, try it out!)[\\/p][\\/*][*][p]Voice "
+"proximity chat[\\/p][\\/*][*][p]Dogs[\\/p][\\/*][*][p]Every run is different "
+"with 3 procedurally generated biomes[\\/p][\\/*][*][p]Destructible terrain, "
+"interactive items, and explosive chaos[\\/p][\\/*][*][p]Cosmetics[\\/p][\\/*]"
+"[*][p]Full key remapping and gamepad support[\\/p][\\/*][*][p]Fall damage is "
+"included[\\/p][\\/*][*][p]Mistakenly spelled as &quot;Prattfall&quot;[\\/p]"
+"[\\/*][\\/list]"
+msgstr ""
+"[p]프랫폴은 지하로 떨어지고, 땅을 파고, 폭발을 일으켜 반려견을 구조하는 게임"
+"입니다! 이 혼란스러운 협동 어드벤처 게임에서 혼자서 또는 친구들과 함께 무시무"
+"시한 동굴을 탐험하세요. 친구들과 팀을 이뤄 함정과 위험 요소, 치명적인 중력으"
+"로 가득한 여정에서 조심스럽게 걸음을 옮기세요. 미지의 세계로 뛰어들어 반려견"
+"을 구조할 수 있을까요?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_01&quot;][\\/img][\\/p][p][b]반려견을 구출하세요[\\/b][\\/p]"
+"[p]잠깐, 개 놀이공원에 대체 왜 건설 현장이 있는 거죠? 우리 가장 소중한 친구"
+"가 구멍으로 떨어져서 애타게 도움을 기다리고 있어요! 헬멧과 곡괭이를 챙기고, "
+"친구들과 힘을 합쳐 반려견 수색을 시작하세요.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b](너무 많이) 떨어지지 마세요[\\/b][\\/p][p]땅 아래에 너무나도 거대한 동"
+"굴망이 펼쳐져 있어서, 구조 임무가 생각했던 것보다 훨씬 어려울 수 있어요! 그래"
+"도 다행히 누군가 이런저런 물품을 잔뜩 주문해서 동굴 곳곳에 묻어 뒀네요. 식량"
+"을 찾아 부상을 회복하고, 집라인을 이용해서 크레바스를 건너가고, 곡괭이와 드"
+"릴, 마법 콩을 이용해서 나만의 길도 만들어 보세요. 동굴은 무척 어두우니까 조명"
+"탄으로 길을 밝히는 것도 잊지 마시고요![\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]함께 떨어지세요[\\/b][\\/p][p]알고 보니 반려견을 잃어버린 게 우리만이 "
+"아니었던 모양이네요! 모든 개들이 사라졌다고 해요! 친구들을 지켜보다가 떨어지"
+"는 친구가 있으면 붙잡아 주세요. 미처 붙잡지 못했다고요? 쓰러진 친구가 있으면 "
+"되살려 주세요. 싫으면 말고요. 이상한 식량을 먹이거나, 폭탄을 던지고 무슨 일"
+"이 일어나는지도 알아보세요.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]게임 특징[\\/b]"
+"[\\/p][list][*][p]친구 최대 4명과 함께하는 온라인 협동 모드 또는 오프라인 싱"
+"글플레이어 모드(플레이어 4명까지 테스트했지만 그 이상도 가능하니까 한번 시도"
+"해 보세요!)[\\/p][\\/*][*][p]근거리 음성 채팅[\\/p][\\/*][*][p]반려견들[\\/p]"
+"[\\/*][*][p]무작위 생성되는 환경 3종으로 늘 색다른 게임 경험[\\/p][\\/*][*]"
+"[p]파괴 가능한 지형, 상호작용할 수 있는 아이템, 폭발적인 혼돈[\\/p][\\/*][*]"
+"[p]꾸미기 아이템[\\/p][\\/*][*][p]키 맞춤 설정 및 게임패드 지원[\\/p][\\/*]"
+"[*][p]추락 피해 포함[\\/p][\\/*][*][p]&quot;프래트폴&quot;이라고 쓰기도 함"
+"[\\/p][\\/*][\\/list]"
+
+msgid ""
+"A co-op game where you fall, dig, and explode your way down a dangerous cave "
+"system to find your lost dog.\\r\\nCatch your friends and watch your step on "
+"this journey full of traps, hazards, and the most deadly force of all: "
+"gravity.\\r\\nWill you jump into the unknown to rescue your dog?"
+msgstr ""
+"사라진 반려견을 찾아 위험한 동굴 속으로 떨어지고, 땅을 파고, 폭발을 일으키며 "
+"아래로 계속 내려가세요. 함정과 위험 요소, 치명적인 중력으로 가득한 협동 게임"
+"에서 친구들과 함께 조심스럽게 걸음을 옮기세요. 미지의 세계로 뛰어들어 반려견"
+"을 구조할 수 있을까요?"
+
+msgid ""
+"[p]The [b]Pratfall - Supporter Pack[\\/b] is for those who wish to "
+"[b]support us[\\/b] even more in developing our games and also show it off "
+"to their friends.\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"timeline_1&quot;][\\/img][\\/p][p]It includes:[\\/p][p]- Fan #1 Hat (jiggly)"
+"[\\/p][p]- Fan #1 Shirt[\\/p][p]- Tracker Hat (Players Caught)[\\/p][p]- "
+"Tracker Hat (Deaths)[\\/p][p]- Tracker Hat (Dog Rescues)[\\/p][p]- This Is "
+"Fine Shirt\\r\\n[\\/p][p][\\/p][p]These are purely cosmetic additions.[\\/p]"
+"[p][\\/p][p][b]Thank you very much! &lt;3[\\/b][\\/p]"
+msgstr ""
+"[p][b]프랫폴 - 서포터 팩[\\/b]은 이 게임의 [b]개발팀을 도와주시고[\\/b] 친구"
+"들에게 멋진 모습도 뽐내고 싶은 분들을 위해 마련했습니다.\\r\\n[\\/p][p][img "
+"src=&quot;{STEAM_APP_IMAGE}\\/extras\\/timeline_1&quot;][\\/img][\\/p][p]내용"
+"물:[\\/p][p]- 팬 #1 모자(흔들흔들)[\\/p][p]- 팬 #1 셔츠[\\/p][p]- 추적기 모자"
+"(플레이어 잡기)[\\/p][p]- 추적기 모자(죽음)[\\/p][p]- 추적기 모자(개 구조)"
+"[\\/p][p]- 아무 문제 없어 셔츠\\r\\n[\\/p][p][\\/p][p]모두 외형 꾸미기 전용 "
+"아이템입니다.[\\/p][p][\\/p][p][b]정말 감사합니다! &lt;3[\\/b][\\/p]"
+
+msgid ""
+"The Pratfall - Supporter Pack is for those who wish to support us even more "
+"in developing our games and also show it off to their friends."
+msgstr ""
+"프랫폴 - 서포터 팩은 이 게임의 개발팀을 도와주시고 친구들에게 멋진 모습도 뽐"
+"내고 싶은 분들을 위해 마련했습니다."
+
+msgid "Preset"
+msgstr "프리셋"
+
+#. TRANSLATORS: Custom.tres
+msgid "Custom"
+msgstr "커스텀"
+
+#. TRANSLATORS: Default.tres
+msgid "Default"
+msgstr "기본"
+
+#. TRANSLATORS: Moon.tres
+msgid "Moon"
+msgstr "달"
+
+#. TRANSLATORS: Hardcore.tres
+msgid "Hardcore"
+msgstr "하드코어"
+
+#. TRANSLATORS: Peaceful.tres
+msgid "Peaceful"
+msgstr "평온"
+
+msgid "Easy"
+msgstr "쉬움"
+
+#. TRANSLATORS: Infinite.tres
+msgid "Infinite"
+msgstr "무한"
+
+#. TRANSLATORS: Survival.tres
+msgid "Survival"
+msgstr "서바이벌"
+
+#. TRANSLATORS: Wild West.tres
+msgid "Wild West"
+msgstr "거친 황야"
+
+#. TRANSLATORS: Volcano.tres
+msgid "Volcano"
+msgstr "화산"
+
+#. TRANSLATORS: Bouncy Castle.tres
+msgid "Bouncy Castle"
+msgstr "통통 성"
+
+msgid "Summit"
+msgstr "정상"
+
+#. TRANSLATORS: General.tres
+msgid "General"
+msgstr "일반"
+
+#. TRANSLATORS: Player.tres
+msgid "Player"
+msgstr "플레이어"
+
+#. TRANSLATORS: Items.tres
+msgid "Items"
+msgstr "아이템"
+
+#. TRANSLATORS: Enemies.tres
+msgid "Enemies"
+msgstr "적"
+
+#. TRANSLATORS: Cave.tres
+msgid "Cave"
+msgstr "동굴"
+
+msgid "Cave Generation"
+msgstr "동굴 생성"
+
+msgid "All Biomes"
+msgstr "모든 환경"
+
+msgid "Dirt Biome"
+msgstr "흙 환경"
+
+msgid "Ice Biome"
+msgstr "얼음 환경"
+
+msgid "Lava Biome"
+msgstr "용암 환경"
+
+msgid "Biome Length"
+msgstr "환경 길이"
+
+msgid "Very Short"
+msgstr "매우 짧음"
+
+msgid "Short"
+msgstr "짧음"
+
+msgid "Long"
+msgstr "김"
+
+msgid "Very Long"
+msgstr "매우 김"
+
+msgid "Fixed Seed"
+msgstr "고정 시드"
+
+msgid "Seed"
+msgstr "시드"
+
+msgid "Inverted"
+msgstr "반전"
+
+msgid "Reverse"
+msgstr "역방향"
+
+msgid "Bottom-Up"
+msgstr "거꾸로"
+
+msgid "Hydrant Retries"
+msgstr "소화전 재시도"
+
+msgid "Disable Direct Revive"
+msgstr "직접 부활 비활성화"
+
+msgid "Disable Hydrant Revive/Checkpoint"
+msgstr "소화전 부활/체크포인트 비활성화"
+
+msgid "Explosion Radius"
+msgstr "폭발 반경"
+
+msgid "Explosion Damage"
+msgstr "폭발 피해"
+
+msgid "Low Gravity"
+msgstr "낮은 중력"
+
+msgid "Fall Damage"
+msgstr "낙하 피해"
+
+msgid "Fall Ragdoll"
+msgstr "낙하 물리 효과"
+
+msgid "Health Drain"
+msgstr "생명력 소진"
+
+msgid "Disable Ragdoll When Hit by Items"
+msgstr "아이템 명중 시 물리 효과 비활성화"
+
+msgid "Disable Jump"
+msgstr "점프 비활성화"
+
+msgid "Disable Glowsticks"
+msgstr "형광봉 비활성화"
+
+msgid "Disable Pickaxe"
+msgstr "곡괭이 비활성화"
+
+msgid "High Speed Pickaxe"
+msgstr "고속 곡괭이"
+
+msgid "Pickaxe Strength"
+msgstr "곡괭이 강도"
+
+msgid "Package Amount"
+msgstr "상자 수량"
+
+msgid "Snack Box Amount"
+msgstr "간식 상자 수량"
+
+msgid "Silly Beans Pack Amount"
+msgstr "엉뚱한 콩 팩 수량"
+
+msgid "Revive/Checkpoint Idol Amount"
+msgstr "부활/체크포인트 우상 수량"
+
+msgid "Infinite Ammo"
+msgstr "무한 탄약"
+
+msgid "Active Items"
+msgstr "아이템 사용"
+
+msgid "Disable All"
+msgstr "모두 비활성화"
+
+msgid "Enable All"
+msgstr "모두 활성화"
+
+msgid "Active Food"
+msgstr "식량 사용"
+
+msgid "Enemy Amount"
+msgstr "적 수량"
+
+msgid "Worm"
+msgstr "벌레"
+
+msgid "Bonk Bat"
+msgstr "팡팡 박쥐"
+
+msgid "Boom Bat"
+msgstr "폭발 박쥐"
+
+msgid "Bite Bat"
+msgstr "이빨 박쥐"
+
+msgid "Swap Materials"
+msgstr "재료 교체"
+
+#. TRANSLATORS: Dirt.tres
+msgid "Dirt"
+msgstr "흙"
+
+#. TRANSLATORS: Concrete.tres
+msgid "Concrete"
+msgstr "콘크리트"
+
+#. TRANSLATORS: Hard Rock.tres
+msgid "Hard Rock"
+msgstr "단단한 돌멩이"
+
+#. TRANSLATORS: Ice.tres
+msgid "Ice"
+msgstr "얼음"
+
+#. TRANSLATORS: Snow.tres
+msgid "Snow"
+msgstr "눈"
+
+#. TRANSLATORS: Hard Ice.tres
+msgid "Hard Ice"
+msgstr "단단한 얼음"
+
+#. TRANSLATORS: Lava.tres
+msgid "Lava"
+msgstr "용암"
+
+#. TRANSLATORS: Obsidian.tres
+msgid "Obsidian"
+msgstr "흑요석"
+
+#. TRANSLATORS: Crust.tres
+msgid "Crust"
+msgstr "껍질"
+
+#. TRANSLATORS: Ash Crust.tres
+msgid "Ash Crust"
+msgstr "재 껍질"
+
+#. TRANSLATORS: Vine.tres
+msgid "Vine"
+msgstr "덩굴"
+
+#. TRANSLATORS: Foam.tres
+msgid "Foam"
+msgstr "폼"
+
+#. TRANSLATORS: Cheese.tres
+msgid "Cheese"
+msgstr "치즈"
+
+#. TRANSLATORS: Pop.tres
+msgid "Pop"
+msgstr "펑"
+
+#. TRANSLATORS: Cloud.tres
+msgid "Cloud"
+msgstr "구름"
+
+#. TRANSLATORS: Carpet.tres
+msgid "Carpet"
+msgstr "카펫"
+
+msgid "Active Hazards"
+msgstr "위험 요소 사용"
+
+#. TRANSLATORS: Bonk Shroom.tres
+msgid "Bonk Shroom"
+msgstr "팡팡 버섯"
+
+#. TRANSLATORS: Mine Trap.tres
+msgid "Mine Trap"
+msgstr "지뢰 함정"
+
+#. TRANSLATORS: Drill Trap.tres
+msgid "Drill Trap"
+msgstr "드릴 함정"
+
+#. TRANSLATORS: Lava Bubble.tres
+msgid "Lava Bubble"
+msgstr "용암 거품"
+
+msgid "Active Plants"
+msgstr "식물 사용"
+
+#. TRANSLATORS: Cucumber.tres
+msgid "Cucumber"
+msgstr "오이"
+
+#. TRANSLATORS: Wild Mint.tres
+msgid "Wild Mint"
+msgstr "야생 박하"
+
+#. TRANSLATORS: Splash Berry.tres
+msgid "Splash Berry"
+msgstr "첨벙 딸기"
+
+msgid "Clod Chance"
+msgstr "덩어리 확률"
+
+msgid "Customize"
+msgstr "커스터마이징"
+
+msgid "View"
+msgstr "보기"
+
+msgid "Only the host can customize"
+msgstr "호스트만 커스터마이징할 수 있습니다."
+
+msgid ""
+"Play how you like.\n"
+"Achievements are disabled."
+msgstr ""
+"마음대로 게임을 플레이하세요.\n"
+"도전 과제는 비활성화됩니다."
+
+msgid ""
+"Play how you like.\n"
+"Trophies are disabled."
+msgstr ""
+"마음대로 게임을 플레이하세요.\n"
+"트로피는 비활성화됩니다."
+
+msgid "Trophies"
+msgstr "트로피"
+
+msgid "Quality Preset"
+msgstr "품질 프리셋"
+
+msgid "Auto-detect"
+msgstr "자동 감지"
+
+msgid "Uncapped Framerate"
+msgstr "프레임레이트 무제한"
+
+msgid "Performance Overlay"
+msgstr "성능 오버레이"
+
+msgid "Detailed"
+msgstr "세부 정보 표시"
+
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"세션이 종료되었습니다. 호스트가 떠났거나, 호스트와의 연결이 끊어졌습니다."
+
+msgctxt "PlayStation"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"세션이 종료되었습니다. 호스트가 떠났거나, 호스트와의 연결이 끊어졌습니다."
+
+msgctxt "Nintendo"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"세션이 종료되었습니다. 호스트가 떠났거나, 호스트와의 연결이 끊어졌습니다."
+
+msgid "You have been removed from the session by the host."
+msgstr "호스트에 의해 세션에서 제외되었습니다."
+
+msgctxt "PlayStation"
+msgid "You have been removed from the session by the host."
+msgstr "호스트에 의해 세션에서 제외되었습니다."
+
+msgctxt "Nintendo"
+msgid "You have been removed from the session by the host."
+msgstr "호스트에 의해 세션에서 제외되었습니다."
+
+msgid "Top Dog"
+msgstr "최고의 반려견"
+
+msgid "Your dog is your everything."
+msgstr "반려견이 당신의 전부입니다."
+
+msgid "Show Timer"
+msgstr "타이머 보기"
+
+msgid "Remove all ragdolling"
+msgstr "물리 효과 모두 제거"
+
+msgid "Disable camera movement on ragdoll"
+msgstr "물리 효과에서 카메라 움직임 비활성화"
+
+msgid "Permanent Freeze Pop Effect"
+msgstr "영구 얼음펑 효과"
+
+msgid "Swap Material Around Player"
+msgstr "플레이어 주위의 재료 교체"
+
+msgid "Starting Health"
+msgstr "시작 생명력"
+
+msgid "Disable Damage From Lava"
+msgstr "용암으로 받는 피해 비활성화"
+
+msgid "Disable Damage From Enemies"
+msgstr "적에게 받는 피해 비활성화"
+
+msgid "Disable All Damage"
+msgstr "모든 피해 비활성화"
+
+msgid "Player Light Intensity"
+msgstr "플레이어 조명 강도"
+
+msgid "Double Jump"
+msgstr "이중 점프"
+
+msgid "Pickaxe Range"
+msgstr "곡괭이 범위"
+
+msgid "Glowstick Light Intensity"
+msgstr "형광봉 조명 강도"
+
+msgid "Disable Ragdoll On Fall"
+msgstr "낙하 시 물리 효과 비활성화"
+
+msgid "Disable Ragdoll On Item Hit"
+msgstr "아이템 적중 시 물리 효과 비활성화"
+
+msgid "Disable Ragdoll On Explosion"
+msgstr "폭발 시 물리 효과 비활성화"
+
+msgid "Disable All Ragdoll"
+msgstr "모든 물리 효과 비활성화"
+
+msgid "Music"
+msgstr "음악"
+
+msgid "Room Code"
+msgstr "방 코드"
+
+msgid "Moderate"
+msgstr "보통"
+
+msgid "Strict"
+msgstr "제한적"
+
+msgid "Max Players"
+msgstr "최대 플레이어 수"
+
+msgid "Show Room Code"
+msgstr "방 코드 표시"
+
+msgid "Lobby is full"
+msgstr "대기실이 가득 찼습니다"
+
+msgid "Server unreachable"
+msgstr "서버에 연결할 수 없습니다"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "A player wants to join the game."
+msgstr "플레이어가 게임에 참가하고 싶어 합니다."
+
+#. TRANSLATORS: Accept.tres
+msgid "Accept"
+msgstr "수락"
+
+msgid "Decline"
+msgstr "거절"
+
+msgid "Accept join"
+msgstr "참가 수락"
+
+msgid "This will reload the cave at the last hydrant."
+msgstr "계속하면 동굴의 마지막 소화전을 다시 불러옵니다."
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Singleplayer Bonus"
+msgstr "싱글플레이어 보너스"
+
+msgid "- Fan #1 Pickaxe"
+msgstr "- 팬 #1 곡괭이"
+
+msgid "Only the host can start the game"
+msgstr "호스트만 게임을 시작할 수 있습니다"
+
+msgid ""
+"Input a country code to change the flag\n"
+"(e.g. USA = US, Brazil = BR, Germany = DE)"
+msgstr ""
+"국가 코드를 입력해서 국기를 변경하세요\n"
+"(예: 미국 = US, 브라질 = BR, 독일 = DE)"
+
+msgid "Play only with Steam players"
+msgstr "Steam 플레이어와만 플레이"
+
+msgid "Play with players on Steam and other platforms"
+msgstr "Steam 및 다른 플랫폼 플레이어와 플레이"
+
+msgid "Walking their dog"
+msgstr "반려견 산책시키는 중"
+
+msgid "In menu"
+msgstr "메뉴 이용 중"
+
+msgid "Rescuing their dog"
+msgstr "반려견 구출하는 중"
+
+msgid "Rescuing their dog depth: %depth%"
+msgstr "%depth% 깊이에서 반려견 구출하는 중"
+
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "프랫폴은 다른 플레이어와 음성 채팅을 할 때 마이크를 사용합니다."
+
+msgctxt "PlayStation"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "프랫폴은 다른 플레이어와 음성 대화를 할 때 마이크를 사용합니다."
+
+msgctxt "Nintendo"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "프랫폴은 다른 플레이어와 보이스챗을 할 때 마이크를 사용합니다."
+
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"마이크 접근이 거부되었습니다. 음성 채팅을 이용하려면 기기 설정에서 접근을 허"
+"용해야 합니다."
+
+msgctxt "PlayStation"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"마이크 접근이 거부되었습니다. 음성 대화를 이용하려면 기기 설정에서 접근을 허"
+"용해야 합니다."
+
+msgctxt "Nintendo"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"마이크 접근이 거부되었습니다. 보이스챗을 이용하려면 기기 설정에서 접근을 허용"
+"해야 합니다."
+
+msgid "Sign in to {0} to see the leaderboard."
+msgstr "순위표를 확인하려면 {0}에 로그인하세요."
+
+msgid "Sign in"
+msgstr "로그인"
+
+msgid ""
+"Couldn't sign in to {0}. Achievements and the leaderboard are unavailable."
+msgstr "{0}에 로그인할 수 없습니다. 도전 과제와 순위표를 이용할 수 없습니다."
+
+msgid "Your progress was restored from the cloud."
+msgstr "클라우드에서 진행 상황이 복원되었습니다."
+
+msgctxt "PlayStation"
+msgid "Your progress was restored from the cloud."
+msgstr "클라우드에서 진행 상황이 복원되었습니다."
+
+msgctxt "Nintendo"
+msgid "Your progress was restored from the cloud."
+msgstr "클라우드에서 진행 상황이 복원되었습니다."
+
+msgid "Buy"
+msgstr "구매"
+
+msgctxt "PlayStation"
+msgid "Buy"
+msgstr "구매"
+
+msgctxt "Nintendo"
+msgid "Buy"
+msgstr "구매"
+
+msgid "Restore Purchases"
+msgstr "구매 내역 복원"
+
+msgctxt "PlayStation"
+msgid "Restore Purchases"
+msgstr "구매 내역 복원"
+
+msgctxt "Nintendo"
+msgid "Restore Purchases"
+msgstr "구매 내역 복원"
+
+msgid "Purchase failed. Please try again."
+msgstr "구매 실패. 다시 시도해 주세요."
+
+msgctxt "PlayStation"
+msgid "Purchase failed. Please try again."
+msgstr "구매 실패. 다시 시도해 주세요."
+
+msgctxt "Nintendo"
+msgid "Purchase failed. Please try again."
+msgstr "구매 실패. 다시 시도해 주세요."
+
+msgid "Purchase pending"
+msgstr "구매 대기 중"
+
+msgctxt "PlayStation"
+msgid "Purchase pending"
+msgstr "구매 대기 중"
+
+msgctxt "Nintendo"
+msgid "Purchase pending"
+msgstr "구매 대기 중"
+
+msgid "Thank you for your support!"
+msgstr "후원해 주셔서 감사합니다!"
+
+msgid "Touch Controls"
+msgstr "터치 컨트롤"
+
+msgctxt "PlayStation"
+msgid "Touch Controls"
+msgstr "터치 컨트롤"
+
+msgctxt "Nintendo"
+msgid "Touch Controls"
+msgstr "터치 컨트롤"
+
+msgid "Button Size"
+msgstr "버튼 크기"
+
+msgctxt "PlayStation"
+msgid "Button Size"
+msgstr "버튼 크기"
+
+msgctxt "Nintendo"
+msgid "Button Size"
+msgstr "버튼 크기"
+
+msgid "Button Opacity"
+msgstr "버튼 불투명도"
+
+msgctxt "PlayStation"
+msgid "Button Opacity"
+msgstr "버튼 불투명도"
+
+msgctxt "Nintendo"
+msgid "Button Opacity"
+msgstr "버튼 불투명도"
+
+msgid "Edit Layout"
+msgstr "배치 편집"
+
+msgid "Reset Layout"
+msgstr "배치 초기화"
+
+msgid "Pickaxe"
+msgstr "곡괭이"
+
+msgid "Pause"
+msgstr "일시 정지"
+
+#. TRANSLATORS: Flare2.tres
+msgid "Flare"
+msgstr "신호탄"
+
+#. TRANSLATORS: Input Action
+msgid "Interact"
+msgstr "상호작용"
+
+#. TRANSLATORS: Use.tres
+msgid "Use"
+msgstr "사용하기"
+
+#. TRANSLATORS: Input Action
+msgid "Emote"
+msgstr "감정 표현"
+
+msgid "Next Item"
+msgstr "다음 아이템"
+
+msgid "Hide Button"
+msgstr "버튼 숨기기"
+
+msgctxt "PlayStation"
+msgid "Hide Button"
+msgstr "버튼 숨기기"
+
+msgctxt "Nintendo"
+msgid "Hide Button"
+msgstr "버튼 숨기기"
+
+msgid "Discard Changes?"
+msgstr "변경 사항을 취소할까요?"
+
+msgid "Your changes to the layout will be lost."
+msgstr "배치 변경 사항이 사라집니다."
+
+msgid "Higher settings can make your device warm and drain the battery faster."
+msgstr "높게 설정하면 기기 발열이 증가하고 배터리가 더 빠르게 소모됩니다."
+
+msgid "Network Error"
+msgstr "네트워크 오류"
+
+msgid "Failed to create lobby"
+msgstr "대기실을 생성하지 못했습니다"
+
+msgid "Failed to find lobby"
+msgstr "대기실을 찾지 못했습니다"
+
+msgid "Failed to join lobby"
+msgstr "대기실에 참여하지 못했습니다"
+
+msgid "Connection failed"
+msgstr "연결 실패"
+
+msgid ""
+"You don't have permission to communicate with other players. This may be "
+"restricted by your account or family settings."
+msgstr ""
+"다른 플레이어와 소통할 권한이 없습니다. 계정 또는 패밀리 설정에 의해 제한되"
+"는 것일 수 있습니다."
+
+msgid "Game version mismatch"
+msgstr "게임 버전 불일치"
+
+msgid "Game version mismatch. Please restart Steam and update the game."
+msgstr "게임 버전 불일치"
+
+msgid "Game already in progress"
+msgstr "이미 진행 중인 게임"
+
+msgid ""
+"Your connection to the lobby was lost. This can happen due to temporary "
+"network issues."
+msgstr ""
+"대기실 연결이 끊어졌습니다. 일시적으로 네트워크 문제가 발생했을 수 있습니다."
+
+msgid "Voice Chat Enabled"
+msgstr "음성 채팅 활성화됨"
+
+msgid "Noise Reduction"
+msgstr "노이즈 감소"
+
+msgid "Always Use Relay Server"
+msgstr "항상 릴레이 서버 사용"
+
+msgid "OK"
+msgstr "확인"
+
+msgid "CANCEL"
+msgstr "취소"
+
+msgid "YES"
+msgstr "네"
+
+msgid "NO"
+msgstr "아니요"
+
+msgid "ACCEPT"
+msgstr "수락"
+
+msgid "CONFIRM"
+msgstr "확인"
+
+msgid "DECLINE"
+msgstr "거절"
+
+msgid "Quit"
+msgstr "종료"
+
+msgid "Do you really want to quit the game?"
+msgstr "정말 게임을 종료할까요?"
+
+msgid ""
+"We collect anonymous gameplay data and crash reports.\n"
+"\n"
+"Analytics help us improve gameplay.\n"
+"Crash reports help us fix technical issues.\n"
+"\n"
+"All data is processed on our own servers.\n"
+"No personal data is collected or shared.\n"
+"\n"
+"You can change this setting at any time."
+msgstr ""
+"저희는 익명의 게임플레이 데이터와 강제 종료 보고서를 수집합니다.\n"
+"\n"
+"데이터 분석을 통해 게임플레이를 개선합니다.\n"
+"강제 종료 보고서는 기술적 문제를 해결하는 데 도움을 줍니다.\n"
+"\n"
+"모든 데이터는 당사 서버에서 처리됩니다.\n"
+"개인 정보는 수집 또는 공유되지 않습니다.\n"
+"\n"
+"이 설정은 언제든 변경할 수 있습니다."
+
+#. TRANSLATORS: Air Horn.tres
+msgid "Air Horn"
+msgstr "에어혼"
+
+#. TRANSLATORS: American Football.tres
+msgid "American Football"
+msgstr "미식축구"
+
+#. TRANSLATORS: Arch Bean.tres
+msgid "Arch Bean"
+msgstr "아크 콩"
+
+#. TRANSLATORS: Audio.tres
+msgid "Audio"
+msgstr "오디오"
+
+#. TRANSLATORS: Ball.tres
+msgid "Ball"
+msgstr "공"
+
+#. TRANSLATORS: Basketball.tres
+msgid "Basketball"
+msgstr "농구"
+
+#. TRANSLATORS: Beach Ball.tres
+msgid "Beach Ball"
+msgstr "비치볼"
+
+#. TRANSLATORS: Beam Blaster.tres
+msgid "Beam Blaster"
+msgstr "광선총"
+
+#. TRANSLATORS: Blow Bubble Once.tres
+msgid "Blow Bubble (Hold)"
+msgstr "비눗방울 불기 (길게 누르기)"
+
+#. TRANSLATORS: Bomb.tres
+msgid "Bomb"
+msgstr "폭탄"
+
+#. TRANSLATORS: Boom Stick.tres
+msgid "Boom Stick"
+msgstr "폭발 막대"
+
+#. TRANSLATORS: Bouncy Ball.tres
+msgid "Bouncy Ball"
+msgstr "통통 공"
+
+#. TRANSLATORS: Cabbage.tres
+msgid "Cabbage"
+msgstr "양배추"
+
+#. TRANSLATORS: Camera.tres
+msgid "Camera"
+msgstr "카메라"
+
+#. TRANSLATORS: Canned Tuna.tres
+msgid "Canned Tuna"
+msgstr "참치 통조림"
+
+#. TRANSLATORS: Capsule.tres
+msgid "Capsule"
+msgstr "캡슐"
+
+#. TRANSLATORS: Catch Player.tres
+msgid "Catch Player"
+msgstr "플레이어 잡기"
+
+#. TRANSLATORS: Character Editor.tres
+msgid "Character Editor"
+msgstr "캐릭터 편집기"
+
+#. TRANSLATORS: Checkpoint.tres
+msgid "Checkpoint"
+msgstr "체크포인트"
+
+#. TRANSLATORS: Cheese Piece.tres
+msgid "Cheese Piece"
+msgstr "치즈 조각"
+
+#. TRANSLATORS: Clod.tres
+msgid "Clod"
+msgstr "찰흙"
+
+#. TRANSLATORS: Cloud Bit.tres
+msgid "Cloud Bit"
+msgstr "구름 조각"
+
+#. TRANSLATORS: Cloud Bomb.tres
+msgid "Cloud Bomb"
+msgstr "구름 폭탄"
+
+#. TRANSLATORS: Cluster Bomb.tres
+msgid "Cluster Bomb"
+msgstr "집속 폭탄"
+
+#. TRANSLATORS: Color Balloon.tres
+msgid "Color Balloon"
+msgstr "물감 풍선"
+
+#. TRANSLATORS: Coming Soon.tres
+msgid "Coming Soon"
+msgstr "곧 공개"
+
+#. TRANSLATORS: Continous Bomb.tres
+msgid "Pop Frog"
+msgstr "펑 개구리"
+
+#. TRANSLATORS: Controls.tres
+msgid "Controls"
+msgstr "컨트롤"
+
+#. TRANSLATORS: Crown.tres
+msgid "Crown"
+msgstr "왕관"
+
+#. TRANSLATORS: Custom Mode (Locked).tres
+msgid "Custom Mode (Locked)"
+msgstr "커스텀 모드(잠김)"
+
+#. TRANSLATORS: Custom Mode.tres
+msgid "Custom Mode"
+msgstr "커스텀 모드"
+
+#. TRANSLATORS: Dingus.tres
+msgid "Dingus"
+msgstr "버섯원반"
+
+#. TRANSLATORS: Dinosaur.tres
+msgid "Dinosaur"
+msgstr "공룡"
+
+#. TRANSLATORS: Drill Launcher.tres
+#. Drill Launcher2.tres
+msgid "Drill Launcher"
+msgstr "드릴 발사기"
+
+#. TRANSLATORS: Drill.tres
+msgid "Drill"
+msgstr "드릴"
+
+#. TRANSLATORS: Eat (hold).tres
+#. Eat (Hold)2.tres
+msgid "Eat (hold)"
+msgstr "먹기 (길게 누르기)"
+
+#. TRANSLATORS: Extractor.tres
+msgid "Extractor"
+msgstr "추출기"
+
+#. TRANSLATORS: Feed.tres
+msgid "Feed"
+msgstr "먹이기"
+
+#. TRANSLATORS: Finish Dirt Cave To Unlock.tres
+msgid "Finish Dirt Cave To Unlock"
+msgstr "흙 동굴을 완료하여 잠금 해제"
+
+#. TRANSLATORS: Finish Ice Cave To Unlock.tres
+msgid "Finish Ice Cave To Unlock"
+msgstr "얼음 동굴을 완료하여 잠금 해제"
+
+#. TRANSLATORS: Fireworks.tres
+msgid "Fireworks"
+msgstr "폭죽"
+
+#. TRANSLATORS: Flag.tres
+msgid "Flag"
+msgstr "깃발"
+
+#. TRANSLATORS: Flare Gun.tres
+msgid "Flare Gun"
+msgstr "신호탄 총"
+
+#. TRANSLATORS: Flare.tres
+msgid "Glowstick"
+msgstr "형광봉"
+
+#. TRANSLATORS: Flashlight.tres
+msgid "Flashlight"
+msgstr "손전등"
+
+#. TRANSLATORS: Foam Berry.tres
+msgid "Foam Jar"
+msgstr "거품 병"
+
+#. TRANSLATORS: Foam Cannon.tres
+msgid "Foam Cannon"
+msgstr "거품 대포"
+
+#. TRANSLATORS: Football.tres
+msgid "Football"
+msgstr "축구"
+
+#. TRANSLATORS: Freeze Pop.tres
+msgid "Freeze Pop"
+msgstr "얼음펑"
+
+#. TRANSLATORS: Friends.tres
+msgid "Friends"
+msgstr "친구"
+
+#. TRANSLATORS: Frisbee.tres
+msgid "Frisbee"
+msgstr "프리스비"
+
+#. TRANSLATORS: Game.tres
+msgid "Game"
+msgstr "게임"
+
+#. TRANSLATORS: Get Rewards.tres
+msgid "Get Rewards"
+msgstr "보상 받기"
+
+#. TRANSLATORS: Gold Bean.tres
+msgid "Gold Bean"
+msgstr "금 콩"
+
+#. TRANSLATORS: Gold Rock.tres
+msgid "Gold Rock"
+msgstr "금 바위"
+
+#. TRANSLATORS: Gold.tres
+msgid "Gold"
+msgstr "금"
+
+#. TRANSLATORS: Gomb.tres
+msgid "Beach Bomb"
+msgstr "해변 폭탄"
+
+#. TRANSLATORS: Grape Juice.tres
+msgid "Grape Juice"
+msgstr "포도 주스"
+
+#. TRANSLATORS: Graphics.tres
+msgid "Graphics"
+msgstr "그래픽"
+
+#. TRANSLATORS: Grapple Hook.tres
+msgid "Grapple Hook"
+msgstr "갈고리"
+
+#. TRANSLATORS: Grenade.tres
+msgid "Grenade"
+msgstr "수류탄"
+
+#. TRANSLATORS: Gumball Machine (Locked).tres
+msgid "Gumball Machine (Locked)"
+msgstr "사탕껌 자판기(잠김)"
+
+#. TRANSLATORS: Gumball Machine.tres
+msgid "Gumball Machine"
+msgstr "사탕껌 자판기"
+
+#. TRANSLATORS: Gumball.tres
+msgid "Gumball"
+msgstr "사탕껌"
+
+#. TRANSLATORS: Ham.tres
+msgid "Ham"
+msgstr "햄"
+
+#. TRANSLATORS: Hydrant.tres
+msgid "Hydrant"
+msgstr "소화전"
+
+#. TRANSLATORS: Idol of the Ninth.tres
+msgid "Idol of the Ninth"
+msgstr "9회의 우상"
+
+#. TRANSLATORS: Ignite.tres
+msgid "Ignite"
+msgstr "불 붙이기"
+
+#. TRANSLATORS: Insert Coins (100).tres
+msgid "Insert Coins (100)"
+msgstr "동전 넣기 (100)"
+
+#. TRANSLATORS: Insert Coins (300).tres
+msgid "Insert Coins (300)"
+msgstr "동전 넣기 (300)"
+
+#. TRANSLATORS: Insert Coins (500).tres
+msgid "Insert Coins (500)"
+msgstr "동전 넣기 (500)"
+
+#. TRANSLATORS: Invite Friends.tres
+msgid "Invite Friends"
+msgstr "친구 초대하기"
+
+#. TRANSLATORS: Lantern.tres
+msgid "Lantern"
+msgstr "랜턴"
+
+#. TRANSLATORS: Launch.tres
+msgid "Launch"
+msgstr "발사"
+
+#. TRANSLATORS: loc_interactable_dog_park_hole.tres
+msgid "Hole"
+msgstr "구멍"
+
+#. TRANSLATORS: loc_reset.tres
+msgid "Reset Selected Setting"
+msgstr "선택한 설정 초기화"
+
+#. TRANSLATORS: Long Range Warp.tres
+msgid "Long Range Warp"
+msgstr "장거리 워프"
+
+#. TRANSLATORS: Milk.tres
+msgid "Milk"
+msgstr "우유"
+
+#. TRANSLATORS: Nail Gun.tres
+msgid "Nail Gun"
+msgstr "네일건"
+
+#. TRANSLATORS: new_resource.tres
+msgid "Skip"
+msgstr "건너뛰기"
+
+#. TRANSLATORS: Next.tres
+msgid "Next"
+msgstr "다음"
+
+#. TRANSLATORS: Normal Description.tres
+msgid ""
+"{dot} [b]Basic[/b]\n"
+"The normal Pratfall experience"
+msgstr ""
+"{dot} [b]기본[/b]\n"
+"일반적인 프랫폴 경험"
+
+#. TRANSLATORS: Normal.tres
+msgid "Normal"
+msgstr "보통"
+
+#. TRANSLATORS: Package (Rare).tres
+msgid "Package (Rare)"
+msgstr "상자 (희귀)"
+
+#. TRANSLATORS: Package.tres
+msgid "Package"
+msgstr "상자"
+
+#. TRANSLATORS: Peaceful Description.tres
+msgid ""
+"{dot} [b]Carefree[/b]\n"
+"Worm does not appear\n"
+"Bats do not appear\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]편안[/b]\n"
+"벌레가 나타나지 않음\n"
+"박쥐가 나타나지 않음\n"
+"\n"
+"{dot} [b]금 페널티 -50%[/b]"
+
+#. TRANSLATORS: Peaceful Mode Penalty.tres
+msgid "Peaceful Mode Penalty"
+msgstr "평온 모드 페널티"
+
+#. TRANSLATORS: Pet.tres
+msgid "Pet"
+msgstr "쓰다듬다"
+
+#. TRANSLATORS: Pickup Cucumber.tres
+msgid "Pickup Cucumber"
+msgstr "오이 줍기"
+
+#. TRANSLATORS: Pickup Wild Mint.tres
+msgid "Pickup Wild Mint"
+msgstr "야생 박하 줍기"
+
+#. TRANSLATORS: Plunger.tres
+msgid "Plunger"
+msgstr "뚫어뻥"
+
+#. TRANSLATORS: Pocket Bubble.tres
+msgid "Pocket Bubble"
+msgstr "주머니 풍선"
+
+#. TRANSLATORS: Points Counter.tres
+msgid "Points Counter"
+msgstr "점수 카운터"
+
+#. TRANSLATORS: Poop Bag.tres
+msgid "Poop Bag"
+msgstr "배변봉투"
+
+#. TRANSLATORS: Pop Rock.tres
+msgid "Pop Rock"
+msgstr "펑 돌멩이"
+
+#. TRANSLATORS: Previous Week.tres
+msgid "Previous Week"
+msgstr "이전 주"
+
+#. TRANSLATORS: Previous.tres
+msgid "Previous"
+msgstr "이전"
+
+#. TRANSLATORS: Puppy Description.tres
+msgid ""
+"{dot} [b]Pampered[/b]\n"
+"Worm attacks less often\n"
+"Bats appear less often\n"
+"Explosion damage is 25% lower\n"
+"Retry run 3 times from last hydrant\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]조심조심[/b]\n"
+"벌레 공격 빈도 감소\n"
+"박쥐 출현 빈도 감소\n"
+"폭발 피해 25% 감소\n"
+"마지막 소화전으로부터 3번 재시도 가능\n"
+"\n"
+"{dot} [b]금 페널티 -50%[/b]"
+
+#. TRANSLATORS: Puppy Mode Penalty.tres
+msgid "Puppy Mode Penalty"
+msgstr "강아지 모드 페널티"
+
+#. TRANSLATORS: Puppy.tres
+msgid "Puppy"
+msgstr "강아지"
+
+#. TRANSLATORS: Rescue 1 Description.tres
+msgid ""
+"{dot} [b]Hungry[/b]\n"
+"Health is draining constantly\n"
+"Increased amount of snack boxes"
+msgstr ""
+"{dot} [b]굶주림[/b]\n"
+"생명력 지속 감소\n"
+"간식 상자 수량 증가"
+
+#. TRANSLATORS: Rescue 1.tres
+msgid "Rescue 1"
+msgstr "구조 1"
+
+#. TRANSLATORS: Rescue 2 Description.tres
+msgid ""
+"{dot} [b]Fragile[/b]\n"
+"Fall damage is 50% higher"
+msgstr ""
+"{dot} [b]연약[/b]\n"
+"낙하 피해 50% 증가"
+
+#. TRANSLATORS: Rescue 2.tres
+msgid "Rescue 2"
+msgstr "구조 2"
+
+#. TRANSLATORS: Rescue 3 Description.tres
+msgid ""
+"{dot} [b]Abysmal[/b]\n"
+"Cave is 50% deeper"
+msgstr ""
+"{dot} [b]심연[/b]\n"
+"동굴 깊이 50% 증가"
+
+#. TRANSLATORS: Rescue 3.tres
+msgid "Rescue 3"
+msgstr "구조 3"
+
+#. TRANSLATORS: Rescue 4 Description.tres
+msgid ""
+"{dot} [b]Obsessed[/b]\n"
+"Worm attacks more often"
+msgstr ""
+"{dot} [b]집착[/b]\n"
+"벌레 공격 빈도 증가"
+
+#. TRANSLATORS: Rescue 4.tres
+msgid "Rescue 4"
+msgstr "구조 4"
+
+#. TRANSLATORS: Rescue 5 Description.tres
+msgid ""
+"{dot} [b]Stoked[/b]\n"
+"Concrete is Lava\n"
+"Hard Ice is Lava\n"
+"Ash Crust is Lava"
+msgstr ""
+"{dot} [b]후끈후끈[/b]\n"
+"콘크리트가 용암\n"
+"단단한 얼음이 용암\n"
+"재 껍질이 용암"
+
+#. TRANSLATORS: Rescue 5.tres
+msgid "Rescue 5"
+msgstr "구조 5"
+
+#. TRANSLATORS: Rescue 6 Description.tres
+msgid ""
+"{dot} [b]Hardened[/b]\n"
+"Foam is Concrete"
+msgstr ""
+"{dot} [b]경화[/b]\n"
+"거품이 콘크리트"
+
+#. TRANSLATORS: Rescue 6.tres
+msgid "Rescue 6"
+msgstr "구조 6"
+
+#. TRANSLATORS: Rescue 7 Description.tres
+msgid ""
+"{dot} [b]Relentless[/b]\n"
+"No revive idols or direct revives"
+msgstr ""
+"{dot} [b]무자비[/b]\n"
+"부활 우상 또는 직접 부활 없음"
+
+#. TRANSLATORS: Rescue 7.tres
+msgid "Rescue 7"
+msgstr "구조 7"
+
+#. TRANSLATORS: Rescue Mode (Locked).tres
+msgid "Rescue Mode (Locked)"
+msgstr "구조 모드(잠김)"
+
+#. TRANSLATORS: Rescue Mode.tres
+msgid "Rescue Mode"
+msgstr "구조 모드"
+
+#. TRANSLATORS: Rescue The Dog Once.tres
+msgid "Rescue The Dog in Normal Mode"
+msgstr "보통 모드에서 반려견 구조"
+
+#. TRANSLATORS: Rescue.tres
+msgid "Rescue"
+msgstr "구조"
+
+#. TRANSLATORS: Revive (Hold).tres
+msgid "Revive (Hold)"
+msgstr "부활하기 (길게 누르기)"
+
+#. TRANSLATORS: Revive All Players.tres
+msgid "Revive All Players"
+msgstr "모든 플레이어 부활하기"
+
+#. TRANSLATORS: Revive Random Player.tres
+msgid "Revive Random Player"
+msgstr "무작위 플레이어 부활하기"
+
+#. TRANSLATORS: Revive.tres
+msgid "Revive"
+msgstr "부활하기"
+
+#. TRANSLATORS: Rotate.tres
+msgid "Rotate"
+msgstr "회전"
+
+#. TRANSLATORS: Select Game Mode.tres
+msgid "Select Game Mode"
+msgstr "게임 모드 선택"
+
+#. TRANSLATORS: Set Checkpoint.tres
+msgid "Set Checkpoint"
+msgstr "체크포인트 설정"
+
+#. TRANSLATORS: Shoot.tres
+msgid "Shoot"
+msgstr "사격하기"
+
+#. TRANSLATORS: Silly Bean.tres
+msgid "Silly Bean"
+msgstr "엉뚱한 콩"
+
+#. TRANSLATORS: Silly Beans Pack.tres
+msgid "Silly Beans Pack"
+msgstr "엉뚱한 콩 팩"
+
+#. TRANSLATORS: Snack Box (Rare).tres
+msgid "Snack Box (Rare)"
+msgstr "간식 상자 (희귀)"
+
+#. TRANSLATORS: Snack Box.tres
+msgid "Snack Box"
+msgstr "간식 상자"
+
+#. TRANSLATORS: Soda Can.tres
+msgid "Soda Can"
+msgstr "탄산음료 캔"
+
+#. TRANSLATORS: Sprout Pod.tres
+msgid "Sprout Pod"
+msgstr "새싹 꼬투리"
+
+#. TRANSLATORS: Start Game.tres
+msgid "Start Game"
+msgstr "게임 시작"
+
+#. TRANSLATORS: Start Timer.tres
+msgid "Start Timer"
+msgstr "타이머 시작"
+
+#. TRANSLATORS: Start.tres
+#. Start2.tres
+msgid "Start"
+msgstr "시작"
+
+#. TRANSLATORS: Tasty Bomb.tres
+msgid "Cheese Bomb"
+msgstr "치즈 폭탄"
+
+#. TRANSLATORS: Tennis Ball.tres
+msgid "Tennis Ball"
+msgstr "Tennis Ball"
+
+#. TRANSLATORS: Thumper.tres
+msgid "Thumper"
+msgstr "쿵쿵이"
+
+#. TRANSLATORS: Time Bomb.tres
+msgid "Time Bomb"
+msgstr "시한폭탄"
+
+#. TRANSLATORS: Toggle.tres
+msgid "Toggle"
+msgstr "토글"
+
+#. TRANSLATORS: Top.tres
+msgid "Top"
+msgstr "최상위"
+
+#. TRANSLATORS: Toy Car.tres
+msgid "Toy Car"
+msgstr "장난감 자동차"
+
+#. TRANSLATORS: Trashcan.tres
+msgid "Trashcan"
+msgstr "쓰레기통"
+
+#. TRANSLATORS: Treasure.tres
+msgid "Treasure"
+msgstr "보물"
+
+#. TRANSLATORS: Trine Bean.tres
+msgid "Trine Bean"
+msgstr "3중 콩"
+
+#. TRANSLATORS: UI Back.tres
+msgid "Back"
+msgstr "뒤로"
+
+#. TRANSLATORS: Weekly Challenge Mode (Locked).tres
+msgid "Weekly Challenge Mode (Locked)"
+msgstr "주간 도전 모드(잠김)"
+
+#. TRANSLATORS: Weekly Challenge Mode.tres
+msgid "Weekly Challenge Mode"
+msgstr "주간 도전 모드"
+
+#. TRANSLATORS: Whistle.tres
+msgid "Whistle"
+msgstr "호루라기"
+
+#. TRANSLATORS: Your Best Friend.tres
+msgid "Your Best Friend"
+msgstr "가장 친한 친구"
+
+#. TRANSLATORS: Your Rank.tres
+msgid "Your Rank"
+msgstr "내 랭크"
+
+#. TRANSLATORS: Zipline Launcher.tres
+msgid "Zipline Launcher"
+msgstr "집라인 발사기"
+
+#. TRANSLATORS: Zipline.tres
+msgid "Zipline"
+msgstr "집라인"
+
+#. TRANSLATORS: cosmetic_default_ears.tres
+msgid "Default Ears"
+msgstr "기본 귀"
+
+#. TRANSLATORS: cosmetic_default_eyebrows.tres
+msgid "Default Eyebrows"
+msgstr "기본 눈썹"
+
+#. TRANSLATORS: cosmetic_default_eyelids.tres
+msgid "Default Eyelids"
+msgstr "기본 눈꺼풀"
+
+#. TRANSLATORS: cosmetic_default_eyes.tres
+msgid "Default Eyes"
+msgstr "기본 눈"
+
+#. TRANSLATORS: cosmetic_default_hat.tres
+msgid "Default Hat"
+msgstr "기본 모자"
+
+#. TRANSLATORS: cosmetic_default_nose.tres
+msgid "Default Nose"
+msgstr "기본 코"
+
+#. TRANSLATORS: cosmetic_default_pickaxe.tres
+msgid "Default Pickaxe"
+msgstr "기본 곡괭이"
+
+#. TRANSLATORS: cosmetic_default_shirt.tres
+msgid "Default Shirt"
+msgstr "기본 셔츠"
+
+#. TRANSLATORS: cosmetic_default_teeth.tres
+msgid "Default Teeth"
+msgstr "기본 치아"
+
+#. TRANSLATORS: cosmetic_ears_02.tres
+#. cosmetic_ears_03.tres
+#. cosmetic_ears_04.tres
+#. cosmetic_ears_05.tres
+#. cosmetic_ears_06.tres
+#. cosmetic_ears_07.tres
+#. cosmetic_ears_08.tres
+#. cosmetic_ears_09.tres
+#. cosmetic_ears_10.tres
+#. cosmetic_ears_11.tres
+#. cosmetic_ears_12.tres
+#. cosmetic_ears_13.tres
+#. cosmetic_ears_14.tres
+#. cosmetic_ears_15.tres
+msgid "Ears {0}"
+msgstr "귀 {0}"
+
+#. TRANSLATORS: cosmetic_eyebrows_02.tres
+#. cosmetic_eyebrows_03.tres
+#. cosmetic_eyebrows_04.tres
+#. cosmetic_eyebrows_05.tres
+#. cosmetic_eyebrows_06.tres
+#. cosmetic_eyebrows_07.tres
+#. cosmetic_eyebrows_08.tres
+#. cosmetic_eyebrows_09.tres
+#. cosmetic_eyebrows_10.tres
+#. cosmetic_eyebrows_11.tres
+#. cosmetic_eyebrows_12.tres
+#. cosmetic_eyebrows_13.tres
+#. cosmetic_eyebrows_14.tres
+msgid "Eyebrows {0}"
+msgstr "눈썹 {0}"
+
+#. TRANSLATORS: cosmetic_eyelids_02.tres
+#. cosmetic_eyelids_03.tres
+#. cosmetic_eyelids_04.tres
+#. cosmetic_eyelids_05.tres
+#. cosmetic_eyelids_06.tres
+#. cosmetic_eyelids_07.tres
+#. cosmetic_eyelids_08.tres
+#. cosmetic_eyelids_09.tres
+#. cosmetic_eyelids_10.tres
+#. cosmetic_eyelids_11.tres
+#. cosmetic_eyelids_12.tres
+#. cosmetic_eyelids_13.tres
+#. cosmetic_eyelids_14.tres
+#. cosmetic_eyelids_15.tres
+#. cosmetic_eyelids_16.tres
+msgid "Eyelids {0}"
+msgstr "눈꺼풀 {0}"
+
+#. TRANSLATORS: cosmetic_eyes_02.tres
+#. cosmetic_eyes_03.tres
+#. cosmetic_eyes_04.tres
+#. cosmetic_eyes_05.tres
+#. cosmetic_eyes_06.tres
+#. cosmetic_eyes_07.tres
+#. cosmetic_eyes_08.tres
+#. cosmetic_eyes_09.tres
+#. cosmetic_eyes_10.tres
+#. cosmetic_eyes_11.tres
+#. cosmetic_eyes_12.tres
+#. cosmetic_eyes_13.tres
+#. cosmetic_eyes_14.tres
+#. cosmetic_eyes_15.tres
+#. cosmetic_eyes_16.tres
+#. cosmetic_eyes_17.tres
+#. cosmetic_eyes_18.tres
+#. cosmetic_eyes_19.tres
+#. cosmetic_eyes_20.tres
+#. cosmetic_eyes_21.tres
+msgid "Eyes {0}"
+msgstr "눈 {0}"
+
+#. TRANSLATORS: cosmetic_hat_02.tres
+#. cosmetic_hat_03.tres
+#. cosmetic_hat_04.tres
+#. cosmetic_hat_05.tres
+#. cosmetic_hat_06.tres
+#. cosmetic_hat_07.tres
+#. cosmetic_hat_08.tres
+#. cosmetic_hat_09.tres
+#. cosmetic_hat_10.tres
+#. cosmetic_hat_11_clown.tres
+#. cosmetic_hat_12_lumber.tres
+#. cosmetic_hat_13_pixel.tres
+#. cosmetic_hat_14_king.tres
+#. cosmetic_hat_15_skater.tres
+#. cosmetic_hat_16_magic.tres
+#. cosmetic_hat_17_pirate.tres
+#. cosmetic_hat_18_reaper.tres
+#. cosmetic_hat_19_hair01.tres
+#. cosmetic_hat_20_jester.tres
+#. cosmetic_hat_21_bowler.tres
+#. cosmetic_hat_22_sprout.tres
+#. cosmetic_hat_23_halo.tres
+#. cosmetic_hat_24_bunny.tres
+#. cosmetic_hat_25_horns.tres
+#. cosmetic_hat_26_referee.tres
+#. cosmetic_hat_27_hair_homer.tres
+#. cosmetic_hat_28_hair_pigtails.tres
+#. cosmetic_hat_29_hair_ponytail.tres
+#. cosmetic_hat_30_hair_spacebuns.tres
+#. cosmetic_hat_31_hair_mohawk.tres
+#. cosmetic_hat_32_franken.tres
+msgid "Hat {0}"
+msgstr "모자 {0}"
+
+#. TRANSLATORS: cosmetic_hat_demo.tres
+msgid "DEMOlition Crew Hat"
+msgstr "철거팀 모자"
+
+#. TRANSLATORS: cosmetic_hat_headphones_nin.tres
+#. cosmetic_hat_headphones_ps.tres
+#. cosmetic_hat_headphones_xbox.tres
+msgid "Pre-Order Headset"
+msgstr "사전 구매 헤드셋"
+
+#. TRANSLATORS: cosmetic_hat_supporter.tres
+msgid "Fan #1 Hat"
+msgstr "팬 #1 모자"
+
+#. TRANSLATORS: cosmetic_hat_supporter_dog.tres
+msgid "Dog Plushie Hat"
+msgstr "개 봉제인형 모자"
+
+#. TRANSLATORS: cosmetic_hat_tracker_caught.tres
+msgid "Tracker Hat (Players Caught)"
+msgstr "추적기 모자(플레이어 잡기)"
+
+#. TRANSLATORS: cosmetic_hat_tracker_deaths.tres
+msgid "Tracker Hat (Deaths)"
+msgstr "추적기 모자(죽음)"
+
+#. TRANSLATORS: cosmetic_hat_tracker_wins.tres
+msgid "Tracker Hat (Dog Rescues)"
+msgstr "추적기 모자(개 구조)"
+
+#. TRANSLATORS: cosmetic_nose_02.tres
+#. cosmetic_nose_03.tres
+#. cosmetic_nose_04.tres
+#. cosmetic_nose_05.tres
+#. cosmetic_nose_06.tres
+#. cosmetic_nose_07.tres
+#. cosmetic_nose_08.tres
+#. cosmetic_nose_09.tres
+#. cosmetic_nose_10.tres
+#. cosmetic_nose_11.tres
+#. cosmetic_nose_12.tres
+#. cosmetic_nose_13.tres
+#. cosmetic_nose_14.tres
+#. cosmetic_nose_15.tres
+#. cosmetic_nose_16.tres
+#. cosmetic_nose_17.tres
+#. cosmetic_nose_18.tres
+#. cosmetic_nose_19.tres
+msgid "Nose {0}"
+msgstr "코 {0}"
+
+#. TRANSLATORS: cosmetic_pickaxe_02_balloon.tres
+#. cosmetic_pickaxe_03_axe.tres
+#. cosmetic_pickaxe_04_pixel.tres
+#. cosmetic_pickaxe_05_king.tres
+#. cosmetic_pickaxe_06_squeakyhammer.tres
+#. cosmetic_pickaxe_07_magical.tres
+#. cosmetic_pickaxe_08_anker.tres
+#. cosmetic_pickaxe_09_scythe.tres
+#. cosmetic_pickaxe_10.tres
+#. cosmetic_pickaxe_11_mjolnir.tres
+#. cosmetic_pickaxe_12_tennis.tres
+#. cosmetic_pickaxe_13_duster.tres
+#. cosmetic_pickaxe_14_laser.tres
+#. cosmetic_pickaxe_15_ice.tres
+#. cosmetic_pickaxe_16_cardboard.tres
+#. cosmetic_pickaxe_17_marshmallow.tres
+#. cosmetic_pickaxe_18_sword.tres
+#. cosmetic_pickaxe_19_pan.tres
+#. cosmetic_pickaxe_20_crowbar.tres
+#. cosmetic_pickaxe_21_lolly.tres
+#. cosmetic_pickaxe_22_scifi.tres
+#. cosmetic_pickaxe_23_cleaver.tres
+#. cosmetic_pickaxe_supporter.tres
+msgid "Pickaxe {0}"
+msgstr "곡괭이 {0}"
+
+#. TRANSLATORS: cosmetic_shirt_02.tres
+#. cosmetic_shirt_03.tres
+#. cosmetic_shirt_04.tres
+#. cosmetic_shirt_05.tres
+#. cosmetic_shirt_06.tres
+#. cosmetic_shirt_07.tres
+#. cosmetic_shirt_08.tres
+#. cosmetic_shirt_10.tres
+#. cosmetic_shirt_11.tres
+#. cosmetic_shirt_12.tres
+#. cosmetic_shirt_13.tres
+#. cosmetic_shirt_14.tres
+#. cosmetic_shirt_15_clown.tres
+#. cosmetic_shirt_16_lumber.tres
+#. cosmetic_shirt_17_pixel.tres
+#. cosmetic_shirt_18_king.tres
+#. cosmetic_shirt_19_flames.tres
+#. cosmetic_shirt_20_magic.tres
+#. cosmetic_shirt_21_pirate.tres
+#. cosmetic_shirt_22_reaper.tres
+#. cosmetic_shirt_23.tres
+#. cosmetic_shirt_24.tres
+#. cosmetic_shirt_25.tres
+#. cosmetic_shirt_26.tres
+#. cosmetic_shirt_27.tres
+#. cosmetic_shirt_28.tres
+#. cosmetic_shirt_29.tres
+#. cosmetic_shirt_30.tres
+#. cosmetic_shirt_32.tres
+#. cosmetic_shirt_33_franken.tres
+#. cosmetic_shirt_34_pumpkin.tres
+msgid "Shirt {0}"
+msgstr "셔츠 {0}"
+
+#. TRANSLATORS: cosmetic_shirt_09.tres
+msgid "Avatar Shirt"
+msgstr "아바타 셔츠"
+
+#. TRANSLATORS: cosmetic_shirt_31.tres
+msgid "Flag Shirt"
+msgstr "깃발 셔츠"
+
+#. TRANSLATORS: cosmetic_shirt_creator_badger.tres
+msgid "Badger Pride Shirt"
+msgstr "Badger Pride Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_be_kinder.tres
+msgid "Be Kinder Shirt"
+msgstr "Be Kinder Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_moogle.tres
+msgid "Alaric Shirt"
+msgstr "알라리크 셔츠"
+
+#. TRANSLATORS: cosmetic_shirt_creator_ourda.tres
+msgid "Ourda Shirt"
+msgstr "Ourda Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_demo.tres
+msgid "DEMOlition Crew Shirt"
+msgstr "철거팀 셔츠"
+
+#. TRANSLATORS: cosmetic_shirt_supporter.tres
+msgid "Fan #1 Shirt"
+msgstr "팬 #1 셔츠"
+
+#. TRANSLATORS: cosmetic_shirt_supporter_fine.tres
+msgid "This Is Fine Shirt"
+msgstr "아무 문제 없어 셔츠"
+
+#. TRANSLATORS: cosmetic_teeth_02.tres
+#. cosmetic_teeth_03.tres
+#. cosmetic_teeth_04.tres
+#. cosmetic_teeth_05.tres
+#. cosmetic_teeth_06.tres
+#. cosmetic_teeth_07.tres
+#. cosmetic_teeth_08.tres
+#. cosmetic_teeth_09.tres
+#. cosmetic_teeth_10.tres
+#. cosmetic_teeth_11.tres
+#. cosmetic_teeth_12.tres
+#. cosmetic_teeth_13.tres
+#. cosmetic_teeth_14.tres
+#. cosmetic_teeth_15.tres
+msgid "Teeth {0}"
+msgstr "치아 {0}"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "A ball for a friend"
+msgstr "친구를 위한 공"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "Bring your dog a ball"
+msgstr "개에게 공 가져다 주기"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Good aim"
+msgstr "멋진 조준"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Hit a bat with something"
+msgstr "무언가로 박쥐 맞히기"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Fetch!"
+msgstr "물어 와!"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Catch another player 50 times"
+msgstr "다른 플레이어 50번 잡기"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Good job!"
+msgstr "잘했어요!"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Finish a challenge run"
+msgstr "도전 회차 완료"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Cheese Strings"
+msgstr "스트링 치즈"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Use a Sprout Pod on cheese"
+msgstr "치즈에 새싹 꼬투리 사용하기"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Golden Retriever"
+msgstr "골든 리트리버"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Collect 20000 gold coins"
+msgstr "금화 20000개 획득"
+
+#. TRANSLATORS: stats_demo_win_fast.tres
+msgid "Complete the demo within 25mins"
+msgstr "25분 내에 데모 완료하기"
+
+#. TRANSLATORS: stats_demo_win_no_eating.tres
+msgid "Complete the demo without eating anything"
+msgstr "아무것도 먹지 않고 데모 완료하기"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Hobbyist shoveler"
+msgstr "취미 삽질꾼"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Descend 2000m in total"
+msgstr "총 2000미터 내려가기"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Professional digger"
+msgstr "전문 광부"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Descend 5000m in total"
+msgstr "총 5000미터 내려가기"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Master caver"
+msgstr "동굴 탐험의 달인"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Descend 10000m in total"
+msgstr "총 10000미터 내려가기"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Boom"
+msgstr "쾅"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Die from an explosion 50 times"
+msgstr "폭발로 50번 사망하기"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Pupsicle"
+msgstr "얼음 과자"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Eat 5 Freeze Pops in a single run"
+msgstr "회차 한 번에 얼음펑 5개 먹기"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Hair of the dog"
+msgstr "해장술"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Drink 5 Grape Juices in a single run"
+msgstr "회차 한 번에 포도 주스 5개 먹기"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Parkour"
+msgstr "파쿠르"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Save a bad fall with foam"
+msgstr "거품으로 아픈 추락 방지하기"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Walk (under) the park"
+msgstr "공원 (아래) 산책"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Finish Dirt Cave"
+msgstr "흙 동굴 완료하기"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Cold nose"
+msgstr "차가운 코"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Finish Ice Cave"
+msgstr "얼음 동굴 완료하기"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Hot Dog"
+msgstr "핫도그"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Finish Lava Cave"
+msgstr "용암 동굴 완료하기"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Ruff day"
+msgstr "힘든 날"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Reach the end of the last cave with less than 5% health"
+msgstr "생명력을 5% 미만으로 남긴 채 마지막 동굴 끝에 도달하기"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Underdog"
+msgstr "숨은 강자"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Rescue the dog in normal mode"
+msgstr "보통 모드에서 반려견 구조"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Digging for treasure"
+msgstr "보물 발굴"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Finish a run with treasure"
+msgstr "보물을 갖고 회차 완료"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Flump"
+msgstr "철썩"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Stick a Boom Stick to a player"
+msgstr "폭발 막대를 플레이어에게 붙이기"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "All the treats"
+msgstr "모든 간식"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "Heal yourself by 500HP in one session"
+msgstr "세션 한 번에 HP 500 치유하기"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Who ordered all of this?"
+msgstr "이걸 누가 다 주문한 거야?"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Open 50 packages in a single run"
+msgstr "회차 한 번에 상자 50개 열기"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Hungry Rescue"
+msgstr "굶주린 구조"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Finish Rescue 1"
+msgstr "구조 1 완료"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Fragile Rescue"
+msgstr "연약한 구조"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Finish Rescue 2"
+msgstr "구조 2 완료"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Abysmal Rescue"
+msgstr "심연의 구조"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Finish Rescue 3"
+msgstr "구조 3 완료"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Obsessed Rescue"
+msgstr "집착적 구조"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Finish Rescue 4"
+msgstr "구조 4 완료"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Stoked Rescue"
+msgstr "후끈후끈 구조"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Finish Rescue 5"
+msgstr "구조 5 완료"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Hardened Rescue"
+msgstr "경화된 구조"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Finish Rescue 6"
+msgstr "구조 6 완료"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Relentless Rescue"
+msgstr "무자비한 구조"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Finish Rescue 7"
+msgstr "구조 7 완료"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Retriever"
+msgstr "리트리버"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Revive other players directly 25 times"
+msgstr "다른 플레이어를 25번 직접 부활하기"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "A dog's life"
+msgstr "개 같은 삶"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "Get revived by an idol 5 times"
+msgstr "우상으로 5번 부활하기"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "It's dark down there"
+msgstr "저긴 너무 어두워"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "Throw 1000 Glowsticks"
+msgstr "형광봉 1000개 던지기"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Zoomies"
+msgstr "발광"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Finish the game within 1 hour"
+msgstr "1시간 내에 게임 완료하기"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Deworming"
+msgstr "구충제"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Chase off the worm 10 times"
+msgstr "벌레 10번 쫓기"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Nice try"
+msgstr "시도는 좋았어요"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Try to damage the worm"
+msgstr "벌레에게 피해를 주려고 시도하기"
+
+#. TRANSLATORS: Input Action
+msgid "Move Left"
+msgstr "왼쪽으로 이동"
+
+#. TRANSLATORS: Input Action
+msgid "Move Right"
+msgstr "오른쪽으로 이동"
+
+#. TRANSLATORS: Input Action
+msgid "Move Forward"
+msgstr "앞으로 이동"
+
+#. TRANSLATORS: Input Action
+msgid "Move Backward"
+msgstr "뒤로 이동"
+
+#. TRANSLATORS: Input Action
+msgid "Use / Eat (hold)"
+msgstr "사용 / 먹기 (길게 누르기)"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint Toggle"
+msgstr "달리기 토글"
+
+#. TRANSLATORS: Input Action
+msgid "Drop / Throw (hold)"
+msgstr "떨어트리기 / 던지기 (길게 누르기)"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Previous Player"
+msgstr "이전 플레이어 관전하기"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Next Player"
+msgstr "다음 플레이어 관전하기"
+
+#. TRANSLATORS: Input Action
+msgid "Look Left"
+msgstr "왼쪽 보기"
+
+#. TRANSLATORS: Input Action
+msgid "Look Right"
+msgstr "오른쪽 보기"
+
+#. TRANSLATORS: Input Action
+msgid "Look Up"
+msgstr "위 보기"
+
+#. TRANSLATORS: Input Action
+msgid "Look Down"
+msgstr "아래 보기"
+
+#. TRANSLATORS: Input Action
+msgid "Catch (hold)"
+msgstr "잡기 (길게 누르기)"
+
+#. TRANSLATORS: Input Action
+msgid "Catch Toggle"
+msgstr "잡기 토글"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Next"
+msgstr "다음 아이템 선택하기"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Previous"
+msgstr "이전 아이템 선택하기"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 1"
+msgstr "아이템 1 선택하기"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 2"
+msgstr "아이템 2 선택하기"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 3"
+msgstr "아이템 3 선택하기"
+
+#. TRANSLATORS: Input Action
+msgid "Item Stash"
+msgstr "아이템 보관하기"
+
+#. TRANSLATORS: Input Action
+msgid "Use Pickaxe"
+msgstr "곡괭이 사용하기"
+
+#. TRANSLATORS: Input Action
+msgid "Ping A Point"
+msgstr "지점에 신호하기"
+
+#. TRANSLATORS: Input Action
+msgid "Squeeze Dog Toy"
+msgstr "개 장난감 꽉 쥐기"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom In"
+msgstr "관전 확대"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom Out"
+msgstr "관전 축소"
+
+#. TRANSLATORS: Input Action
+msgid "Hide Hud"
+msgstr "HUD 숨기기"
+
+msgid "Host Game"
+msgstr "게임 호스팅"
+
+msgid "Join Game"
+msgstr "게임 참가하기"
+
+msgid "Play Offline"
+msgstr "오프라인 플레이"
+
+msgid "Options"
+msgstr "옵션"
+
+msgid "Mods"
+msgstr "모드"
+
+msgid "Credits"
+msgstr "제작진"
+
+msgid "Quit Game"
+msgstr "게임 종료"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid ""
+"Ideally, the player with the best PC and internet connection should host"
+msgstr ""
+"PC 성능과 인터넷 연결 속도가 가장 좋은 플레이어가 호스팅하는 것이 좋습니다."
+
+msgid ""
+"[font_size=92][b][color=EFE69C]Beans & Gadgets[/color][/b][/font_size]\n"
+"[b]Update[/b]\n"
+"[font_size=48]\n"
+"Silly Beans!\n"
+"Taste all 12  [b][color=EFE69C]Silly Bean[/color][/b] flavors! Every flavor "
+"comes with its own silly effect!\n"
+"\n"
+"Go Go Gadgets!\n"
+"Introducing 3 brand new high tech items: The [b][color=EFE69C]Grapple Hook, "
+"Nail Gun [/color][/b]and the [b][color=EFE69C]Pocket Bubble![/color][/b]\n"
+"\n"
+"Choose Your Weapon!\n"
+"The third [b][color=EFE69C]gumball machine[/color][/b] just got a refill of "
+"all new [b][color=EFE69C]pickaxes![/color][/b] \n"
+"[/font_size]"
+msgstr ""
+"[font_size=92][b][color=EFE69C]콩과 장치[/color][/b][/font_size]\n"
+"[b]업데이트[/b]\n"
+"[font_size=48]\n"
+"엉뚱한 콩!\n"
+"12가지 [b][color=EFE69C]엉뚱한 콩[/color][/b]을 모두 맛보세요! 맛에 따라 엉뚱"
+"한 효과가 모두 달라집니다!\n"
+"\n"
+"새로운 장치!\n"
+"새로운 최첨단 아이템 3종을 소개합니다. [b][color=EFE69C]갈고리, 네일건[/"
+"color][/b], [b][color=EFE69C]주머니 풍선[/color][/b]을 만나보세요!\n"
+"\n"
+"무기 선택!\n"
+"세 번째 [b][color=EFE69C]사탕껌 자판기[/color][/b]에 새로운 [b][color=EFE69C]"
+"곡괭이[/color][/b]가 보충되었습니다! \n"
+"[/font_size]"
+
+msgid "Save Current"
+msgstr "이대로 저장"
+
+msgid "§Cosmetic Name"
+msgstr "§Cosmetic Name"
+
+msgid "§Achievement Name"
+msgstr "§Achievement Name"
+
+msgid "§Achievement text goes here. This tells you how to unlock something."
+msgstr "§Achievement text goes here. This tells you how to unlock something."
+
+msgid "§10/50"
+msgstr "§10/50"
+
+msgid "Not In Demo!"
+msgstr "데모에서 이용 불가!"
+
+msgid "Enter Code"
+msgstr "코드 입력"
+
+msgid "CODE"
+msgstr "코드"
+
+msgid "Apply"
+msgstr "적용"
+
+msgid "Good Luck Next Time"
+msgstr "다음엔 행운이 따르길 빌어요"
+
+msgid "Congratulations"
+msgstr "축하합니다"
+
+msgid "You Reached"
+msgstr "도달한 깊이"
+
+msgid "§123 m"
+msgstr "§123 m"
+
+msgid "§404 ft"
+msgstr "§404 ft"
+
+msgid "Mode"
+msgstr "모드"
+
+msgid "§Standard"
+msgstr "§Standard"
+
+msgid "Time"
+msgstr "시간"
+
+msgid "§00:24:33.000"
+msgstr "§00:24:33.000"
+
+msgid "Weekly Rank"
+msgstr "주간 랭크"
+
+msgid "§1212"
+msgstr "§1212"
+
+msgid "Weekly Best"
+msgstr "주간 최고 기록"
+
+msgid "Numbers"
+msgstr "수치"
+
+msgid "Deaths"
+msgstr "죽음"
+
+msgid "Players Caught"
+msgstr "플레이어 잡기"
+
+msgid "Players Revived Directly"
+msgstr "직접 부활한 플레이어"
+
+msgid "Total Damage Taken"
+msgstr "총 받은 피해량"
+
+msgid "Total Amount Healed"
+msgstr "총 치유량"
+
+msgid "Packages Opened"
+msgstr "상자 열기"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Gold Collected"
+msgstr "금 수집"
+
+msgid "Treasures Collected"
+msgstr "보물 수집"
+
+msgid "Rescue Bonus"
+msgstr "구조 보너스"
+
+msgid "Gold Coins"
+msgstr "금화"
+
+msgid "§100"
+msgstr "§100"
+
+msgid "Achievements"
+msgstr "도전 과제"
+
+msgid "Quick Restart"
+msgstr "빠른 재시작"
+
+msgid "Main Menu"
+msgstr "메인 메뉴"
+
+msgid "Login Twitch"
+msgstr "Twitch 로그인"
+
+msgid "Login Youtube"
+msgstr "YouTube 로그인"
+
+msgid "Login Discord"
+msgstr "Discord 로그인"
+
+msgid "Players"
+msgstr "플레이어"
+
+msgid "§3/16"
+msgstr "§3/16"
+
+msgid "Voice Input Device"
+msgstr "음성 입력 장치"
+
+msgid "Lobby Code"
+msgstr "대기실 코드"
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "$LOBBY"
+msgstr "$LOBBY"
+
+msgid "Continue"
+msgstr "계속하기"
+
+msgid "Wishlist!"
+msgstr "찜 목록에 추가!"
+
+msgid "Unstuck"
+msgstr "빠져나가기"
+
+msgid "100"
+msgstr "100"
+
+msgid "Now Watching"
+msgstr "지금 관전 중"
+
+msgid "Point"
+msgstr "가리키기"
+
+msgid "Think"
+msgstr "생각하기"
+
+msgid "PARK RULES"
+msgstr "공원 규칙"
+
+msgid ""
+"Keep your friends close!\n"
+"Use your squeaky toy to call \n"
+"for your dog and other players"
+msgstr ""
+"친구들 곁에 있으세요!\n"
+"삑삑이 장난감을 이용해서 \n"
+"개와 다른 플레이어를 부르세요."
+
+msgid ""
+"Keep the park clean!\n"
+"Dig through the ground and destroy\n"
+"obstacles with your pickaxe"
+msgstr ""
+"공원을 깨끗하게 유지하세요!\n"
+"곡괭이로 땅을 파고\n"
+"장애물을 파괴하세요."
+
+msgid ""
+"Lookout for other visitors!\n"
+"Talk to each other and find the best way down.\n"
+"Catch your friends when they fall"
+msgstr ""
+"다른 손님들을 찾아 보세요!\n"
+"서로 대화하며 아래로 내려가는 최선의 길을 찾으세요.\n"
+"친구가 떨어지면 잡아 주세요."
+
+msgid ""
+"Safety First!\n"
+"Beware of sudden drops and\n"
+"use glowsticks to light your way"
+msgstr ""
+"안전이 제일입니다!\n"
+"갑자기 떨어지는 절벽에 주의하고\n"
+"형광봉을 던져 길을 밝히세요."
+
+msgid "Thanks for playing!"
+msgstr "플레이해 주셔서 감사합니다!"
+
+msgid ""
+"At launch, the full game will include\n"
+"\n"
+"[ul]\n"
+"More biomes\n"
+"[ul]Ice Cave and Lava Cave for now[/ul]\n"
+"More materials & hazards\n"
+"[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+"More items\n"
+"Achievements & Cosmetics\n"
+"[/ul]"
+msgstr ""
+"정식 버전이 출시되면 다음 콘텐츠가 포함됩니다.\n"
+"\n"
+"[ul]\n"
+"추가 환경\n"
+"[ul]지금은 얼음 동굴 및 용암 동굴 이용 가능[/ul]\n"
+"추가 재료 및 위험 요소\n"
+"[ul]용암, 광산, 폭발물, 흑요석 등...[/ul]\n"
+"추가 아이템\n"
+"도전 과제 및 꾸미기 아이템\n"
+"[/ul]"
+
+msgid "Wishlist Pratfall on Steam!"
+msgstr "Steam에서 프랫폴을 찜해 주세요!"
+
+msgid "Exporting"
+msgstr "내보내는 중"
+
+msgid ""
+"[color=yellow]Warning: Mods can run custom code on your computer. Only "
+"install mods from creators you trust. The developers of this game are not "
+"responsible for mods or their behavior.[/color]"
+msgstr ""
+"[color=yellow]주의: 모드는 컴퓨터에서 커스텀 코드를 실행할 수 있습니다. 신뢰"
+"할 수 있는 크리에이터의 모드만 설치하세요. 이 게임의 개발팀은 모드 또는 모드"
+"의 동작에 대해 아무런 책임도 지지 않습니다.[/color]"
+
+msgid "Open Steam Workshop"
+msgstr "Steam 창작마당 열기"
+
+msgid ""
+"[color=orange][b]Health and Safety Warning[/b][/color]\n"
+"\n"
+"This game includes flashing lights, visual effects, or patterns that may "
+"trigger seizures in individuals with photosensitive epilepsy.\n"
+"\n"
+"If you experience any discomfort while playing, please stop immediately and "
+"seek medical advice."
+msgstr ""
+"[color=orange][b]건강 및 안전 경고[/b][/color]\n"
+"\n"
+"광과민성 간질 발작 증상이 있는 플레이어의 경우 본 게임에 포함된 번쩍이는 빛"
+"과 시각 효과, 패턴으로 인해 발작 증상이 나타날 수 있습니다.\n"
+"\n"
+"플레이하는 도중 어떤 방식으로든 불편이 느껴진다면 즉시 의료진의 도움을 받으세"
+"요."
+
+msgid "§Binding"
+msgstr "§Binding"
+
+msgid "Restore"
+msgstr "복원하기"
+
+msgid "Successful!"
+msgstr "성공!"
+
+msgid "Unlocked"
+msgstr "잠금 해제됨"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid ""
+"Multiple biomes.\n"
+"Generates a new\n"
+"cave every run."
+msgstr ""
+"다수의 환경.\n"
+"회차마다 새로운 동굴\n"
+"을 생성합니다."
+
+msgid "Rescue Effects:"
+msgstr "구조 효과:"
+
+msgid ""
+"[b]Persistent[/b]\n"
+"Previous rescue effects remain"
+msgstr ""
+"[b]지속[/b]\n"
+"이전 구조 효과가 남음"
+
+msgid "Rewards"
+msgstr "보상"
+
+msgid "§This is a notification"
+msgstr "§This is a notification"
+
+msgid "Cosmetic Unlocked"
+msgstr "꾸미기 아이템 잠금 해제됨"
+
+msgid ""
+"Beans & Gadgets\n"
+"Update"
+msgstr ""
+"콩과 장치\n"
+"업데이트"
+
+msgid "Network Selection"
+msgstr "네트워크 선택"
+
+msgid "Choose how the game connects to other players."
+msgstr "게임에서 다른 플레이어와 연결하는 방법을 선택하세요."
+
+msgid "Steam"
+msgstr "Steam"
+
+msgid "Recommended"
+msgstr "추천"
+
+msgid "Best choice for most players."
+msgstr "대부분의 플레이어에게 좋은 방법입니다."
+
+msgid "EOS"
+msgstr "EOS"
+
+msgid "Alternative"
+msgstr "대체"
+
+msgid "Try this if Steam connections aren't working."
+msgstr "Steam 연결이 작동하지 않을 경우 사용해 보세요."
+
+msgid "Failed to Connect to Servers"
+msgstr "서버에 연결할 수 없습니다"
+
+msgid "Join A Game"
+msgstr "게임 참가하기"
+
+msgid "How do you want to join?"
+msgstr "어떻게 참가할까요?"
+
+msgid "Join a Steam friend"
+msgstr "Steam 친구에게 참가하기"
+
+msgid "Open Friends List"
+msgstr "친구 목록 열기"
+
+msgid "Join anyone with a lobby code"
+msgstr "대기실 코드로 아무에게나 참가하기"
+
+msgid "Join"
+msgstr "참가하기"
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "§Button Options"
+msgstr "§Button Options"
+
+msgid "Unblock"
+msgstr "차단 해제하기"
+
+msgid "Report Player"
+msgstr "플레이어 신고하기"
+
+msgid "Description"
+msgstr "설명"
+
+msgid "Send Report"
+msgstr "신고 보내기"
+
+msgid "Pratfall"
+msgstr "프랫폴"
+
+#~ msgid ""
+#~ "Parks & Recreation\n"
+#~ "Update"
+#~ msgstr ""
+#~ "공원과 레크리에이션\n"
+#~ "업데이트"
+
+#~ msgid ""
+#~ "Your feedback helps us a lot! Please share it via the survey or Discord <3"
+#~ msgstr ""
+#~ "여러분의 피드백이 큰 도움이 됩니다! 설문 조사 또는 Discord에 남겨 주세요 "
+#~ "<3"
+
+#~ msgid "OPEN SURVEY"
+#~ msgstr "설문 조사 열기"
+
+#~ msgid "Steam Voice"
+#~ msgstr "Steam 음성"
+
+#~ msgid "Experimental"
+#~ msgstr "실험적"
+
+#~ msgid "Native"
+#~ msgstr "네이티브"
+
+#~ msgid "Voice Activity Detection"
+#~ msgstr "음성 활동 감지"
+
+#~ msgid ""
+#~ "a game by\n"
+#~ "Quad Head"
+#~ msgstr ""
+#~ "Quad Head\n"
+#~ "개발"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Parks & Recreation[/color][/b][/"
+#~ "font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "The park just got bigger!\n"
+#~ "Sneak into the [b][color=EFE69C]sports court[/color][/b] next to the dog "
+#~ "park and play a round of ball.\n"
+#~ "\n"
+#~ "New gumballs just dropped!\n"
+#~ "The second [b][color=EFE69C]gumball machine[/color][/b] got a refill of "
+#~ "[b][color=EFE69C]shirts, hats and toys.[/color][/b] \n"
+#~ "\n"
+#~ "There is also a way to [b][color=EFE69C]recycle toys[/color][/b] now!\n"
+#~ "\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[font_size=92][b][color=EFE69C]공원과 레크리에이션[/color][/b][/"
+#~ "font_size]\n"
+#~ "[b]업데이트[/b]\n"
+#~ "[font_size=48]\n"
+#~ "공원이 더 커졌습니다!\n"
+#~ "반려견 놀이공원 옆에 있는 [b][color=EFE69C]스포츠 경기장[/color][/b]으로 "
+#~ "들어가 공놀이를 함께해 보세요.\n"
+#~ "\n"
+#~ "새로운 사탕껌이 추가되었습니다!\n"
+#~ "두 번째 [b][color=EFE69C]사탕껌 자판기[/color][/b]에 [b][color=EFE69C]셔츠"
+#~ "와 모자, 장난감[/color][/b]이 추가되었습니다. \n"
+#~ "\n"
+#~ "또한 이제 [b][color=EFE69C]장난감을 재활용[/color][/b]할 수 있습니다!\n"
+#~ "\n"
+#~ "[/font_size]"
+
+#~ msgid "Insert Coins (1000)"
+#~ msgstr "동전 넣기 (1000)"
+
+#~ msgid "Player 1"
+#~ msgstr "플레이어 1"
+
+#~ msgid "Game Mode"
+#~ msgstr "게임 모드"
+
+#~ msgid "§06:12:34:55"
+#~ msgstr "§06:12:34:55"
+
+#~ msgid ""
+#~ "Multiple biomes.\n"
+#~ "Generates a new cave every run."
+#~ msgstr ""
+#~ "다수의 환경.\n"
+#~ "회차마다 새로운 동굴\n"
+#~ "을 생성합니다."
+
+#~ msgid ""
+#~ "One short biome.\n"
+#~ "Cave stays the same for one week."
+#~ msgstr ""
+#~ "하나의 짧은 환경.\n"
+#~ "일주일 동안 동굴이 동일하게 유지됩니다."
+
+#~ msgid "Rank"
+#~ msgstr "랭크"
+
+#~ msgid "Name"
+#~ msgstr "이름"
+
+#~ msgid "Give Us Feedback!"
+#~ msgstr "피드백을 보내 주세요!"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Gumballs & Glory[/color][/b][/font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "Collect [b][color=EFE69C]gold and treasure[/color][/b] along your rescues "
+#~ "and spend it on the new [b][color=EFE69C]gumball machines[/color][/b] in "
+#~ "the park!\n"
+#~ "\n"
+#~ "Go on [b][color=EFE69C]increasingly difficult[/color][/b] rescue missions "
+#~ "to prove your love for your dog and to [b][color=EFE69C]unlock cool new "
+#~ "rewards![/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[font_size=92][b][color=EFE69C]사탕껌과 영광[/color][/b][/font_size]\n"
+#~ "[b]업데이트[/b]\n"
+#~ "[font_size=48]\n"
+#~ "반려견을 구조하면서 [b][color=EFE69C]금과 보물[/color][/b]을 모아 공원에 "
+#~ "새롭게 추가된 [b][color=EFE69C]사탕껌 자판기[/color][/b]에서 사용하세요!\n"
+#~ "\n"
+#~ "[b][color=EFE69C]점점 더 어려워지는[/color][/b] 구조 임무를 수행하며 반려"
+#~ "견에 대한 사랑을 증명하고 [b][color=EFE69C]멋진 새 보상도 잠금 해제하세요!"
+#~ "[/color][/b]\n"
+#~ "[/font_size]"
+
+#~ msgid "Enter Creator Code"
+#~ msgstr "크리에이터 코드 입력"
+
+#~ msgid ""
+#~ "Gumballs & Glory\n"
+#~ "Update"
+#~ msgstr ""
+#~ "사탕껌과 영광\n"
+#~ "업데이트"
+
+#~ msgid "Lobby Name"
+#~ msgstr "대기실 이름"
+
+#~ msgid ""
+#~ "[img=48]res://assets/sprites/eat_circle_full.svg[/img] [b]Persistent[/b]\n"
+#~ "Previous rescue effects remain"
+#~ msgstr ""
+#~ "[img=48]res://assets/sprites/eat_circle_full.svg[/img] [b]지속[/b]\n"
+#~ "이전 구조 효과가 남음"
+
+#~ msgid "Bat Horn"
+#~ msgstr "박쥐 뿔피리"
+
+#~ msgid "Finish the game"
+#~ msgstr "게임 완료하기"
+
+#~ msgid ""
+#~ "[font_size=128][b][color=EFE69C]Update[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]New Game Mode[/b][/font_size]"
+#~ msgstr ""
+#~ "[font_size=128][b][color=EFE69C]업데이트[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]새로운 게임 모드[/b][/font_size]"
+
+#~ msgid ""
+#~ "Unlock [b][color=EFE69C]Demo exclusive[/color][/b][br]cosmetics for the "
+#~ "full game\n"
+#~ "[font_size=42]\n"
+#~ "DEMOlition Crew Shirt\n"
+#~ "[b][color=5BBBD1]Complete the demo within 25 minutes[/color][/b]\n"
+#~ "\n"
+#~ "DEMOlition Crew Hat\n"
+#~ "[b][color=5BBBD1]Complete the demo without eating anything[/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "정식 버전 게임에서 사용할 수 있는 [b][color=EFE69C]데모 한정[/color][/b]"
+#~ "[br] 꾸미기 아이템을 잠금 해제하세요\n"
+#~ "[font_size=42]\n"
+#~ "철거팀 셔츠\n"
+#~ "[b][color=5BBBD1]25분 내에 데모 완료하기[/color][/b]\n"
+#~ "\n"
+#~ "철거팀 모자\n"
+#~ "[b][color=5BBBD1]아무것도 먹지 않고 데모 완료하기[/color][/b]\n"
+#~ "[/font_size]"
+
+#~ msgid "Ragdoll When Hit by Items"
+#~ msgstr "아이템 명중 시 물리 효과"
+
+#~ msgid "Catch another player 100 times"
+#~ msgstr "다른 플레이어 100번 잡기"
+
+#~ msgid ""
+#~ "At launch, the full game will include\n"
+#~ "[ul]\n"
+#~ "More biomes\n"
+#~ "[ul]Ice Cave and Lava Cave for now[/ul]\n"
+#~ "More materials & hazards\n"
+#~ "[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+#~ "More items\n"
+#~ "Achievements & Cosmetics\n"
+#~ "[/ul]"
+#~ msgstr ""
+#~ "정식 버전이 출시되면 다음 콘텐츠가 포함됩니다.\n"
+#~ "[ul]\n"
+#~ "추가 환경\n"
+#~ "[ul]지금은 얼음 동굴 및 용암 동굴 이용 가능[/ul]\n"
+#~ "추가 재료 및 위험 요소\n"
+#~ "[ul]용암, 광산, 폭발물, 흑요석 등...[/ul]\n"
+#~ "추가 아이템\n"
+#~ "도전 과제 및 꾸미기 아이템\n"
+#~ "[/ul]"
+
+#~ msgid ""
+#~ "Unlock [b][color=EFE69C]Demo exclusive[/color][/b][br]cosmetics for the "
+#~ "full game\n"
+#~ "[font_size=42]\n"
+#~ "DEMOlition Crew Shirt\n"
+#~ "[b][color=5BBBD1]Complete the demo within 25 minutes[/color][/b]\n"
+#~ "\n"
+#~ "DEMOlition Crew Hat\n"
+#~ " [b][color=5BBBD1]Complete the demo without eating anything[/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "정식 버전 게임에서 사용할 수 있는 [b][color=EFE69C]데모 한정[/color][/b]"
+#~ "[br] 꾸미기 아이템을 잠금 해제하세요\n"
+#~ "[font_size=42]\n"
+#~ "철거팀 셔츠\n"
+#~ "[b][color=5BBBD1]25분 내에 데모 완료하기[/color][/b]\n"
+#~ "\n"
+#~ "철거팀 모자\n"
+#~ "[b][color=5BBBD1]아무것도 먹지 않고 데모 완료하기[/color][/b]\n"
+#~ "[/font_size]"
+
+#~ msgid "Gamepad Invert X Axis"
+#~ msgstr "게임패드 X축 반전"
+
+#~ msgid "Gamepad Invert Y Axis"
+#~ msgstr "게임패드 Y축 반전"
+
+#~ msgid ""
+#~ "Unlock [color=red]Demo exclusive[/color] cosmetics for the full game\n"
+#~ "\n"
+#~ "[ul]DEMOlition Crew Shirt\n"
+#~ "[ul][color=green]Complete the demo within 25 minutes[/color][/ul][/ul]\n"
+#~ "\n"
+#~ "[ul]DEMOlition Crew Hat\n"
+#~ "[ul][color=green]Complete the demo without eating anything[/color][/ul][/"
+#~ "ul]"
+#~ msgstr ""
+#~ "정식 버전 게임에서 사용할 수 있는 [color=red]데모 한정[/color] 꾸미기 아이"
+#~ "템을 잠금 해제하세요\n"
+#~ "\n"
+#~ "[ul]철거팀 셔츠\n"
+#~ "[ul][color=green]25분 내에 데모 완료하기[/color][/ul][/ul]\n"
+#~ "\n"
+#~ "[ul]철거팀 모자\n"
+#~ "[ul][color=green]아무것도 먹지 않고 데모 완료하기[/color][/ul][/ul]"
+
+#~ msgid "Character Editor\n"
+#~ msgstr "캐릭터 편집기\n"
+
+#~ msgid "Player Color"
+#~ msgstr "플레이어 색상"
+
+#~ msgid "Hat"
+#~ msgstr "모자"
+
+#~ msgid "Ears"
+#~ msgstr "귀"
+
+#~ msgid "Eyebrows"
+#~ msgstr "눈썹"
+
+#~ msgid "Eyes"
+#~ msgstr "눈"
+
+#~ msgid "Eyelids"
+#~ msgstr "눈꺼풀"
+
+#~ msgid "Nose"
+#~ msgstr "코"
+
+#~ msgid "Teeth"
+#~ msgstr "치아"
+
+#~ msgid "Shirt"
+#~ msgstr "셔츠"
+
+#~ msgid "Finish"
+#~ msgstr "완료"
+
+#~ msgid "Randomize"
+#~ msgstr "무작위 설정"
+
+#~ msgid "Unlock Code"
+#~ msgstr "코드 잠금 해제"
+
+#~ msgid "You Reached Depth"
+#~ msgstr "도달한 깊이:"
+
+#~ msgid "Players caught"
+#~ msgstr "플레이어 잡기"
+
+#~ msgid "Players directly revived"
+#~ msgstr "플레이어 직접 부활"
+
+#~ msgid "Total damage"
+#~ msgstr "총 피해"
+
+#~ msgid "Healed"
+#~ msgstr "치유 받기"
+
+#~ msgid "Packages opened"
+#~ msgstr "상자 열기"
+
+#~ msgid "Show Again"
+#~ msgstr "다시 보기"
+
+#~ msgid "Restart"
+#~ msgstr "다시 시작"
+
+#~ msgid "Input"
+#~ msgstr "입력"
+
+#~ msgid "Special Thanks"
+#~ msgstr "감사한 분들"
+
+#~ msgid "Playtester"
+#~ msgstr "플레이테스터"
+
+#~ msgid "Licenses"
+#~ msgstr "라이선스"
+
+#~ msgid "Skip\n"
+#~ msgstr "건너뛰기\n"
+
+#~ msgid "Continue\n"
+#~ msgstr "계속하기\n"

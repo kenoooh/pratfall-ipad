@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dvsdkh3awrqn"]
+
+[ext_resource type="PackedScene" uid="uid://bmeku64feaw2i" path="res://assets/models/character/customisations/axes/duster_axe.glb" id="1"]
+
+[node name="AxeDuster" type="Node3D" unique_id=711102452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.030841887, 0)
+
+[node name="duster_axe2" parent="." unique_id=343000084 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3169466, 0)

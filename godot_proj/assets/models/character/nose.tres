@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cpatwk4te745r"]
+
+[ext_resource type="Texture2D" uid="uid://bhyxjowxovg1l" path="res://assets/models/character/diggahChar02_nose_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dk5olg1iam1ci" path="res://assets/models/character/nose_norm.png" id="2"]
+
+[resource]
+resource_name = "nose"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+roughness = 0.89
+normal_enabled = true
+normal_texture = ExtResource("2")
+backlight_enabled = true
+backlight = Color(0.25490198, 0.25490198, 0.25490198, 1)

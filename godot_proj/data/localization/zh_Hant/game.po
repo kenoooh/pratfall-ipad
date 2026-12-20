@@ -1,0 +1,3359 @@
+# LANGUAGE translation for Pratfall for the following files:
+# res://scripts/localization/Localization.cs
+# res://addons/tdd_networking/helper/NetworkLocalization.cs
+# res://addons/tdd_shared_code/localization/Localization.cs
+# res://data/localization/pot_generation_config.tres
+# res://prefabs/ui/main_menu_ui.tscn
+# res://prefabs/ui/character_editor_ui.tscn
+# res://prefabs/ui/game_over_ui.tscn
+# res://prefabs/ui/options_ui.tscn
+# res://prefabs/ui/pause_ui.tscn
+# res://prefabs/ui/player_hud.tscn
+# res://prefabs/ui/story_panel_ui.tscn
+# res://prefabs/dogpark_sign.tscn
+# res://prefabs/ui/demo_endscreen_ui.tscn
+# res://prefabs/ui/game_customizer_ui.tscn
+# res://prefabs/ui/end_run_gif_capture_ui.tscn
+# res://prefabs/ui/mod_ui.tscn
+# res://scenes/intro.tscn
+# res://prefabs/ui_controls/input_remapping_control.tscn
+# res://prefabs/ui/rescue_victory_ui.tscn
+# res://prefabs/ui/game_start_progress_ui.tscn
+# res://prefabs/ui/toast_ui.tscn
+# res://prefabs/interactable_character_editor.tscn
+# res://prefabs/ui/host_ui.tscn
+# res://prefabs/ui/join_ui.tscn
+#
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Pratfall\n"
+"PO-Revision-Date: 2026-09-16 13:33+0000\n"
+"Last-Translator: Robert <robert@quadhead.games>\n"
+"Language-Team: Chinese (Traditional Han script) <https://"
+"weblate.teamdomdom.de/projects/pratfall/game/zh_Hant/>\n"
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+msgid "Go to Park"
+msgstr "前往公園"
+
+msgid "This will abort the run and you will not get rewards or gold!"
+msgstr "這將終止目前的挑戰，而且無法獲得獎勵或金幣！"
+
+msgid "Back To Main Menu"
+msgstr "返回主選單"
+
+#. TRANSLATORS: Finish Rescue.tres
+msgid "Finish Rescue"
+msgstr "完成救援"
+
+msgid "Finish rescue and go back to the park?"
+msgstr "完成救援並返回公園？"
+
+msgid "Steam In-Game Voice"
+msgstr "Steam遊戲內語音"
+
+msgid "Change settings here:"
+msgstr "在此處變更設定："
+
+msgid "Kick Player \"{0}\"?"
+msgstr "踢出玩家「{0}」？"
+
+msgid ""
+"Return to the main menu?\n"
+"The run will end and all players will be disconnected."
+msgstr ""
+"返回主選單？\n"
+"確定返回後，這趟冒險隨即結束且所有玩家將中斷連線。"
+
+msgid "Lobby not public"
+msgstr "大廳未公開"
+
+msgid "Search Party"
+msgstr "搜索小隊"
+
+msgid "Lobby codes require a public lobby. Make this lobby public?"
+msgstr "大廳需設為公開，才可使用大廳代碼。是否要設為公開？"
+
+msgid "Enter Lobby Code"
+msgstr "輸入大廳代碼"
+
+msgid "[color=red]{0}[/color] triggered [color=green]{1}[/color]"
+msgstr "[color=red]{0}[/color]觸發了[color=green]{1}[/color]"
+
+msgid "Chaos Tricks connection lost or couldn't connect"
+msgstr "Chaos Tricks連線中斷／失敗"
+
+msgid "Unlocked achievement \"{0}\""
+msgstr "已解鎖成就「{0}」"
+
+msgid "Unlocked trophy \"{0}\""
+msgstr "已解鎖獎盃「{0}」"
+
+msgid "Unlocked Creator Code [color=green]{0}[/color]"
+msgstr "已解鎖創作者代碼「[color=green]{0}[/color]」"
+
+msgid "Block Player"
+msgstr "封鎖玩家"
+
+msgid "Do you want to block this player?"
+msgstr "你是否要封鎖這位玩家？"
+
+msgid "Unblock Player"
+msgstr "解除封鎖玩家"
+
+msgid "Do you want to unblock this player?"
+msgstr "你是否要解除封鎖這位玩家？"
+
+msgid "Listening for input"
+msgstr "正在等待輸入"
+
+msgid "Press any key. Press Escape to cancel."
+msgstr "按下任意鍵。按下Esc 鍵以取消。"
+
+msgid "Press any button. Press Menu to cancel."
+msgstr "按下任意按鈕。按下選單按鈕以取消。"
+
+msgid "Press any button. Press the OPTIONS button to cancel."
+msgstr "按下任意按鈕。按下選項按鈕以取消。"
+
+msgid "Duplicates found"
+msgstr "發現重複項目"
+
+msgid "This input is also mapped in the following actions: "
+msgstr "此輸入已經和下列動作綁定： "
+
+msgid "Going to the park"
+msgstr "正在前往公園"
+
+msgid "Generating new cave"
+msgstr "正在產生新洞穴"
+
+msgid "Loading weekly challenge cave"
+msgstr "正在載入每週挑戰洞穴"
+
+msgid "Heading Out. The pup will miss you!"
+msgstr "準備離開。小狗會想念你的！"
+
+msgid "Creating search party"
+msgstr "正在創建搜索小隊"
+
+msgid "Joining search party"
+msgstr "正在加入搜索小隊"
+
+msgid "Compiling shaders"
+msgstr "正在編譯著色器"
+
+#. TRANSLATORS: Pickup.tres
+msgid "Pick Up"
+msgstr "拾取"
+
+msgid "Throw (hold)"
+msgstr "投擲（按住）"
+
+msgid "Use (hold)"
+msgstr "使用（按住）"
+
+msgid "Yourself"
+msgstr "自己"
+
+msgid "Bastet's Yarn of Binding"
+msgstr "巴斯特的縛魂球"
+
+msgid "Goblin"
+msgstr "Goblin"
+
+msgid "Nose Color"
+msgstr "鼻子顏色"
+
+msgid "Shirt Color"
+msgstr "上衣顏色"
+
+msgid "Unlocked by \"{0}\""
+msgstr "透過「{0}」解鎖"
+
+msgid "Preset {0}"
+msgstr "預設組{0}"
+
+msgid "Pulled from Gumball Machine"
+msgstr "來自扭蛋機"
+
+msgid "Unlocked during the Halloween event"
+msgstr "萬聖節活動期間解鎖"
+
+#. TRANSLATORS: UI Reset Category.tres
+msgid "Reset All Settings"
+msgstr "重置所有設定"
+
+msgid "All settings in this category will be restored to their default values."
+msgstr "此類別的所有設定將恢復為預設值。"
+
+msgid "Enabled"
+msgstr "啟用"
+
+msgid "Disabled"
+msgstr "停用"
+
+msgid "Off"
+msgstr "關"
+
+msgid "On"
+msgstr "開"
+
+msgid "Depth Units"
+msgstr "深度單位"
+
+msgid "Feet"
+msgstr "呎"
+
+msgid "Meters"
+msgstr "公尺"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Big"
+msgstr "大"
+
+msgid "Language"
+msgstr "語言"
+
+msgid "LanguageName"
+msgstr "繁體中文"
+
+msgid "Field of View"
+msgstr "視野"
+
+msgid "Screenshake Intensity"
+msgstr "畫面晃動強度"
+
+msgid "Vibration"
+msgstr "震動"
+
+msgid "Name Tag Size"
+msgstr "名牌尺寸"
+
+msgid "Lobby Mode"
+msgstr "大廳模式"
+
+msgid "Crossplay"
+msgstr "跨平台遊玩"
+
+msgid "Invite Only"
+msgstr "僅限邀請"
+
+msgid "Open For Friends"
+msgstr "僅限好友"
+
+msgid "Public"
+msgstr "公開"
+
+msgid "Data Collection"
+msgstr "數據收集"
+
+msgid "Connect"
+msgstr "連線"
+
+msgid "Connecting"
+msgstr "正在連線"
+
+msgid "Disconnect"
+msgstr "中斷連線"
+
+msgid "Speedrun Timer (LiveSplit)"
+msgstr "速通計時（LiveSplit）"
+
+msgid "Blocked Players"
+msgstr "已封鎖的玩家"
+
+msgid "Manage"
+msgstr "管理列表"
+
+msgid "Output Device"
+msgstr "輸出裝置"
+
+msgid "Master Volume"
+msgstr "主音量"
+
+msgid "Music Volume"
+msgstr "音樂音量"
+
+msgid "Environment Volume"
+msgstr "環境音量"
+
+msgid "Voice Volume"
+msgstr "語音音量"
+
+msgid "Effects Volume"
+msgstr "音效音量"
+
+msgid "UI Volume"
+msgstr "介面音量"
+
+msgid "Voice Change Effects"
+msgstr "變聲效果"
+
+#. TRANSLATORS: Open.tres
+#. Open2.tres
+#. Open3.tres
+msgid "Open"
+msgstr "開啟"
+
+#. TRANSLATORS: Input Action
+msgid "Push To Talk"
+msgstr "按鍵發話"
+
+msgid "Push To Mute"
+msgstr "按鍵靜音"
+
+msgid "Voice Chat"
+msgstr "語音聊天"
+
+msgid "Voice Settings"
+msgstr "語音設定"
+
+msgid "Open Steam Voice Settings"
+msgstr "開啟Steam語音設定"
+
+msgid "Window Mode"
+msgstr "視窗模式"
+
+msgid "Fullscreen"
+msgstr "全螢幕"
+
+msgid "Borderless"
+msgstr "無邊框"
+
+msgid "Window"
+msgstr "視窗化"
+
+msgid "VSync"
+msgstr "垂直同步"
+
+msgid "Max FPS"
+msgstr "幀率上限"
+
+msgid "Resolution Scale"
+msgstr "解析度比例"
+
+msgid "UI Scale"
+msgstr "介面比例"
+
+msgid "Brightness"
+msgstr "亮度"
+
+msgid "Antialiasing"
+msgstr "抗鋸齒"
+
+msgid "None"
+msgstr "無"
+
+msgid "Foliage Density"
+msgstr "植被密度"
+
+msgid "Package Lights"
+msgstr "包裹光照效果"
+
+msgid "Low"
+msgstr "低"
+
+msgid "High"
+msgstr "高"
+
+msgid "Very High"
+msgstr "超高"
+
+msgid "Shadow Quality"
+msgstr "陰影品質"
+
+msgid "Ambient Occlusion"
+msgstr "環境光遮蔽"
+
+msgid "Volumetric Fog"
+msgstr "體積霧"
+
+msgid "Player Light Shadows"
+msgstr "玩家的照明影子"
+
+msgid "Own Only"
+msgstr "僅限自己的照明"
+
+msgid "All"
+msgstr "全部適用"
+
+msgid "Mesh Detail"
+msgstr "網格細節"
+
+msgid "Anisotropic Filtering"
+msgstr "非等向性過濾"
+
+msgid "Dynamic Resolution"
+msgstr "動態解析度"
+
+msgid "Mouse Sensitivity"
+msgstr "滑鼠靈敏度"
+
+msgid "Controller Camera Sensitivity"
+msgstr "控制器視角靈敏度"
+
+msgid "Controller Vertical Sensitivity"
+msgstr "控制器垂直靈敏度"
+
+msgctxt "PlayStation"
+msgid "Controller Vertical Sensitivity"
+msgstr "控制器垂直靈敏度"
+
+msgctxt "Nintendo"
+msgid "Controller Vertical Sensitivity"
+msgstr "控制器垂直靈敏度"
+
+msgid "Controller Response Curve"
+msgstr "控制器反應曲線"
+
+msgctxt "PlayStation"
+msgid "Controller Response Curve"
+msgstr "控制器反應曲線"
+
+msgctxt "Nintendo"
+msgid "Controller Response Curve"
+msgstr "控制器反應曲線"
+
+msgid "Linear"
+msgstr "線性"
+
+msgctxt "PlayStation"
+msgid "Linear"
+msgstr "線性"
+
+msgctxt "Nintendo"
+msgid "Linear"
+msgstr "線性"
+
+msgid "Exponential"
+msgstr "指數"
+
+msgctxt "PlayStation"
+msgid "Exponential"
+msgstr "指數"
+
+msgctxt "Nintendo"
+msgid "Exponential"
+msgstr "指數"
+
+msgid "Controller Acceleration"
+msgstr "控制器加速"
+
+msgctxt "PlayStation"
+msgid "Controller Acceleration"
+msgstr "控制器加速"
+
+msgctxt "Nintendo"
+msgid "Controller Acceleration"
+msgstr "控制器加速"
+
+msgid "Stick Deadzone"
+msgstr "搖桿盲區"
+
+msgctxt "PlayStation"
+msgid "Stick Deadzone"
+msgstr "操作桿盲區"
+
+msgctxt "Nintendo"
+msgid "Stick Deadzone"
+msgstr "操控搖桿盲區"
+
+msgid "Touch Camera Sensitivity"
+msgstr "觸控鏡頭靈敏度"
+
+msgid "Joy-Con 2 Mouse Controls"
+msgstr "操作滑鼠 (Joy-Con 2)"
+
+msgid "Joy-Con 2 (R)"
+msgstr "Joy-Con 2 (R)"
+
+msgid "Joy-Con 2 (L)"
+msgstr "Joy-Con 2 (L)"
+
+msgid "Joy-Con 2 Mouse Sensitivity"
+msgstr "滑鼠靈敏度 (Joy-Con 2)"
+
+msgid "Invert X Axis"
+msgstr "反轉X軸"
+
+msgid "Invert Y Axis"
+msgstr "反轉Y軸"
+
+msgid "Auto Open Packages"
+msgstr "自動開啟包裹"
+
+msgid "Custom Layout"
+msgstr "自訂配置"
+
+msgid "Scale"
+msgstr "縮放"
+
+msgid "Opacity"
+msgstr "透明度"
+
+msgid "Visible"
+msgstr "可見性"
+
+msgid "Double Tap Mode"
+msgstr "雙擊模式"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint"
+msgstr "奔跑"
+
+#. TRANSLATORS: Input Action
+msgid "Jump"
+msgstr "跳躍"
+
+#. TRANSLATORS: Input Action
+msgid "Throw Glowstick"
+msgstr "投擲照明棒"
+
+msgid "Dab"
+msgstr "輕拍"
+
+msgid "Cry"
+msgstr "哭泣"
+
+msgid "Dance"
+msgstr "跳舞"
+
+msgid "Rude"
+msgstr "挑釁"
+
+msgid "Party"
+msgstr "歡慶"
+
+msgid "No"
+msgstr "否定"
+
+msgid "Yes"
+msgstr "肯定"
+
+msgid "Greet"
+msgstr "打招呼"
+
+msgid "Sit"
+msgstr "坐下"
+
+#. TRANSLATORS: Megaphone.tres
+msgid "Megaphone"
+msgstr "大聲公"
+
+#. TRANSLATORS: Squeakers.tres
+msgid "Squeakers"
+msgstr "尖聲糖"
+
+#. TRANSLATORS: Deep Dish Pizza.tres
+msgid "Deep Dish Pizza"
+msgstr "低音餅"
+
+#. TRANSLATORS: Standard.tres
+msgid "Standard"
+msgstr "標準"
+
+#. TRANSLATORS: Weekly Challenge.tres
+msgid "Weekly Challenge"
+msgstr "每週挑戰"
+
+msgid "Steam Workshop"
+msgstr "Steam工作坊"
+
+msgid ""
+"[p]Pratfall is a game where you fall, dig, explode and rescue your dog! "
+"Navigate deadly caves solo or with friends in this chaotic co-op adventure. "
+"Team up with friends and watch your step on this journey full of traps, "
+"hazards, and the most deadly force of all: gravity. Will you jump into the "
+"unknown to rescue your dog?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]RESCUE YOUR DOG[\\/b]"
+"[\\/p][p]Wait, why is there even a construction site in this dog park? Your "
+"best friend fell down a hole and needs your help! Grab a helmet, a pickaxe, "
+"and some friends to head after your buddy.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]DON'T FALL (TOO MUCH)[\\/b][\\/p][p]There’s a huge system of caves "
+"down there, and this rescue mission might be tougher than expected! "
+"Luckily, [i]someone[\\/i] ordered a bunch of items that are scattered and "
+"buried all over the place. Find food to recover from injuries, use ziplines "
+"to cross crevasses, or create your own path with your pickaxe, drill, and "
+"magic beans. Don't forget to light the way with flares, it's dark down there!"
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]GO DOWN TOGETHER[\\/b][\\/p][p]Turns out, it's "
+"not only you who is missing their best bud! All the dogs are gone! Watch out "
+"for your friends, catch them if they fall. Too clumsy to catch? Revive them "
+"if they're down. Or don't. Feed them weird stuff, toss them a bomb, and see "
+"what happens.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]FEATURES[\\/b][\\/p]"
+"[list][*][p]Online co-op for up to 4 friends or offline singleplayer (4 "
+"players tested, but more is possible, try it out!)[\\/p][\\/*][*][p]Voice "
+"proximity chat[\\/p][\\/*][*][p]Dogs[\\/p][\\/*][*][p]Every run is different "
+"with 3 procedurally generated biomes[\\/p][\\/*][*][p]Destructible terrain, "
+"interactive items, and explosive chaos[\\/p][\\/*][*][p]Cosmetics[\\/p][\\/*]"
+"[*][p]Full key remapping and gamepad support[\\/p][\\/*][*][p]Fall damage is "
+"included[\\/p][\\/*][*][p]Mistakenly spelled as &quot;Prattfall&quot;[\\/p]"
+"[\\/*][\\/list]"
+msgstr ""
+"[p]為了拯救愛犬，你將一路往下探索、挖掘、引爆炸藥！在《掘地求狗》這款充滿混亂"
+"樂趣的合作冒險遊戲中，你可以獨自挑戰，也能與好友攜手探索致命的洞穴。探險途"
+"中，你可得看清腳下的每一步，因為路上不僅布滿陷阱與危機，還得面對奪命於無形的"
+"重力。你準備好躍入未知的深淵，拯救心愛的狗狗了嗎？[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]拯救"
+"愛犬[\\/b][\\/p][p]等等，為什麼狗狗公園裡會有施工的坑洞？你的愛犬夥伴掉進了洞"
+"裡，急需你出動救援！戴上安全帽、帶上十字鎬（甚至找上三五好友），展開救援行動"
+"吧。[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p][p][b]小心墜落（摔太重後果不堪"
+"設想）[\\/b][\\/p][p]地底下的洞穴繁複無比，救援任務可能比想像中更艱難！幸好，"
+"不知道是誰叫了一堆物資箱，地底四處都有可能找到實用的物品，像是能療傷的食物、"
+"幫助你橫跨溝壑的滑索等。你也能用十字鎬、電鑽和魔豆來設法開路。如果黑暗中看不"
+"清路，別忘了用照明棒照亮路途！[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_02&quot;][\\/img][\\/p][p][\\/p][p][b]攜手合作[\\/b]"
+"[\\/p][p]你朋友的愛犬夥伴也落難了嗎？那就和朋友一起出發，在路上協助彼此吧！你"
+"們可以在有人墜落時接住對方。如果一時疏忽漏接，也能在有人倒下時幫忙復甦。當"
+"然，如果你想搞破壞，餵別人吃下怪東西或朝人扔炸彈，你也可以試試，不過後果自"
+"負。[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]遊戲特色[\\/b][\\/p]"
+"[list][*][p]支援4人線上合作，也可單人離線遊玩。（4人連線已通過測試，人數或許"
+"能更多，不妨試試！）[\\/p][\\/*][*][p]鄰近語音聊天[\\/p][\\/*][*][p]狗狗[\\/"
+"p][\\/*][*][p]共有3種程式生成的自然環境，每趟冒險都獨一無二[\\/p][\\/*][*][p]"
+"不僅地形可破壞，還有可互動的物品，爆破物更是增添混亂樂趣[\\/p][\\/*][*][p]外"
+"觀自訂項目[\\/p][\\/*][*][p]全面支援修改鍵位，全面支援遊戲控制器[\\/p][\\/*]"
+"[*][p]有墜落傷害[\\/p][\\/*][*][p]遊戲有時會誤寫成「絕地求狗」[\\/p][\\/*]"
+"[\\/list]"
+
+msgid ""
+"A co-op game where you fall, dig, and explode your way down a dangerous cave "
+"system to find your lost dog.\\r\\nCatch your friends and watch your step on "
+"this journey full of traps, hazards, and the most deadly force of all: "
+"gravity.\\r\\nWill you jump into the unknown to rescue your dog?"
+msgstr ""
+"在這款合作遊戲中勇闖繁複的洞穴，一路往下、挖掘、引爆炸藥，找回走失的愛犬。"
+"\\r\\n途中充滿陷阱和危險，還要面對奪命於無形的重力。和朋友扶持互助，同時當心"
+"腳下步伐。\\r\\n你願意縱身跳下未知地底，拯救狗狗夥伴嗎？"
+
+msgid ""
+"[p]The [b]Pratfall - Supporter Pack[\\/b] is for those who wish to "
+"[b]support us[\\/b] even more in developing our games and also show it off "
+"to their friends.\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"timeline_1&quot;][\\/img][\\/p][p]It includes:[\\/p][p]- Fan #1 Hat (jiggly)"
+"[\\/p][p]- Fan #1 Shirt[\\/p][p]- Tracker Hat (Players Caught)[\\/p][p]- "
+"Tracker Hat (Deaths)[\\/p][p]- Tracker Hat (Dog Rescues)[\\/p][p]- This Is "
+"Fine Shirt\\r\\n[\\/p][p][\\/p][p]These are purely cosmetic additions.[\\/p]"
+"[p][\\/p][p][b]Thank you very much! &lt;3[\\/b][\\/p]"
+msgstr ""
+"[p]如果你想進一步[b]支持開發團隊[\\/b]，並獲得遊戲內的酷炫物品，歡迎入手[b]"
+"「掘地求狗：支持者組合包」[\\/b]。\\r\\n[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/timeline_1&quot;][\\/img][\\/p][p]內容包含：[\\/"
+"p][p]- 頭號粉絲帽子（搖搖版）[\\/p][p]- 頭號粉絲上衣[\\/p][p]- 計數帽子（接住"
+"玩家人數）[\\/p][p]- 計數帽子（死亡次數）[\\/p][p]- 計數帽子（救狗次數）[\\/"
+"p][p]- 「沒關係」上衣\\r\\n[\\/p][p][\\/p][p]以上物品皆為外觀裝飾，不影響遊戲"
+"平衡。[\\/p][p][\\/p][p][b]非常感謝你的支持！&lt;3[\\/b][\\/p]"
+
+msgid ""
+"The Pratfall - Supporter Pack is for those who wish to support us even more "
+"in developing our games and also show it off to their friends."
+msgstr ""
+"如果你想進一步支持開發團隊，並獲得遊戲內的酷炫物品，歡迎入手「掘地求狗：支持"
+"者組合包」。"
+
+msgid "Preset"
+msgstr "預設組"
+
+#. TRANSLATORS: Custom.tres
+msgid "Custom"
+msgstr "自訂"
+
+#. TRANSLATORS: Default.tres
+msgid "Default"
+msgstr "預設"
+
+#. TRANSLATORS: Moon.tres
+msgid "Moon"
+msgstr "月球"
+
+#. TRANSLATORS: Hardcore.tres
+msgid "Hardcore"
+msgstr "硬核"
+
+#. TRANSLATORS: Peaceful.tres
+msgid "Peaceful"
+msgstr "和平"
+
+msgid "Easy"
+msgstr "簡單"
+
+#. TRANSLATORS: Infinite.tres
+msgid "Infinite"
+msgstr "無限"
+
+#. TRANSLATORS: Survival.tres
+msgid "Survival"
+msgstr "生存"
+
+#. TRANSLATORS: Wild West.tres
+msgid "Wild West"
+msgstr "荒野西部"
+
+#. TRANSLATORS: Volcano.tres
+msgid "Volcano"
+msgstr "火山"
+
+#. TRANSLATORS: Bouncy Castle.tres
+msgid "Bouncy Castle"
+msgstr "彈跳城堡"
+
+msgid "Summit"
+msgstr "山峰"
+
+#. TRANSLATORS: General.tres
+msgid "General"
+msgstr "一般"
+
+#. TRANSLATORS: Player.tres
+msgid "Player"
+msgstr "玩家"
+
+#. TRANSLATORS: Items.tres
+msgid "Items"
+msgstr "物品"
+
+#. TRANSLATORS: Enemies.tres
+msgid "Enemies"
+msgstr "敵人"
+
+#. TRANSLATORS: Cave.tres
+msgid "Cave"
+msgstr "洞穴"
+
+msgid "Cave Generation"
+msgstr "洞穴生成"
+
+msgid "All Biomes"
+msgstr "所有自然環境"
+
+msgid "Dirt Biome"
+msgstr "沙地"
+
+msgid "Ice Biome"
+msgstr "極地"
+
+msgid "Lava Biome"
+msgstr "熔岩"
+
+msgid "Biome Length"
+msgstr "自然環境深度"
+
+msgid "Very Short"
+msgstr "極短"
+
+msgid "Short"
+msgstr "短"
+
+msgid "Long"
+msgstr "長"
+
+msgid "Very Long"
+msgstr "極長"
+
+msgid "Fixed Seed"
+msgstr "固定種子碼"
+
+msgid "Seed"
+msgstr "種子碼"
+
+msgid "Inverted"
+msgstr "反轉"
+
+msgid "Reverse"
+msgstr "逆向"
+
+msgid "Bottom-Up"
+msgstr "倒置"
+
+msgid "Hydrant Retries"
+msgstr "消防栓檢查點重來次數"
+
+msgid "Disable Direct Revive"
+msgstr "停用直接復甦"
+
+msgid "Disable Hydrant Revive/Checkpoint"
+msgstr "停用消防栓復甦／檢查點"
+
+msgid "Explosion Radius"
+msgstr "爆炸範圍"
+
+msgid "Explosion Damage"
+msgstr "爆炸傷害"
+
+msgid "Low Gravity"
+msgstr "低重力"
+
+msgid "Fall Damage"
+msgstr "墜落傷害"
+
+msgid "Fall Ragdoll"
+msgstr "墜落布娃娃效果"
+
+msgid "Health Drain"
+msgstr "生命值消耗"
+
+msgid "Disable Ragdoll When Hit by Items"
+msgstr "被物品擊中時停用布娃娃效果"
+
+msgid "Disable Jump"
+msgstr "停用跳躍"
+
+msgid "Disable Glowsticks"
+msgstr "停用照明棒"
+
+msgid "Disable Pickaxe"
+msgstr "停用十字鎬"
+
+msgid "High Speed Pickaxe"
+msgstr "高速十字鎬"
+
+msgid "Pickaxe Strength"
+msgstr "十字鎬強度"
+
+msgid "Package Amount"
+msgstr "包裹數量"
+
+msgid "Snack Box Amount"
+msgstr "零食盒數量"
+
+msgid "Silly Beans Pack Amount"
+msgstr "袋裝笨笨豆數量"
+
+msgid "Revive/Checkpoint Idol Amount"
+msgstr "復甦／檢查點雕像數量"
+
+msgid "Infinite Ammo"
+msgstr "無限彈藥"
+
+msgid "Active Items"
+msgstr "可用物品"
+
+msgid "Disable All"
+msgstr "停用全部"
+
+msgid "Enable All"
+msgstr "啟用全部"
+
+msgid "Active Food"
+msgstr "可用食物"
+
+msgid "Enemy Amount"
+msgstr "敵人數量"
+
+msgid "Worm"
+msgstr "蠕蟲"
+
+msgid "Bonk Bat"
+msgstr "咚咚蝠"
+
+msgid "Boom Bat"
+msgstr "爆爆蝠"
+
+msgid "Bite Bat"
+msgstr "咬咬蝠"
+
+msgid "Swap Materials"
+msgstr "替換材料"
+
+#. TRANSLATORS: Dirt.tres
+msgid "Dirt"
+msgstr "沙土"
+
+#. TRANSLATORS: Concrete.tres
+msgid "Concrete"
+msgstr "水泥"
+
+#. TRANSLATORS: Hard Rock.tres
+msgid "Hard Rock"
+msgstr "硬石"
+
+#. TRANSLATORS: Ice.tres
+msgid "Ice"
+msgstr "冰"
+
+#. TRANSLATORS: Snow.tres
+msgid "Snow"
+msgstr "雪"
+
+#. TRANSLATORS: Hard Ice.tres
+msgid "Hard Ice"
+msgstr "硬冰"
+
+#. TRANSLATORS: Lava.tres
+msgid "Lava"
+msgstr "熔岩"
+
+#. TRANSLATORS: Obsidian.tres
+msgid "Obsidian"
+msgstr "黑曜石"
+
+#. TRANSLATORS: Crust.tres
+msgid "Crust"
+msgstr "結晶殼"
+
+#. TRANSLATORS: Ash Crust.tres
+msgid "Ash Crust"
+msgstr "焦灰結晶殼"
+
+#. TRANSLATORS: Vine.tres
+msgid "Vine"
+msgstr "藤蔓"
+
+#. TRANSLATORS: Foam.tres
+msgid "Foam"
+msgstr "泡棉"
+
+#. TRANSLATORS: Cheese.tres
+msgid "Cheese"
+msgstr "乳酪"
+
+#. TRANSLATORS: Pop.tres
+msgid "Pop"
+msgstr "易爆礦"
+
+#. TRANSLATORS: Cloud.tres
+msgid "Cloud"
+msgstr "雲"
+
+#. TRANSLATORS: Carpet.tres
+msgid "Carpet"
+msgstr "軟毯"
+
+msgid "Active Hazards"
+msgstr "啟用的危害"
+
+#. TRANSLATORS: Bonk Shroom.tres
+msgid "Bonk Shroom"
+msgstr "咚咚菇"
+
+#. TRANSLATORS: Mine Trap.tres
+msgid "Mine Trap"
+msgstr "採礦陷阱"
+
+#. TRANSLATORS: Drill Trap.tres
+msgid "Drill Trap"
+msgstr "鑽地陷阱"
+
+#. TRANSLATORS: Lava Bubble.tres
+msgid "Lava Bubble"
+msgstr "熔岩泡泡"
+
+msgid "Active Plants"
+msgstr "啟用的植物"
+
+#. TRANSLATORS: Cucumber.tres
+msgid "Cucumber"
+msgstr "小黃瓜"
+
+#. TRANSLATORS: Wild Mint.tres
+msgid "Wild Mint"
+msgstr "野生薄荷"
+
+#. TRANSLATORS: Splash Berry.tres
+msgid "Splash Berry"
+msgstr "爆汁莓果"
+
+msgid "Clod Chance"
+msgstr "資源掉落機率"
+
+msgid "Customize"
+msgstr "自訂"
+
+msgid "View"
+msgstr "檢視"
+
+msgid "Only the host can customize"
+msgstr "只有主辦者能自訂"
+
+msgid ""
+"Play how you like.\n"
+"Achievements are disabled."
+msgstr ""
+"自由遊玩，不受限制。\n"
+"停用成就系統。"
+
+msgid ""
+"Play how you like.\n"
+"Trophies are disabled."
+msgstr ""
+"自由遊玩，不受限制。\n"
+"停用獎盃系統。"
+
+msgid "Trophies"
+msgstr "獎盃"
+
+msgid "Quality Preset"
+msgstr "品質預設"
+
+msgid "Auto-detect"
+msgstr "自動偵測"
+
+msgid "Uncapped Framerate"
+msgstr "幀率無上限"
+
+msgid "Performance Overlay"
+msgstr "效能疊層"
+
+msgid "Detailed"
+msgstr "詳細"
+
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "遊戲已結束。主辦者已離開遊戲，或與主辦者的連線已中斷。"
+
+msgctxt "PlayStation"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "遊戲已結束。主辦者已離開遊戲，或與主辦者的連線已中斷。"
+
+msgctxt "Nintendo"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr "遊戲已結束。主辦者已離開遊戲，或與主辦者的連線已中斷。"
+
+msgid "You have been removed from the session by the host."
+msgstr "主辦者已將你從遊戲中移除。"
+
+msgctxt "PlayStation"
+msgid "You have been removed from the session by the host."
+msgstr "主辦者已將你從遊戲中移除。"
+
+msgctxt "Nintendo"
+msgid "You have been removed from the session by the host."
+msgstr "主辦者已將你從遊戲中移除。"
+
+msgid "Top Dog"
+msgstr "我的寶貝狗"
+
+msgid "Your dog is your everything."
+msgstr "視狗如命。"
+
+msgid "Show Timer"
+msgstr "顯示計時"
+
+msgid "Remove all ragdolling"
+msgstr "移除所有布娃娃效果"
+
+msgid "Disable camera movement on ragdoll"
+msgstr "停用布娃娃玩家的視角移動"
+
+msgid "Permanent Freeze Pop Effect"
+msgstr "極凍棒永久效果"
+
+msgid "Swap Material Around Player"
+msgstr "替換玩家周圍的材料"
+
+msgid "Starting Health"
+msgstr "起始生命值"
+
+msgid "Disable Damage From Lava"
+msgstr "停用熔岩傷害"
+
+msgid "Disable Damage From Enemies"
+msgstr "停用敵方傷害"
+
+msgid "Disable All Damage"
+msgstr "停用所有傷害"
+
+msgid "Player Light Intensity"
+msgstr "玩家光照強度"
+
+msgid "Double Jump"
+msgstr "二段跳"
+
+msgid "Pickaxe Range"
+msgstr "十字鎬範圍"
+
+msgid "Glowstick Light Intensity"
+msgstr "照明棒光照強度"
+
+msgid "Disable Ragdoll On Fall"
+msgstr "墜落時停用布娃娃效果"
+
+msgid "Disable Ragdoll On Item Hit"
+msgstr "被物品擊中時停用布娃娃效果"
+
+msgid "Disable Ragdoll On Explosion"
+msgstr "爆炸時停用布娃娃效果"
+
+msgid "Disable All Ragdoll"
+msgstr "停用所有布娃娃效果"
+
+msgid "Music"
+msgstr "音樂"
+
+msgid "Room Code"
+msgstr "房間代碼"
+
+msgid "Moderate"
+msgstr "中等"
+
+msgid "Strict"
+msgstr "嚴格"
+
+msgid "Max Players"
+msgstr "玩家上限"
+
+msgid "Show Room Code"
+msgstr "顯示房間代碼"
+
+msgid "Lobby is full"
+msgstr "大廳已滿"
+
+msgid "Server unreachable"
+msgstr "無法連線至伺服器"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "A player wants to join the game."
+msgstr "一位玩家想加入遊戲。"
+
+#. TRANSLATORS: Accept.tres
+msgid "Accept"
+msgstr "接受"
+
+msgid "Decline"
+msgstr "拒絕"
+
+msgid "Accept join"
+msgstr "接受加入"
+
+msgid "This will reload the cave at the last hydrant."
+msgstr "洞穴將重新載入至最近的消防栓檢查點。"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Singleplayer Bonus"
+msgstr "單人加成"
+
+msgid "- Fan #1 Pickaxe"
+msgstr "- 頭號粉絲十字鎬"
+
+msgid "Only the host can start the game"
+msgstr "只有主辦者能開始遊戲"
+
+msgid ""
+"Input a country code to change the flag\n"
+"(e.g. USA = US, Brazil = BR, Germany = DE)"
+msgstr ""
+"輸入國家／地區代碼來變更旗幟\n"
+"（例如美國=US，巴西=BR，德國=DE）"
+
+msgid "Play only with Steam players"
+msgstr "僅和Steam玩家一起遊戲"
+
+msgid "Play with players on Steam and other platforms"
+msgstr "和Steam及其他平台的玩家一起遊戲"
+
+msgid "Walking their dog"
+msgstr "遛狗中"
+
+msgid "In menu"
+msgstr "選單中"
+
+msgid "Rescuing their dog"
+msgstr "救狗中"
+
+msgid "Rescuing their dog depth: %depth%"
+msgstr "救援深度：%depth%"
+
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "《掘地求狗》需使用麥克風，供你與其他玩家進行語音聊天。"
+
+msgctxt "PlayStation"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "《掘地求狗》需使用麥克風，供你與其他玩家進行語音聊天。"
+
+msgctxt "Nintendo"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr "《掘地求狗》需使用麥克風，供你與其他玩家進行語音聊天。"
+
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr "麥克風存取權限遭拒。你可以在裝置設定中允許權限以使用語音聊天。"
+
+msgctxt "PlayStation"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr "麥克風存取權限遭拒。你可以在裝置設定中允許權限以使用語音聊天。"
+
+msgctxt "Nintendo"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr "麥克風存取權限遭拒。你可以在裝置設定中允許權限以使用語音聊天。"
+
+msgid "Sign in to {0} to see the leaderboard."
+msgstr "登入{0}查看排行榜。"
+
+msgid "Sign in"
+msgstr "登入"
+
+msgid ""
+"Couldn't sign in to {0}. Achievements and the leaderboard are unavailable."
+msgstr "無法登入{0}。未能查看成就和排行榜。"
+
+msgid "Your progress was restored from the cloud."
+msgstr "已透過雲端還原你的進度。"
+
+msgctxt "PlayStation"
+msgid "Your progress was restored from the cloud."
+msgstr "已透過雲端還原你的進度。"
+
+msgctxt "Nintendo"
+msgid "Your progress was restored from the cloud."
+msgstr "已透過雲端還原你的進度。"
+
+msgid "Buy"
+msgstr "購買"
+
+msgctxt "PlayStation"
+msgid "Buy"
+msgstr "購買"
+
+msgctxt "Nintendo"
+msgid "Buy"
+msgstr "購買"
+
+msgid "Restore Purchases"
+msgstr "恢復購買項目"
+
+msgctxt "PlayStation"
+msgid "Restore Purchases"
+msgstr "恢復購買項目"
+
+msgctxt "Nintendo"
+msgid "Restore Purchases"
+msgstr "恢復購買項目"
+
+msgid "Purchase failed. Please try again."
+msgstr "購買失敗，請再試一次。"
+
+msgctxt "PlayStation"
+msgid "Purchase failed. Please try again."
+msgstr "購買失敗，請再試一次。"
+
+msgctxt "Nintendo"
+msgid "Purchase failed. Please try again."
+msgstr "購買失敗，請再試一次。"
+
+msgid "Purchase pending"
+msgstr "購買處理中"
+
+msgctxt "PlayStation"
+msgid "Purchase pending"
+msgstr "購買處理中"
+
+msgctxt "Nintendo"
+msgid "Purchase pending"
+msgstr "購買處理中"
+
+msgid "Thank you for your support!"
+msgstr "感謝你的支持！"
+
+msgid "Touch Controls"
+msgstr "觸控控制項"
+
+msgctxt "PlayStation"
+msgid "Touch Controls"
+msgstr "觸控控制項"
+
+msgctxt "Nintendo"
+msgid "Touch Controls"
+msgstr "觸控控制項"
+
+msgid "Button Size"
+msgstr "按鈕尺寸"
+
+msgctxt "PlayStation"
+msgid "Button Size"
+msgstr "按鈕尺寸"
+
+msgctxt "Nintendo"
+msgid "Button Size"
+msgstr "按鈕尺寸"
+
+msgid "Button Opacity"
+msgstr "按鈕透明度"
+
+msgctxt "PlayStation"
+msgid "Button Opacity"
+msgstr "按鈕透明度"
+
+msgctxt "Nintendo"
+msgid "Button Opacity"
+msgstr "按鈕透明度"
+
+msgid "Edit Layout"
+msgstr "編輯配置"
+
+msgid "Reset Layout"
+msgstr "重設配置"
+
+msgid "Pickaxe"
+msgstr "十字鎬"
+
+msgid "Pause"
+msgstr "暫停"
+
+#. TRANSLATORS: Flare2.tres
+msgid "Flare"
+msgstr "信號棒"
+
+#. TRANSLATORS: Input Action
+msgid "Interact"
+msgstr "互動"
+
+#. TRANSLATORS: Use.tres
+msgid "Use"
+msgstr "使用"
+
+#. TRANSLATORS: Input Action
+msgid "Emote"
+msgstr "表情動作"
+
+msgid "Next Item"
+msgstr "下個物品"
+
+msgid "Hide Button"
+msgstr "隱藏按鈕"
+
+msgctxt "PlayStation"
+msgid "Hide Button"
+msgstr "隱藏按鈕"
+
+msgctxt "Nintendo"
+msgid "Hide Button"
+msgstr "隱藏按鈕"
+
+msgid "Discard Changes?"
+msgstr "捨棄變更？"
+
+msgid "Your changes to the layout will be lost."
+msgstr "你的配置變更將會遺失。"
+
+msgid "Higher settings can make your device warm and drain the battery faster."
+msgstr "較高的設定可能會導致裝置發熱，並加快耗電速度。"
+
+msgid "Network Error"
+msgstr "網路錯誤"
+
+msgid "Failed to create lobby"
+msgstr "創建大廳失敗"
+
+msgid "Failed to find lobby"
+msgstr "找不到大廳"
+
+msgid "Failed to join lobby"
+msgstr "加入大廳失敗"
+
+msgid "Connection failed"
+msgstr "連線失敗"
+
+msgid ""
+"You don't have permission to communicate with other players. This may be "
+"restricted by your account or family settings."
+msgstr "你沒有與其他玩家通訊的權限。這可能是受你的帳號或家庭設定所限制。"
+
+msgid "Game version mismatch"
+msgstr "遊戲版本不符"
+
+msgid "Game version mismatch. Please restart Steam and update the game."
+msgstr "遊戲版本不符。請重新啟動Steam並更新遊戲。"
+
+msgid "Game already in progress"
+msgstr "遊戲正在進行中"
+
+msgid ""
+"Your connection to the lobby was lost. This can happen due to temporary "
+"network issues."
+msgstr "你與大廳的連線已中斷。這可能是暫時性的網路問題所導致。"
+
+msgid "Voice Chat Enabled"
+msgstr "啟用語音聊天"
+
+msgid "Noise Reduction"
+msgstr "雜訊抑制"
+
+msgid "Always Use Relay Server"
+msgstr "一律使用中繼伺服器"
+
+msgid "OK"
+msgstr "好"
+
+msgid "CANCEL"
+msgstr "取消"
+
+msgid "YES"
+msgstr "是"
+
+msgid "NO"
+msgstr "否"
+
+msgid "ACCEPT"
+msgstr "接受"
+
+msgid "CONFIRM"
+msgstr "確定"
+
+msgid "DECLINE"
+msgstr "拒絕"
+
+msgid "Quit"
+msgstr "退出"
+
+msgid "Do you really want to quit the game?"
+msgstr "是否確定要退出遊戲？"
+
+msgid ""
+"We collect anonymous gameplay data and crash reports.\n"
+"\n"
+"Analytics help us improve gameplay.\n"
+"Crash reports help us fix technical issues.\n"
+"\n"
+"All data is processed on our own servers.\n"
+"No personal data is collected or shared.\n"
+"\n"
+"You can change this setting at any time."
+msgstr ""
+"我們會收集匿名的遊戲數據與錯誤報告。\n"
+"\n"
+"數據分析能協助我們改善遊戲體驗。\n"
+"錯誤報告有助於修正技術問題。\n"
+"\n"
+"所有數據皆在我們自有的伺服器上進行處理。\n"
+"我們絕不收集或分享任何個人資訊。\n"
+"\n"
+"你隨時可以變更此設定。"
+
+#. TRANSLATORS: Air Horn.tres
+msgid "Air Horn"
+msgstr "汽笛"
+
+#. TRANSLATORS: American Football.tres
+msgid "American Football"
+msgstr "美式足球"
+
+#. TRANSLATORS: Arch Bean.tres
+msgid "Arch Bean"
+msgstr "拱橋魔豆"
+
+#. TRANSLATORS: Audio.tres
+msgid "Audio"
+msgstr "音訊"
+
+#. TRANSLATORS: Ball.tres
+msgid "Ball"
+msgstr "球"
+
+#. TRANSLATORS: Basketball.tres
+msgid "Basketball"
+msgstr "籃球"
+
+#. TRANSLATORS: Beach Ball.tres
+msgid "Beach Ball"
+msgstr "海灘球"
+
+#. TRANSLATORS: Beam Blaster.tres
+msgid "Beam Blaster"
+msgstr "雷射槍"
+
+#. TRANSLATORS: Blow Bubble Once.tres
+msgid "Blow Bubble (Hold)"
+msgstr "吹泡泡（按住）"
+
+#. TRANSLATORS: Bomb.tres
+msgid "Bomb"
+msgstr "炸彈"
+
+#. TRANSLATORS: Boom Stick.tres
+msgid "Boom Stick"
+msgstr "爆炸吸盤"
+
+#. TRANSLATORS: Bouncy Ball.tres
+msgid "Bouncy Ball"
+msgstr "彈力球"
+
+#. TRANSLATORS: Cabbage.tres
+msgid "Cabbage"
+msgstr "高麗菜"
+
+#. TRANSLATORS: Camera.tres
+msgid "Camera"
+msgstr "相機"
+
+#. TRANSLATORS: Canned Tuna.tres
+msgid "Canned Tuna"
+msgstr "鮪魚罐頭"
+
+#. TRANSLATORS: Capsule.tres
+msgid "Capsule"
+msgstr "扭蛋"
+
+#. TRANSLATORS: Catch Player.tres
+msgid "Catch Player"
+msgstr "接住玩家"
+
+#. TRANSLATORS: Character Editor.tres
+msgid "Character Editor"
+msgstr "角色編輯器"
+
+#. TRANSLATORS: Checkpoint.tres
+msgid "Checkpoint"
+msgstr "檢查點"
+
+#. TRANSLATORS: Cheese Piece.tres
+msgid "Cheese Piece"
+msgstr "乳酪"
+
+#. TRANSLATORS: Clod.tres
+msgid "Clod"
+msgstr "黏土"
+
+#. TRANSLATORS: Cloud Bit.tres
+msgid "Cloud Bit"
+msgstr "碎雲"
+
+#. TRANSLATORS: Cloud Bomb.tres
+msgid "Cloud Bomb"
+msgstr "雲炸彈"
+
+#. TRANSLATORS: Cluster Bomb.tres
+msgid "Cluster Bomb"
+msgstr "三連彈"
+
+#. TRANSLATORS: Color Balloon.tres
+msgid "Color Balloon"
+msgstr "彩色氣球"
+
+#. TRANSLATORS: Coming Soon.tres
+msgid "Coming Soon"
+msgstr "即將推出"
+
+#. TRANSLATORS: Continous Bomb.tres
+msgid "Pop Frog"
+msgstr "跳蛙鞭炮"
+
+#. TRANSLATORS: Controls.tres
+msgid "Controls"
+msgstr "控制項"
+
+#. TRANSLATORS: Crown.tres
+msgid "Crown"
+msgstr "王冠"
+
+#. TRANSLATORS: Custom Mode (Locked).tres
+msgid "Custom Mode (Locked)"
+msgstr "自訂模式（未解鎖）"
+
+#. TRANSLATORS: Custom Mode.tres
+msgid "Custom Mode"
+msgstr "自訂模式"
+
+#. TRANSLATORS: Dingus.tres
+msgid "Dingus"
+msgstr "魔法菇"
+
+#. TRANSLATORS: Dinosaur.tres
+msgid "Dinosaur"
+msgstr "恐龍"
+
+#. TRANSLATORS: Drill Launcher.tres
+#. Drill Launcher2.tres
+msgid "Drill Launcher"
+msgstr "電鑽發射器"
+
+#. TRANSLATORS: Drill.tres
+msgid "Drill"
+msgstr "電鑽"
+
+#. TRANSLATORS: Eat (hold).tres
+#. Eat (Hold)2.tres
+msgid "Eat (hold)"
+msgstr "食用（按住）"
+
+#. TRANSLATORS: Extractor.tres
+msgid "Extractor"
+msgstr "採集器"
+
+#. TRANSLATORS: Feed.tres
+msgid "Feed"
+msgstr "餵食"
+
+#. TRANSLATORS: Finish Dirt Cave To Unlock.tres
+msgid "Finish Dirt Cave To Unlock"
+msgstr "完成沙地洞穴以解鎖"
+
+#. TRANSLATORS: Finish Ice Cave To Unlock.tres
+msgid "Finish Ice Cave To Unlock"
+msgstr "完成極地洞穴以解鎖"
+
+#. TRANSLATORS: Fireworks.tres
+msgid "Fireworks"
+msgstr "煙火"
+
+#. TRANSLATORS: Flag.tres
+msgid "Flag"
+msgstr "旗幟"
+
+#. TRANSLATORS: Flare Gun.tres
+msgid "Flare Gun"
+msgstr "信號槍"
+
+#. TRANSLATORS: Flare.tres
+msgid "Glowstick"
+msgstr "照明棒"
+
+#. TRANSLATORS: Flashlight.tres
+msgid "Flashlight"
+msgstr "手電筒"
+
+#. TRANSLATORS: Foam Berry.tres
+msgid "Foam Jar"
+msgstr "泡棉罐"
+
+#. TRANSLATORS: Foam Cannon.tres
+msgid "Foam Cannon"
+msgstr "泡棉大砲"
+
+#. TRANSLATORS: Football.tres
+msgid "Football"
+msgstr "足球"
+
+#. TRANSLATORS: Freeze Pop.tres
+msgid "Freeze Pop"
+msgstr "極凍棒"
+
+#. TRANSLATORS: Friends.tres
+msgid "Friends"
+msgstr "好友"
+
+#. TRANSLATORS: Frisbee.tres
+msgid "Frisbee"
+msgstr "飛盤"
+
+#. TRANSLATORS: Game.tres
+msgid "Game"
+msgstr "遊戲"
+
+#. TRANSLATORS: Get Rewards.tres
+msgid "Get Rewards"
+msgstr "取得獎勵"
+
+#. TRANSLATORS: Gold Bean.tres
+msgid "Gold Bean"
+msgstr "金魔豆"
+
+#. TRANSLATORS: Gold Rock.tres
+msgid "Gold Rock"
+msgstr "金礦岩"
+
+#. TRANSLATORS: Gold.tres
+msgid "Gold"
+msgstr "金幣"
+
+#. TRANSLATORS: Gomb.tres
+msgid "Beach Bomb"
+msgstr "海灘球炸彈"
+
+#. TRANSLATORS: Grape Juice.tres
+msgid "Grape Juice"
+msgstr "葡萄汁"
+
+#. TRANSLATORS: Graphics.tres
+msgid "Graphics"
+msgstr "圖像"
+
+#. TRANSLATORS: Grapple Hook.tres
+msgid "Grapple Hook"
+msgstr "抓鉤"
+
+#. TRANSLATORS: Grenade.tres
+msgid "Grenade"
+msgstr "手榴彈"
+
+#. TRANSLATORS: Gumball Machine (Locked).tres
+msgid "Gumball Machine (Locked)"
+msgstr "扭蛋機（未解鎖）"
+
+#. TRANSLATORS: Gumball Machine.tres
+msgid "Gumball Machine"
+msgstr "扭蛋機"
+
+#. TRANSLATORS: Gumball.tres
+msgid "Gumball"
+msgstr "扭蛋"
+
+#. TRANSLATORS: Ham.tres
+msgid "Ham"
+msgstr "火腿"
+
+#. TRANSLATORS: Hydrant.tres
+msgid "Hydrant"
+msgstr "消防栓"
+
+#. TRANSLATORS: Idol of the Ninth.tres
+msgid "Idol of the Ninth"
+msgstr "九命怪貓雕像"
+
+#. TRANSLATORS: Ignite.tres
+msgid "Ignite"
+msgstr "點燃"
+
+#. TRANSLATORS: Insert Coins (100).tres
+msgid "Insert Coins (100)"
+msgstr "放入硬幣（100）"
+
+#. TRANSLATORS: Insert Coins (300).tres
+msgid "Insert Coins (300)"
+msgstr "放入硬幣（300）"
+
+#. TRANSLATORS: Insert Coins (500).tres
+msgid "Insert Coins (500)"
+msgstr "放入硬幣（500）"
+
+#. TRANSLATORS: Invite Friends.tres
+msgid "Invite Friends"
+msgstr "邀請好友"
+
+#. TRANSLATORS: Lantern.tres
+msgid "Lantern"
+msgstr "提燈"
+
+#. TRANSLATORS: Launch.tres
+msgid "Launch"
+msgstr "發射"
+
+#. TRANSLATORS: loc_interactable_dog_park_hole.tres
+msgid "Hole"
+msgstr "坑洞"
+
+#. TRANSLATORS: loc_reset.tres
+msgid "Reset Selected Setting"
+msgstr "重置所選設定"
+
+#. TRANSLATORS: Long Range Warp.tres
+msgid "Long Range Warp"
+msgstr "遠程傳送"
+
+#. TRANSLATORS: Milk.tres
+msgid "Milk"
+msgstr "牛奶"
+
+#. TRANSLATORS: Nail Gun.tres
+msgid "Nail Gun"
+msgstr "釘槍"
+
+#. TRANSLATORS: new_resource.tres
+msgid "Skip"
+msgstr "略過"
+
+#. TRANSLATORS: Next.tres
+msgid "Next"
+msgstr "下一頁"
+
+#. TRANSLATORS: Normal Description.tres
+msgid ""
+"{dot} [b]Basic[/b]\n"
+"The normal Pratfall experience"
+msgstr ""
+"{dot} [b]基本[/b]\n"
+"以一般難度體驗遊戲"
+
+#. TRANSLATORS: Normal.tres
+msgid "Normal"
+msgstr "一般"
+
+#. TRANSLATORS: Package (Rare).tres
+msgid "Package (Rare)"
+msgstr "包裹（稀有）"
+
+#. TRANSLATORS: Package.tres
+msgid "Package"
+msgstr "包裹"
+
+#. TRANSLATORS: Peaceful Description.tres
+msgid ""
+"{dot} [b]Carefree[/b]\n"
+"Worm does not appear\n"
+"Bats do not appear\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]玩起來逍遙自在[/b]\n"
+"不會出現蠕蟲\n"
+"不會出現蝙蝠\n"
+"\n"
+"{dot} [b]金幣削減50%[/b]"
+
+#. TRANSLATORS: Peaceful Mode Penalty.tres
+msgid "Peaceful Mode Penalty"
+msgstr "和平模式的金幣削減"
+
+#. TRANSLATORS: Pet.tres
+msgid "Pet"
+msgstr "寵物"
+
+#. TRANSLATORS: Pickup Cucumber.tres
+msgid "Pickup Cucumber"
+msgstr "拾取小黃瓜"
+
+#. TRANSLATORS: Pickup Wild Mint.tres
+msgid "Pickup Wild Mint"
+msgstr "拾取野生薄荷"
+
+#. TRANSLATORS: Plunger.tres
+msgid "Plunger"
+msgstr "吸盤"
+
+#. TRANSLATORS: Pocket Bubble.tres
+msgid "Pocket Bubble"
+msgstr "口袋泡泡"
+
+#. TRANSLATORS: Points Counter.tres
+msgid "Points Counter"
+msgstr "計分板"
+
+#. TRANSLATORS: Poop Bag.tres
+msgid "Poop Bag"
+msgstr "拾便袋"
+
+#. TRANSLATORS: Pop Rock.tres
+msgid "Pop Rock"
+msgstr "易爆岩"
+
+#. TRANSLATORS: Previous Week.tres
+msgid "Previous Week"
+msgstr "前一週"
+
+#. TRANSLATORS: Previous.tres
+msgid "Previous"
+msgstr "上一頁"
+
+#. TRANSLATORS: Puppy Description.tres
+msgid ""
+"{dot} [b]Pampered[/b]\n"
+"Worm attacks less often\n"
+"Bats appear less often\n"
+"Explosion damage is 25% lower\n"
+"Retry run 3 times from last hydrant\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]玩起來相對輕鬆[/b]\n"
+"蠕蟲較少攻擊\n"
+"蝙蝠較少出現\n"
+"爆炸傷害減少25%\n"
+"可從最近的消防栓檢查點重來3次\n"
+"\n"
+"{dot} [b]金幣削減50%[/b]"
+
+#. TRANSLATORS: Puppy Mode Penalty.tres
+msgid "Puppy Mode Penalty"
+msgstr "初心模式的金幣削減"
+
+#. TRANSLATORS: Puppy.tres
+msgid "Puppy"
+msgstr "初心"
+
+#. TRANSLATORS: Rescue 1 Description.tres
+msgid ""
+"{dot} [b]Hungry[/b]\n"
+"Health is draining constantly\n"
+"Increased amount of snack boxes"
+msgstr ""
+"{dot} [b]飢腸轆轆[/b]\n"
+"生命值持續消耗\n"
+"零食盒數量增加"
+
+#. TRANSLATORS: Rescue 1.tres
+msgid "Rescue 1"
+msgstr "救援1"
+
+#. TRANSLATORS: Rescue 2 Description.tres
+msgid ""
+"{dot} [b]Fragile[/b]\n"
+"Fall damage is 50% higher"
+msgstr ""
+"{dot} [b]脆弱易受傷[/b]\n"
+"墜落傷害提高50%"
+
+#. TRANSLATORS: Rescue 2.tres
+msgid "Rescue 2"
+msgstr "救援2"
+
+#. TRANSLATORS: Rescue 3 Description.tres
+msgid ""
+"{dot} [b]Abysmal[/b]\n"
+"Cave is 50% deeper"
+msgstr ""
+"{dot} [b]無底深淵[/b]\n"
+"洞穴深度增加50%"
+
+#. TRANSLATORS: Rescue 3.tres
+msgid "Rescue 3"
+msgstr "救援3"
+
+#. TRANSLATORS: Rescue 4 Description.tres
+msgid ""
+"{dot} [b]Obsessed[/b]\n"
+"Worm attacks more often"
+msgstr ""
+"{dot} [b]偏執蠕蟲[/b]\n"
+"蠕蟲攻擊得更頻繁"
+
+#. TRANSLATORS: Rescue 4.tres
+msgid "Rescue 4"
+msgstr "救援4"
+
+#. TRANSLATORS: Rescue 5 Description.tres
+msgid ""
+"{dot} [b]Stoked[/b]\n"
+"Concrete is Lava\n"
+"Hard Ice is Lava\n"
+"Ash Crust is Lava"
+msgstr ""
+"{dot} [b]炙烈如火[/b]\n"
+"水泥變成熔岩\n"
+"硬冰變成熔岩\n"
+"焦灰結晶殼變成熔岩"
+
+#. TRANSLATORS: Rescue 5.tres
+msgid "Rescue 5"
+msgstr "救援5"
+
+#. TRANSLATORS: Rescue 6 Description.tres
+msgid ""
+"{dot} [b]Hardened[/b]\n"
+"Foam is Concrete"
+msgstr ""
+"{dot} [b]堅硬無比[/b]\n"
+"泡棉變成水泥"
+
+#. TRANSLATORS: Rescue 6.tres
+msgid "Rescue 6"
+msgstr "救援6"
+
+#. TRANSLATORS: Rescue 7 Description.tres
+msgid ""
+"{dot} [b]Relentless[/b]\n"
+"No revive idols or direct revives"
+msgstr ""
+"{dot} [b]殘酷無情[/b]\n"
+"沒有復甦雕像，且停用直接復甦"
+
+#. TRANSLATORS: Rescue 7.tres
+msgid "Rescue 7"
+msgstr "救援7"
+
+#. TRANSLATORS: Rescue Mode (Locked).tres
+msgid "Rescue Mode (Locked)"
+msgstr "救援模式（未解鎖）"
+
+#. TRANSLATORS: Rescue Mode.tres
+msgid "Rescue Mode"
+msgstr "救援模式"
+
+#. TRANSLATORS: Rescue The Dog Once.tres
+msgid "Rescue The Dog in Normal Mode"
+msgstr "在一般模式中救援狗狗"
+
+#. TRANSLATORS: Rescue.tres
+msgid "Rescue"
+msgstr "救援"
+
+#. TRANSLATORS: Revive (Hold).tres
+msgid "Revive (Hold)"
+msgstr "復甦（按住）"
+
+#. TRANSLATORS: Revive All Players.tres
+msgid "Revive All Players"
+msgstr "復甦所有玩家"
+
+#. TRANSLATORS: Revive Random Player.tres
+msgid "Revive Random Player"
+msgstr "復甦隨機玩家"
+
+#. TRANSLATORS: Revive.tres
+msgid "Revive"
+msgstr "復甦"
+
+#. TRANSLATORS: Rotate.tres
+msgid "Rotate"
+msgstr "旋轉"
+
+#. TRANSLATORS: Select Game Mode.tres
+msgid "Select Game Mode"
+msgstr "選擇遊戲模式"
+
+#. TRANSLATORS: Set Checkpoint.tres
+msgid "Set Checkpoint"
+msgstr "設定檢查點"
+
+#. TRANSLATORS: Shoot.tres
+msgid "Shoot"
+msgstr "射出"
+
+#. TRANSLATORS: Silly Bean.tres
+msgid "Silly Bean"
+msgstr "笨笨豆"
+
+#. TRANSLATORS: Silly Beans Pack.tres
+msgid "Silly Beans Pack"
+msgstr "袋裝笨笨豆"
+
+#. TRANSLATORS: Snack Box (Rare).tres
+msgid "Snack Box (Rare)"
+msgstr "零食盒（稀有）"
+
+#. TRANSLATORS: Snack Box.tres
+msgid "Snack Box"
+msgstr "零食盒"
+
+#. TRANSLATORS: Soda Can.tres
+msgid "Soda Can"
+msgstr "汽水罐"
+
+#. TRANSLATORS: Sprout Pod.tres
+msgid "Sprout Pod"
+msgstr "培養囊"
+
+#. TRANSLATORS: Start Game.tres
+msgid "Start Game"
+msgstr "開始遊戲"
+
+#. TRANSLATORS: Start Timer.tres
+msgid "Start Timer"
+msgstr "開始計時"
+
+#. TRANSLATORS: Start.tres
+#. Start2.tres
+msgid "Start"
+msgstr "開始"
+
+#. TRANSLATORS: Tasty Bomb.tres
+msgid "Cheese Bomb"
+msgstr "乳酪炸彈"
+
+#. TRANSLATORS: Tennis Ball.tres
+msgid "Tennis Ball"
+msgstr "Tennis Ball"
+
+#. TRANSLATORS: Thumper.tres
+msgid "Thumper"
+msgstr "錘擊器"
+
+#. TRANSLATORS: Time Bomb.tres
+msgid "Time Bomb"
+msgstr "定時炸彈"
+
+#. TRANSLATORS: Toggle.tres
+msgid "Toggle"
+msgstr "開啟／關閉"
+
+#. TRANSLATORS: Top.tres
+msgid "Top"
+msgstr "排行榜"
+
+#. TRANSLATORS: Toy Car.tres
+msgid "Toy Car"
+msgstr "玩具車"
+
+#. TRANSLATORS: Trashcan.tres
+msgid "Trashcan"
+msgstr "垃圾桶"
+
+#. TRANSLATORS: Treasure.tres
+msgid "Treasure"
+msgstr "寶藏"
+
+#. TRANSLATORS: Trine Bean.tres
+msgid "Trine Bean"
+msgstr "三枝魔豆"
+
+#. TRANSLATORS: UI Back.tres
+msgid "Back"
+msgstr "返回"
+
+#. TRANSLATORS: Weekly Challenge Mode (Locked).tres
+msgid "Weekly Challenge Mode (Locked)"
+msgstr "每週挑戰模式（未解鎖）"
+
+#. TRANSLATORS: Weekly Challenge Mode.tres
+msgid "Weekly Challenge Mode"
+msgstr "每週挑戰模式"
+
+#. TRANSLATORS: Whistle.tres
+msgid "Whistle"
+msgstr "口哨"
+
+#. TRANSLATORS: Your Best Friend.tres
+msgid "Your Best Friend"
+msgstr "你的摯友"
+
+#. TRANSLATORS: Your Rank.tres
+msgid "Your Rank"
+msgstr "你的排名"
+
+#. TRANSLATORS: Zipline Launcher.tres
+msgid "Zipline Launcher"
+msgstr "滑索發射器"
+
+#. TRANSLATORS: Zipline.tres
+msgid "Zipline"
+msgstr "滑索"
+
+#. TRANSLATORS: cosmetic_default_ears.tres
+msgid "Default Ears"
+msgstr "預設耳朵"
+
+#. TRANSLATORS: cosmetic_default_eyebrows.tres
+msgid "Default Eyebrows"
+msgstr "預設眉毛"
+
+#. TRANSLATORS: cosmetic_default_eyelids.tres
+msgid "Default Eyelids"
+msgstr "預設眼皮"
+
+#. TRANSLATORS: cosmetic_default_eyes.tres
+msgid "Default Eyes"
+msgstr "預設眼睛"
+
+#. TRANSLATORS: cosmetic_default_hat.tres
+msgid "Default Hat"
+msgstr "預設帽子"
+
+#. TRANSLATORS: cosmetic_default_nose.tres
+msgid "Default Nose"
+msgstr "預設鼻子"
+
+#. TRANSLATORS: cosmetic_default_pickaxe.tres
+msgid "Default Pickaxe"
+msgstr "預設十字鎬"
+
+#. TRANSLATORS: cosmetic_default_shirt.tres
+msgid "Default Shirt"
+msgstr "預設上衣"
+
+#. TRANSLATORS: cosmetic_default_teeth.tres
+msgid "Default Teeth"
+msgstr "預設牙齒"
+
+#. TRANSLATORS: cosmetic_ears_02.tres
+#. cosmetic_ears_03.tres
+#. cosmetic_ears_04.tres
+#. cosmetic_ears_05.tres
+#. cosmetic_ears_06.tres
+#. cosmetic_ears_07.tres
+#. cosmetic_ears_08.tres
+#. cosmetic_ears_09.tres
+#. cosmetic_ears_10.tres
+#. cosmetic_ears_11.tres
+#. cosmetic_ears_12.tres
+#. cosmetic_ears_13.tres
+#. cosmetic_ears_14.tres
+#. cosmetic_ears_15.tres
+msgid "Ears {0}"
+msgstr "耳朵{0}"
+
+#. TRANSLATORS: cosmetic_eyebrows_02.tres
+#. cosmetic_eyebrows_03.tres
+#. cosmetic_eyebrows_04.tres
+#. cosmetic_eyebrows_05.tres
+#. cosmetic_eyebrows_06.tres
+#. cosmetic_eyebrows_07.tres
+#. cosmetic_eyebrows_08.tres
+#. cosmetic_eyebrows_09.tres
+#. cosmetic_eyebrows_10.tres
+#. cosmetic_eyebrows_11.tres
+#. cosmetic_eyebrows_12.tres
+#. cosmetic_eyebrows_13.tres
+#. cosmetic_eyebrows_14.tres
+msgid "Eyebrows {0}"
+msgstr "眉毛{0}"
+
+#. TRANSLATORS: cosmetic_eyelids_02.tres
+#. cosmetic_eyelids_03.tres
+#. cosmetic_eyelids_04.tres
+#. cosmetic_eyelids_05.tres
+#. cosmetic_eyelids_06.tres
+#. cosmetic_eyelids_07.tres
+#. cosmetic_eyelids_08.tres
+#. cosmetic_eyelids_09.tres
+#. cosmetic_eyelids_10.tres
+#. cosmetic_eyelids_11.tres
+#. cosmetic_eyelids_12.tres
+#. cosmetic_eyelids_13.tres
+#. cosmetic_eyelids_14.tres
+#. cosmetic_eyelids_15.tres
+#. cosmetic_eyelids_16.tres
+msgid "Eyelids {0}"
+msgstr "眼皮{0}"
+
+#. TRANSLATORS: cosmetic_eyes_02.tres
+#. cosmetic_eyes_03.tres
+#. cosmetic_eyes_04.tres
+#. cosmetic_eyes_05.tres
+#. cosmetic_eyes_06.tres
+#. cosmetic_eyes_07.tres
+#. cosmetic_eyes_08.tres
+#. cosmetic_eyes_09.tres
+#. cosmetic_eyes_10.tres
+#. cosmetic_eyes_11.tres
+#. cosmetic_eyes_12.tres
+#. cosmetic_eyes_13.tres
+#. cosmetic_eyes_14.tres
+#. cosmetic_eyes_15.tres
+#. cosmetic_eyes_16.tres
+#. cosmetic_eyes_17.tres
+#. cosmetic_eyes_18.tres
+#. cosmetic_eyes_19.tres
+#. cosmetic_eyes_20.tres
+#. cosmetic_eyes_21.tres
+msgid "Eyes {0}"
+msgstr "眼睛{0}"
+
+#. TRANSLATORS: cosmetic_hat_02.tres
+#. cosmetic_hat_03.tres
+#. cosmetic_hat_04.tres
+#. cosmetic_hat_05.tres
+#. cosmetic_hat_06.tres
+#. cosmetic_hat_07.tres
+#. cosmetic_hat_08.tres
+#. cosmetic_hat_09.tres
+#. cosmetic_hat_10.tres
+#. cosmetic_hat_11_clown.tres
+#. cosmetic_hat_12_lumber.tres
+#. cosmetic_hat_13_pixel.tres
+#. cosmetic_hat_14_king.tres
+#. cosmetic_hat_15_skater.tres
+#. cosmetic_hat_16_magic.tres
+#. cosmetic_hat_17_pirate.tres
+#. cosmetic_hat_18_reaper.tres
+#. cosmetic_hat_19_hair01.tres
+#. cosmetic_hat_20_jester.tres
+#. cosmetic_hat_21_bowler.tres
+#. cosmetic_hat_22_sprout.tres
+#. cosmetic_hat_23_halo.tres
+#. cosmetic_hat_24_bunny.tres
+#. cosmetic_hat_25_horns.tres
+#. cosmetic_hat_26_referee.tres
+#. cosmetic_hat_27_hair_homer.tres
+#. cosmetic_hat_28_hair_pigtails.tres
+#. cosmetic_hat_29_hair_ponytail.tres
+#. cosmetic_hat_30_hair_spacebuns.tres
+#. cosmetic_hat_31_hair_mohawk.tres
+#. cosmetic_hat_32_franken.tres
+msgid "Hat {0}"
+msgstr "帽子{0}"
+
+#. TRANSLATORS: cosmetic_hat_demo.tres
+msgid "DEMOlition Crew Hat"
+msgstr "施工人員帽（試玩版限定）"
+
+#. TRANSLATORS: cosmetic_hat_headphones_nin.tres
+#. cosmetic_hat_headphones_ps.tres
+#. cosmetic_hat_headphones_xbox.tres
+msgid "Pre-Order Headset"
+msgstr "預購特典耳機"
+
+#. TRANSLATORS: cosmetic_hat_supporter.tres
+msgid "Fan #1 Hat"
+msgstr "頭號粉絲帽子"
+
+#. TRANSLATORS: cosmetic_hat_supporter_dog.tres
+msgid "Dog Plushie Hat"
+msgstr "狗狗毛帽"
+
+#. TRANSLATORS: cosmetic_hat_tracker_caught.tres
+msgid "Tracker Hat (Players Caught)"
+msgstr "計數帽子（接住玩家人數）"
+
+#. TRANSLATORS: cosmetic_hat_tracker_deaths.tres
+msgid "Tracker Hat (Deaths)"
+msgstr "計數帽子（死亡次數）"
+
+#. TRANSLATORS: cosmetic_hat_tracker_wins.tres
+msgid "Tracker Hat (Dog Rescues)"
+msgstr "計數帽子（救狗次數）"
+
+#. TRANSLATORS: cosmetic_nose_02.tres
+#. cosmetic_nose_03.tres
+#. cosmetic_nose_04.tres
+#. cosmetic_nose_05.tres
+#. cosmetic_nose_06.tres
+#. cosmetic_nose_07.tres
+#. cosmetic_nose_08.tres
+#. cosmetic_nose_09.tres
+#. cosmetic_nose_10.tres
+#. cosmetic_nose_11.tres
+#. cosmetic_nose_12.tres
+#. cosmetic_nose_13.tres
+#. cosmetic_nose_14.tres
+#. cosmetic_nose_15.tres
+#. cosmetic_nose_16.tres
+#. cosmetic_nose_17.tres
+#. cosmetic_nose_18.tres
+#. cosmetic_nose_19.tres
+msgid "Nose {0}"
+msgstr "鼻子{0}"
+
+#. TRANSLATORS: cosmetic_pickaxe_02_balloon.tres
+#. cosmetic_pickaxe_03_axe.tres
+#. cosmetic_pickaxe_04_pixel.tres
+#. cosmetic_pickaxe_05_king.tres
+#. cosmetic_pickaxe_06_squeakyhammer.tres
+#. cosmetic_pickaxe_07_magical.tres
+#. cosmetic_pickaxe_08_anker.tres
+#. cosmetic_pickaxe_09_scythe.tres
+#. cosmetic_pickaxe_10.tres
+#. cosmetic_pickaxe_11_mjolnir.tres
+#. cosmetic_pickaxe_12_tennis.tres
+#. cosmetic_pickaxe_13_duster.tres
+#. cosmetic_pickaxe_14_laser.tres
+#. cosmetic_pickaxe_15_ice.tres
+#. cosmetic_pickaxe_16_cardboard.tres
+#. cosmetic_pickaxe_17_marshmallow.tres
+#. cosmetic_pickaxe_18_sword.tres
+#. cosmetic_pickaxe_19_pan.tres
+#. cosmetic_pickaxe_20_crowbar.tres
+#. cosmetic_pickaxe_21_lolly.tres
+#. cosmetic_pickaxe_22_scifi.tres
+#. cosmetic_pickaxe_23_cleaver.tres
+#. cosmetic_pickaxe_supporter.tres
+msgid "Pickaxe {0}"
+msgstr "十字鎬{0}"
+
+#. TRANSLATORS: cosmetic_shirt_02.tres
+#. cosmetic_shirt_03.tres
+#. cosmetic_shirt_04.tres
+#. cosmetic_shirt_05.tres
+#. cosmetic_shirt_06.tres
+#. cosmetic_shirt_07.tres
+#. cosmetic_shirt_08.tres
+#. cosmetic_shirt_10.tres
+#. cosmetic_shirt_11.tres
+#. cosmetic_shirt_12.tres
+#. cosmetic_shirt_13.tres
+#. cosmetic_shirt_14.tres
+#. cosmetic_shirt_15_clown.tres
+#. cosmetic_shirt_16_lumber.tres
+#. cosmetic_shirt_17_pixel.tres
+#. cosmetic_shirt_18_king.tres
+#. cosmetic_shirt_19_flames.tres
+#. cosmetic_shirt_20_magic.tres
+#. cosmetic_shirt_21_pirate.tres
+#. cosmetic_shirt_22_reaper.tres
+#. cosmetic_shirt_23.tres
+#. cosmetic_shirt_24.tres
+#. cosmetic_shirt_25.tres
+#. cosmetic_shirt_26.tres
+#. cosmetic_shirt_27.tres
+#. cosmetic_shirt_28.tres
+#. cosmetic_shirt_29.tres
+#. cosmetic_shirt_30.tres
+#. cosmetic_shirt_32.tres
+#. cosmetic_shirt_33_franken.tres
+#. cosmetic_shirt_34_pumpkin.tres
+msgid "Shirt {0}"
+msgstr "上衣{0}"
+
+#. TRANSLATORS: cosmetic_shirt_09.tres
+msgid "Avatar Shirt"
+msgstr "人像上衣"
+
+#. TRANSLATORS: cosmetic_shirt_31.tres
+msgid "Flag Shirt"
+msgstr "旗幟上衣"
+
+#. TRANSLATORS: cosmetic_shirt_creator_badger.tres
+msgid "Badger Pride Shirt"
+msgstr "Badger Pride Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_be_kinder.tres
+msgid "Be Kinder Shirt"
+msgstr "Be Kinder Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_moogle.tres
+msgid "Alaric Shirt"
+msgstr "Alaric上衣"
+
+#. TRANSLATORS: cosmetic_shirt_creator_ourda.tres
+msgid "Ourda Shirt"
+msgstr "Ourda Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_demo.tres
+msgid "DEMOlition Crew Shirt"
+msgstr "施工人員上衣（試玩版限定）"
+
+#. TRANSLATORS: cosmetic_shirt_supporter.tres
+msgid "Fan #1 Shirt"
+msgstr "頭號粉絲上衣"
+
+#. TRANSLATORS: cosmetic_shirt_supporter_fine.tres
+msgid "This Is Fine Shirt"
+msgstr "「沒關係」上衣"
+
+#. TRANSLATORS: cosmetic_teeth_02.tres
+#. cosmetic_teeth_03.tres
+#. cosmetic_teeth_04.tres
+#. cosmetic_teeth_05.tres
+#. cosmetic_teeth_06.tres
+#. cosmetic_teeth_07.tres
+#. cosmetic_teeth_08.tres
+#. cosmetic_teeth_09.tres
+#. cosmetic_teeth_10.tres
+#. cosmetic_teeth_11.tres
+#. cosmetic_teeth_12.tres
+#. cosmetic_teeth_13.tres
+#. cosmetic_teeth_14.tres
+#. cosmetic_teeth_15.tres
+msgid "Teeth {0}"
+msgstr "牙齒{0}"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "A ball for a friend"
+msgstr "夥伴的球球"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "Bring your dog a ball"
+msgstr "拿一顆球給狗狗"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Good aim"
+msgstr "好準頭"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Hit a bat with something"
+msgstr "用東西砸中蝙蝠"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Fetch!"
+msgstr "我罩你！"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Catch another player 50 times"
+msgstr "接住其他玩家50次"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Good job!"
+msgstr "厲害！"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Finish a challenge run"
+msgstr "完成一次挑戰冒險"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Cheese Strings"
+msgstr "乳酪牽絲"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Use a Sprout Pod on cheese"
+msgstr "對乳酪使用培養囊"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Golden Retriever"
+msgstr "黃金獵犬"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Collect 20000 gold coins"
+msgstr "收集20000枚金幣"
+
+#. TRANSLATORS: stats_demo_win_fast.tres
+msgid "Complete the demo within 25mins"
+msgstr "在25分鐘內通關試玩版"
+
+#. TRANSLATORS: stats_demo_win_no_eating.tres
+msgid "Complete the demo without eating anything"
+msgstr "在沒進食的情況下通關試玩版"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Hobbyist shoveler"
+msgstr "新興探險家"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Descend 2000m in total"
+msgstr "下探2000公尺"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Professional digger"
+msgstr "掘地專家"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Descend 5000m in total"
+msgstr "下探5000公尺"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Master caver"
+msgstr "洞穴大師"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Descend 10000m in total"
+msgstr "下探10000公尺"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Boom"
+msgstr "爆爆王"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Die from an explosion 50 times"
+msgstr "死於爆炸50次"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Pupsicle"
+msgstr "敏感牙齒"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Eat 5 Freeze Pops in a single run"
+msgstr "在單趟冒險中吃5個極凍棒"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Hair of the dog"
+msgstr "果汁下肚"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Drink 5 Grape Juices in a single run"
+msgstr "在單趟冒險中喝5瓶葡萄汁"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Parkour"
+msgstr "跑酷"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Save a bad fall with foam"
+msgstr "用泡棉化解墜落危機"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Walk (under) the park"
+msgstr "漫步公園底下"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Finish Dirt Cave"
+msgstr "通過沙地洞穴"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Cold nose"
+msgstr "凍壞鼻子"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Finish Ice Cave"
+msgstr "通過極地洞穴"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Hot Dog"
+msgstr "熱狗"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Finish Lava Cave"
+msgstr "通過熔岩洞穴"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Ruff day"
+msgstr "苟活"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Reach the end of the last cave with less than 5% health"
+msgstr "以不到5%的生命值抵達最終洞穴的盡頭"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Underdog"
+msgstr "落難小狗"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Rescue the dog in normal mode"
+msgstr "在一般模式中救援狗狗"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Digging for treasure"
+msgstr "挖寶"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Finish a run with treasure"
+msgstr "帶著寶藏完成一趟冒險"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Flump"
+msgstr "砰！"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Stick a Boom Stick to a player"
+msgstr "將爆炸吸盤吸到一位玩家身上"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "All the treats"
+msgstr "自癒"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "Heal yourself by 500HP in one session"
+msgstr "在單次遊戲中為自己恢復500點生命值"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Who ordered all of this?"
+msgstr "誰叫的外送？"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Open 50 packages in a single run"
+msgstr "在單趟冒險中開啟50個包裹"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Hungry Rescue"
+msgstr "飢餓行動"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Finish Rescue 1"
+msgstr "通過救援1"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Fragile Rescue"
+msgstr "脆弱行動"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Finish Rescue 2"
+msgstr "通過救援2"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Abysmal Rescue"
+msgstr "深坑行動"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Finish Rescue 3"
+msgstr "通過救援3"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Obsessed Rescue"
+msgstr "偏執行動"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Finish Rescue 4"
+msgstr "通過救援4"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Stoked Rescue"
+msgstr "火熱行動"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Finish Rescue 5"
+msgstr "通過救援5"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Hardened Rescue"
+msgstr "艱困行動"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Finish Rescue 6"
+msgstr "通過救援6"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Relentless Rescue"
+msgstr "不屈行動"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Finish Rescue 7"
+msgstr "通過救援7"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Retriever"
+msgstr "復甦神手"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Revive other players directly 25 times"
+msgstr "直接復甦其他玩家25次"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "A dog's life"
+msgstr "大難不死"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "Get revived by an idol 5 times"
+msgstr "被雕像復甦5次"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "It's dark down there"
+msgstr "伸手不見五指"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "Throw 1000 Glowsticks"
+msgstr "投擲1000根照明棒"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Zoomies"
+msgstr "神速"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Finish the game within 1 hour"
+msgstr "在1小時內通關遊戲"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Deworming"
+msgstr "驅蟲"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Chase off the worm 10 times"
+msgstr "趕跑蠕蟲10次"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Nice try"
+msgstr "好棒棒"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Try to damage the worm"
+msgstr "試圖對蠕蟲造成傷害"
+
+#. TRANSLATORS: Input Action
+msgid "Move Left"
+msgstr "左移"
+
+#. TRANSLATORS: Input Action
+msgid "Move Right"
+msgstr "右移"
+
+#. TRANSLATORS: Input Action
+msgid "Move Forward"
+msgstr "前進"
+
+#. TRANSLATORS: Input Action
+msgid "Move Backward"
+msgstr "後退"
+
+#. TRANSLATORS: Input Action
+msgid "Use / Eat (hold)"
+msgstr "使用／食用（按住）"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint Toggle"
+msgstr "奔跑（切換）"
+
+#. TRANSLATORS: Input Action
+msgid "Drop / Throw (hold)"
+msgstr "放下／投擲（按住）"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Previous Player"
+msgstr "觀察前一位玩家"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Next Player"
+msgstr "觀察下一位玩家"
+
+#. TRANSLATORS: Input Action
+msgid "Look Left"
+msgstr "往左看"
+
+#. TRANSLATORS: Input Action
+msgid "Look Right"
+msgstr "往右看"
+
+#. TRANSLATORS: Input Action
+msgid "Look Up"
+msgstr "往上看"
+
+#. TRANSLATORS: Input Action
+msgid "Look Down"
+msgstr "往下看"
+
+#. TRANSLATORS: Input Action
+msgid "Catch (hold)"
+msgstr "接住（按住）"
+
+#. TRANSLATORS: Input Action
+msgid "Catch Toggle"
+msgstr "接住（切換）"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Next"
+msgstr "物品選擇（下一項）"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Previous"
+msgstr "物品選擇（前一項）"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 1"
+msgstr "物品選擇1"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 2"
+msgstr "物品選擇2"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 3"
+msgstr "物品選擇3"
+
+#. TRANSLATORS: Input Action
+msgid "Item Stash"
+msgstr "放下全部物品"
+
+#. TRANSLATORS: Input Action
+msgid "Use Pickaxe"
+msgstr "使用十字鎬"
+
+#. TRANSLATORS: Input Action
+msgid "Ping A Point"
+msgstr "標記點位"
+
+#. TRANSLATORS: Input Action
+msgid "Squeeze Dog Toy"
+msgstr "捏怪聲玩具"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom In"
+msgstr "觀察（拉近）"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom Out"
+msgstr "觀察（拉遠）"
+
+#. TRANSLATORS: Input Action
+msgid "Hide Hud"
+msgstr "隱藏抬頭顯示器"
+
+msgid "Host Game"
+msgstr "建立遊戲"
+
+msgid "Join Game"
+msgstr "加入遊戲"
+
+msgid "Play Offline"
+msgstr "離線遊玩"
+
+msgid "Options"
+msgstr "選項"
+
+msgid "Mods"
+msgstr "模組"
+
+msgid "Credits"
+msgstr "製作人員"
+
+msgid "Quit Game"
+msgstr "退出遊戲"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid ""
+"Ideally, the player with the best PC and internet connection should host"
+msgstr "建議由PC配置和網路連線最佳的玩家建立遊戲"
+
+msgid ""
+"[font_size=92][b][color=EFE69C]Beans & Gadgets[/color][/b][/font_size]\n"
+"[b]Update[/b]\n"
+"[font_size=48]\n"
+"Silly Beans!\n"
+"Taste all 12  [b][color=EFE69C]Silly Bean[/color][/b] flavors! Every flavor "
+"comes with its own silly effect!\n"
+"\n"
+"Go Go Gadgets!\n"
+"Introducing 3 brand new high tech items: The [b][color=EFE69C]Grapple Hook, "
+"Nail Gun [/color][/b]and the [b][color=EFE69C]Pocket Bubble![/color][/b]\n"
+"\n"
+"Choose Your Weapon!\n"
+"The third [b][color=EFE69C]gumball machine[/color][/b] just got a refill of "
+"all new [b][color=EFE69C]pickaxes![/color][/b] \n"
+"[/font_size]"
+msgstr ""
+"[font_size=92][b][color=EFE69C]笨笨豆與工具[/color][/b][/font_size]\n"
+"[b]更新[/b]\n"
+"[font_size=48]\n"
+"笨笨豆！\n"
+"全部12種口味的[b][color=EFE69C]笨笨豆[/color][/b]等你來品嘗！每種口味都有獨特"
+"的搞怪效果！\n"
+"\n"
+"新工具出動！\n"
+"3種全新的高科技產品加入：[b][color=EFE69C]抓鉤、釘槍，[/color][/b]以及[b]"
+"[color=EFE69C]口袋泡泡！[/color][/b]\n"
+"\n"
+"選擇稱手的武器！\n"
+"第三台[b][color=EFE69C]扭蛋機[/color][/b]上新貨了，把握機會入手新款[b]"
+"[color=EFE69C]十字鎬！[/color][/b]\n"
+"[/font_size]"
+
+msgid "Save Current"
+msgstr "儲存現有配置"
+
+msgid "§Cosmetic Name"
+msgstr "§Cosmetic Name"
+
+msgid "§Achievement Name"
+msgstr "§Achievement Name"
+
+msgid "§Achievement text goes here. This tells you how to unlock something."
+msgstr "§Achievement text goes here. This tells you how to unlock something."
+
+msgid "§10/50"
+msgstr "§10/50"
+
+msgid "Not In Demo!"
+msgstr "試玩版不包含！"
+
+msgid "Enter Code"
+msgstr "輸入代碼"
+
+msgid "CODE"
+msgstr "代碼"
+
+msgid "Apply"
+msgstr "套用"
+
+msgid "Good Luck Next Time"
+msgstr "祝你下次好運"
+
+msgid "Congratulations"
+msgstr "恭喜"
+
+msgid "You Reached"
+msgstr "你達到了"
+
+msgid "§123 m"
+msgstr "§123 m"
+
+msgid "§404 ft"
+msgstr "§404 ft"
+
+msgid "Mode"
+msgstr "模式"
+
+msgid "§Standard"
+msgstr "§Standard"
+
+msgid "Time"
+msgstr "時間"
+
+msgid "§00:24:33.000"
+msgstr "§00:24:33.000"
+
+msgid "Weekly Rank"
+msgstr "每週排名"
+
+msgid "§1212"
+msgstr "§1212"
+
+msgid "Weekly Best"
+msgstr "每週最佳"
+
+msgid "Numbers"
+msgstr "統計"
+
+msgid "Deaths"
+msgstr "死亡數"
+
+msgid "Players Caught"
+msgstr "接住玩家"
+
+msgid "Players Revived Directly"
+msgstr "直接復甦玩家"
+
+msgid "Total Damage Taken"
+msgstr "總承受傷害"
+
+msgid "Total Amount Healed"
+msgstr "總治療量"
+
+msgid "Packages Opened"
+msgstr "開啟包裹"
+
+msgid "GIF"
+msgstr "錄製GIF"
+
+msgid "Gold Collected"
+msgstr "收集金幣"
+
+msgid "Treasures Collected"
+msgstr "收集寶藏"
+
+msgid "Rescue Bonus"
+msgstr "救援加成"
+
+msgid "Gold Coins"
+msgstr "金幣"
+
+msgid "§100"
+msgstr "§100"
+
+msgid "Achievements"
+msgstr "成就"
+
+msgid "Quick Restart"
+msgstr "快速重來"
+
+msgid "Main Menu"
+msgstr "主選單"
+
+msgid "Login Twitch"
+msgstr "登入Twitch"
+
+msgid "Login Youtube"
+msgstr "登入YouTube"
+
+msgid "Login Discord"
+msgstr "登入Discord"
+
+msgid "Players"
+msgstr "玩家"
+
+msgid "§3/16"
+msgstr "§3/16"
+
+msgid "Voice Input Device"
+msgstr "語音輸入裝置"
+
+msgid "Lobby Code"
+msgstr "大廳代碼"
+
+msgid "Copy"
+msgstr "複製"
+
+msgid "$LOBBY"
+msgstr "$LOBBY"
+
+msgid "Continue"
+msgstr "繼續"
+
+msgid "Wishlist!"
+msgstr "加入願望清單！"
+
+msgid "Unstuck"
+msgstr "脫離卡點"
+
+msgid "100"
+msgstr "100"
+
+msgid "Now Watching"
+msgstr "正在觀看"
+
+msgid "Point"
+msgstr "指向"
+
+msgid "Think"
+msgstr "思考"
+
+msgid "PARK RULES"
+msgstr "公園守則"
+
+msgid ""
+"Keep your friends close!\n"
+"Use your squeaky toy to call \n"
+"for your dog and other players"
+msgstr ""
+"別離好友太遠！\n"
+"使用怪聲玩具呼叫\n"
+"狗狗和其他玩家。"
+
+msgid ""
+"Keep the park clean!\n"
+"Dig through the ground and destroy\n"
+"obstacles with your pickaxe"
+msgstr ""
+"維護公園整潔！\n"
+"挖掘地底，\n"
+"使用十字鎬破壞障礙物。"
+
+msgid ""
+"Lookout for other visitors!\n"
+"Talk to each other and find the best way down.\n"
+"Catch your friends when they fall"
+msgstr ""
+"留意其他人的身影！\n"
+"多多交流，找到理想的挖掘方向。\n"
+"在好友墜落時伸手接住對方。"
+
+msgid ""
+"Safety First!\n"
+"Beware of sudden drops and\n"
+"use glowsticks to light your way"
+msgstr ""
+"安全第一！\n"
+"當心高低落差大的地方，\n"
+"用照明棒照亮腳下。"
+
+msgid "Thanks for playing!"
+msgstr "感謝遊玩！"
+
+msgid ""
+"At launch, the full game will include\n"
+"\n"
+"[ul]\n"
+"More biomes\n"
+"[ul]Ice Cave and Lava Cave for now[/ul]\n"
+"More materials & hazards\n"
+"[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+"More items\n"
+"Achievements & Cosmetics\n"
+"[/ul]"
+msgstr ""
+"正式發行時，完整版遊戲將包含\n"
+"\n"
+"[ul]\n"
+"更多自然環境\n"
+"[ul]目前只有極地和熔岩洞穴[/ul]\n"
+"更多材料和危害\n"
+"[ul]例如冰、熔岩、採礦、炸藥、黑曜石等[/ul]\n"
+"更多物品\n"
+"成就和外觀自訂系統\n"
+"[/ul]"
+
+msgid "Wishlist Pratfall on Steam!"
+msgstr "將《掘地求狗》加入Steam願望清單！"
+
+msgid "Exporting"
+msgstr "正在匯出"
+
+msgid ""
+"[color=yellow]Warning: Mods can run custom code on your computer. Only "
+"install mods from creators you trust. The developers of this game are not "
+"responsible for mods or their behavior.[/color]"
+msgstr ""
+"[color=yellow]警告：模組可能在你的電腦上執行自訂程式碼。安裝模組時請選擇你所"
+"信任的創作者。本遊戲的開發團隊不對任何模組及其運作行為負責。[/color]"
+
+msgid "Open Steam Workshop"
+msgstr "開啟Steam工作坊"
+
+msgid ""
+"[color=orange][b]Health and Safety Warning[/b][/color]\n"
+"\n"
+"This game includes flashing lights, visual effects, or patterns that may "
+"trigger seizures in individuals with photosensitive epilepsy.\n"
+"\n"
+"If you experience any discomfort while playing, please stop immediately and "
+"seek medical advice."
+msgstr ""
+"[color=orange][b]健康與安全警告[/b][/color]\n"
+"\n"
+"本遊戲包含閃爍光影、視覺特效或特定圖樣，可能會引發光敏感性癲癇患者的癲癇症"
+"狀。\n"
+"\n"
+"若你在遊玩過程中感到任何不適，請立即停止遊戲並尋求醫療協助。"
+
+msgid "§Binding"
+msgstr "§Binding"
+
+msgid "Restore"
+msgstr "恢復"
+
+msgid "Successful!"
+msgstr "成功！"
+
+msgid "Unlocked"
+msgstr "已解鎖"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid ""
+"Multiple biomes.\n"
+"Generates a new\n"
+"cave every run."
+msgstr ""
+"多種自然環境。\n"
+"每次冒險生成新的洞\n"
+"穴。"
+
+msgid "Rescue Effects:"
+msgstr "救援效果："
+
+msgid ""
+"[b]Persistent[/b]\n"
+"Previous rescue effects remain"
+msgstr ""
+"[b]持續存在[/b]\n"
+"先前的救援效果維持不變"
+
+msgid "Rewards"
+msgstr "獎勵"
+
+msgid "§This is a notification"
+msgstr "§This is a notification"
+
+msgid "Cosmetic Unlocked"
+msgstr "外觀項目已解鎖"
+
+msgid ""
+"Beans & Gadgets\n"
+"Update"
+msgstr ""
+"笨笨豆與工具\n"
+"更新"
+
+msgid "Network Selection"
+msgstr "網路選擇"
+
+msgid "Choose how the game connects to other players."
+msgstr "選擇與其他玩家連線的方式。"
+
+msgid "Steam"
+msgstr "Steam"
+
+msgid "Recommended"
+msgstr "推薦"
+
+msgid "Best choice for most players."
+msgstr "適合多數玩家的理想選擇。"
+
+msgid "EOS"
+msgstr "EOS"
+
+msgid "Alternative"
+msgstr "替代"
+
+msgid "Try this if Steam connections aren't working."
+msgstr "若Steam網路連線未正常運作，可嘗試此選項。"
+
+msgid "Failed to Connect to Servers"
+msgstr "未能連線到伺服器"
+
+msgid "Join A Game"
+msgstr "加入遊戲"
+
+msgid "How do you want to join?"
+msgstr "你想用什麼方式加入？"
+
+msgid "Join a Steam friend"
+msgstr "加入Steam好友的遊戲"
+
+msgid "Open Friends List"
+msgstr "開啟好友列表"
+
+msgid "Join anyone with a lobby code"
+msgstr "使用大廳代碼加入"
+
+msgid "Join"
+msgstr "加入"
+
+msgid "Edit"
+msgstr "編輯"
+
+msgid "§Button Options"
+msgstr "§Button Options"
+
+msgid "Unblock"
+msgstr "解除封鎖"
+
+msgid "Report Player"
+msgstr "檢舉玩家"
+
+msgid "Description"
+msgstr "說明"
+
+msgid "Send Report"
+msgstr "傳送報告"
+
+msgid "Pratfall"
+msgstr "掘地求狗"
+
+#~ msgid ""
+#~ "Parks & Recreation\n"
+#~ "Update"
+#~ msgstr ""
+#~ "公園和遊樂設施\n"
+#~ "更新"
+
+#~ msgid ""
+#~ "Your feedback helps us a lot! Please share it via the survey or Discord <3"
+#~ msgstr "我們非常重視你的意見！歡迎透過問卷或Discord與我們分享<3"
+
+#~ msgid "OPEN SURVEY"
+#~ msgstr "開啟問卷"
+
+#~ msgid "Steam Voice"
+#~ msgstr "Steam語音"
+
+#~ msgid "Experimental"
+#~ msgstr "實驗功能"
+
+#~ msgid "Native"
+#~ msgstr "原生功能"
+
+#~ msgid "Voice Activity Detection"
+#~ msgstr "語音偵測"
+
+#~ msgid ""
+#~ "a game by\n"
+#~ "Quad Head"
+#~ msgstr ""
+#~ "Quad Head\n"
+#~ "製作"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Parks & Recreation[/color][/b][/"
+#~ "font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "The park just got bigger!\n"
+#~ "Sneak into the [b][color=EFE69C]sports court[/color][/b] next to the dog "
+#~ "park and play a round of ball.\n"
+#~ "\n"
+#~ "New gumballs just dropped!\n"
+#~ "The second [b][color=EFE69C]gumball machine[/color][/b] got a refill of "
+#~ "[b][color=EFE69C]shirts, hats and toys.[/color][/b] \n"
+#~ "\n"
+#~ "There is also a way to [b][color=EFE69C]recycle toys[/color][/b] now!\n"
+#~ "\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[font_size=92][b][color=EFE69C]公園和遊樂設施[/color][/b][/font_size]\n"
+#~ "[b]更新[/b]\n"
+#~ "[font_size=48]\n"
+#~ "公園變得更熱鬧了！\n"
+#~ "趕快到狗狗公園旁邊的[b][color=EFE69C]體育場[/color][/b]玩球吧。\n"
+#~ "\n"
+#~ "新扭蛋亮相！\n"
+#~ "第二台[b][color=EFE69C]扭蛋機[/color][/b]補貨，內容物有[b][color=EFE69C]上"
+#~ "衣、帽子和玩具[/color]。[/b]\n"
+#~ "\n"
+#~ "此外，遊戲中也新增了[b][color=EFE69C]回收玩具[/color][/b]的管道！\n"
+#~ "\n"
+#~ "[/font_size]"
+
+#~ msgid "Insert Coins (1000)"
+#~ msgstr "放入硬幣（1000）"
+
+#~ msgid "Player 1"
+#~ msgstr "玩家1"
+
+#~ msgid "Game Mode"
+#~ msgstr "遊戲模式"
+
+#~ msgid "§06:12:34:55"
+#~ msgstr "§06:12:34:55"
+
+#~ msgid ""
+#~ "Multiple biomes.\n"
+#~ "Generates a new cave every run."
+#~ msgstr ""
+#~ "多種自然環境。\n"
+#~ "每次冒險生成新的洞\n"
+#~ "穴。"
+
+#~ msgid ""
+#~ "One short biome.\n"
+#~ "Cave stays the same for one week."
+#~ msgstr ""
+#~ "一種深度較淺的自然環境。\n"
+#~ "當週的洞穴不會有變化。"
+
+#~ msgid "Rank"
+#~ msgstr "排名"
+
+#~ msgid "Name"
+#~ msgstr "名稱"

@@ -1,0 +1,210 @@
+[gd_scene format=3 uid="uid://qaxarxyfq68b"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://bahlinrvpwpxi" path="res://scripts/gameplay/components/HitPointsComponent.cs" id="4"]
+[ext_resource type="Script" uid="uid://ctaw0rhfejfp4" path="res://scripts/gameplay/components/DeathComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://muvwpxh0dcwi" path="res://scripts/gameplay/components/DestroyOnDeathComponent.cs" id="6"]
+[ext_resource type="Script" uid="uid://dkf26iss4chgw" path="res://scripts/gameplay/procedural/ChunkEntityComponent.cs" id="7"]
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="8"]
+[ext_resource type="Script" uid="uid://rpv0q3ghlip5" path="res://scripts/gameplay/components/SpawnGoldOnDeathComponent.cs" id="9"]
+[ext_resource type="Script" uid="uid://cepsup7w64kno" path="res://scripts/gameplay/components/PickaxeHittableComponent.cs" id="10"]
+[ext_resource type="AudioStream" uid="uid://dw0h1nt4iib2w" path="res://assets/audio/pickaxe/weapon-axe-hit-01-153372_short.wav" id="11"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="12"]
+[ext_resource type="Texture2D" uid="uid://bop7i2mn5n1nl" path="res://assets/sprites/ui_arrow.svg" id="13"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="14"]
+[ext_resource type="PackedScene" uid="uid://doq2a72i6oj5f" path="res://prefabs/interactable_grenade_gold.tscn" id="15"]
+
+[sub_resource type="Curve" id="Curve_esf2o"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -360), 0.0, 97.50168, 0, 1, Vector2(1, -262.49832), 97.50168, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_xdlk2"]
+curve = SubResource("Curve_esf2o")
+
+[sub_resource type="Gradient" id="Gradient_ug5xe"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0.07538803, 0.18847007, 0.23946784, 0.3481153, 0.45676276, 0.57649666, 0.72727275, 0.83233535)
+colors = PackedColorArray(1.353256, 1.353256, 1.353256, 1, 0.37576327, 0.37576327, 0.37576327, 1, 1.25516, 1.25516, 1.25516, 1, 0.30084792, 0.30084792, 0.30084792, 1, 1.1638972, 1.1638972, 1.1638972, 1, 0.24091564, 0.24091564, 0.24091564, 1, 1.0789914, 1.0789914, 1.0789914, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_eqovj"]
+gradient = SubResource("Gradient_ug5xe")
+
+[sub_resource type="Curve" id="Curve_6pfa1"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.029684603, 1), 0.0, 0.0, 0, 0, Vector2(0.10204081, 0.45110482), -0.10757377, -0.10757377, 0, 0, Vector2(1, 0), -1.2415938, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_tbgg0"]
+curve = SubResource("Curve_6pfa1")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_jpmpl"]
+lifetime_randomness = 0.47
+emission_shape = 2
+emission_sphere_radius = 1.37
+angle_min = -1.9999893
+angle_max = 2.0000107
+angle_curve = SubResource("CurveTexture_xdlk2")
+direction = Vector3(0, 0, 0)
+spread = 180.0
+initial_velocity_min = 0.19999999
+initial_velocity_max = 0.5
+gravity = Vector3(0, 0, 0)
+damping_min = 0.5
+damping_max = 0.8
+scale_min = 0.19999999
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_tbgg0")
+scale_over_velocity_max = 673.14
+color = Color(5.912981, 5.912981, 5.912981, 1)
+color_ramp = SubResource("GradientTexture1D_eqovj")
+anim_offset_max = 1.0
+turbulence_noise_strength = 0.1
+turbulence_noise_scale = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j5twi"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(1, 0.9008333, 0.14999998, 1)
+albedo_texture = ExtResource("8")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_pu8we"]
+material = SubResource("StandardMaterial3D_j5twi")
+
+[sub_resource type="Resource" id="Resource_88ehe"]
+script = ExtResource("12")
+AudioStreams = [ExtResource("11")]
+UnitSize = 3.0
+MaxDB = 0.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Curve" id="Curve_ng3tc"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 8), 0.0, 0.0, 0, 0, Vector2(0.23641524, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_q60x1"]
+curve = SubResource("Curve_ng3tc")
+
+[sub_resource type="Curve" id="Curve_i1bbf"]
+_data = [Vector2(0, 0.48460567), 0.0, 1.639001, 0, 0, Vector2(0.030465946, 1), 16.39, -3.0006337, 0, 0, Vector2(0.49999997, 0), -0.047481578, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_nclhn"]
+curve = SubResource("Curve_i1bbf")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_7r8ds"]
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 0, 1)
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+damping_curve = SubResource("CurveTexture_q60x1")
+scale_min = 0.7
+scale_max = 2.0
+scale_curve = SubResource("CurveTexture_nclhn")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u2xmj"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(1.656, 1.656, 1.656, 1)
+albedo_texture = ExtResource("13")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+stencil_flags = 2
+
+[sub_resource type="QuadMesh" id="QuadMesh_u8amr"]
+material = SubResource("StandardMaterial3D_u2xmj")
+
+[node name="GoldStatue" type="StaticBody3D" unique_id=1811291935]
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=514241543]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1678805162]
+script = ExtResource("3")
+SyncVelocities = false
+IsStatic = true
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="HitPointsComponent" type="Node" parent="." unique_id=137829817]
+script = ExtResource("4")
+MaxHitPoints = 10
+StartHitPoints = 10
+TimeUntilDeath = 0.0
+metadata/_custom_type_script = "uid://bahlinrvpwpxi"
+
+[node name="DeathComponent" type="Node" parent="." unique_id=696439534]
+script = ExtResource("5")
+CanResurrect = false
+metadata/_custom_type_script = "uid://ctaw0rhfejfp4"
+
+[node name="DestroyOnDeathComponent" type="Node" parent="." unique_id=46979231 node_paths=PackedStringArray("Particles", "DisableNodesOnDeath")]
+script = ExtResource("6")
+Particles = NodePath("../GPUParticles_Pop")
+DisableNodesOnDeath = []
+metadata/_custom_type_script = "uid://muvwpxh0dcwi"
+
+[node name="ChunkEntityComponent" type="Node" parent="." unique_id=591232310]
+script = ExtResource("7")
+metadata/_custom_type_script = "uid://dkf26iss4chgw"
+
+[node name="Node3D" type="Node3D" parent="." unique_id=61960759]
+
+[node name="Sparkles" type="GPUParticles3D" parent="." unique_id=1765565660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57683504, 0.046162724)
+lifetime = 1.5
+speed_scale = 0.8
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_jpmpl")
+draw_pass_1 = SubResource("QuadMesh_pu8we")
+
+[node name="SpawnGoldOnDeathComponent" type="Node3D" parent="." unique_id=495606864 node_paths=PackedStringArray("SpawnPoint")]
+script = ExtResource("9")
+AmountRange = Vector2i(30, 50)
+SpawnPoint = NodePath("Node3D")
+
+[node name="Node3D" type="Node3D" parent="SpawnGoldOnDeathComponent" unique_id=1268815609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6737218, 0)
+
+[node name="PickaxeHittableComponent" type="Node" parent="." unique_id=2001639746]
+script = ExtResource("10")
+HitSound = SubResource("Resource_88ehe")
+CanBreak = false
+metadata/_custom_type_script = "uid://cepsup7w64kno"
+
+[node name="GPUParticles_Pop" type="GPUParticles3D" parent="." unique_id=569549519]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+emitting = false
+amount = 4
+lifetime = 0.3
+one_shot = true
+explosiveness = 0.94
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_7r8ds")
+draw_pass_1 = SubResource("QuadMesh_u8amr")
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=277008443]
+script = ExtResource("14")
+Scene = ExtResource("15")
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"

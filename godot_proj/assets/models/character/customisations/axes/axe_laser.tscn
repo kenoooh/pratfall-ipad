@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dip2wbi3lqj4"]
+
+[ext_resource type="PackedScene" uid="uid://c2fxmpohmk85y" path="res://assets/models/character/customisations/axes/laser_axe.glb" id="1"]
+[ext_resource type="Texture2D" uid="uid://gfofoomq5avh" path="res://assets/models/character/customisations/axes/laser_axe_laser_axe_diff.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dw20srwmmbews" path="res://assets/models/character/customisations/axes/laser_axe_laser_axe_rough.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c5frdlvgnnoq1" path="res://assets/models/character/customisations/axes/laser_axe_laser_axe_norm.png" id="4"]
+[ext_resource type="Script" uid="uid://0tt6y32lk3un" path="res://scripts/gameplay/components/PickaxePlayerColorComponent.cs" id="5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dmmht"]
+resource_name = "laser_axe"
+cull_mode = 2
+albedo_texture = ExtResource("2")
+metallic = 0.777003
+metallic_texture = ExtResource("3")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("3")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pvsaw"]
+resource_name = "laser_axe_playercolor"
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(3.7045925, 3.7045925, 3.7045925, 1)
+
+[node name="AxeLaser" type="Node3D" unique_id=711102452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07193923, 0)
+
+[node name="laser_axe2" parent="." unique_id=1255863587 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20289004, 0)
+
+[node name="laser_axe" parent="laser_axe2" index="0" unique_id=763356294]
+surface_material_override/0 = SubResource("StandardMaterial3D_dmmht")
+surface_material_override/1 = SubResource("StandardMaterial3D_pvsaw")
+
+[node name="PickaxePlayerColorComponent" type="Node" parent="." unique_id=1969280058 node_paths=PackedStringArray("MeshInstance3D")]
+script = ExtResource("5")
+MeshInstance3D = NodePath("../laser_axe2/laser_axe")
+MaterialIndex = 1
+
+[editable path="laser_axe2"]

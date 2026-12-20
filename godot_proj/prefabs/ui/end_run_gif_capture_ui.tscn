@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://23yugq7rivch"]
+
+[ext_resource type="Script" uid="uid://dpvvhax2y453i" path="res://scripts/ui/hud/GameOverGifCaptureUIController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://ttulfd2wo4n8" path="res://assets/sprites/pratfall_logo_2_crop.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cv8yt21wv0tby" path="res://assets/sprites/pratfall_logo_korean.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://clq18lbdegdxk" path="res://assets/sprites/pratfall_logo_chinese.png" id="4"]
+[ext_resource type="Script" uid="uid://im843ulvslan" path="res://scripts/recorder/GifRecorder.cs" id="5"]
+[ext_resource type="PackedScene" uid="uid://dwl8w4n35xqdk" path="res://prefabs/ui/player_journey_graph.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://56p1a40nvugv" path="res://assets/sprites/ui_border_end_left.svg" id="7"]
+[ext_resource type="Shader" uid="uid://cqgiwky5lkau5" path="res://shaders/loading_dots.gdshader" id="8"]
+[ext_resource type="Texture2D" uid="uid://d2ei26gn1f71" path="res://assets/sprites/copy.svg" id="9"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4gtat"]
+shader = ExtResource("8")
+shader_parameter/radius = 0.07000000262648
+shader_parameter/ring_radius = 0.60000002524012
+shader_parameter/speed = 1.0
+shader_parameter/count = 12
+shader_parameter/fade_power = 1.400000019
+shader_parameter/circle_color = Color(1, 1, 1, 1)
+
+[node name="EndRunGifCaptureUI" type="Node" unique_id=1539721918 node_paths=PackedStringArray("SubViewport", "LoadingOverlay", "LoadingOverlayRoot", "PathLabel", "GifRecorder", "JourneyGraph", "LogoTexture")]
+script = ExtResource("1")
+SubViewport = NodePath("SubViewport")
+LoadingOverlay = NodePath("CanvasLayer")
+LoadingOverlayRoot = NodePath("CanvasLayer/Root")
+PathLabel = NodePath("CanvasLayer/Root/MarginContainer/MarginContainer/VBoxContainer/PathLabel")
+GifRecorder = NodePath("GifRecorder")
+JourneyGraph = NodePath("SubViewport/CanvasLayer/PlayerJourneyGraph/MarginContainer/ScrollContainer/Control/PlayerJourneyGraph")
+LogoTexture = NodePath("SubViewport/CanvasLayer/LogoOverlay")
+LogoTextures = {
+"en": ExtResource("2"),
+"ko": ExtResource("3"),
+"zh_Hans": ExtResource("4")
+}
+metadata/_custom_type_script = "uid://dpvvhax2y453i"
+
+[node name="GifRecorder" type="Node" parent="." unique_id=2145565134 node_paths=PackedStringArray("TargetViewport")]
+script = ExtResource("5")
+TargetViewport = NodePath("../SubViewport")
+metadata/_custom_type_script = "uid://im843ulvslan"
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=455714483]
+size = Vector2i(832, 1088)
+render_target_update_mode = 0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="SubViewport" unique_id=2029899828]
+
+[node name="Background" type="ColorRect" parent="SubViewport/CanvasLayer" unique_id=702906111]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="PlayerJourneyGraph" parent="SubViewport/CanvasLayer" unique_id=1771136187 instance=ExtResource("6")]
+
+[node name="ScrollContainer" parent="SubViewport/CanvasLayer/PlayerJourneyGraph/MarginContainer" parent_id_path=PackedInt32Array(1771136187, 1463924677) index="0" unique_id=559774344]
+horizontal_scroll_mode = 3
+
+[node name="LogoOverlay" type="TextureRect" parent="SubViewport/CanvasLayer" unique_id=932930426]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -266.0
+offset_top = -108.0
+offset_right = -9.999756
+offset_bottom = -5.5999756
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("2")
+expand_mode = 3
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2143751383]
+layer = 50
+
+[node name="Root" type="Control" parent="CanvasLayer" unique_id=1280891662]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Root" unique_id=964703190]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.7058824)
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Root" unique_id=894398500]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Root/MarginContainer" unique_id=1091075042]
+custom_minimum_size = Vector2(600, 600)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("7")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Root/MarginContainer" unique_id=592201047]
+layout_mode = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Root/MarginContainer/MarginContainer" unique_id=1607924173]
+layout_mode = 2
+mouse_filter = 0
+alignment = 1
+
+[node name="ExportingLabel" type="Label" parent="CanvasLayer/Root/MarginContainer/MarginContainer/VBoxContainer" unique_id=1777125317]
+layout_mode = 2
+mouse_filter = 0
+theme_type_variation = &"label_headline"
+text = "Exporting"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Loading" type="ColorRect" parent="CanvasLayer/Root/MarginContainer/MarginContainer/VBoxContainer" unique_id=194246543]
+material = SubResource("ShaderMaterial_4gtat")
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="PathLabel" type="Label" parent="CanvasLayer/Root/MarginContainer/MarginContainer/VBoxContainer" unique_id=261052791]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+mouse_filter = 0
+theme_type_variation = &"label_headline"
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+
+[node name="Spacer" type="Control" parent="CanvasLayer/Root/MarginContainer/MarginContainer/VBoxContainer" unique_id=2009602838]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="CopyButton" type="Button" parent="CanvasLayer/Root/MarginContainer/MarginContainer/VBoxContainer" unique_id=1159858511]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 1
+icon = ExtResource("9")
+icon_alignment = 1
+
+[connection signal="pressed" from="CanvasLayer/Root/MarginContainer/MarginContainer/VBoxContainer/CopyButton" to="." method="OnCopyToClipboardButtonPressed"]
+
+[editable path="SubViewport/CanvasLayer/PlayerJourneyGraph"]
+[editable path="SubViewport/CanvasLayer/PlayerJourneyGraph/MarginContainer/ScrollContainer/Control/BiomeMarker"]

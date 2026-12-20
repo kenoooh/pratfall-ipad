@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c4kk37abeuu2q"]
+
+[ext_resource type="Texture2D" uid="uid://com4y2uo72a5g" path="res://assets/models/character/customisations/hair_spacebuns_spacebuns_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://71kfh206sece" path="res://assets/models/character/customisations/hair_spacebuns_spacebuns_rough.png" id="2"]
+
+[resource]
+resource_name = "spacebuns"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b4p7afmmmslup"]
+
+[ext_resource type="PackedScene" uid="uid://saoc0hnjywbs" path="res://prefabs/ui/hit_points_bar.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://d0retbberl6hl" path="res://assets/sprites/armor.svg" id="2"]
+
+[node name="HitPointsBarBox" unique_id=705397234 instance=ExtResource("1")]
+offset_left = 250.0
+offset_right = 330.0
+offset_bottom = 550.0
+IsArmor = true
+
+[node name="BarBorder" parent="." index="0" unique_id=506908212]
+offset_bottom = 500.0
+
+[node name="BarColorFill" parent="BarBorder/MarginContainer2/Control/HealthBarMask" parent_id_path=PackedInt32Array(1361882828) index="0" unique_id=408988225]
+self_modulate = Color(5.7756904e-07, 0.4935379, 0.63394064, 1)
+custom_minimum_size = Vector2(48, 468)
+
+[node name="Icon" parent="BarBorder/MarginContainer2/Control/HealthBarMask/MarginContainer" parent_id_path=PackedInt32Array(577283941) index="0" unique_id=1202405430]
+self_modulate = Color(9.1448425e-07, 0.3325009, 0.44862187, 1)
+texture = ExtResource("2")
+
+[node name="BarColorFill" parent="BarBorder/MarginContainer2/Control/DamageBarMask" parent_id_path=PackedInt32Array(570906725) index="0" unique_id=661362712]
+custom_minimum_size = Vector2(48, 468)

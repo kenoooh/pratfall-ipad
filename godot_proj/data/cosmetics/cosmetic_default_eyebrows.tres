@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://ncbs5v8wn6jl"]
+
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+PersistentId = "COSMETIC_DEFAULT_EYEBROWS"
+SlotType = 5
+Requirement = null
+IsDefault = true
+MeshScene = null
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Default Eyebrows"
+LockedInDemo = false
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

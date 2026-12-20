@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://c5o2akb8dqjm5"]
+
+[ext_resource type="Script" uid="uid://cotumoh82hfeq" path="res://scripts/ui/controls/ToggleUIControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="2"]
+[ext_resource type="Texture2D" uid="uid://cgq2vy3pofvs4" path="res://assets/sprites/refresh.svg" id="3"]
+
+[node name="ToggleUI" type="MarginContainer" unique_id=2027004534 node_paths=PackedStringArray("Title", "ButtonToggle", "BackgroundRect", "ChangeControl", "ResetButton", "ShowGamepadControl", "ShowKeyboardControl")]
+texture_filter = 4
+custom_minimum_size = Vector2(0, 112)
+offset_right = 719.0
+offset_bottom = 112.0
+size_flags_horizontal = 3
+focus_mode = 2
+script = ExtResource("1")
+Title = NodePath("MarginContainer/MarginContainer/HBoxContainer/TitleLabel")
+ButtonToggle = NodePath("MarginContainer/MarginContainer/HBoxContainer/CheckButton")
+BackgroundRect = NodePath("MarginContainer/Panel")
+ChangeControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer")
+ResetButton = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton")
+ShowGamepadControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeMarker")
+ShowKeyboardControl = NodePath("MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2081021775]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=661357307]
+visible = false
+layout_mode = 2
+theme_type_variation = &"options_focus"
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer" unique_id=1780635603]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer" unique_id=1807437369]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ChangeContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=712735199]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+
+[node name="ChangeMarker" type="TextureRect" parent="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer" unique_id=1598374448]
+visible = false
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="ChangeResetButton" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer" unique_id=1840362634]
+visible = false
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+focus_mode = 0
+focus_behavior_recursive = 1
+theme_type_variation = &"button_icon_only"
+icon = ExtResource("3")
+icon_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1799440608]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "§Carousel Options"
+vertical_alignment = 1
+
+[node name="CheckButton" type="CheckButton" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=2137988052]
+custom_minimum_size = Vector2(256, 92)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+theme_type_variation = &"checkButton_icon_only"
+text = "$On"
+icon_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=812904875]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MarginContainer2" type="MarginContainer" parent="HBoxContainer" unique_id=2069684586]
+visible = false
+custom_minimum_size = Vector2(92, 112)
+layout_mode = 2
+
+[node name="Changed" type="Control" parent="." unique_id=1246009369]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[connection signal="pressed" from="MarginContainer/MarginContainer/HBoxContainer/ChangeContainer/ChangeResetButton" to="." method="ApplyDefaultValue"]
+[connection signal="pressed" from="MarginContainer/MarginContainer/HBoxContainer/CheckButton" to="." method="OnButtonTogglePressed"]

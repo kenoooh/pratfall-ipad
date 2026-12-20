@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b5er4ug3d077q"]
+
+[ext_resource type="Texture2D" uid="uid://1fhb3dye2gqo" path="res://assets/models/yarn_yarn_norm.png" id="1"]
+
+[resource]
+resource_name = "yarn_base"
+cull_mode = 2
+albedo_color = Color(0.7524778, 0.11356145, 0.45821983, 1)
+normal_enabled = true
+normal_texture = ExtResource("1")

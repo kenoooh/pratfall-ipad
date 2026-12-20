@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="MaterialConfig" format=3 uid="uid://dtndrt3rhlelv"]
+
+[ext_resource type="Texture2D" uid="uid://ro7f7r84uc5a" path="res://assets/textures/rock_ash_01_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dwjrd2qpjx5tu" path="res://assets/textures/rock_ash_01_aw.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://5mk7qjisiu0t" path="res://assets/textures/test_white.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://dkb4rt6srp8pd" path="res://prefabs/interactable_material_chunk_rock_ash.tscn" id="4"]
+[ext_resource type="AudioStream" uid="uid://dujurfmojs8yn" path="res://assets/audio/kenney_impact-sounds/impactPlate_light_000.ogg" id="5"]
+[ext_resource type="AudioStream" uid="uid://y8t8ee05xqaw" path="res://assets/audio/kenney_impact-sounds/impactPlate_light_001.ogg" id="6"]
+[ext_resource type="AudioStream" uid="uid://by8agjeum11o7" path="res://assets/audio/kenney_impact-sounds/impactPlate_light_002.ogg" id="7"]
+[ext_resource type="AudioStream" uid="uid://dglmjsf7hdmcy" path="res://assets/audio/kenney_impact-sounds/impactPlate_light_003.ogg" id="8"]
+[ext_resource type="AudioStream" uid="uid://bwyn8tprv1ahy" path="res://assets/audio/kenney_impact-sounds/impactPlate_light_004.ogg" id="9"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="10"]
+[ext_resource type="Texture2D" uid="uid://orskydohyccp" path="res://assets/icons/interactable_material_chunk_rock_ash.png" id="11"]
+[ext_resource type="Resource" uid="uid://bv5htph2rodog" path="res://data/localization/localized_strings/Ash Crust.tres" id="12"]
+[ext_resource type="Texture2D" uid="uid://b7qscaha0a1g0" path="res://assets/textures/snow_n.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://csxj6nhchvyvs" path="res://assets/textures/rubber_a.png" id="14"]
+[ext_resource type="PackedScene" uid="uid://mn7roachfjrp" path="res://prefabs/particles/sliding_effect_default.tscn" id="15"]
+[ext_resource type="Script" uid="uid://da2it40cnrx1i" path="res://scripts/gameplay/procedural/Generators/MaterialConfig.cs" id="16"]
+
+[sub_resource type="Resource" id="Resource_j1lup"]
+script = ExtResource("10")
+AudioStreams = [ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[resource]
+script = ExtResource("16")
+MaterialId = 16
+Name = ExtResource("12")
+Icon = ExtResource("11")
+HitsNeededToBreak = 2
+HitClip = SubResource("Resource_j1lup")
+DebugColor = Color(0.37, 0.37, 0.37, 1)
+MaterialChunkScene = null
+ExtractorChunkScene = ExtResource("4")
+LandingSound = null
+PlayerGroundHitClip = null
+PlayerFootStepSoundClip = null
+FootStepDecalScene = null
+SlidingEffectScene = ExtResource("15")
+ParticleColor = Color(0.627451, 0.5686275, 0.70980394, 1)
+AlbedoTexture = ExtResource("1")
+AlbedoWallTexture = ExtResource("2")
+AlbedoColor = Color(0.62892455, 0.56715846, 0.71050555, 1)
+AlbedoScale = 0.2
+EmissionTexture = ExtResource("3")
+NormalTexture = ExtResource("13")
+NormalDepth = 0.2
+NormalScale = 0.4
+RoughnessTexture = ExtResource("14")
+RoughnessScale = 0.25
+BacklightColor = Color(0.43137255, 0.3647059, 0.47058824, 1)
+metadata/_custom_type_script = "uid://da2it40cnrx1i"

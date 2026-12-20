@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://dtvnue0q3gyfq"]
+
+[ext_resource type="Script" uid="uid://6p6vk46am2ub" path="res://scripts/ui/pause/ReportPlayerUIViewController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d2po3i30bnfli" path="res://assets/sprites/ui_border_end_center.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="4"]
+
+[node name="ReportPlayerUI" type="Node" unique_id=1525136240 node_paths=PackedStringArray("Text", "SendButton", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+Text = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/TextEdit")
+SendButton = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/SendButton")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/TextEdit")
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=816010761]
+layer = 20
+
+[node name="Root" type="MarginContainer" parent="RootCanvasLayer" unique_id=860024292]
+texture_filter = 4
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=744137738]
+layout_mode = 2
+color = Color(0.043137256, 0.09411765, 0.10980392, 0.5019608)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=549059804]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1395592604]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="TextureRect3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1741135352]
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 3
+flip_h = true
+flip_v = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1308714874]
+layout_mode = 2
+theme_override_constants/margin_top = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=347505930]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer" unique_id=284764338]
+layout_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1182755035]
+layout_mode = 2
+texture = ExtResource("3")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1535845161]
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer" unique_id=1621968651]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=1718269506]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Report Player"
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=355380993]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1689146065]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="TextEdit" type="TextEdit" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1511884950]
+custom_minimum_size = Vector2(1000, 500)
+layout_mode = 2
+placeholder_text = "Description"
+caret_blink = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1302557101]
+layout_mode = 2
+
+[node name="SendButton" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1730690687]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Send Report"
+
+[node name="CancelButton" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1670152648]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cancel"
+
+[node name="TextureRect4" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=434829314]
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 3
+flip_h = true
+
+[node name="ColorRect3" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1944703893]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/SendButton" to="." method="OnSendButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/CancelButton" to="." method="OnCancelButtonClicked"]

@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="RandomWeightedDropPool" format=3 uid="uid://b5d0rhb07ju81"]
+
+[ext_resource type="PackedScene" uid="uid://cljsnx1siqyhu" path="res://prefabs/interactable_grenade_bomb.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dp7mcdempm6dd" path="res://scripts/gameplay/interaction/interactables/RandomWeightedScene.cs" id="2"]
+[ext_resource type="PackedScene" uid="uid://bvjmn10fkb3c0" path="res://prefabs/interactable_grenade_bouncy.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://c6bqxt4quivpv" path="res://prefabs/interactable_grenade_sticky.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://caacpyfmqv1l7" path="res://prefabs/interactable_gun_flare_sticky.tscn" id="5"]
+[ext_resource type="Script" uid="uid://bunety1pb8lpb" path="res://scripts/gameplay/interaction/interactables/RandomWeightedDropPool.cs" id="6"]
+
+[sub_resource type="Resource" id="Resource_1olpy"]
+script = ExtResource("2")
+Scene = ExtResource("1")
+SettingsType = 308
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_dnsyq"]
+script = ExtResource("2")
+Scene = ExtResource("3")
+SettingsType = 309
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_2cjx1"]
+script = ExtResource("2")
+Scene = ExtResource("4")
+SettingsType = 310
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_h36te"]
+script = ExtResource("2")
+Scene = ExtResource("5")
+SettingsType = 316
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[resource]
+script = ExtResource("6")
+Pool = [SubResource("Resource_1olpy"), SubResource("Resource_dnsyq"), SubResource("Resource_2cjx1"), SubResource("Resource_h36te")]
+metadata/_custom_type_script = "uid://bunety1pb8lpb"

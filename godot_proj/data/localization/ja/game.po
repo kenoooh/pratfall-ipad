@@ -1,0 +1,3608 @@
+# LANGUAGE translation for Pratfall for the following files:
+# res://scripts/localization/Localization.cs
+# res://data/localization/pot_generation_config.tres
+# res://prefabs/ui/main_menu_ui.tscn
+# res://prefabs/ui/character_editor_ui.tscn
+# res://prefabs/ui/game_over_ui.tscn
+# res://prefabs/ui/options_ui.tscn
+# res://prefabs/ui/pause_ui.tscn
+# res://prefabs/ui/credits_ui.tscn
+# res://prefabs/ui/player_hud.tscn
+# res://prefabs/ui/story_panel_ui.tscn
+# res://prefabs/dogpark_sign.tscn
+# res://scenes/intro.tscn
+#
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Pratfall\n"
+"PO-Revision-Date: 2026-09-16 13:33+0000\n"
+"Last-Translator: Robert <robert@quadhead.games>\n"
+"Language-Team: Japanese <https://weblate.teamdomdom.de/projects/pratfall/"
+"game/ja/>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+msgid "Go to Park"
+msgstr "パークに戻る"
+
+msgid "This will abort the run and you will not get rewards or gold!"
+msgstr "この操作を行うとセッションが中止され、報酬や金は獲得できません！"
+
+msgid "Back To Main Menu"
+msgstr "メインメニューに戻る"
+
+#. TRANSLATORS: Finish Rescue.tres
+msgid "Finish Rescue"
+msgstr "救助を終える"
+
+msgid "Finish rescue and go back to the park?"
+msgstr "救助を終えてパークに戻りますか？"
+
+msgid "Steam In-Game Voice"
+msgstr "Steamのゲーム内ボイス"
+
+msgid "Change settings here:"
+msgstr "ここで設定を変更します："
+
+msgid "Kick Player \"{0}\"?"
+msgstr "プレイヤー「{0}」をキックしますか？"
+
+msgid ""
+"Return to the main menu?\n"
+"The run will end and all players will be disconnected."
+msgstr ""
+"メインメニューに戻りますか？\n"
+"セッションは終了し、すべてのプレイヤーは接続が切断されます。"
+
+msgid "Lobby not public"
+msgstr "ロビーが非公開"
+
+msgid "Search Party"
+msgstr "探検パーティー"
+
+msgid "Lobby codes require a public lobby. Make this lobby public?"
+msgstr "ロビーコードは公開ロビーでしか使えません。公開ロビーに変えますか？"
+
+msgid "Enter Lobby Code"
+msgstr "ロビーコードを入力"
+
+msgid "[color=red]{0}[/color] triggered [color=green]{1}[/color]"
+msgstr "[color=red]{0}[/color]が[color=green]{1}[/color]を実行しました"
+
+msgid "Chaos Tricks connection lost or couldn't connect"
+msgstr "Chaos Tricksとの接続が失われたか、接続できませんでした"
+
+msgid "Unlocked achievement \"{0}\""
+msgstr "実績「{0}」を解除しました"
+
+msgid "Unlocked trophy \"{0}\""
+msgstr "トロフィー「{0}」を獲得しました"
+
+msgid "Unlocked Creator Code [color=green]{0}[/color]"
+msgstr "クリエーターコード[color=green]{0}[/color]を解除しました"
+
+msgid "Block Player"
+msgstr "プレイヤーをブロック"
+
+msgid "Do you want to block this player?"
+msgstr "このプレイヤーをブロックしますか？"
+
+msgid "Unblock Player"
+msgstr "プレイヤーのブロックを解除"
+
+msgid "Do you want to unblock this player?"
+msgstr "このプレイヤーのブロックを解除しますか？"
+
+msgid "Listening for input"
+msgstr "入力を待っています"
+
+msgid "Press any key. Press Escape to cancel."
+msgstr "何かキーを押してください。ESCキーを押すとキャンセルします。"
+
+msgid "Press any button. Press Menu to cancel."
+msgstr "何かボタンを押してください。メニューボタンを押すとキャンセルします。"
+
+msgid "Press any button. Press the OPTIONS button to cancel."
+msgstr "何かボタンを押してください。オプションボタンを押すとキャンセルします。"
+
+msgid "Duplicates found"
+msgstr "割り当ての重複"
+
+msgid "This input is also mapped in the following actions: "
+msgstr "この割り当ては次のアクションにも割り当てられています： "
+
+msgid "Going to the park"
+msgstr "パークに向かっています"
+
+msgid "Generating new cave"
+msgstr "洞窟をつくっています"
+
+msgid "Loading weekly challenge cave"
+msgstr "ウィークリーチャレンジ洞窟をロードしています"
+
+msgid "Heading Out. The pup will miss you!"
+msgstr "出発です。早くこいぬに会いにいこう！"
+
+msgid "Creating search party"
+msgstr "探検パーティーを集めています"
+
+msgid "Joining search party"
+msgstr "探検パーティーに参加しています"
+
+msgid "Compiling shaders"
+msgstr "シェーダーをコンパイル中"
+
+#. TRANSLATORS: Pickup.tres
+msgid "Pick Up"
+msgstr "拾う"
+
+msgid "Throw (hold)"
+msgstr "投げる（長押し）"
+
+msgid "Use (hold)"
+msgstr "使う（長押し）"
+
+msgid "Yourself"
+msgstr "あなた"
+
+msgid "Bastet's Yarn of Binding"
+msgstr "バステト神の束縛の糸"
+
+msgid "Goblin"
+msgstr "Goblin"
+
+msgid "Nose Color"
+msgstr "鼻の色"
+
+msgid "Shirt Color"
+msgstr "シャツの色"
+
+msgid "Unlocked by \"{0}\""
+msgstr "「{0}」でアンロック"
+
+msgid "Preset {0}"
+msgstr "プリセット {0}"
+
+msgid "Pulled from Gumball Machine"
+msgstr "ガムボールマシンで引いた"
+
+msgid "Unlocked during the Halloween event"
+msgstr "ハロウィンイベントでアンロック"
+
+#. TRANSLATORS: UI Reset Category.tres
+msgid "Reset All Settings"
+msgstr "すべての設定をリセット"
+
+msgid "All settings in this category will be restored to their default values."
+msgstr "このカテゴリーにあるすべての設定がデフォルトの値に戻ります。"
+
+msgid "Enabled"
+msgstr "有効"
+
+msgid "Disabled"
+msgstr "無効"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "On"
+msgstr "オン"
+
+msgid "Depth Units"
+msgstr "深さの単位"
+
+msgid "Feet"
+msgstr "フィート"
+
+msgid "Meters"
+msgstr "メートル"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Big"
+msgstr "大"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "LanguageName"
+msgstr "日本語"
+
+msgid "Field of View"
+msgstr "視野"
+
+msgid "Screenshake Intensity"
+msgstr "画面の揺れの激しさ"
+
+msgid "Vibration"
+msgstr "振動"
+
+msgid "Name Tag Size"
+msgstr "名札の大きさ"
+
+msgid "Lobby Mode"
+msgstr "ロビーモード"
+
+msgid "Crossplay"
+msgstr "クロスプレイ"
+
+msgid "Invite Only"
+msgstr "招待のみ"
+
+msgid "Open For Friends"
+msgstr "フレンドのみ"
+
+msgid "Public"
+msgstr "公開"
+
+msgid "Data Collection"
+msgstr "データ収集"
+
+msgid "Connect"
+msgstr "連携する"
+
+msgid "Connecting"
+msgstr "連携しています"
+
+msgid "Disconnect"
+msgstr "連携を外す"
+
+msgid "Speedrun Timer (LiveSplit)"
+msgstr "スピードランタイマー (LiveSplit)"
+
+msgid "Blocked Players"
+msgstr "ブロックしたプレイヤー"
+
+msgid "Manage"
+msgstr "管理"
+
+msgid "Output Device"
+msgstr "出力デバイス"
+
+msgid "Master Volume"
+msgstr "全体の音量"
+
+msgid "Music Volume"
+msgstr "BGMの音量"
+
+msgid "Environment Volume"
+msgstr "環境音の音量"
+
+msgid "Voice Volume"
+msgstr "声の音量"
+
+msgid "Effects Volume"
+msgstr "効果音の音量"
+
+msgid "UI Volume"
+msgstr "UIの音量"
+
+msgid "Voice Change Effects"
+msgstr "ボイスチェンジ効果"
+
+#. TRANSLATORS: Open.tres
+#. Open2.tres
+#. Open3.tres
+msgid "Open"
+msgstr "開ける"
+
+#. TRANSLATORS: Input Action
+msgid "Push To Talk"
+msgstr "プッシュ・トゥ・トーク"
+
+msgid "Push To Mute"
+msgstr "プッシュ・トゥ・ミュート"
+
+msgid "Voice Chat"
+msgstr "ボイスチャット"
+
+msgid "Voice Settings"
+msgstr "音声設定"
+
+msgid "Open Steam Voice Settings"
+msgstr "Steamの音声設定を開く"
+
+msgid "Window Mode"
+msgstr "画面モード"
+
+msgid "Fullscreen"
+msgstr "フルスクリーン"
+
+msgid "Borderless"
+msgstr "ボーダレス"
+
+msgid "Window"
+msgstr "ウィンドウ"
+
+msgid "VSync"
+msgstr "垂直同期"
+
+msgid "Max FPS"
+msgstr "FPS上限"
+
+msgid "Resolution Scale"
+msgstr "解像度のスケール"
+
+msgid "UI Scale"
+msgstr "UIのスケール"
+
+msgid "Brightness"
+msgstr "明るさ"
+
+msgid "Antialiasing"
+msgstr "アンチエイリアシング"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Foliage Density"
+msgstr "植物の密度"
+
+msgid "Package Lights"
+msgstr "箱のライト"
+
+msgid "Low"
+msgstr "低"
+
+msgid "High"
+msgstr "高"
+
+msgid "Very High"
+msgstr "とても高い"
+
+msgid "Shadow Quality"
+msgstr "影の品質"
+
+msgid "Ambient Occlusion"
+msgstr "アンビエントオクルージョン"
+
+msgid "Volumetric Fog"
+msgstr "ボリュメトリックフォグ"
+
+msgid "Player Light Shadows"
+msgstr "プレイヤーの光による影"
+
+msgid "Own Only"
+msgstr "自分のみ"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Mesh Detail"
+msgstr "メッシュの詳細度"
+
+msgid "Anisotropic Filtering"
+msgstr "異方性フィルタリング"
+
+msgid "Dynamic Resolution"
+msgstr "動的解像度"
+
+msgid "Mouse Sensitivity"
+msgstr "マウスの感度"
+
+msgid "Controller Camera Sensitivity"
+msgstr "カメラの感度（コントローラー）"
+
+msgid "Controller Vertical Sensitivity"
+msgstr "コントローラーの垂直感度"
+
+msgctxt "PlayStation"
+msgid "Controller Vertical Sensitivity"
+msgstr "コントローラーの垂直感度"
+
+msgctxt "Nintendo"
+msgid "Controller Vertical Sensitivity"
+msgstr "コントローラーの垂直感度"
+
+msgid "Controller Response Curve"
+msgstr "コントローラーの応答曲線"
+
+msgctxt "PlayStation"
+msgid "Controller Response Curve"
+msgstr "コントローラーの応答曲線"
+
+msgctxt "Nintendo"
+msgid "Controller Response Curve"
+msgstr "コントローラーの応答曲線"
+
+msgid "Linear"
+msgstr "リニア"
+
+msgctxt "PlayStation"
+msgid "Linear"
+msgstr "リニア"
+
+msgctxt "Nintendo"
+msgid "Linear"
+msgstr "リニア"
+
+msgid "Exponential"
+msgstr "エクスポネンシャル"
+
+msgctxt "PlayStation"
+msgid "Exponential"
+msgstr "エクスポネンシャル"
+
+msgctxt "Nintendo"
+msgid "Exponential"
+msgstr "エクスポネンシャル"
+
+msgid "Controller Acceleration"
+msgstr "コントローラーの加速"
+
+msgctxt "PlayStation"
+msgid "Controller Acceleration"
+msgstr "コントローラーの加速"
+
+msgctxt "Nintendo"
+msgid "Controller Acceleration"
+msgstr "コントローラーの加速"
+
+msgid "Stick Deadzone"
+msgstr "スティックのデッドゾーン"
+
+msgctxt "PlayStation"
+msgid "Stick Deadzone"
+msgstr "スティックのデッドゾーン"
+
+msgctxt "Nintendo"
+msgid "Stick Deadzone"
+msgstr "スティックのデッドゾーン"
+
+msgid "Touch Camera Sensitivity"
+msgstr "カメラの感度（タッチ）"
+
+msgid "Joy-Con 2 Mouse Controls"
+msgstr "マウス操作 (Joy-Con 2)"
+
+msgid "Joy-Con 2 (R)"
+msgstr "Joy-Con 2 (R)"
+
+msgid "Joy-Con 2 (L)"
+msgstr "Joy-Con 2 (L)"
+
+msgid "Joy-Con 2 Mouse Sensitivity"
+msgstr "マウスの感度 (Joy-Con 2)"
+
+msgid "Invert X Axis"
+msgstr "左右反転"
+
+msgid "Invert Y Axis"
+msgstr "上下反転"
+
+msgid "Auto Open Packages"
+msgstr "箱の自動開封"
+
+msgid "Custom Layout"
+msgstr "カスタムレイアウト"
+
+msgid "Scale"
+msgstr "スケール"
+
+msgid "Opacity"
+msgstr "不透明度"
+
+msgid "Visible"
+msgstr "表示"
+
+msgid "Double Tap Mode"
+msgstr "ダブルタップモード"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint"
+msgstr "ダッシュ"
+
+#. TRANSLATORS: Input Action
+msgid "Jump"
+msgstr "ジャンプ"
+
+#. TRANSLATORS: Input Action
+msgid "Throw Glowstick"
+msgstr "ケミカルライトを投げる"
+
+msgid "Dab"
+msgstr "ダブ"
+
+msgid "Cry"
+msgstr "大泣き"
+
+msgid "Dance"
+msgstr "ダンス"
+
+msgid "Rude"
+msgstr "失礼"
+
+msgid "Party"
+msgstr "パーティー"
+
+msgid "No"
+msgstr "ダメ"
+
+msgid "Yes"
+msgstr "いいよ"
+
+msgid "Greet"
+msgstr "あいさつ"
+
+msgid "Sit"
+msgstr "座る"
+
+#. TRANSLATORS: Megaphone.tres
+msgid "Megaphone"
+msgstr "メガホン"
+
+#. TRANSLATORS: Squeakers.tres
+msgid "Squeakers"
+msgstr "スクイーカー"
+
+#. TRANSLATORS: Deep Dish Pizza.tres
+msgid "Deep Dish Pizza"
+msgstr "ディープディッシュピザ"
+
+#. TRANSLATORS: Standard.tres
+msgid "Standard"
+msgstr "スタンダード"
+
+#. TRANSLATORS: Weekly Challenge.tres
+msgid "Weekly Challenge"
+msgstr "ウィークリーチャレンジ"
+
+msgid "Steam Workshop"
+msgstr "Steamワークショップ"
+
+msgid ""
+"[p]Pratfall is a game where you fall, dig, explode and rescue your dog! "
+"Navigate deadly caves solo or with friends in this chaotic co-op adventure. "
+"Team up with friends and watch your step on this journey full of traps, "
+"hazards, and the most deadly force of all: gravity. Will you jump into the "
+"unknown to rescue your dog?[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/"
+"extras\\/pratfall_descr_01&quot;][\\/img][\\/p][p][b]RESCUE YOUR DOG[\\/b]"
+"[\\/p][p]Wait, why is there even a construction site in this dog park? Your "
+"best friend fell down a hole and needs your help! Grab a helmet, a pickaxe, "
+"and some friends to head after your buddy.[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]DON'T FALL (TOO MUCH)[\\/b][\\/p][p]There’s a huge system of caves "
+"down there, and this rescue mission might be tougher than expected! "
+"Luckily, [i]someone[\\/i] ordered a bunch of items that are scattered and "
+"buried all over the place. Find food to recover from injuries, use ziplines "
+"to cross crevasses, or create your own path with your pickaxe, drill, and "
+"magic beans. Don't forget to light the way with flares, it's dark down there!"
+"[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;]"
+"[\\/img][\\/p][p][\\/p][p][b]GO DOWN TOGETHER[\\/b][\\/p][p]Turns out, it's "
+"not only you who is missing their best bud! All the dogs are gone! Watch out "
+"for your friends, catch them if they fall. Too clumsy to catch? Revive them "
+"if they're down. Or don't. Feed them weird stuff, toss them a bomb, and see "
+"what happens.[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_03&quot;][\\/img][\\/p][p][\\/p][p][b]FEATURES[\\/b][\\/p]"
+"[list][*][p]Online co-op for up to 4 friends or offline singleplayer (4 "
+"players tested, but more is possible, try it out!)[\\/p][\\/*][*][p]Voice "
+"proximity chat[\\/p][\\/*][*][p]Dogs[\\/p][\\/*][*][p]Every run is different "
+"with 3 procedurally generated biomes[\\/p][\\/*][*][p]Destructible terrain, "
+"interactive items, and explosive chaos[\\/p][\\/*][*][p]Cosmetics[\\/p][\\/*]"
+"[*][p]Full key remapping and gamepad support[\\/p][\\/*][*][p]Fall damage is "
+"included[\\/p][\\/*][*][p]Mistakenly spelled as &quot;Prattfall&quot;[\\/p]"
+"[\\/*][\\/list]"
+msgstr ""
+"[p]『Pratfall』は落ちて、掘って、爆破して突き進みながら、迷子の愛犬を探す協力"
+"プレイゲームです！危険な洞窟の中を一人で、またはフレンドと一緒に探検しましょ"
+"う。フレンドと協力し、自分の足元にも十分に注意して、罠や困難、そして最大の敵"
+"である「重力」を乗り越えるのです。愛犬を救うため、あなたは未知の空間に飛び込"
+"む勇気がありますか？[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_01&quot;][\\/img][\\/p][p][b]愛犬を救え[\\/b][\\/p][p]「ちょっ"
+"と、どうしてドッグパークに工事現場があるの？」――一番の友達が穴に落ちて助けを"
+"求めてる！ヘルメットとツルハシを持って、フレンドたちと一緒に相棒の救出に向か"
+"おう。[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"pratfall_descr_04&quot;][\\/img][\\/p][p][\\/p][p][b]落ちないように（あんま"
+"り）[\\/b][\\/p][p]地下に広がる洞窟は広大、救出ミッションは予想以上に難しい？"
+"でも大丈夫。誰かが（誰？）注文したアイテムがそこらじゅうに散らばったり埋まっ"
+"たりしてるから、フードを食べてケガを治したり、ジップラインでクレバスを越えた"
+"り、持ってきたツルハシやドリル、それに魔法の豆で道を切りひらいていこう。洞窟"
+"の中は真っ暗だから、フレアで道を照らすのも忘れずに！[\\/p][p][img src=&quot;"
+"{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_02&quot;][\\/img][\\/p][p][\\/p]"
+"[p][b]一緒に落ちれば怖くない[\\/b][\\/p][p]愛犬が行方不明になったのはあなただ"
+"けじゃなかった！みんなの犬がいなくなってしまったのです！フレンドの動きをよく"
+"見て、落ちそうならキャッチしてあげましょう。キャッチしそこねた？ダウンしてた"
+"ら目覚めさせてあげましょう。放置してもいいけどね。怪しいものを食べさせたり、"
+"爆弾を投げてみたりして、何が起きるのか試してみても面白いかも。[\\/p][p][img "
+"src=&quot;{STEAM_APP_IMAGE}\\/extras\\/pratfall_descr_03&quot;][\\/img][\\/p]"
+"[p][\\/p][p][b]ゲームの特徴[\\/b][\\/p][list][*][p]最大4人までのオンライン協"
+"力プレイ、またはオフラインのシングルプレイ（4人まではテスト済みですが、もっと"
+"いけるかも？ぜひ試してみて！）[\\/p][\\/*][*][p]近接ボイスチャット機能[\\/p]"
+"[\\/*][*][p]犬[\\/p][\\/*][*][p]3種類の自動生成バイオームによりプレイするたび"
+"洞窟が変化[\\/p][\\/*][*][p]破壊可能な地形、インタラクティブなアイテム、そし"
+"て爆発とカオス[\\/p][\\/*][*][p]着せ替え要素[\\/p][\\/*][*][p]完全なキーマッ"
+"ピング変更機能とゲームパッド対応[\\/p][\\/*][*][p]落下ダメージもあるよ[\\/p]"
+"[\\/*][*][p]「Prattfall」とよく打ち間違えられがち[\\/p][\\/*][\\/list]"
+
+msgid ""
+"A co-op game where you fall, dig, and explode your way down a dangerous cave "
+"system to find your lost dog.\\r\\nCatch your friends and watch your step on "
+"this journey full of traps, hazards, and the most deadly force of all: "
+"gravity.\\r\\nWill you jump into the unknown to rescue your dog?"
+msgstr ""
+"危険に満ちた洞窟を、落ちて、掘って、爆破して突き進みながら迷子になった愛犬を"
+"探す協力プレイゲームです。冒険には罠や困難、そして最大の敵である「重力」が待"
+"ち受けています。フレンドをキャッチし、自分の足元にも十分に注意しましょう！愛"
+"犬を救うため、あなたは未知の空間に飛び込む勇気がありますか？"
+
+msgid ""
+"[p]The [b]Pratfall - Supporter Pack[\\/b] is for those who wish to "
+"[b]support us[\\/b] even more in developing our games and also show it off "
+"to their friends.\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"timeline_1&quot;][\\/img][\\/p][p]It includes:[\\/p][p]- Fan #1 Hat (jiggly)"
+"[\\/p][p]- Fan #1 Shirt[\\/p][p]- Tracker Hat (Players Caught)[\\/p][p]- "
+"Tracker Hat (Deaths)[\\/p][p]- Tracker Hat (Dog Rescues)[\\/p][p]- This Is "
+"Fine Shirt\\r\\n[\\/p][p][\\/p][p]These are purely cosmetic additions.[\\/p]"
+"[p][\\/p][p][b]Thank you very much! &lt;3[\\/b][\\/p]"
+msgstr ""
+"[p][b]Pratfall - サポーターパック[\\/b]とは、私たちのゲーム開発をもっと[b]応"
+"援したい[\\/b]方や、その気持ちを友人にもアピールしたい！という方のためのパッ"
+"クです。\\r\\n[\\/p][p][img src=&quot;{STEAM_APP_IMAGE}\\/extras\\/"
+"timeline_1&quot;][\\/img][\\/p][p]内容物：[\\/p][p]・ファン第1号の帽子（ぷる"
+"ぷる）[\\/p][p]・ファン第1号のシャツ[\\/p][p]・トラッカーハット（プレイヤーを"
+"掴んだ回数）[\\/p][p]・トラッカーハット（デス数）[\\/p][p]・トラッカーハット"
+"（愛犬を救助した回数）[\\/p][p]・『This Is Fine』シャツ\\r\\n[\\/p][p][\\/p]"
+"[p]これらはすべて着せ替えだけの追加要素です。[\\/p][p][\\/p][p][b]ご支援に感"
+"謝します！&lt;3[\\/b][\\/p]"
+
+msgid ""
+"The Pratfall - Supporter Pack is for those who wish to support us even more "
+"in developing our games and also show it off to their friends."
+msgstr ""
+"「Pratfall - サポーターパック」とは、私たちのゲーム開発をもっと応援したい方"
+"や、その気持ちを友人にもアピールしたい！という方のためのパックです。"
+
+msgid "Preset"
+msgstr "プリセット"
+
+#. TRANSLATORS: Custom.tres
+msgid "Custom"
+msgstr "カスタム"
+
+#. TRANSLATORS: Default.tres
+msgid "Default"
+msgstr "デフォルト"
+
+#. TRANSLATORS: Moon.tres
+msgid "Moon"
+msgstr "月面"
+
+#. TRANSLATORS: Hardcore.tres
+msgid "Hardcore"
+msgstr "ハードコア"
+
+#. TRANSLATORS: Peaceful.tres
+msgid "Peaceful"
+msgstr "おだやか"
+
+msgid "Easy"
+msgstr "おきらく"
+
+#. TRANSLATORS: Infinite.tres
+msgid "Infinite"
+msgstr "無限"
+
+#. TRANSLATORS: Survival.tres
+msgid "Survival"
+msgstr "サバイバル"
+
+#. TRANSLATORS: Wild West.tres
+msgid "Wild West"
+msgstr "大いなる西部"
+
+#. TRANSLATORS: Volcano.tres
+msgid "Volcano"
+msgstr "火山"
+
+#. TRANSLATORS: Bouncy Castle.tres
+msgid "Bouncy Castle"
+msgstr "バルーンキャッスル"
+
+msgid "Summit"
+msgstr "サミット"
+
+#. TRANSLATORS: General.tres
+msgid "General"
+msgstr "一般"
+
+#. TRANSLATORS: Player.tres
+msgid "Player"
+msgstr "プレイヤー"
+
+#. TRANSLATORS: Items.tres
+msgid "Items"
+msgstr "アイテム"
+
+#. TRANSLATORS: Enemies.tres
+msgid "Enemies"
+msgstr "敵"
+
+#. TRANSLATORS: Cave.tres
+msgid "Cave"
+msgstr "洞窟"
+
+msgid "Cave Generation"
+msgstr "洞窟生成"
+
+msgid "All Biomes"
+msgstr "全バイオーム"
+
+msgid "Dirt Biome"
+msgstr "泥バイオーム"
+
+msgid "Ice Biome"
+msgstr "氷バイオーム"
+
+msgid "Lava Biome"
+msgstr "溶岩バイオーム"
+
+msgid "Biome Length"
+msgstr "バイオームの長さ"
+
+msgid "Very Short"
+msgstr "とても短い"
+
+msgid "Short"
+msgstr "短い"
+
+msgid "Long"
+msgstr "長い"
+
+msgid "Very Long"
+msgstr "とても長い"
+
+msgid "Fixed Seed"
+msgstr "固定シード"
+
+msgid "Seed"
+msgstr "シード"
+
+msgid "Inverted"
+msgstr "反転"
+
+msgid "Reverse"
+msgstr "逆"
+
+msgid "Bottom-Up"
+msgstr "ボトムアップ"
+
+msgid "Hydrant Retries"
+msgstr "消火栓のリトライ"
+
+msgid "Disable Direct Revive"
+msgstr "「直接起こす」の無効化"
+
+msgid "Disable Hydrant Revive/Checkpoint"
+msgstr "消火栓復活とチェックポイントの無効化"
+
+msgid "Explosion Radius"
+msgstr "爆発半径"
+
+msgid "Explosion Damage"
+msgstr "爆発ダメージ"
+
+msgid "Low Gravity"
+msgstr "低重力"
+
+msgid "Fall Damage"
+msgstr "落下ダメージ"
+
+msgid "Fall Ragdoll"
+msgstr "落下ラグドール"
+
+msgid "Health Drain"
+msgstr "体力吸収"
+
+msgid "Disable Ragdoll When Hit by Items"
+msgstr "アイテムが当たった時のラグドール無効化"
+
+msgid "Disable Jump"
+msgstr "ジャンプ禁止"
+
+msgid "Disable Glowsticks"
+msgstr "ケミカルライト禁止"
+
+msgid "Disable Pickaxe"
+msgstr "つるはし禁止"
+
+msgid "High Speed Pickaxe"
+msgstr "高速つるはし"
+
+msgid "Pickaxe Strength"
+msgstr "つるはしの強さ"
+
+msgid "Package Amount"
+msgstr "箱の数"
+
+msgid "Snack Box Amount"
+msgstr "食料箱の数"
+
+msgid "Silly Beans Pack Amount"
+msgstr "へんてこ豆パックの数"
+
+msgid "Revive/Checkpoint Idol Amount"
+msgstr "復活/チェックポイントの像の数"
+
+msgid "Infinite Ammo"
+msgstr "弾数無限"
+
+msgid "Active Items"
+msgstr "有効なアイテム"
+
+msgid "Disable All"
+msgstr "すべて無効"
+
+msgid "Enable All"
+msgstr "すべて有効"
+
+msgid "Active Food"
+msgstr "有効なフード"
+
+msgid "Enemy Amount"
+msgstr "敵の数"
+
+msgid "Worm"
+msgstr "ワーム"
+
+msgid "Bonk Bat"
+msgstr "体当たりコウモリ"
+
+msgid "Boom Bat"
+msgstr "爆発コウモリ"
+
+msgid "Bite Bat"
+msgstr "かみつきコウモリ"
+
+msgid "Swap Materials"
+msgstr "素材の切り替え"
+
+#. TRANSLATORS: Dirt.tres
+msgid "Dirt"
+msgstr "泥"
+
+#. TRANSLATORS: Concrete.tres
+msgid "Concrete"
+msgstr "コンクリート"
+
+#. TRANSLATORS: Hard Rock.tres
+msgid "Hard Rock"
+msgstr "硬い岩"
+
+#. TRANSLATORS: Ice.tres
+msgid "Ice"
+msgstr "氷"
+
+#. TRANSLATORS: Snow.tres
+msgid "Snow"
+msgstr "雪"
+
+#. TRANSLATORS: Hard Ice.tres
+msgid "Hard Ice"
+msgstr "硬い氷"
+
+#. TRANSLATORS: Lava.tres
+msgid "Lava"
+msgstr "溶岩"
+
+#. TRANSLATORS: Obsidian.tres
+msgid "Obsidian"
+msgstr "黒曜石"
+
+#. TRANSLATORS: Crust.tres
+msgid "Crust"
+msgstr "岩盤"
+
+#. TRANSLATORS: Ash Crust.tres
+msgid "Ash Crust"
+msgstr "火山灰"
+
+#. TRANSLATORS: Vine.tres
+msgid "Vine"
+msgstr "ツタ"
+
+#. TRANSLATORS: Foam.tres
+msgid "Foam"
+msgstr "フォーム"
+
+#. TRANSLATORS: Cheese.tres
+msgid "Cheese"
+msgstr "チーズ"
+
+#. TRANSLATORS: Pop.tres
+msgid "Pop"
+msgstr "ポップ"
+
+#. TRANSLATORS: Cloud.tres
+msgid "Cloud"
+msgstr "雲"
+
+#. TRANSLATORS: Carpet.tres
+msgid "Carpet"
+msgstr "カーペット"
+
+msgid "Active Hazards"
+msgstr "有効なトラップ"
+
+#. TRANSLATORS: Bonk Shroom.tres
+msgid "Bonk Shroom"
+msgstr "ばいんキノコ"
+
+#. TRANSLATORS: Mine Trap.tres
+msgid "Mine Trap"
+msgstr "地雷トラップ"
+
+#. TRANSLATORS: Drill Trap.tres
+msgid "Drill Trap"
+msgstr "ドリルトラップ"
+
+#. TRANSLATORS: Lava Bubble.tres
+msgid "Lava Bubble"
+msgstr "溶岩バブル"
+
+msgid "Active Plants"
+msgstr "有効な植物"
+
+#. TRANSLATORS: Cucumber.tres
+msgid "Cucumber"
+msgstr "きゅうり"
+
+#. TRANSLATORS: Wild Mint.tres
+msgid "Wild Mint"
+msgstr "ワイルドミント"
+
+#. TRANSLATORS: Splash Berry.tres
+msgid "Splash Berry"
+msgstr "ミズイチゴ"
+
+msgid "Clod Chance"
+msgstr "塊掘り出し確率"
+
+msgid "Customize"
+msgstr "カスタマイズ"
+
+msgid "View"
+msgstr "表示"
+
+msgid "Only the host can customize"
+msgstr "カスタマイズはホストのみ可能です"
+
+msgid ""
+"Play how you like.\n"
+"Achievements are disabled."
+msgstr ""
+"お好みのプレイ方法。\n"
+"実績は無効になります。"
+
+msgid ""
+"Play how you like.\n"
+"Trophies are disabled."
+msgstr ""
+"お好みのプレイ方法。\n"
+"トロフィーは無効になります。"
+
+msgid "Trophies"
+msgstr "トロフィー"
+
+msgid "Quality Preset"
+msgstr "クオリティプリセット"
+
+msgid "Auto-detect"
+msgstr "自動検出"
+
+msgid "Uncapped Framerate"
+msgstr "フレームレート無制限"
+
+msgid "Performance Overlay"
+msgstr "パフォーマンスオーバーレイ"
+
+msgid "Detailed"
+msgstr "詳細"
+
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"セッションが終了しました。ホストが退出したか、ホストとの接続が失われました。"
+
+msgctxt "PlayStation"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"セッションが終了しました。ホストが退出したか、ホストとの接続が失われました。"
+
+msgctxt "Nintendo"
+msgid ""
+"The session has ended. The host left or the connection to the host was lost."
+msgstr ""
+"セッションが終了しました。ホストが退出したか、ホストとの接続が失われました。"
+
+msgid "You have been removed from the session by the host."
+msgstr "ホストによってセッションから除外されました。"
+
+msgctxt "PlayStation"
+msgid "You have been removed from the session by the host."
+msgstr "ホストによってセッションから除外されました。"
+
+msgctxt "Nintendo"
+msgid "You have been removed from the session by the host."
+msgstr "ホストによってセッションから除外されました。"
+
+msgid "Top Dog"
+msgstr "トップドッグ"
+
+msgid "Your dog is your everything."
+msgstr "愛犬こそがあなたのすべて。"
+
+msgid "Show Timer"
+msgstr "タイマーを表示"
+
+msgid "Remove all ragdolling"
+msgstr "ラグドール化をすべて除去"
+
+msgid "Disable camera movement on ragdoll"
+msgstr "ラグドール中のカメラ移動を無効化"
+
+msgid "Permanent Freeze Pop Effect"
+msgstr "かちこちアイス効果を永続化"
+
+msgid "Swap Material Around Player"
+msgstr "プレイヤーの周囲の素材の切り替え"
+
+msgid "Starting Health"
+msgstr "開始時体力"
+
+msgid "Disable Damage From Lava"
+msgstr "溶岩のダメージを無効化"
+
+msgid "Disable Damage From Enemies"
+msgstr "敵からのダメージを無効化"
+
+msgid "Disable All Damage"
+msgstr "すべてのダメージを無効化"
+
+msgid "Player Light Intensity"
+msgstr "プレイヤーの光の強さ"
+
+msgid "Double Jump"
+msgstr "2段ジャンプ"
+
+msgid "Pickaxe Range"
+msgstr "つるはしの射程"
+
+msgid "Glowstick Light Intensity"
+msgstr "ケミカルライトの光の強さ"
+
+msgid "Disable Ragdoll On Fall"
+msgstr "落下時のラグドールを無効化"
+
+msgid "Disable Ragdoll On Item Hit"
+msgstr "アイテム命中時のラグドールを無効化"
+
+msgid "Disable Ragdoll On Explosion"
+msgstr "爆発時のラグドールを無効化"
+
+msgid "Disable All Ragdoll"
+msgstr "すべてのラグドールを無効化"
+
+msgid "Music"
+msgstr "BGM"
+
+msgid "Room Code"
+msgstr "部屋コード"
+
+msgid "Moderate"
+msgstr "標準"
+
+msgid "Strict"
+msgstr "厳格"
+
+msgid "Max Players"
+msgstr "プレイヤー上限"
+
+msgid "Show Room Code"
+msgstr "部屋コードを表示"
+
+msgid "Lobby is full"
+msgstr "ロビーが満員です"
+
+msgid "Server unreachable"
+msgstr "サーバーに接続できません"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "A player wants to join the game."
+msgstr "プレイヤーがゲームに参加しようとしています。"
+
+#. TRANSLATORS: Accept.tres
+msgid "Accept"
+msgstr "受け入れる"
+
+msgid "Decline"
+msgstr "拒否"
+
+msgid "Accept join"
+msgstr "参加を許可"
+
+msgid "This will reload the cave at the last hydrant."
+msgstr "直前の消火栓から洞窟がリロードされます。"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Singleplayer Bonus"
+msgstr "ソロプレイボーナス"
+
+msgid "- Fan #1 Pickaxe"
+msgstr "- ファン第1号のつるはし"
+
+msgid "Only the host can start the game"
+msgstr "ゲームスタートはホストのみ可能です"
+
+msgid ""
+"Input a country code to change the flag\n"
+"(e.g. USA = US, Brazil = BR, Germany = DE)"
+msgstr ""
+"国コードを入力して旗を変更\n"
+"（例：アメリカ＝US､ブラジル＝BR､ドイツ＝DE）"
+
+msgid "Play only with Steam players"
+msgstr "Steamプレイヤーとのみプレイ"
+
+msgid "Play with players on Steam and other platforms"
+msgstr "Steamおよび他のプラットフォームのプレイヤーとプレイ"
+
+msgid "Walking their dog"
+msgstr "愛犬とおさんぽ中"
+
+msgid "In menu"
+msgstr "メニュー画面"
+
+msgid "Rescuing their dog"
+msgstr "愛犬を救助中"
+
+msgid "Rescuing their dog depth: %depth%"
+msgstr "愛犬を救助中（深度：%depth%）"
+
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+"『Pratfall』では、他のプレイヤーとのボイスチャットにマイクを使用します。"
+
+msgctxt "PlayStation"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+"『Pratfall』では、他のプレイヤーとのボイスチャットにマイクを使用します。"
+
+msgctxt "Nintendo"
+msgid "Pratfall uses the microphone for voice chat with other players."
+msgstr ""
+"『Pratfall』では、他のプレイヤーとのボイスチャットにマイクを使用します。"
+
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr "マイクへのアクセスが拒否されました。ボイスチャットを使用するには、端末の設定で許可してください。"
+
+msgctxt "PlayStation"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr ""
+"マイクへのアクセスが拒否されました。ボイスチャットを使用するには、本体の設定"
+"で許可してください。"
+
+msgctxt "Nintendo"
+msgid ""
+"Microphone access was denied. You can allow it in your device settings to "
+"use voice chat."
+msgstr "マイクへのアクセスが拒否されました。ボイスチャットを使用するには、端末の設定で許可してください。"
+
+msgid "Sign in to {0} to see the leaderboard."
+msgstr "ランキングを見るには{0}にサインインしてください。"
+
+msgid "Sign in"
+msgstr "サインイン"
+
+msgid ""
+"Couldn't sign in to {0}. Achievements and the leaderboard are unavailable."
+msgstr "{0}にサインインできませんでした。実績とランキングは利用できません。"
+
+msgid "Your progress was restored from the cloud."
+msgstr "進行状況がクラウドから復元されました。"
+
+msgctxt "PlayStation"
+msgid "Your progress was restored from the cloud."
+msgstr "進行状況がクラウドから復元されました。"
+
+msgctxt "Nintendo"
+msgid "Your progress was restored from the cloud."
+msgstr "進行状況がクラウドから復元されました。"
+
+msgid "Buy"
+msgstr "購入"
+
+msgctxt "PlayStation"
+msgid "Buy"
+msgstr "購入"
+
+msgctxt "Nintendo"
+msgid "Buy"
+msgstr "購入"
+
+msgid "Restore Purchases"
+msgstr "購入を復元"
+
+msgctxt "PlayStation"
+msgid "Restore Purchases"
+msgstr "購入を復元"
+
+msgctxt "Nintendo"
+msgid "Restore Purchases"
+msgstr "購入を復元"
+
+msgid "Purchase failed. Please try again."
+msgstr "購入に失敗しました。もう一度お試しください。"
+
+msgctxt "PlayStation"
+msgid "Purchase failed. Please try again."
+msgstr "購入に失敗しました。もう一度お試しください。"
+
+msgctxt "Nintendo"
+msgid "Purchase failed. Please try again."
+msgstr "購入に失敗しました。もう一度お試しください。"
+
+msgid "Purchase pending"
+msgstr "購入保留中"
+
+msgctxt "PlayStation"
+msgid "Purchase pending"
+msgstr "購入保留中"
+
+msgctxt "Nintendo"
+msgid "Purchase pending"
+msgstr "購入保留中"
+
+msgid "Thank you for your support!"
+msgstr "サポートありがとうございます！"
+
+msgid "Touch Controls"
+msgstr "タッチ操作"
+
+msgctxt "PlayStation"
+msgid "Touch Controls"
+msgstr "タッチ操作"
+
+msgctxt "Nintendo"
+msgid "Touch Controls"
+msgstr "タッチ操作"
+
+msgid "Button Size"
+msgstr "ボタンのサイズ"
+
+msgctxt "PlayStation"
+msgid "Button Size"
+msgstr "ボタンのサイズ"
+
+msgctxt "Nintendo"
+msgid "Button Size"
+msgstr "ボタンのサイズ"
+
+msgid "Button Opacity"
+msgstr "ボタンの不透明度"
+
+msgctxt "PlayStation"
+msgid "Button Opacity"
+msgstr "ボタンの不透明度"
+
+msgctxt "Nintendo"
+msgid "Button Opacity"
+msgstr "ボタンの不透明度"
+
+msgid "Edit Layout"
+msgstr "レイアウトを編集"
+
+msgid "Reset Layout"
+msgstr "レイアウトをリセット"
+
+msgid "Pickaxe"
+msgstr "つるはし"
+
+msgid "Pause"
+msgstr "一時停止"
+
+#. TRANSLATORS: Flare2.tres
+msgid "Flare"
+msgstr "フレア"
+
+#. TRANSLATORS: Input Action
+msgid "Interact"
+msgstr "インタラクト"
+
+#. TRANSLATORS: Use.tres
+msgid "Use"
+msgstr "使う"
+
+#. TRANSLATORS: Input Action
+msgid "Emote"
+msgstr "エモート"
+
+msgid "Next Item"
+msgstr "次のアイテム"
+
+msgid "Hide Button"
+msgstr "ボタン非表示"
+
+msgctxt "PlayStation"
+msgid "Hide Button"
+msgstr "ボタン非表示"
+
+msgctxt "Nintendo"
+msgid "Hide Button"
+msgstr "ボタン非表示"
+
+msgid "Discard Changes?"
+msgstr "変更を取り消しますか？"
+
+msgid "Your changes to the layout will be lost."
+msgstr "レイアウトの変更内容は失われます。"
+
+msgid "Higher settings can make your device warm and drain the battery faster."
+msgstr ""
+"高設定ではデバイスが熱くなったり、バッテリーが早く減ったりすることがありま"
+"す。"
+
+msgid "Network Error"
+msgstr "ネットワークエラー"
+
+msgid "Failed to create lobby"
+msgstr "ロビーを作成できませんでした"
+
+msgid "Failed to find lobby"
+msgstr "ロビーが見つかりませんでした"
+
+msgid "Failed to join lobby"
+msgstr "ロビーに参加できませんでした"
+
+msgid "Connection failed"
+msgstr "接続失敗"
+
+msgid ""
+"You don't have permission to communicate with other players. This may be "
+"restricted by your account or family settings."
+msgstr ""
+"他のプレイヤーとコミュニケーションをとる権限がありません。お使いのアカウント"
+"やファミリーの設定で制限されている可能性があります。"
+
+msgid "Game version mismatch"
+msgstr "ゲームバージョンが一致していません"
+
+msgid "Game version mismatch. Please restart Steam and update the game."
+msgstr "ゲームバージョンが一致していません"
+
+msgid "Game already in progress"
+msgstr "すでにゲームが進行中です"
+
+msgid ""
+"Your connection to the lobby was lost. This can happen due to temporary "
+"network issues."
+msgstr ""
+"ロビーとの接続が失われました。一時的なネットワークの問題が発生している可能性"
+"があります。"
+
+msgid "Voice Chat Enabled"
+msgstr "ボイスチャット有効"
+
+msgid "Noise Reduction"
+msgstr "ノイズ軽減"
+
+msgid "Always Use Relay Server"
+msgstr "常にリレーサーバーを使用"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "CANCEL"
+msgstr "キャンセル"
+
+msgid "YES"
+msgstr "はい"
+
+msgid "NO"
+msgstr "いいえ"
+
+msgid "ACCEPT"
+msgstr "受け入れる"
+
+msgid "CONFIRM"
+msgstr "確認"
+
+msgid "DECLINE"
+msgstr "断る"
+
+msgid "Quit"
+msgstr "終了する"
+
+msgid "Do you really want to quit the game?"
+msgstr "ゲームを終了しますか？"
+
+msgid ""
+"We collect anonymous gameplay data and crash reports.\n"
+"\n"
+"Analytics help us improve gameplay.\n"
+"Crash reports help us fix technical issues.\n"
+"\n"
+"All data is processed on our own servers.\n"
+"No personal data is collected or shared.\n"
+"\n"
+"You can change this setting at any time."
+msgstr ""
+"ゲームプレイのデータとクラッシュレポートは匿名化されて収集されます。\n"
+"\n"
+"分析されたデータはゲームプレイの改善に役立てられます。\n"
+"クラッシュレポートは技術的問題の解決に役立てられます。\n"
+"\n"
+"データは全て当社のサーバーにて処理されます。\n"
+"個人情報は収集・共有されません。\n"
+"\n"
+"この設定はいつでも変更できます。"
+
+#. TRANSLATORS: Air Horn.tres
+msgid "Air Horn"
+msgstr "エアホーン"
+
+#. TRANSLATORS: American Football.tres
+msgid "American Football"
+msgstr "アメフト"
+
+#. TRANSLATORS: Arch Bean.tres
+msgid "Arch Bean"
+msgstr "アーチ豆"
+
+#. TRANSLATORS: Audio.tres
+msgid "Audio"
+msgstr "音声"
+
+#. TRANSLATORS: Ball.tres
+msgid "Ball"
+msgstr "ボール"
+
+#. TRANSLATORS: Basketball.tres
+msgid "Basketball"
+msgstr "バスケ"
+
+#. TRANSLATORS: Beach Ball.tres
+msgid "Beach Ball"
+msgstr "ビーチボール"
+
+#. TRANSLATORS: Beam Blaster.tres
+msgid "Beam Blaster"
+msgstr "光線銃"
+
+#. TRANSLATORS: Blow Bubble Once.tres
+msgid "Blow Bubble (Hold)"
+msgstr "泡を出す（長押し）"
+
+#. TRANSLATORS: Bomb.tres
+msgid "Bomb"
+msgstr "爆弾"
+
+#. TRANSLATORS: Boom Stick.tres
+msgid "Boom Stick"
+msgstr "ドカン棒"
+
+#. TRANSLATORS: Bouncy Ball.tres
+msgid "Bouncy Ball"
+msgstr "バウンスボール"
+
+#. TRANSLATORS: Cabbage.tres
+msgid "Cabbage"
+msgstr "キャベツ"
+
+#. TRANSLATORS: Camera.tres
+msgid "Camera"
+msgstr "カメラ"
+
+#. TRANSLATORS: Canned Tuna.tres
+msgid "Canned Tuna"
+msgstr "ツナ缶"
+
+#. TRANSLATORS: Capsule.tres
+msgid "Capsule"
+msgstr "カプセル"
+
+#. TRANSLATORS: Catch Player.tres
+msgid "Catch Player"
+msgstr "プレイヤーをつかむ"
+
+#. TRANSLATORS: Character Editor.tres
+msgid "Character Editor"
+msgstr "キャラクターエディター"
+
+#. TRANSLATORS: Checkpoint.tres
+msgid "Checkpoint"
+msgstr "チェックポイント"
+
+#. TRANSLATORS: Cheese Piece.tres
+msgid "Cheese Piece"
+msgstr "チーズ"
+
+#. TRANSLATORS: Clod.tres
+msgid "Clod"
+msgstr "どろどろ"
+
+#. TRANSLATORS: Cloud Bit.tres
+msgid "Cloud Bit"
+msgstr "ちぎれ雲"
+
+#. TRANSLATORS: Cloud Bomb.tres
+msgid "Cloud Bomb"
+msgstr "雲爆弾"
+
+#. TRANSLATORS: Cluster Bomb.tres
+msgid "Cluster Bomb"
+msgstr "クラスター爆弾"
+
+#. TRANSLATORS: Color Balloon.tres
+msgid "Color Balloon"
+msgstr "カラーバルーン"
+
+#. TRANSLATORS: Coming Soon.tres
+msgid "Coming Soon"
+msgstr "近日登場"
+
+#. TRANSLATORS: Continous Bomb.tres
+msgid "Pop Frog"
+msgstr "ぴょこぴょこカエル"
+
+#. TRANSLATORS: Controls.tres
+msgid "Controls"
+msgstr "操作"
+
+#. TRANSLATORS: Crown.tres
+msgid "Crown"
+msgstr "クラウン"
+
+#. TRANSLATORS: Custom Mode (Locked).tres
+msgid "Custom Mode (Locked)"
+msgstr "カスタムモード（ロック中）"
+
+#. TRANSLATORS: Custom Mode.tres
+msgid "Custom Mode"
+msgstr "カスタムモード"
+
+#. TRANSLATORS: Dingus.tres
+msgid "Dingus"
+msgstr "フリスビーきのこ"
+
+#. TRANSLATORS: Dinosaur.tres
+msgid "Dinosaur"
+msgstr "恐竜"
+
+#. TRANSLATORS: Drill Launcher.tres
+#. Drill Launcher2.tres
+msgid "Drill Launcher"
+msgstr "ドリルランチャー"
+
+#. TRANSLATORS: Drill.tres
+msgid "Drill"
+msgstr "ドリル"
+
+#. TRANSLATORS: Eat (hold).tres
+#. Eat (Hold)2.tres
+msgid "Eat (hold)"
+msgstr "食べる（長押し）"
+
+#. TRANSLATORS: Extractor.tres
+msgid "Extractor"
+msgstr "エクストラクター"
+
+#. TRANSLATORS: Feed.tres
+msgid "Feed"
+msgstr "食べさせる"
+
+#. TRANSLATORS: Finish Dirt Cave To Unlock.tres
+msgid "Finish Dirt Cave To Unlock"
+msgstr "泥の洞窟をクリアしてアンロック"
+
+#. TRANSLATORS: Finish Ice Cave To Unlock.tres
+msgid "Finish Ice Cave To Unlock"
+msgstr "氷の洞窟をクリアしてアンロック"
+
+#. TRANSLATORS: Fireworks.tres
+msgid "Fireworks"
+msgstr "花火"
+
+#. TRANSLATORS: Flag.tres
+msgid "Flag"
+msgstr "フラッグ"
+
+#. TRANSLATORS: Flare Gun.tres
+msgid "Flare Gun"
+msgstr "フレアガン"
+
+#. TRANSLATORS: Flare.tres
+msgid "Glowstick"
+msgstr "ケミカルライト"
+
+#. TRANSLATORS: Flashlight.tres
+msgid "Flashlight"
+msgstr "懐中電灯"
+
+#. TRANSLATORS: Foam Berry.tres
+msgid "Foam Jar"
+msgstr "泡ボトル"
+
+#. TRANSLATORS: Foam Cannon.tres
+msgid "Foam Cannon"
+msgstr "泡キャノン"
+
+#. TRANSLATORS: Football.tres
+msgid "Football"
+msgstr "サッカー"
+
+#. TRANSLATORS: Freeze Pop.tres
+msgid "Freeze Pop"
+msgstr "かちこちアイス"
+
+#. TRANSLATORS: Friends.tres
+msgid "Friends"
+msgstr "フレンド"
+
+#. TRANSLATORS: Frisbee.tres
+msgid "Frisbee"
+msgstr "フリスビー"
+
+#. TRANSLATORS: Game.tres
+msgid "Game"
+msgstr "ゲーム"
+
+#. TRANSLATORS: Get Rewards.tres
+msgid "Get Rewards"
+msgstr "リワードをゲット"
+
+#. TRANSLATORS: Gold Bean.tres
+msgid "Gold Bean"
+msgstr "金の豆"
+
+#. TRANSLATORS: Gold Rock.tres
+msgid "Gold Rock"
+msgstr "金の岩"
+
+#. TRANSLATORS: Gold.tres
+msgid "Gold"
+msgstr "金"
+
+#. TRANSLATORS: Gomb.tres
+msgid "Beach Bomb"
+msgstr "ビーチボーム"
+
+#. TRANSLATORS: Grape Juice.tres
+msgid "Grape Juice"
+msgstr "ぶどうジュース"
+
+#. TRANSLATORS: Graphics.tres
+msgid "Graphics"
+msgstr "映像"
+
+#. TRANSLATORS: Grapple Hook.tres
+msgid "Grapple Hook"
+msgstr "ひっかけフック"
+
+#. TRANSLATORS: Grenade.tres
+msgid "Grenade"
+msgstr "グレネード"
+
+#. TRANSLATORS: Gumball Machine (Locked).tres
+msgid "Gumball Machine (Locked)"
+msgstr "ガムボールマシン（ロック中）"
+
+#. TRANSLATORS: Gumball Machine.tres
+msgid "Gumball Machine"
+msgstr "ガムボールマシン"
+
+#. TRANSLATORS: Gumball.tres
+msgid "Gumball"
+msgstr "ガムボール"
+
+#. TRANSLATORS: Ham.tres
+msgid "Ham"
+msgstr "ハム"
+
+#. TRANSLATORS: Hydrant.tres
+msgid "Hydrant"
+msgstr "消火栓"
+
+#. TRANSLATORS: Idol of the Ninth.tres
+msgid "Idol of the Ninth"
+msgstr "第九神の像"
+
+#. TRANSLATORS: Ignite.tres
+msgid "Ignite"
+msgstr "点火"
+
+#. TRANSLATORS: Insert Coins (100).tres
+msgid "Insert Coins (100)"
+msgstr "コイン投入 (100)"
+
+#. TRANSLATORS: Insert Coins (300).tres
+msgid "Insert Coins (300)"
+msgstr "コイン投入 (300)"
+
+#. TRANSLATORS: Insert Coins (500).tres
+msgid "Insert Coins (500)"
+msgstr "コイン投入 (500)"
+
+#. TRANSLATORS: Invite Friends.tres
+msgid "Invite Friends"
+msgstr "フレンドを招待"
+
+#. TRANSLATORS: Lantern.tres
+msgid "Lantern"
+msgstr "ランタン"
+
+#. TRANSLATORS: Launch.tres
+msgid "Launch"
+msgstr "発射"
+
+#. TRANSLATORS: loc_interactable_dog_park_hole.tres
+msgid "Hole"
+msgstr "穴"
+
+#. TRANSLATORS: loc_reset.tres
+msgid "Reset Selected Setting"
+msgstr "選択中の設定をリセット"
+
+#. TRANSLATORS: Long Range Warp.tres
+msgid "Long Range Warp"
+msgstr "長距離ワープ"
+
+#. TRANSLATORS: Milk.tres
+msgid "Milk"
+msgstr "ミルク"
+
+#. TRANSLATORS: Nail Gun.tres
+msgid "Nail Gun"
+msgstr "ネイルガン"
+
+#. TRANSLATORS: new_resource.tres
+msgid "Skip"
+msgstr "スキップ"
+
+#. TRANSLATORS: Next.tres
+msgid "Next"
+msgstr "次"
+
+#. TRANSLATORS: Normal Description.tres
+msgid ""
+"{dot} [b]Basic[/b]\n"
+"The normal Pratfall experience"
+msgstr ""
+"{dot} [b]ふつう[/b]\n"
+"通常のPratfallのゲーム体験"
+
+#. TRANSLATORS: Normal.tres
+msgid "Normal"
+msgstr "ノーマル"
+
+#. TRANSLATORS: Package (Rare).tres
+msgid "Package (Rare)"
+msgstr "箱（レア）"
+
+#. TRANSLATORS: Package.tres
+msgid "Package"
+msgstr "箱"
+
+#. TRANSLATORS: Peaceful Description.tres
+msgid ""
+"{dot} [b]Carefree[/b]\n"
+"Worm does not appear\n"
+"Bats do not appear\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]お気楽[/b]\n"
+"ワームが出現しません\n"
+"コウモリが出現しません\n"
+"\n"
+"{dot} [b]金のペナルティ -50%[/b]"
+
+#. TRANSLATORS: Peaceful Mode Penalty.tres
+msgid "Peaceful Mode Penalty"
+msgstr "おだやかモードペナルティ"
+
+#. TRANSLATORS: Pet.tres
+msgid "Pet"
+msgstr "撫でる"
+
+#. TRANSLATORS: Pickup Cucumber.tres
+msgid "Pickup Cucumber"
+msgstr "きゅうりを拾おう"
+
+#. TRANSLATORS: Pickup Wild Mint.tres
+msgid "Pickup Wild Mint"
+msgstr "ワイルドミントを拾おう"
+
+#. TRANSLATORS: Plunger.tres
+msgid "Plunger"
+msgstr "ラバーカップ"
+
+#. TRANSLATORS: Pocket Bubble.tres
+msgid "Pocket Bubble"
+msgstr "ポケットバブル"
+
+#. TRANSLATORS: Points Counter.tres
+msgid "Points Counter"
+msgstr "スコアボード"
+
+#. TRANSLATORS: Poop Bag.tres
+msgid "Poop Bag"
+msgstr "エチケット袋"
+
+#. TRANSLATORS: Pop Rock.tres
+msgid "Pop Rock"
+msgstr "炸裂石"
+
+#. TRANSLATORS: Previous Week.tres
+msgid "Previous Week"
+msgstr "前週"
+
+#. TRANSLATORS: Previous.tres
+msgid "Previous"
+msgstr "前"
+
+#. TRANSLATORS: Puppy Description.tres
+msgid ""
+"{dot} [b]Pampered[/b]\n"
+"Worm attacks less often\n"
+"Bats appear less often\n"
+"Explosion damage is 25% lower\n"
+"Retry run 3 times from last hydrant\n"
+"\n"
+"{dot} [b]-50% Gold Penalty[/b]"
+msgstr ""
+"{dot} [b]てかげん[/b]\n"
+"ワームはあまり攻撃してきません\n"
+"コウモリはあまり攻撃してきません\n"
+"爆発ダメージが25%低くなります\n"
+"最後の消火栓から3回までリトライできます\n"
+"\n"
+"{dot} [b]金のペナルティ -50%[/b]"
+
+#. TRANSLATORS: Puppy Mode Penalty.tres
+msgid "Puppy Mode Penalty"
+msgstr "こいぬモードペナルティ"
+
+#. TRANSLATORS: Puppy.tres
+msgid "Puppy"
+msgstr "こいぬ"
+
+#. TRANSLATORS: Rescue 1 Description.tres
+msgid ""
+"{dot} [b]Hungry[/b]\n"
+"Health is draining constantly\n"
+"Increased amount of snack boxes"
+msgstr ""
+"{dot} [b]はらぺこ[/b]\n"
+"体力が少しずつ減っていきます\n"
+"食料箱の数が増えます"
+
+#. TRANSLATORS: Rescue 1.tres
+msgid "Rescue 1"
+msgstr "レスキュー 1"
+
+#. TRANSLATORS: Rescue 2 Description.tres
+msgid ""
+"{dot} [b]Fragile[/b]\n"
+"Fall damage is 50% higher"
+msgstr ""
+"{dot} [b]ひ弱[/b]\n"
+"落下ダメージが50%高くなります"
+
+#. TRANSLATORS: Rescue 2.tres
+msgid "Rescue 2"
+msgstr "レスキュー 2"
+
+#. TRANSLATORS: Rescue 3 Description.tres
+msgid ""
+"{dot} [b]Abysmal[/b]\n"
+"Cave is 50% deeper"
+msgstr ""
+"{dot} [b]どん底[/b]\n"
+"洞窟が50%深くなります"
+
+#. TRANSLATORS: Rescue 3.tres
+msgid "Rescue 3"
+msgstr "レスキュー 3"
+
+#. TRANSLATORS: Rescue 4 Description.tres
+msgid ""
+"{dot} [b]Obsessed[/b]\n"
+"Worm attacks more often"
+msgstr ""
+"{dot} [b]囚われ[/b]\n"
+"ワームがより頻繁に攻撃してきます"
+
+#. TRANSLATORS: Rescue 4.tres
+msgid "Rescue 4"
+msgstr "レスキュー 4"
+
+#. TRANSLATORS: Rescue 5 Description.tres
+msgid ""
+"{dot} [b]Stoked[/b]\n"
+"Concrete is Lava\n"
+"Hard Ice is Lava\n"
+"Ash Crust is Lava"
+msgstr ""
+"{dot} [b]あつあつ[/b]\n"
+"コンクリートが溶岩になります\n"
+"硬い氷が溶岩になります\n"
+"火山灰が溶岩になります"
+
+#. TRANSLATORS: Rescue 5.tres
+msgid "Rescue 5"
+msgstr "レスキュー 5"
+
+#. TRANSLATORS: Rescue 6 Description.tres
+msgid ""
+"{dot} [b]Hardened[/b]\n"
+"Foam is Concrete"
+msgstr ""
+"{dot} [b]かちこち[/b]\n"
+"フォームがコンクリートになります"
+
+#. TRANSLATORS: Rescue 6.tres
+msgid "Rescue 6"
+msgstr "レスキュー 6"
+
+#. TRANSLATORS: Rescue 7 Description.tres
+msgid ""
+"{dot} [b]Relentless[/b]\n"
+"No revive idols or direct revives"
+msgstr ""
+"{dot} [b]厳しい[/b]\n"
+"復活の像と「直接起こす」がありません"
+
+#. TRANSLATORS: Rescue 7.tres
+msgid "Rescue 7"
+msgstr "レスキュー 7"
+
+#. TRANSLATORS: Rescue Mode (Locked).tres
+msgid "Rescue Mode (Locked)"
+msgstr "レスキューモード（ロック中）"
+
+#. TRANSLATORS: Rescue Mode.tres
+msgid "Rescue Mode"
+msgstr "レスキューモード"
+
+#. TRANSLATORS: Rescue The Dog Once.tres
+msgid "Rescue The Dog in Normal Mode"
+msgstr "ノーマルモードで愛犬を救います"
+
+#. TRANSLATORS: Rescue.tres
+msgid "Rescue"
+msgstr "レスキュー"
+
+#. TRANSLATORS: Revive (Hold).tres
+msgid "Revive (Hold)"
+msgstr "起こす（長押し）"
+
+#. TRANSLATORS: Revive All Players.tres
+msgid "Revive All Players"
+msgstr "全員を起こす"
+
+#. TRANSLATORS: Revive Random Player.tres
+msgid "Revive Random Player"
+msgstr "ランダムなプレイヤーを起こす"
+
+#. TRANSLATORS: Revive.tres
+msgid "Revive"
+msgstr "起こす"
+
+#. TRANSLATORS: Rotate.tres
+msgid "Rotate"
+msgstr "回す"
+
+#. TRANSLATORS: Select Game Mode.tres
+msgid "Select Game Mode"
+msgstr "ゲームモード選択"
+
+#. TRANSLATORS: Set Checkpoint.tres
+msgid "Set Checkpoint"
+msgstr "チェックポイントを作る"
+
+#. TRANSLATORS: Shoot.tres
+msgid "Shoot"
+msgstr "発射する"
+
+#. TRANSLATORS: Silly Bean.tres
+msgid "Silly Bean"
+msgstr "へんてこ豆"
+
+#. TRANSLATORS: Silly Beans Pack.tres
+msgid "Silly Beans Pack"
+msgstr "へんてこ豆パック"
+
+#. TRANSLATORS: Snack Box (Rare).tres
+msgid "Snack Box (Rare)"
+msgstr "食料箱（レア）"
+
+#. TRANSLATORS: Snack Box.tres
+msgid "Snack Box"
+msgstr "食料箱"
+
+#. TRANSLATORS: Soda Can.tres
+msgid "Soda Can"
+msgstr "ソーダ缶"
+
+#. TRANSLATORS: Sprout Pod.tres
+msgid "Sprout Pod"
+msgstr "発芽ポッド"
+
+#. TRANSLATORS: Start Game.tres
+msgid "Start Game"
+msgstr "ゲームスタート"
+
+#. TRANSLATORS: Start Timer.tres
+msgid "Start Timer"
+msgstr "タイマースタート"
+
+#. TRANSLATORS: Start.tres
+#. Start2.tres
+msgid "Start"
+msgstr "スタート"
+
+#. TRANSLATORS: Tasty Bomb.tres
+msgid "Cheese Bomb"
+msgstr "チーズ爆弾"
+
+#. TRANSLATORS: Tennis Ball.tres
+msgid "Tennis Ball"
+msgstr "Tennis Ball"
+
+#. TRANSLATORS: Thumper.tres
+msgid "Thumper"
+msgstr "サンパー"
+
+#. TRANSLATORS: Time Bomb.tres
+msgid "Time Bomb"
+msgstr "時限爆弾"
+
+#. TRANSLATORS: Toggle.tres
+msgid "Toggle"
+msgstr "切り替え"
+
+#. TRANSLATORS: Top.tres
+msgid "Top"
+msgstr "トップ"
+
+#. TRANSLATORS: Toy Car.tres
+msgid "Toy Car"
+msgstr "おもちゃの車"
+
+#. TRANSLATORS: Trashcan.tres
+msgid "Trashcan"
+msgstr "ごみ箱"
+
+#. TRANSLATORS: Treasure.tres
+msgid "Treasure"
+msgstr "宝物"
+
+#. TRANSLATORS: Trine Bean.tres
+msgid "Trine Bean"
+msgstr "三つ豆"
+
+#. TRANSLATORS: UI Back.tres
+msgid "Back"
+msgstr "戻る"
+
+#. TRANSLATORS: Weekly Challenge Mode (Locked).tres
+msgid "Weekly Challenge Mode (Locked)"
+msgstr "ウィークリーチャレンジモード（ロック中）"
+
+#. TRANSLATORS: Weekly Challenge Mode.tres
+msgid "Weekly Challenge Mode"
+msgstr "ウィークリーチャレンジモード"
+
+#. TRANSLATORS: Whistle.tres
+msgid "Whistle"
+msgstr "ホイッスル"
+
+#. TRANSLATORS: Your Best Friend.tres
+msgid "Your Best Friend"
+msgstr "ベストフレンド"
+
+#. TRANSLATORS: Your Rank.tres
+msgid "Your Rank"
+msgstr "あなたのランク"
+
+#. TRANSLATORS: Zipline Launcher.tres
+msgid "Zipline Launcher"
+msgstr "ジップラインランチャー"
+
+#. TRANSLATORS: Zipline.tres
+msgid "Zipline"
+msgstr "ジップライン"
+
+#. TRANSLATORS: cosmetic_default_ears.tres
+msgid "Default Ears"
+msgstr "デフォルトの耳"
+
+#. TRANSLATORS: cosmetic_default_eyebrows.tres
+msgid "Default Eyebrows"
+msgstr "デフォルトの眉"
+
+#. TRANSLATORS: cosmetic_default_eyelids.tres
+msgid "Default Eyelids"
+msgstr "デフォルトのまぶた"
+
+#. TRANSLATORS: cosmetic_default_eyes.tres
+msgid "Default Eyes"
+msgstr "デフォルトの目"
+
+#. TRANSLATORS: cosmetic_default_hat.tres
+msgid "Default Hat"
+msgstr "デフォルトの帽子"
+
+#. TRANSLATORS: cosmetic_default_nose.tres
+msgid "Default Nose"
+msgstr "デフォルトの鼻"
+
+#. TRANSLATORS: cosmetic_default_pickaxe.tres
+msgid "Default Pickaxe"
+msgstr "デフォルトのつるはし"
+
+#. TRANSLATORS: cosmetic_default_shirt.tres
+msgid "Default Shirt"
+msgstr "デフォルトのシャツ"
+
+#. TRANSLATORS: cosmetic_default_teeth.tres
+msgid "Default Teeth"
+msgstr "デフォルトの歯"
+
+#. TRANSLATORS: cosmetic_ears_02.tres
+#. cosmetic_ears_03.tres
+#. cosmetic_ears_04.tres
+#. cosmetic_ears_05.tres
+#. cosmetic_ears_06.tres
+#. cosmetic_ears_07.tres
+#. cosmetic_ears_08.tres
+#. cosmetic_ears_09.tres
+#. cosmetic_ears_10.tres
+#. cosmetic_ears_11.tres
+#. cosmetic_ears_12.tres
+#. cosmetic_ears_13.tres
+#. cosmetic_ears_14.tres
+#. cosmetic_ears_15.tres
+msgid "Ears {0}"
+msgstr "耳 {0}"
+
+#. TRANSLATORS: cosmetic_eyebrows_02.tres
+#. cosmetic_eyebrows_03.tres
+#. cosmetic_eyebrows_04.tres
+#. cosmetic_eyebrows_05.tres
+#. cosmetic_eyebrows_06.tres
+#. cosmetic_eyebrows_07.tres
+#. cosmetic_eyebrows_08.tres
+#. cosmetic_eyebrows_09.tres
+#. cosmetic_eyebrows_10.tres
+#. cosmetic_eyebrows_11.tres
+#. cosmetic_eyebrows_12.tres
+#. cosmetic_eyebrows_13.tres
+#. cosmetic_eyebrows_14.tres
+msgid "Eyebrows {0}"
+msgstr "眉 {0}"
+
+#. TRANSLATORS: cosmetic_eyelids_02.tres
+#. cosmetic_eyelids_03.tres
+#. cosmetic_eyelids_04.tres
+#. cosmetic_eyelids_05.tres
+#. cosmetic_eyelids_06.tres
+#. cosmetic_eyelids_07.tres
+#. cosmetic_eyelids_08.tres
+#. cosmetic_eyelids_09.tres
+#. cosmetic_eyelids_10.tres
+#. cosmetic_eyelids_11.tres
+#. cosmetic_eyelids_12.tres
+#. cosmetic_eyelids_13.tres
+#. cosmetic_eyelids_14.tres
+#. cosmetic_eyelids_15.tres
+#. cosmetic_eyelids_16.tres
+msgid "Eyelids {0}"
+msgstr "まぶた {0}"
+
+#. TRANSLATORS: cosmetic_eyes_02.tres
+#. cosmetic_eyes_03.tres
+#. cosmetic_eyes_04.tres
+#. cosmetic_eyes_05.tres
+#. cosmetic_eyes_06.tres
+#. cosmetic_eyes_07.tres
+#. cosmetic_eyes_08.tres
+#. cosmetic_eyes_09.tres
+#. cosmetic_eyes_10.tres
+#. cosmetic_eyes_11.tres
+#. cosmetic_eyes_12.tres
+#. cosmetic_eyes_13.tres
+#. cosmetic_eyes_14.tres
+#. cosmetic_eyes_15.tres
+#. cosmetic_eyes_16.tres
+#. cosmetic_eyes_17.tres
+#. cosmetic_eyes_18.tres
+#. cosmetic_eyes_19.tres
+#. cosmetic_eyes_20.tres
+#. cosmetic_eyes_21.tres
+msgid "Eyes {0}"
+msgstr "目 {0}"
+
+#. TRANSLATORS: cosmetic_hat_02.tres
+#. cosmetic_hat_03.tres
+#. cosmetic_hat_04.tres
+#. cosmetic_hat_05.tres
+#. cosmetic_hat_06.tres
+#. cosmetic_hat_07.tres
+#. cosmetic_hat_08.tres
+#. cosmetic_hat_09.tres
+#. cosmetic_hat_10.tres
+#. cosmetic_hat_11_clown.tres
+#. cosmetic_hat_12_lumber.tres
+#. cosmetic_hat_13_pixel.tres
+#. cosmetic_hat_14_king.tres
+#. cosmetic_hat_15_skater.tres
+#. cosmetic_hat_16_magic.tres
+#. cosmetic_hat_17_pirate.tres
+#. cosmetic_hat_18_reaper.tres
+#. cosmetic_hat_19_hair01.tres
+#. cosmetic_hat_20_jester.tres
+#. cosmetic_hat_21_bowler.tres
+#. cosmetic_hat_22_sprout.tres
+#. cosmetic_hat_23_halo.tres
+#. cosmetic_hat_24_bunny.tres
+#. cosmetic_hat_25_horns.tres
+#. cosmetic_hat_26_referee.tres
+#. cosmetic_hat_27_hair_homer.tres
+#. cosmetic_hat_28_hair_pigtails.tres
+#. cosmetic_hat_29_hair_ponytail.tres
+#. cosmetic_hat_30_hair_spacebuns.tres
+#. cosmetic_hat_31_hair_mohawk.tres
+#. cosmetic_hat_32_franken.tres
+msgid "Hat {0}"
+msgstr "帽子 {0}"
+
+#. TRANSLATORS: cosmetic_hat_demo.tres
+msgid "DEMOlition Crew Hat"
+msgstr "デモ作業員の帽子"
+
+#. TRANSLATORS: cosmetic_hat_headphones_nin.tres
+#. cosmetic_hat_headphones_ps.tres
+#. cosmetic_hat_headphones_xbox.tres
+msgid "Pre-Order Headset"
+msgstr "予約特典ヘッドセット"
+
+#. TRANSLATORS: cosmetic_hat_supporter.tres
+msgid "Fan #1 Hat"
+msgstr "ファン第1号の帽子"
+
+#. TRANSLATORS: cosmetic_hat_supporter_dog.tres
+msgid "Dog Plushie Hat"
+msgstr "わんこぬいハット"
+
+#. TRANSLATORS: cosmetic_hat_tracker_caught.tres
+msgid "Tracker Hat (Players Caught)"
+msgstr "トラッカーハット（プレイヤーを掴んだ回数）"
+
+#. TRANSLATORS: cosmetic_hat_tracker_deaths.tres
+msgid "Tracker Hat (Deaths)"
+msgstr "トラッカーハット（デス数）"
+
+#. TRANSLATORS: cosmetic_hat_tracker_wins.tres
+msgid "Tracker Hat (Dog Rescues)"
+msgstr "トラッカーハット（愛犬を救助した回数）"
+
+#. TRANSLATORS: cosmetic_nose_02.tres
+#. cosmetic_nose_03.tres
+#. cosmetic_nose_04.tres
+#. cosmetic_nose_05.tres
+#. cosmetic_nose_06.tres
+#. cosmetic_nose_07.tres
+#. cosmetic_nose_08.tres
+#. cosmetic_nose_09.tres
+#. cosmetic_nose_10.tres
+#. cosmetic_nose_11.tres
+#. cosmetic_nose_12.tres
+#. cosmetic_nose_13.tres
+#. cosmetic_nose_14.tres
+#. cosmetic_nose_15.tres
+#. cosmetic_nose_16.tres
+#. cosmetic_nose_17.tres
+#. cosmetic_nose_18.tres
+#. cosmetic_nose_19.tres
+msgid "Nose {0}"
+msgstr "鼻 {0}"
+
+#. TRANSLATORS: cosmetic_pickaxe_02_balloon.tres
+#. cosmetic_pickaxe_03_axe.tres
+#. cosmetic_pickaxe_04_pixel.tres
+#. cosmetic_pickaxe_05_king.tres
+#. cosmetic_pickaxe_06_squeakyhammer.tres
+#. cosmetic_pickaxe_07_magical.tres
+#. cosmetic_pickaxe_08_anker.tres
+#. cosmetic_pickaxe_09_scythe.tres
+#. cosmetic_pickaxe_10.tres
+#. cosmetic_pickaxe_11_mjolnir.tres
+#. cosmetic_pickaxe_12_tennis.tres
+#. cosmetic_pickaxe_13_duster.tres
+#. cosmetic_pickaxe_14_laser.tres
+#. cosmetic_pickaxe_15_ice.tres
+#. cosmetic_pickaxe_16_cardboard.tres
+#. cosmetic_pickaxe_17_marshmallow.tres
+#. cosmetic_pickaxe_18_sword.tres
+#. cosmetic_pickaxe_19_pan.tres
+#. cosmetic_pickaxe_20_crowbar.tres
+#. cosmetic_pickaxe_21_lolly.tres
+#. cosmetic_pickaxe_22_scifi.tres
+#. cosmetic_pickaxe_23_cleaver.tres
+#. cosmetic_pickaxe_supporter.tres
+msgid "Pickaxe {0}"
+msgstr "つるはし {0}"
+
+#. TRANSLATORS: cosmetic_shirt_02.tres
+#. cosmetic_shirt_03.tres
+#. cosmetic_shirt_04.tres
+#. cosmetic_shirt_05.tres
+#. cosmetic_shirt_06.tres
+#. cosmetic_shirt_07.tres
+#. cosmetic_shirt_08.tres
+#. cosmetic_shirt_10.tres
+#. cosmetic_shirt_11.tres
+#. cosmetic_shirt_12.tres
+#. cosmetic_shirt_13.tres
+#. cosmetic_shirt_14.tres
+#. cosmetic_shirt_15_clown.tres
+#. cosmetic_shirt_16_lumber.tres
+#. cosmetic_shirt_17_pixel.tres
+#. cosmetic_shirt_18_king.tres
+#. cosmetic_shirt_19_flames.tres
+#. cosmetic_shirt_20_magic.tres
+#. cosmetic_shirt_21_pirate.tres
+#. cosmetic_shirt_22_reaper.tres
+#. cosmetic_shirt_23.tres
+#. cosmetic_shirt_24.tres
+#. cosmetic_shirt_25.tres
+#. cosmetic_shirt_26.tres
+#. cosmetic_shirt_27.tres
+#. cosmetic_shirt_28.tres
+#. cosmetic_shirt_29.tres
+#. cosmetic_shirt_30.tres
+#. cosmetic_shirt_32.tres
+#. cosmetic_shirt_33_franken.tres
+#. cosmetic_shirt_34_pumpkin.tres
+msgid "Shirt {0}"
+msgstr "シャツ {0}"
+
+#. TRANSLATORS: cosmetic_shirt_09.tres
+msgid "Avatar Shirt"
+msgstr "アバターシャツ"
+
+#. TRANSLATORS: cosmetic_shirt_31.tres
+msgid "Flag Shirt"
+msgstr "フラッグシャツ"
+
+#. TRANSLATORS: cosmetic_shirt_creator_badger.tres
+msgid "Badger Pride Shirt"
+msgstr "Badger Pride Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_be_kinder.tres
+msgid "Be Kinder Shirt"
+msgstr "Be Kinder Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_creator_moogle.tres
+msgid "Alaric Shirt"
+msgstr "アラーリックのシャツ"
+
+#. TRANSLATORS: cosmetic_shirt_creator_ourda.tres
+msgid "Ourda Shirt"
+msgstr "Ourda Shirt"
+
+#. TRANSLATORS: cosmetic_shirt_demo.tres
+msgid "DEMOlition Crew Shirt"
+msgstr "デモ作業員のシャツ"
+
+#. TRANSLATORS: cosmetic_shirt_supporter.tres
+msgid "Fan #1 Shirt"
+msgstr "ファン第1号のシャツ"
+
+#. TRANSLATORS: cosmetic_shirt_supporter_fine.tres
+msgid "This Is Fine Shirt"
+msgstr "『This Is Fine』シャツ"
+
+#. TRANSLATORS: cosmetic_teeth_02.tres
+#. cosmetic_teeth_03.tres
+#. cosmetic_teeth_04.tres
+#. cosmetic_teeth_05.tres
+#. cosmetic_teeth_06.tres
+#. cosmetic_teeth_07.tres
+#. cosmetic_teeth_08.tres
+#. cosmetic_teeth_09.tres
+#. cosmetic_teeth_10.tres
+#. cosmetic_teeth_11.tres
+#. cosmetic_teeth_12.tres
+#. cosmetic_teeth_13.tres
+#. cosmetic_teeth_14.tres
+#. cosmetic_teeth_15.tres
+msgid "Teeth {0}"
+msgstr "歯 {0}"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "A ball for a friend"
+msgstr "ともだちのボール"
+
+#. TRANSLATORS: stats_ball_for_dog.tres
+msgid "Bring your dog a ball"
+msgstr "愛犬にボールを届ける"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Good aim"
+msgstr "ドンピシャ"
+
+#. TRANSLATORS: stats_bat_hit.tres
+msgid "Hit a bat with something"
+msgstr "何かをコウモリに命中させる"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Fetch!"
+msgstr "取ってこい！"
+
+#. TRANSLATORS: stats_catch_player.tres
+msgid "Catch another player 50 times"
+msgstr "ほかのプレイヤーを50回つかむ"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Good job!"
+msgstr "グッジョブ！"
+
+#. TRANSLATORS: stats_challenge_win.tres
+msgid "Finish a challenge run"
+msgstr "チャレンジをクリアする"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Cheese Strings"
+msgstr "茂るチーズ"
+
+#. TRANSLATORS: stats_cheese_strings.tres
+msgid "Use a Sprout Pod on cheese"
+msgstr "発芽ポッドをチーズに使う"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Golden Retriever"
+msgstr "ゴールデンレトリバー"
+
+#. TRANSLATORS: stats_collect_gold.tres
+msgid "Collect 20000 gold coins"
+msgstr "金のコインを20000枚回収する"
+
+#. TRANSLATORS: stats_demo_win_fast.tres
+msgid "Complete the demo within 25mins"
+msgstr "体験版を25分以内にクリアする"
+
+#. TRANSLATORS: stats_demo_win_no_eating.tres
+msgid "Complete the demo without eating anything"
+msgstr "体験版を何も食べずにクリアする"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Hobbyist shoveler"
+msgstr "穴掘りは趣味です"
+
+#. TRANSLATORS: stats_descend_1.tres
+msgid "Descend 2000m in total"
+msgstr "合計で2,000m下降する"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Professional digger"
+msgstr "プロの穴掘り人"
+
+#. TRANSLATORS: stats_descend_2.tres
+msgid "Descend 5000m in total"
+msgstr "合計で5,000m下降する"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Master caver"
+msgstr "穴掘りの匠"
+
+#. TRANSLATORS: stats_descend_3.tres
+msgid "Descend 10000m in total"
+msgstr "合計で10,000m下降する"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Boom"
+msgstr "どかーん"
+
+#. TRANSLATORS: stats_die_by_explosion.tres
+msgid "Die from an explosion 50 times"
+msgstr "爆発が原因で50回死亡する"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Pupsicle"
+msgstr "こいぬを愛す"
+
+#. TRANSLATORS: stats_eat_freeze_pop.tres
+msgid "Eat 5 Freeze Pops in a single run"
+msgstr "1回のセッションで5個のかちこちアイスを食べる"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Hair of the dog"
+msgstr "二日酔いによく効きます"
+
+#. TRANSLATORS: stats_eat_grape_juice.tres
+msgid "Drink 5 Grape Juices in a single run"
+msgstr "1回のセッションで5個のぶどうジュースを飲む"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Parkour"
+msgstr "パルクール"
+
+#. TRANSLATORS: stats_fall_onto_foam.tres
+msgid "Save a bad fall with foam"
+msgstr "泡で致命的な落下の衝撃を和らげる"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Walk (under) the park"
+msgstr "パーク（の地下）のお散歩"
+
+#. TRANSLATORS: stats_finish_biome1.tres
+msgid "Finish Dirt Cave"
+msgstr "泥の洞窟をクリアする"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Cold nose"
+msgstr "お鼻がつめたい"
+
+#. TRANSLATORS: stats_finish_biome2.tres
+msgid "Finish Ice Cave"
+msgstr "氷の洞窟をクリアする"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Hot Dog"
+msgstr "ホットドッグ"
+
+#. TRANSLATORS: stats_finish_biome3.tres
+msgid "Finish Lava Cave"
+msgstr "溶岩の洞窟をクリアする"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Ruff day"
+msgstr "「ワン」ダフルじゃない日"
+
+#. TRANSLATORS: stats_finish_biome3_health_bad.tres
+msgid "Reach the end of the last cave with less than 5% health"
+msgstr "最後の洞窟の終点に体力5%未満でたどり着く"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Underdog"
+msgstr "負け犬"
+
+#. TRANSLATORS: stats_finish_game.tres
+msgid "Rescue the dog in normal mode"
+msgstr "ノーマルモードで愛犬を救う"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Digging for treasure"
+msgstr "ここ掘れワンワン"
+
+#. TRANSLATORS: stats_finish_treasure.tres
+msgid "Finish a run with treasure"
+msgstr "宝物を持ってセッションを終える"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Flump"
+msgstr "どーん！"
+
+#. TRANSLATORS: stats_get_sticky_bomb_stuck.tres
+msgid "Stick a Boom Stick to a player"
+msgstr "ドカン棒をプレイヤーにくっつける"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "All the treats"
+msgstr "おやつぜんぶ"
+
+#. TRANSLATORS: stats_heal.tres
+msgid "Heal yourself by 500HP in one session"
+msgstr "1回のセッション中、自分でHPを500回復する"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Who ordered all of this?"
+msgstr "こんなに誰が注文したの？"
+
+#. TRANSLATORS: stats_open_packages.tres
+msgid "Open 50 packages in a single run"
+msgstr "1回のセッションで50個の箱を開ける"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Hungry Rescue"
+msgstr "はらぺこレスキュー"
+
+#. TRANSLATORS: stats_progression_1.tres
+msgid "Finish Rescue 1"
+msgstr "レスキュー1を完了する"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Fragile Rescue"
+msgstr "ひ弱レスキュー"
+
+#. TRANSLATORS: stats_progression_2.tres
+msgid "Finish Rescue 2"
+msgstr "レスキュー2を完了する"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Abysmal Rescue"
+msgstr "どん底レスキュー"
+
+#. TRANSLATORS: stats_progression_3.tres
+msgid "Finish Rescue 3"
+msgstr "レスキュー3を完了する"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Obsessed Rescue"
+msgstr "囚われレスキュー"
+
+#. TRANSLATORS: stats_progression_4.tres
+msgid "Finish Rescue 4"
+msgstr "レスキュー4を完了する"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Stoked Rescue"
+msgstr "あつあつレスキュー"
+
+#. TRANSLATORS: stats_progression_5.tres
+msgid "Finish Rescue 5"
+msgstr "レスキュー5を完了する"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Hardened Rescue"
+msgstr "かちこちレスキュー"
+
+#. TRANSLATORS: stats_progression_6.tres
+msgid "Finish Rescue 6"
+msgstr "レスキュー6を完了する"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Relentless Rescue"
+msgstr "厳しいレスキュー"
+
+#. TRANSLATORS: stats_progression_7.tres
+msgid "Finish Rescue 7"
+msgstr "レスキュー7を完了する"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Retriever"
+msgstr "レトリバー（取り戻す者）"
+
+#. TRANSLATORS: stats_revive_players_direct.tres
+msgid "Revive other players directly 25 times"
+msgstr "ほかのプレイヤーを直接25回起こす"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "A dog's life"
+msgstr "犬の生活"
+
+#. TRANSLATORS: stats_revive_players_statue.tres
+msgid "Get revived by an idol 5 times"
+msgstr "像によって5回起こしてもらう"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "It's dark down there"
+msgstr "下は真っ暗"
+
+#. TRANSLATORS: stats_throw_flares.tres
+msgid "Throw 1000 Glowsticks"
+msgstr "1,000本のケミカルライトを投げる"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Zoomies"
+msgstr "全力ダッシュ"
+
+#. TRANSLATORS: stats_win_fast.tres
+msgid "Finish the game within 1 hour"
+msgstr "1時間以内にゲームをクリアする"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Deworming"
+msgstr "害虫駆除"
+
+#. TRANSLATORS: stats_worm_chaseaway.tres
+msgid "Chase off the worm 10 times"
+msgstr "ワームを10回追い払う"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Nice try"
+msgstr "ナイストライ"
+
+#. TRANSLATORS: stats_worm_hit.tres
+msgid "Try to damage the worm"
+msgstr "ワームにダメージを与えようとする"
+
+#. TRANSLATORS: Input Action
+msgid "Move Left"
+msgstr "左移動"
+
+#. TRANSLATORS: Input Action
+msgid "Move Right"
+msgstr "右移動"
+
+#. TRANSLATORS: Input Action
+msgid "Move Forward"
+msgstr "前進"
+
+#. TRANSLATORS: Input Action
+msgid "Move Backward"
+msgstr "後退"
+
+#. TRANSLATORS: Input Action
+msgid "Use / Eat (hold)"
+msgstr "使う / 食べる（長押し）"
+
+#. TRANSLATORS: Input Action
+msgid "Sprint Toggle"
+msgstr "ダッシュのオン/オフ"
+
+#. TRANSLATORS: Input Action
+msgid "Drop / Throw (hold)"
+msgstr "落とす / 投げる（長押し）"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Previous Player"
+msgstr "前のプレイヤーを見る"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Next Player"
+msgstr "次のプレイヤーを見る"
+
+#. TRANSLATORS: Input Action
+msgid "Look Left"
+msgstr "左を見る"
+
+#. TRANSLATORS: Input Action
+msgid "Look Right"
+msgstr "右を見る"
+
+#. TRANSLATORS: Input Action
+msgid "Look Up"
+msgstr "上を見る"
+
+#. TRANSLATORS: Input Action
+msgid "Look Down"
+msgstr "下を見る"
+
+#. TRANSLATORS: Input Action
+msgid "Catch (hold)"
+msgstr "つかむ（長押し）"
+
+#. TRANSLATORS: Input Action
+msgid "Catch Toggle"
+msgstr "つかむオン/オフ"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Next"
+msgstr "次のアイテムを選択"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select Previous"
+msgstr "前のアイテムを選択"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 1"
+msgstr "アイテム選択 1"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 2"
+msgstr "アイテム選択 2"
+
+#. TRANSLATORS: Input Action
+msgid "Item Select 3"
+msgstr "アイテム選択 3"
+
+#. TRANSLATORS: Input Action
+msgid "Item Stash"
+msgstr "アイテムを片付ける"
+
+#. TRANSLATORS: Input Action
+msgid "Use Pickaxe"
+msgstr "つるはしを使う"
+
+#. TRANSLATORS: Input Action
+msgid "Ping A Point"
+msgstr "ピンを打つ"
+
+#. TRANSLATORS: Input Action
+msgid "Squeeze Dog Toy"
+msgstr "犬のおもちゃを鳴らす"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom In"
+msgstr "ズームインして見る"
+
+#. TRANSLATORS: Input Action
+msgid "Spectate Zoom Out"
+msgstr "ズームアウトして見る"
+
+#. TRANSLATORS: Input Action
+msgid "Hide Hud"
+msgstr "HUD非表示"
+
+msgid "Host Game"
+msgstr "ゲームをホストする"
+
+msgid "Join Game"
+msgstr "ゲームに参加"
+
+msgid "Play Offline"
+msgstr "オフラインであそぶ"
+
+msgid "Options"
+msgstr "オプション"
+
+msgid "Mods"
+msgstr "Mods"
+
+msgid "Credits"
+msgstr "クレジット"
+
+msgid "Quit Game"
+msgstr "ゲームを終了する"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid ""
+"Ideally, the player with the best PC and internet connection should host"
+msgstr ""
+"いちばん性能の高いPCとネット回線を持っているプレイヤーがホストになることをオ"
+"ススメします"
+
+msgid ""
+"[font_size=92][b][color=EFE69C]Beans & Gadgets[/color][/b][/font_size]\n"
+"[b]Update[/b]\n"
+"[font_size=48]\n"
+"Silly Beans!\n"
+"Taste all 12  [b][color=EFE69C]Silly Bean[/color][/b] flavors! Every flavor "
+"comes with its own silly effect!\n"
+"\n"
+"Go Go Gadgets!\n"
+"Introducing 3 brand new high tech items: The [b][color=EFE69C]Grapple Hook, "
+"Nail Gun [/color][/b]and the [b][color=EFE69C]Pocket Bubble![/color][/b]\n"
+"\n"
+"Choose Your Weapon!\n"
+"The third [b][color=EFE69C]gumball machine[/color][/b] just got a refill of "
+"all new [b][color=EFE69C]pickaxes![/color][/b] \n"
+"[/font_size]"
+msgstr ""
+"[font_size=92][b][color=EFE69C]ビーンズ＆ガジェット[/color][/b][/font_size]\n"
+"[b]アップデート[/b]\n"
+"[font_size=48]\n"
+"へんてこ豆が登場！\n"
+"[b][color=EFE69C]へんてこ豆[/color][/b]の全12種類のフレーバーを味わおう！どの"
+"フレーバーも「へんてこ」な効果付き！\n"
+"\n"
+"ガジェットで突き進め！\n"
+"新たに3種類のハイテクアイテム、[b][color=EFE69C]「ひっかけフック」、「ネイル"
+"ガン」、[/color][/b]そして[b][color=EFE69C]「ポケットバブル」[/color][/b]が登"
+"場！\n"
+"\n"
+"武器を選ぼう！\n"
+"3台目の[b][color=EFE69C]ガムボールマシン[/color][/b]に新しい[b][color=EFE69C]"
+"つるはし[/color][/b]が補充されました！\n"
+"[/font_size]"
+
+msgid "Save Current"
+msgstr "今の状態をセーブ"
+
+msgid "§Cosmetic Name"
+msgstr "§Cosmetic Name"
+
+msgid "§Achievement Name"
+msgstr "§Achievement Name"
+
+msgid "§Achievement text goes here. This tells you how to unlock something."
+msgstr "§Achievement text goes here. This tells you how to unlock something."
+
+msgid "§10/50"
+msgstr "§10/50"
+
+msgid "Not In Demo!"
+msgstr "製品版まで待ってね！"
+
+msgid "Enter Code"
+msgstr "コードを入力"
+
+msgid "CODE"
+msgstr "コード"
+
+msgid "Apply"
+msgstr "適用"
+
+msgid "Good Luck Next Time"
+msgstr "次もがんばろう"
+
+msgid "Congratulations"
+msgstr "おめでとうございます"
+
+msgid "You Reached"
+msgstr "到達深度"
+
+msgid "§123 m"
+msgstr "§123 m"
+
+msgid "§404 ft"
+msgstr "§404 ft"
+
+msgid "Mode"
+msgstr "モード"
+
+msgid "§Standard"
+msgstr "§Standard"
+
+msgid "Time"
+msgstr "時間"
+
+msgid "§00:24:33.000"
+msgstr "§00:24:33.000"
+
+msgid "Weekly Rank"
+msgstr "ウィークリーランク"
+
+msgid "§1212"
+msgstr "§1212"
+
+msgid "Weekly Best"
+msgstr "ウィークリーベスト"
+
+msgid "Numbers"
+msgstr "結果"
+
+msgid "Deaths"
+msgstr "デス数"
+
+msgid "Players Caught"
+msgstr "プレイヤーを掴んだ回数"
+
+msgid "Players Revived Directly"
+msgstr "プレイヤーを直接起こした回数"
+
+msgid "Total Damage Taken"
+msgstr "合計被ダメージ"
+
+msgid "Total Amount Healed"
+msgstr "合計回復量"
+
+msgid "Packages Opened"
+msgstr "開けた箱の数"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Gold Collected"
+msgstr "集めた金"
+
+msgid "Treasures Collected"
+msgstr "集めた宝物"
+
+msgid "Rescue Bonus"
+msgstr "レスキューボーナス"
+
+msgid "Gold Coins"
+msgstr "金のコイン"
+
+msgid "§100"
+msgstr "§100"
+
+msgid "Achievements"
+msgstr "実績"
+
+msgid "Quick Restart"
+msgstr "クイックリスタート"
+
+msgid "Main Menu"
+msgstr "メインメニュー"
+
+msgid "Login Twitch"
+msgstr "Twitchにログイン"
+
+msgid "Login Youtube"
+msgstr "Youtubeにログイン"
+
+msgid "Login Discord"
+msgstr "Discordにログイン"
+
+msgid "Players"
+msgstr "プレイヤー数"
+
+msgid "§3/16"
+msgstr "§3/16"
+
+msgid "Voice Input Device"
+msgstr "音声入力デバイス"
+
+msgid "Lobby Code"
+msgstr "ロビーコード"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "$LOBBY"
+msgstr "$LOBBY"
+
+msgid "Continue"
+msgstr "コンティニュー"
+
+msgid "Wishlist!"
+msgstr "ウィッシュリスト！"
+
+msgid "Unstuck"
+msgstr "スタックから脱出"
+
+msgid "100"
+msgstr "100"
+
+msgid "Now Watching"
+msgstr "現在視認中"
+
+msgid "Point"
+msgstr "指さし"
+
+msgid "Think"
+msgstr "考え中"
+
+msgid "PARK RULES"
+msgstr "パークのルール"
+
+msgid ""
+"Keep your friends close!\n"
+"Use your squeaky toy to call \n"
+"for your dog and other players"
+msgstr ""
+"フレンドから離れないように！\n"
+"愛犬やほかのプレイヤーを\n"
+"呼ぶときは、おもちゃを鳴らしましょう"
+
+msgid ""
+"Keep the park clean!\n"
+"Dig through the ground and destroy\n"
+"obstacles with your pickaxe"
+msgstr ""
+"パークをきれいに！\n"
+"つるはしを使って地面を掘ったり\n"
+"障害物を壊したりしましょう"
+
+msgid ""
+"Lookout for other visitors!\n"
+"Talk to each other and find the best way down.\n"
+"Catch your friends when they fall"
+msgstr ""
+"他の来園者を気づかいましょう！\n"
+"互いに話し合って降りる一番いい方法を見つけましょう\n"
+"フレンドが落ちた時はつかんであげましょう"
+
+msgid ""
+"Safety First!\n"
+"Beware of sudden drops and\n"
+"use glowsticks to light your way"
+msgstr ""
+"安全第一です！\n"
+"気づかずに転落してしまわないよう\n"
+"ケミカルライトで進路を照らしましょう"
+
+msgid "Thanks for playing!"
+msgstr "プレイして頂きありがとうございます！"
+
+msgid ""
+"At launch, the full game will include\n"
+"\n"
+"[ul]\n"
+"More biomes\n"
+"[ul]Ice Cave and Lava Cave for now[/ul]\n"
+"More materials & hazards\n"
+"[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+"More items\n"
+"Achievements & Cosmetics\n"
+"[/ul]"
+msgstr ""
+"正式リリース時には、以下の要素が含まれる予定です\n"
+"\n"
+"[ul]\n"
+"新バイオームの追加\n"
+"[ul]氷の洞窟、溶岩の洞窟[/ul]\n"
+"素材とトラップの追加\n"
+"[ul]氷、溶岩、ドリルトラップ、爆弾、黒曜石など[/ul]\n"
+"さらなる追加要素：アイテム、実績、スキンなど\n"
+"[/ul]"
+
+msgid "Wishlist Pratfall on Steam!"
+msgstr "Steamで『Pratfall』をウィッシュリストに追加！"
+
+msgid "Exporting"
+msgstr "エクスポート中"
+
+msgid ""
+"[color=yellow]Warning: Mods can run custom code on your computer. Only "
+"install mods from creators you trust. The developers of this game are not "
+"responsible for mods or their behavior.[/color]"
+msgstr ""
+"[color=yellow]注意：Modはあなたのコンピュータ上でカスタムコードを実行できま"
+"す。信頼できる制作者が作ったModだけをインストールするようにしてください。本"
+"ゲームの開発者はModとその動作について一切の責任を負いません。[/color]"
+
+msgid "Open Steam Workshop"
+msgstr "Steamワークショップを開く"
+
+msgid ""
+"[color=orange][b]Health and Safety Warning[/b][/color]\n"
+"\n"
+"This game includes flashing lights, visual effects, or patterns that may "
+"trigger seizures in individuals with photosensitive epilepsy.\n"
+"\n"
+"If you experience any discomfort while playing, please stop immediately and "
+"seek medical advice."
+msgstr ""
+"[color=orange][b]健康および安全に関する注意[/b][/color]\n"
+"\n"
+"本ゲームには、光感受性てんかんをお持ちの方が発作を引き起こす可能性のある光の"
+"点滅や視覚効果、特定のパターン表現が含まれています。\n"
+"\n"
+"プレイ中に体調の異変を感じた場合は、直ちにプレイを中止し、医師にご相談くださ"
+"い。"
+
+msgid "§Binding"
+msgstr "§Binding"
+
+msgid "Restore"
+msgstr "初期状態に戻す"
+
+msgid "Successful!"
+msgstr "成功！"
+
+msgid "Unlocked"
+msgstr "アンロック済み"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid ""
+"Multiple biomes.\n"
+"Generates a new\n"
+"cave every run."
+msgstr ""
+"複数バイオーム\n"
+"毎回あたらしい洞窟が生\n"
+"成されます。"
+
+msgid "Rescue Effects:"
+msgstr "レスキュー効果："
+
+msgid ""
+"[b]Persistent[/b]\n"
+"Previous rescue effects remain"
+msgstr ""
+"[b]継続効果[/b]\n"
+"前回のレスキュー効果が残ります"
+
+msgid "Rewards"
+msgstr "報酬"
+
+msgid "§This is a notification"
+msgstr "§This is a notification"
+
+msgid "Cosmetic Unlocked"
+msgstr "着せ替えをアンロック"
+
+msgid ""
+"Beans & Gadgets\n"
+"Update"
+msgstr ""
+"ビーンズ＆ガジェット\n"
+"アップデート"
+
+msgid "Network Selection"
+msgstr "ネットワーク選択"
+
+msgid "Choose how the game connects to other players."
+msgstr "他プレイヤーとの接続方法を選んでください。"
+
+msgid "Steam"
+msgstr "Steam"
+
+msgid "Recommended"
+msgstr "推奨"
+
+msgid "Best choice for most players."
+msgstr "大半のプレイヤーにとって一番良い方法です。"
+
+msgid "EOS"
+msgstr "EOS"
+
+msgid "Alternative"
+msgstr "代替"
+
+msgid "Try this if Steam connections aren't working."
+msgstr "Steam接続に問題がある場合はこちらを試してください。"
+
+msgid "Failed to Connect to Servers"
+msgstr "サーバーに接続できませんでした"
+
+msgid "Join A Game"
+msgstr "ゲームに参加"
+
+msgid "How do you want to join?"
+msgstr "参加方法を選んでください"
+
+msgid "Join a Steam friend"
+msgstr "Steamフレンドのゲームに参加"
+
+msgid "Open Friends List"
+msgstr "フレンドリストを開く"
+
+msgid "Join anyone with a lobby code"
+msgstr "ロビーコードを使って参加"
+
+msgid "Join"
+msgstr "参加する"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "§Button Options"
+msgstr "§Button Options"
+
+msgid "Unblock"
+msgstr "ブロック解除"
+
+msgid "Report Player"
+msgstr "プレイヤーを通報"
+
+msgid "Description"
+msgstr "通報内容を入力"
+
+msgid "Send Report"
+msgstr "通報を送信"
+
+msgid "Pratfall"
+msgstr "Pratfall"
+
+#~ msgid ""
+#~ "Parks & Recreation\n"
+#~ "Update"
+#~ msgstr ""
+#~ "パーク＆レクリエーション\n"
+#~ "アップデート"
+
+#~ msgid ""
+#~ "Your feedback helps us a lot! Please share it via the survey or Discord <3"
+#~ msgstr ""
+#~ "フィードバックは大歓迎です！アンケートまたはDiscordでお伝えください <3"
+
+#~ msgid "OPEN SURVEY"
+#~ msgstr "アンケートを開く"
+
+#~ msgid "Steam Voice"
+#~ msgstr "Steamボイス"
+
+#~ msgid "Experimental"
+#~ msgstr "エクスペリメンタル"
+
+#~ msgid "Native"
+#~ msgstr "ネイティブ"
+
+#~ msgid "Voice Activity Detection"
+#~ msgstr "音声検知"
+
+#~ msgid ""
+#~ "a game by\n"
+#~ "Quad Head"
+#~ msgstr ""
+#~ "ゲーム制作：\n"
+#~ "Quad Head"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Parks & Recreation[/color][/b][/"
+#~ "font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "The park just got bigger!\n"
+#~ "Sneak into the [b][color=EFE69C]sports court[/color][/b] next to the dog "
+#~ "park and play a round of ball.\n"
+#~ "\n"
+#~ "New gumballs just dropped!\n"
+#~ "The second [b][color=EFE69C]gumball machine[/color][/b] got a refill of "
+#~ "[b][color=EFE69C]shirts, hats and toys.[/color][/b] \n"
+#~ "\n"
+#~ "There is also a way to [b][color=EFE69C]recycle toys[/color][/b] now!\n"
+#~ "\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[font_size=92][b][color=EFE69C]パーク＆レクリエーション[/color][/b][/"
+#~ "font_size]\n"
+#~ "[b]アップデート[/b]\n"
+#~ "[font_size=48]\n"
+#~ "パーク拡張！\n"
+#~ "ドッグパークの隣にできた[b][color=EFE69C]運動場[/color][/b]に忍び込んで"
+#~ "ボール遊びをしよう。\n"
+#~ "\n"
+#~ "新しいガムボールが登場！\n"
+#~ "2台目の[b][color=EFE69C]ガムボールマシン[/color][/b]に[b][color=EFE69C]"
+#~ "シャツ、帽子、おもちゃ[/color][/b]が補充されました。\n"
+#~ "\n"
+#~ "さらに[b][color=EFE69C]おもちゃのリサイクル[/color][/b]も可能に！\n"
+#~ "\n"
+#~ "[/font_size]"
+
+#~ msgid "Insert Coins (1000)"
+#~ msgstr "コイン投入 (1000)"
+
+#~ msgid "Player 1"
+#~ msgstr "プレイヤー 1"
+
+#~ msgid "Game Mode"
+#~ msgstr "ゲームモード"
+
+#~ msgid "§06:12:34:55"
+#~ msgstr "§06:12:34:55"
+
+#~ msgid ""
+#~ "Multiple biomes.\n"
+#~ "Generates a new cave every run."
+#~ msgstr ""
+#~ "複数バイオーム\n"
+#~ "毎回あたらしい洞窟が生\n"
+#~ "成されます。"
+
+#~ msgid ""
+#~ "One short biome.\n"
+#~ "Cave stays the same for one week."
+#~ msgstr ""
+#~ "ひとつの短いバイオーム\n"
+#~ "一週間、おなじ洞窟のままです。"
+
+#~ msgid "Rank"
+#~ msgstr "ランク"
+
+#~ msgid "Name"
+#~ msgstr "名前"
+
+#~ msgid "Give Us Feedback!"
+#~ msgstr "フィードバックをお待ちしています！"
+
+#~ msgid ""
+#~ "[font_size=92][b][color=EFE69C]Gumballs & Glory[/color][/b][/font_size]\n"
+#~ "[b]Update[/b]\n"
+#~ "[font_size=48]\n"
+#~ "Collect [b][color=EFE69C]gold and treasure[/color][/b] along your rescues "
+#~ "and spend it on the new [b][color=EFE69C]gumball machines[/color][/b] in "
+#~ "the park!\n"
+#~ "\n"
+#~ "Go on [b][color=EFE69C]increasingly difficult[/color][/b] rescue missions "
+#~ "to prove your love for your dog and to [b][color=EFE69C]unlock cool new "
+#~ "rewards![/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "[font_size=92][b][color=EFE69C]ガムボールと栄光[/color][/b][/font_size]\n"
+#~ "[b]アップデート[/b]\n"
+#~ "[font_size=48]\n"
+#~ "救出の道すがらに[b][color=EFE69C]金と宝物[/color][/b]を集め、パークに新登"
+#~ "場の[b][color=EFE69C]ガムボールマシン[/color][/b]で使いましょう！\n"
+#~ "\n"
+#~ "[b][color=EFE69C]どんどん難しくなる[/color][/b]レスキューミッションに挑ん"
+#~ "で愛犬への愛情を証明し、[b][color=EFE69C]クールな新報酬をアンロック[/"
+#~ "color][/b]\n"
+#~ "[/font_size]しましょう！"
+
+#~ msgid "Enter Creator Code"
+#~ msgstr "クリエーターコードを入力"
+
+#~ msgid ""
+#~ "Gumballs & Glory\n"
+#~ "Update"
+#~ msgstr ""
+#~ "ガムボールと栄光\n"
+#~ "アップデート"
+
+#~ msgid "Lobby Name"
+#~ msgstr "ロビーの名前"
+
+#~ msgid ""
+#~ "[img=48]res://assets/sprites/eat_circle_full.svg[/img] [b]Persistent[/b]\n"
+#~ "Previous rescue effects remain"
+#~ msgstr ""
+#~ "[img=48]res://assets/sprites/eat_circle_full.svg[/img][b]継続効果[/b]\n"
+#~ "前回のレスキュー効果が残ります"
+
+#~ msgid "Bat Horn"
+#~ msgstr "バットホーン"
+
+#~ msgid "Finish the game"
+#~ msgstr "ゲームをクリアする"
+
+#~ msgid ""
+#~ "[font_size=128][b][color=EFE69C]Update[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]New Game Mode[/b][/font_size]"
+#~ msgstr ""
+#~ "[font_size=128][b][color=EFE69C]アップデート[/color][/b][/font_size][br]"
+#~ "[font_size=92][b]新しいゲームモード[/b][/font_size]"
+
+#~ msgid ""
+#~ "Unlock [b][color=EFE69C]Demo exclusive[/color][/b][br]cosmetics for the "
+#~ "full game\n"
+#~ "[font_size=42]\n"
+#~ "DEMOlition Crew Shirt\n"
+#~ "[b][color=5BBBD1]Complete the demo within 25 minutes[/color][/b]\n"
+#~ "\n"
+#~ "DEMOlition Crew Hat\n"
+#~ "[b][color=5BBBD1]Complete the demo without eating anything[/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "製品版でも使える[b][color=EFE69C]デモ版限定[/color][/b][br]着せ替えをアン"
+#~ "ロックしよう\n"
+#~ "[font_size=42]\n"
+#~ "デモ作業員のシャツ\n"
+#~ "[b][color=5BBBD1]25分以内にデモ版をクリアする[/color][/b]\n"
+#~ "\n"
+#~ "デモ作業員の帽子\n"
+#~ "[b][color=5BBBD1]体験版を何も食べずにクリアする[/color][/b]\n"
+#~ "[/font_size]"
+
+#~ msgid "Ragdoll When Hit by Items"
+#~ msgstr "アイテムが当たった時のラグドール"
+
+#~ msgid "Catch another player 100 times"
+#~ msgstr "ほかのプレイヤーを100回つかむ"
+
+#~ msgid ""
+#~ "At launch, the full game will include\n"
+#~ "[ul]\n"
+#~ "More biomes\n"
+#~ "[ul]Ice Cave and Lava Cave for now[/ul]\n"
+#~ "More materials & hazards\n"
+#~ "[ul]Ice, Lava, Digging mines, Explosives, Obsidian, etc...[/ul]\n"
+#~ "More items\n"
+#~ "Achievements & Cosmetics\n"
+#~ "[/ul]"
+#~ msgstr ""
+#~ "正式リリース時には、以下の要素が含まれる予定です\n"
+#~ "[ul]\n"
+#~ "新バイオームの追加\n"
+#~ "[ul]氷の洞窟、溶岩の洞窟[/ul]\n"
+#~ "素材とトラップの追加\n"
+#~ "[ul]氷、溶岩、ドリルトラップ、爆弾、黒曜石など[/ul]\n"
+#~ "さらなる追加要素：アイテム、実績、スキンなど\n"
+#~ "[/ul]"
+
+#~ msgid ""
+#~ "Unlock [b][color=EFE69C]Demo exclusive[/color][/b][br]cosmetics for the "
+#~ "full game\n"
+#~ "[font_size=42]\n"
+#~ "DEMOlition Crew Shirt\n"
+#~ "[b][color=5BBBD1]Complete the demo within 25 minutes[/color][/b]\n"
+#~ "\n"
+#~ "DEMOlition Crew Hat\n"
+#~ " [b][color=5BBBD1]Complete the demo without eating anything[/color][/b]\n"
+#~ "[/font_size]"
+#~ msgstr ""
+#~ "製品版でも使える[b][color=EFE69C]デモ版限定[/color][/b][br]着せ替えをアン"
+#~ "ロックしよう\n"
+#~ "[font_size=42]\n"
+#~ "デモ作業員のシャツ\n"
+#~ "[b][color=5BBBD1]25分以内にデモ版をクリアする[/color][/b]\n"
+#~ "\n"
+#~ "デモ作業員の帽子\n"
+#~ "[b][color=5BBBD1]体験版を何も食べずにクリアする[/color][/b]\n"
+#~ "[/font_size]"
+
+#~ msgid "Gamepad Invert X Axis"
+#~ msgstr "左右反転（ゲームパッド）"
+
+#~ msgid "Gamepad Invert Y Axis"
+#~ msgstr "上下反転（ゲームパッド）"
+
+#~ msgid ""
+#~ "Unlock [color=red]Demo exclusive[/color] cosmetics for the full game\n"
+#~ "\n"
+#~ "[ul]DEMOlition Crew Shirt\n"
+#~ "[ul][color=green]Complete the demo within 25 minutes[/color][/ul][/ul]\n"
+#~ "\n"
+#~ "[ul]DEMOlition Crew Hat\n"
+#~ "[ul][color=green]Complete the demo without eating anything[/color][/ul][/"
+#~ "ul]"
+#~ msgstr ""
+#~ "製品版でも使える[color=red]デモ版限定[/color]着せ替えをアンロックしよう\n"
+#~ "\n"
+#~ "[ul]デモ作業員のシャツ\n"
+#~ "[ul][color=green]25分以内にデモ版をクリアする[/color][/ul][/ul]\n"
+#~ "\n"
+#~ "[ul]デモ作業員の帽子\n"
+#~ "[ul][color=green]体験版を何も食べずにクリアする[/color][/ul][/ul]"
+
+#~ msgid "Character Editor\n"
+#~ msgstr "キャラクターエディター\n"
+
+#~ msgid "Player Color"
+#~ msgstr "プレイヤーの色"
+
+#~ msgid "Hat"
+#~ msgstr "帽子"
+
+#~ msgid "Ears"
+#~ msgstr "耳"
+
+#~ msgid "Eyebrows"
+#~ msgstr "眉"
+
+#~ msgid "Eyes"
+#~ msgstr "目"
+
+#~ msgid "Eyelids"
+#~ msgstr "まぶた"
+
+#~ msgid "Nose"
+#~ msgstr "鼻"
+
+#~ msgid "Teeth"
+#~ msgstr "歯"
+
+#~ msgid "Shirt"
+#~ msgstr "シャツ"
+
+#~ msgid "Finish"
+#~ msgstr "完成"
+
+#~ msgid "Randomize"
+#~ msgstr "ランダム"
+
+#~ msgid "Unlock Code"
+#~ msgstr "アンロックコード"
+
+#~ msgid "You Reached Depth"
+#~ msgstr "到達深度"
+
+#~ msgid "Players caught"
+#~ msgstr "プレイヤーを掴んだ回数"
+
+#~ msgid "Players directly revived"
+#~ msgstr "プレイヤーを直接起こした回数"
+
+#~ msgid "Total damage"
+#~ msgstr "合計ダメージ"
+
+#~ msgid "Healed"
+#~ msgstr "回復量"
+
+#~ msgid "Packages opened"
+#~ msgstr "開けた箱の数"
+
+#~ msgid "Show Again"
+#~ msgstr "もう一度表示"
+
+#~ msgid "Restart"
+#~ msgstr "リスタート"
+
+#~ msgid "Input"
+#~ msgstr "入力"
+
+#~ msgid "Special Thanks"
+#~ msgstr "スペシャルサンクス"
+
+#~ msgid "Playtester"
+#~ msgstr "プレイテスター"
+
+#~ msgid "Licenses"
+#~ msgstr "ライセンス"
+
+#~ msgid "Skip\n"
+#~ msgstr "スキップ\n"
+
+#~ msgid "Continue\n"
+#~ msgstr "コンティニュー\n"

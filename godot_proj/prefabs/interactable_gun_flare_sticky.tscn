@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://caacpyfmqv1l7"]
+
+[ext_resource type="PackedScene" uid="uid://7k1e2run0qkh" path="res://prefabs/interactable_gun.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://v8we6g5klpnn" path="res://data/localization/localized_strings/Flare Gun.tres" id="2"]
+[ext_resource type="Resource" uid="uid://ymldhn60kyvi" path="res://data/button_prompts/Shoot.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://b8uqpnasfmtmw" path="res://assets/icons/interactable_gun_flare_sticky.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://csw276etrxrfq" path="res://prefabs/interactable_flare_sticky.tscn" id="5"]
+[ext_resource type="AudioStream" uid="uid://h4wckjg8qeij" path="res://assets/audio/items/flare_shot.wav" id="6"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="7"]
+[ext_resource type="AudioStream" uid="uid://vrnsxup2e13b" path="res://assets/audio/items/flare_shot_empty.wav" id="8"]
+[ext_resource type="PackedScene" uid="uid://dn56ga4vjyomu" path="res://assets/models/flare_gun.glb" id="9"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="10"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_gywv2"]
+points = PackedVector3Array(-0.009333953, -0.15746914, -0.23757416, -0.010859594, -0.15595558, -0.23821718, -0.009333953, -0.15691875, -0.2752144, 0.009312779, -0.15746914, -0.23757416, -1.0579824e-05, -0.052070267, 0.19565946, -0.06151653, -0.0355931, 0.19565946, -0.10652295, 0.009435341, 0.19565946, -0.021539077, -0.1435375, -0.2445977, -0.010859594, -0.1554052, -0.27556062, -0.010859594, -0.13359615, -0.30137956, -0.009333953, -0.13338976, -0.30301178, 0.009312779, -0.15691875, -0.2752144, 0.010838419, -0.15595558, -0.23821718, 0.10650179, 0.009435341, 0.19565946, 0.061495364, -0.0355931, 0.19565946, -0.123022474, 0.07094094, 0.19565946, -0.16562742, 0.108298376, 0.15114409, -0.021539077, -0.14309031, -0.2739284, -0.021539077, -0.13036264, -0.2891131, -0.021539077, -0.09530995, -0.29509795, -0.010859594, -0.093933985, -0.30805686, -0.009333953, -0.09369319, -0.30963963, 0.009312779, -0.13338976, -0.30301178, 0.010838419, -0.13359615, -0.30137956, 0.010838419, -0.1554052, -0.27556062, 0.02148965, -0.1435375, -0.2445977, 0.122973055, 0.07094094, 0.19565946, 0.02148965, -0.14309031, -0.2739284, 0.106247514, 0.009572938, 0.17745763, 0.12269053, 0.07094094, 0.17745763, -0.10652295, 0.13244654, 0.19565946, -0.16257614, 0.12006287, 0.15114409, -0.15398735, 0.105271265, 0.052418858, -0.15232044, 0.10482405, 0.0383223, -0.14068036, 0.10179694, -0.06040293, -0.021539077, -0.048836753, -0.2802595, -0.010859594, -0.042782508, -0.2916851, -0.009333953, -0.04202573, -0.2931195, 0.009312779, -0.09369319, -0.30963963, 0.010838419, -0.093933985, -0.30805686, 0.02148965, -0.09530995, -0.29509795, 0.02148965, -0.13036264, -0.2891131, 0.10650179, 0.13244654, 0.19565946, 0.05677718, 0.07094094, -0.093690544, 0.049177215, 0.09932022, -0.093690544, 0.106247514, 0.13227455, 0.17745763, 0.02148965, -0.048836753, -0.2802595, -0.06151653, 0.1774406, 0.19565946, -0.061375268, 0.1771998, 0.17745763, -0.13760082, 0.11356144, -0.06040293, -0.14926915, 0.11658855, 0.0383223, 0.009312779, -0.04202573, -0.2931195, -0.0030901134, 0.12412198, -0.2079467, 0.010838419, -0.042782508, -0.2916851, 0.09373158, 0.14520861, 0.19565946, 0.08257182, 0.15597554, 0.17745763, 0.0037470162, 0.124053165, -0.20715532, 0.0037470162, 0.13179298, -0.20057693, 0.0030972064, 0.13248093, -0.2008737, -1.0579824e-05, 0.19395216, 0.19565946, -1.0579824e-05, 0.19364257, 0.17745763, -0.0030901134, 0.13248093, -0.2008737, 0.0030972064, 0.12412198, -0.2079467, 0.016545445, 0.18951468, 0.19565946, 0.023467347, 0.18734752, 0.17745763)
+
+[sub_resource type="Resource" id="Resource_rxaob"]
+script = ExtResource("7")
+AudioStreams = [ExtResource("6")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_xnkv0"]
+script = ExtResource("7")
+AudioStreams = [ExtResource("8")]
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="FlareGun" unique_id=880422901 instance=ExtResource("1")]
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1557484447]
+LocalizedInteractableName = ExtResource("2")
+HoldingButtonPrompts = [ExtResource("3")]
+
+[node name="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(428124121) index="0" unique_id=340327903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_gywv2")
+
+[node name="SocketTransform" parent="InteractableComponent/Node3D" parent_id_path=PackedInt32Array(456470121) index="0" unique_id=49511384]
+transform = Transform3D(0.9236924, 0.37667286, -0.07007061, -0.38313484, 0.90811324, -0.16893186, 0, 0.18288757, 0.9831338, 0, -0.049961068, -0.20358264)
+
+[node name="IconComponent" parent="." index="3" unique_id=1982425762]
+Icon = ExtResource("4")
+
+[node name="CollisionShape3D" parent="." index="6" unique_id=1816274550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_gywv2")
+
+[node name="InteractableGunComponent" parent="." index="8" unique_id=1894342765 node_paths=PackedStringArray("AmmoNodes")]
+ProjectileScene = ExtResource("5")
+AmmoNodes = [NodePath("../flare_gun2/bullet_01"), NodePath("../flare_gun2/bullet_03"), NodePath("../flare_gun2/bullet_02")]
+ShootAudio = SubResource("Resource_rxaob")
+EmptyAudio = SubResource("Resource_xnkv0")
+
+[node name="AmmoLabel" parent="." index="10" unique_id=775180098]
+transform = Transform3D(-1, 0, -8.74228e-08, -6.18172e-08, 0.707107, 0.707107, 6.18172e-08, 0.707107, -0.707107, 0, 0.11583, 0.6907183)
+visible = false
+
+[node name="Origin" parent="." index="12" unique_id=454332476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07143944, 0.19997916)
+
+[node name="flare_gun2" parent="." index="13" unique_id=91471384 instance=ExtResource("9")]
+
+[node name="ExtractableComponent" type="Node" parent="." index="15" unique_id=868740866]
+script = ExtResource("10")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="flare_gun2"]

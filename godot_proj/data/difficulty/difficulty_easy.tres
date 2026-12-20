@@ -1,0 +1,63 @@
+[gd_resource type="Resource" script_class="DifficultyMode" format=3 uid="uid://dblnufocu0kmo"]
+
+[ext_resource type="Resource" uid="uid://nso4qarahn7l" path="res://data/localization/localized_strings/Puppy Description.tres" id="1"]
+[ext_resource type="Resource" uid="uid://knxaeus4kkr1" path="res://data/localization/localized_strings/Puppy Mode Penalty.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://vqxli087gdj7" path="res://assets/sprites/puppy_pacifier.svg" id="3"]
+[ext_resource type="Resource" uid="uid://cjirnusxgu53x" path="res://data/localization/localized_strings/Puppy.tres" id="4"]
+[ext_resource type="Script" uid="uid://bivxn6cg8e7ed" path="res://scripts/gameplay/manager/CustomGamePresetEntry.cs" id="5"]
+[ext_resource type="Script" uid="uid://ciuwfqa3iphn8" path="res://scripts/gameplay/manager/DifficultyMode.cs" id="6"]
+
+[sub_resource type="Resource" id="Resource_6do15"]
+script = ExtResource("5")
+Setting = 19
+Value = 1
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_gfj4p"]
+script = ExtResource("5")
+Setting = 20
+Value = 1
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_hbygm"]
+script = ExtResource("5")
+Setting = 21
+Value = 1
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_imcp2"]
+script = ExtResource("5")
+Setting = 22
+Value = 1
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_v4rd6"]
+script = ExtResource("5")
+Setting = 4
+Value = 3
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_ujb6d"]
+script = ExtResource("5")
+Setting = 8
+Value = 75
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[sub_resource type="Resource" id="Resource_p14ii"]
+script = ExtResource("5")
+Setting = 11
+Value = 1
+metadata/_custom_type_script = "uid://bivxn6cg8e7ed"
+
+[resource]
+script = ExtResource("6")
+Name = ExtResource("4")
+Description = ExtResource("1")
+Icon = null
+HudIcon = ExtResource("3")
+Rewards = []
+Settings = [SubResource("Resource_6do15"), SubResource("Resource_gfj4p"), SubResource("Resource_hbygm"), SubResource("Resource_imcp2"), SubResource("Resource_v4rd6"), SubResource("Resource_ujb6d"), SubResource("Resource_p14ii")]
+GoldPercentage = 50
+GoldPercentageDescription = ExtResource("2")
+GoldBonus = 200
+metadata/_custom_type_script = "uid://ciuwfqa3iphn8"

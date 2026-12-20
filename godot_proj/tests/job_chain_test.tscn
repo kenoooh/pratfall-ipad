@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/tests/JobChainTestNode.cs" id="1"]
+
+[node name="JobChainTest" type="Node" unique_id=1184988376]
+script = ExtResource("1")

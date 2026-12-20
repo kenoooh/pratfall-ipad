@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://7noayyt4k8to"]
+
+[ext_resource type="PackedScene" uid="uid://clh1d3viqde08" path="res://assets/models/character/customisations/axes/axe_neanderthal.glb" id="1"]
+
+[node name="AxeNeanderthal" type="Node3D" unique_id=711102452]
+
+[node name="axe_neanderthal2" parent="." unique_id=1242409103 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33655804, 0)

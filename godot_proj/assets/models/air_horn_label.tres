@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bu10q5wnfpuv8"]
+
+[ext_resource type="Texture2D" uid="uid://b8atbhlh5vbcs" path="res://assets/textures/air_horn_label.png" id="1"]
+
+[resource]
+resource_name = "air_horn_label"
+cull_mode = 2
+albedo_texture = ExtResource("1")

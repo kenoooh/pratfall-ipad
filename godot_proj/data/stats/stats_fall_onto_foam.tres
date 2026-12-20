@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://dnvrscsyyf53e"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Script" uid="uid://crrsoptjutb50" path="res://scripts/stats/StatsRuntimeBehavior_FallDamage.cs" id="2"]
+[ext_resource type="Texture2D" uid="uid://c05qjv3ybtwii" path="res://assets/sprites/achievements/Parkour.png" id="3"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="4"]
+
+[sub_resource type="Resource" id="Resource_y3mlq"]
+script = ExtResource("1")
+SteamAchievementId = "FALL_ONTO_FOAM"
+Ps5TrophyId = 10
+GdkAchievementId = "10"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_j732w"]
+script = ExtResource("2")
+FoamMaterialId = 5
+metadata/_custom_type_script = "uid://crrsoptjutb50"
+
+[resource]
+script = ExtResource("4")
+PersistentId = "ID_STATS_FALL_ONTO_FOAM"
+Name = "Parkour"
+Description = "Save a bad fall with foam"
+Icon = ExtResource("3")
+BehaviorType = SubResource("Resource_j732w")
+Achievement = SubResource("Resource_y3mlq")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

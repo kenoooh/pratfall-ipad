@@ -1,0 +1,5 @@
+[gd_resource type="AudioEffectCompressor" format=3 uid="uid://derues1fqeor1"]
+
+[resource]
+resource_name = "Compressor"
+threshold = -25.6

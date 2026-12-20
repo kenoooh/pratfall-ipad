@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://bfkf31cv8ev61"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://b2ece3l884u03" path="res://scripts/gameplay/interaction/interactables/InteractableWinComponent.cs" id="4"]
+[ext_resource type="Resource" uid="uid://b25jff1q5813m" path="res://assets/images/end_story_panels/end_story_panels_group.tres" id="5"]
+[ext_resource type="Script" uid="uid://45jwlusx06vp" path="res://scripts/gameplay/components/PlayAnimationSimple.cs" id="6"]
+[ext_resource type="Script" uid="uid://cdqcxdjnsj2eo" path="res://scripts/gameplay/manager/HalloweenLevelDogManager.cs" id="7"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="8"]
+[ext_resource type="Resource" uid="uid://bgvn4mhj17uaq" path="res://data/localization/localized_strings/Your Best Friend.tres" id="9"]
+[ext_resource type="Resource" uid="uid://dvfthks7d5cbd" path="res://data/button_prompts/Finish Rescue.tres" id="10"]
+[ext_resource type="PackedScene" uid="uid://cpgh45jqxucwb" path="res://assets/models/dog.glb" id="11"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="12"]
+[ext_resource type="PackedScene" uid="uid://dmt3kj62r2qsu" path="res://prefabs/food/interactable_food_buff_heal_over_time.tscn" id="13"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_gnoxt"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_tttuy"]
+animation = &"idle"
+
+[node name="InteractableCoreDogPodest" type="StaticBody3D" unique_id=94642306]
+collision_layer = 8
+collision_mask = 45
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=655844216]
+script = ExtResource("2")
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1312512677]
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="InteractableWinComponent" type="Node" parent="." unique_id=136183225 node_paths=PackedStringArray("Interactable")]
+script = ExtResource("4")
+Interactable = NodePath("../InteractableComponent")
+StoryPanelsGroup = ExtResource("5")
+metadata/_custom_type_script = "uid://b2ece3l884u03"
+
+[node name="PlayAnimationSimple" type="Node" parent="." unique_id=408471069 node_paths=PackedStringArray("AnimationPlayer")]
+script = ExtResource("6")
+AnimationPlayer = NodePath("../dog/AnimationPlayer")
+Animation = &"idle"
+metadata/_custom_type_script = "uid://45jwlusx06vp"
+
+[node name="HalloweenLevelDogManager" type="Node3D" parent="." unique_id=1979509936 node_paths=PackedStringArray("DogMeshInstance")]
+script = ExtResource("7")
+DogMeshPath = "res://assets/models/dog_halloween_dog_mesh.res"
+DogMeshInstance = NodePath("../dog/dog_armature/Skeleton3D/dog_mesh")
+metadata/_custom_type_script = "uid://cdqcxdjnsj2eo"
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1637895632 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0, 0)
+script = ExtResource("8")
+LocalizedInteractableName = ExtResource("9")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("10")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=1631540448]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1820348438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9221312, 0)
+shape = SubResource("SphereShape3D_gnoxt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1832613630]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.9221312, 0)
+shape = SubResource("SphereShape3D_gnoxt")
+
+[node name="dog" parent="." unique_id=1056551340 instance=ExtResource("11")]
+transform = Transform3D(0.14142136, 0, 0.14142136, 0, 0.2, 0, -0.14142136, 0, 0.14142136, 0, 0.5820415, 0)
+
+[node name="Skeleton3D" parent="dog/dog_armature" parent_id_path=PackedInt32Array(1056551340, 1273699754) index="0" unique_id=1892926567]
+bones/0/rotation = Quaternion(0.7071068, -5.3385087e-08, -5.3385087e-08, 0.7071068)
+bones/1/position = Vector3(1.4462976e-14, 0.5677206, -0.7172309)
+bones/1/rotation = Quaternion(0.38154307, 0.06887531, -0.02852255, 0.9213401)
+bones/1/scale = Vector3(1, 1.0000001, 1.0000002)
+bones/2/rotation = Quaternion(-0.2775984, 0.2318837, -0.24844885, 0.8985779)
+bones/2/scale = Vector3(1, 1.0281315, 0.99999994)
+bones/3/rotation = Quaternion(0.63813674, 0.098755874, -0.0463725, 0.7621538)
+bones/4/position = Vector3(5.860855e-08, 0.874828, 0.19077456)
+bones/4/rotation = Quaternion(0.6511623, 0.062156178, -0.11875873, 0.74700785)
+bones/4/scale = Vector3(1.0193598, 1.008154, 1.0193598)
+bones/5/rotation = Quaternion(0.0055677076, 0.66245425, 0.7314962, -0.1613592)
+bones/5/scale = Vector3(0.9999999, 0.99999976, 1)
+bones/6/rotation = Quaternion(-0.16980122, 0.6844937, 0.70077795, 0.10745377)
+bones/6/scale = Vector3(1, 0.99999994, 0.9999999)
+bones/7/position = Vector3(0.48590028, 0.6017332, -0.44495904)
+bones/7/rotation = Quaternion(-0.2477376, 0.089602895, -0.32484934, 0.90833384)
+bones/7/scale = Vector3(0.9999999, 0.42430186, 0.9999999)
+bones/8/position = Vector3(-0.4859006, 0.60173243, -0.4449588)
+bones/8/rotation = Quaternion(-0.2477376, -0.0896028, 0.32484934, 0.90833384)
+bones/8/scale = Vector3(1.0000001, 0.42430186, 1.0000002)
+bones/9/rotation = Quaternion(0.98277503, 0.04887105, -0.007892434, 0.17805229)
+bones/10/position = Vector3(-1.8006475e-07, -0.07855301, -0.75524586)
+bones/10/rotation = Quaternion(-0.4063108, -0.13659018, -0.41812402, 0.8008914)
+bones/11/position = Vector3(0.60415196, 0.85853344, 1.0596858)
+bones/11/rotation = Quaternion(0.76335096, -0.19098328, 0.122681335, 0.60478926)
+bones/11/scale = Vector3(0.99999994, 0.99999994, 1)
+bones/12/position = Vector3(-0.4206939, 0.85853326, 1.0596863)
+bones/12/rotation = Quaternion(0.76335096, 0.19098334, -0.1226815, 0.6047892)
+bones/12/scale = Vector3(0.99999994, 0.99999994, 1.0000001)
+bones/13/position = Vector3(0.8190616, -0.26832658, 0.20660663)
+bones/13/rotation = Quaternion(-0.022643624, -0.48949012, -0.5642482, 0.6644627)
+bones/13/scale = Vector3(0.9999998, 0.9999998, 0.9999998)
+bones/14/position = Vector3(-0.8190616, -0.2683266, 0.206607)
+bones/14/rotation = Quaternion(-0.022643501, 0.48949036, 0.5642482, 0.6644625)
+bones/14/scale = Vector3(0.99999994, 1, 1)
+
+[node name="AnimationTree" type="AnimationTree" parent="dog" unique_id=59627525]
+tree_root = SubResource("AnimationNodeAnimation_tttuy")
+anim_player = NodePath("../AnimationPlayer")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1585801316]
+transform = Transform3D(0.7071068, -0.34997764, 0.61442304, 0, 0.8689254, 0.4949431, -0.7071068, -0.34997764, 0.61442304, 1.9664638, 2.541, 1.9664638)
+light_energy = 2.0
+spot_range = 4.017415
+spot_angle = 14.15
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=1828405549]
+script = ExtResource("12")
+Scene = ExtResource("13")
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="dog"]

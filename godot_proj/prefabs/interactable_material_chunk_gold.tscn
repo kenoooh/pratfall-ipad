@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://b25vtxvfilj4c"]
+
+[ext_resource type="PackedScene" uid="uid://dlrtwg3hxt1qf" path="res://prefabs/interactable_material_chunk.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://clr7k8qntajt4" path="res://assets/icons/interactable_material_chunk_gold.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d3t2okhydsl0f" path="res://assets/textures/gold_02_a.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ro7f7r84uc5a" path="res://assets/textures/rock_ash_01_a.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d4gii6ijre271" path="res://assets/textures/gold_02_e.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://3squgnli8v1p" path="res://assets/textures/gold_02_r.png" id="6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3a7bl"]
+resource_name = "rough_material"
+albedo_color = Color(1, 0.91764706, 0.67058825, 1)
+albedo_texture = ExtResource("3")
+roughness_texture = ExtResource("6")
+emission_enabled = true
+emission = Color(1, 0.8745098, 0.5882353, 1)
+emission_operator = 1
+emission_texture = ExtResource("5")
+backlight_enabled = true
+backlight = Color(0.21960784, 0.18039216, 0.09019608, 1)
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("4")
+uv1_scale = Vector3(0.485, 0.485, 0.485)
+uv1_offset = Vector3(0, 0.095, 0)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 20.804405
+uv2_offset = Vector3(0.01, 0.15, -0.075)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 150.0
+
+[node name="InteractableMaterialChunk" unique_id=1255002759 instance=ExtResource("1")]
+
+[node name="IconComponent" parent="." index="4" unique_id=1314021892]
+Icon = ExtResource("2")
+
+[node name="clod" parent="clod" parent_id_path=PackedInt32Array(2014402211) index="0" unique_id=743605527]
+surface_material_override/0 = SubResource("StandardMaterial3D_3a7bl")
+
+[editable path="clod"]

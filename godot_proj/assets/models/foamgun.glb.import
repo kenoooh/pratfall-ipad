@@ -1,0 +1,66 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://cr1qhmffw3mqv"
+path="res://.godot/imported/foamgun.glb-d79c788bdca792042b869c75ac18acba.scn"
+
+[deps]
+
+source_file="res://assets/models/foamgun.glb"
+dest_files=["res://.godot/imported/foamgun.glb-d79c788bdca792042b869c75ac18acba.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="foamgun"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"Glass": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/foamgun_Glass.tres",
+"use_external/path": "uid://dhf61ceh6ac5w"
+},
+"Metal": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/foamgun_Metal.tres",
+"use_external/path": "uid://ftvu161b1q43"
+},
+"PaintedMetal": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/foamgun_PaintedMetal.tres",
+"use_external/path": "uid://bko0gns3x7kct"
+},
+"Rubber": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/foamgun_Rubber.tres",
+"use_external/path": "uid://vqhwnh3ppqdp"
+},
+"Wood": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/foamgun_Wood.tres",
+"use_external/path": "uid://b2f6xhxvao7ka"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

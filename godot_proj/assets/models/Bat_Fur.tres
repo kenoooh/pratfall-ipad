@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dtamkpwd350yw"]
+
+[ext_resource type="Texture2D" uid="uid://rlvhlq8rkhxj" path="res://assets/models/BatFur_diff.png" id="1"]
+
+[resource]
+resource_name = "Bat_Fur"
+transparency = 4
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1")

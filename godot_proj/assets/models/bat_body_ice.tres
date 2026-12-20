@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c08q41um3yj4i"]
+
+[ext_resource type="Texture2D" uid="uid://hs7x58uyi77u" path="res://assets/models/bat_chomp_bat_chomp_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cgsbt34i53hh6" path="res://assets/models/bat_chomp_bat_chomp_metal-bat_chomp_rough.png" id="2"]
+
+[resource]
+resource_name = "bat_body_ice"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1

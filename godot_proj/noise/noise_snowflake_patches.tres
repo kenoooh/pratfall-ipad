@@ -1,0 +1,69 @@
+[gd_resource type="Resource" format=3 uid="uid://dnwxeaka60tbb"]
+
+[ext_resource type="Script" uid="uid://cilj04548s17u" path="res://addons/tdd_noise_graph/NoiseNodeResource_MasterSelect.cs" id="1"]
+[ext_resource type="Script" uid="uid://d3necwag68u7l" path="res://addons/tdd_noise_graph/NoiseNodeResource_Noise.cs" id="2"]
+[ext_resource type="Script" uid="uid://bfg3sy4yevufo" path="res://addons/tdd_noise_graph/NoiseNodeResource_Mask.cs" id="3"]
+[ext_resource type="Script" uid="uid://0u05h5rw020n" path="res://scripts/gameplay/procedural/NoiseGraphResource.cs" id="4"]
+
+[sub_resource type="Resource" id="Resource_wjqt8"]
+script = ExtResource("1")
+ValidRange = Vector2(0.1, 1)
+TypeName = "Master Select"
+Position = Vector2(1100, 800)
+Id = "6671b6a0-a6ba-45a9-b44d-e6a7754cb0ed"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_r72j2"]
+noise_type = 3
+seed = 501655595
+frequency = 0.0239
+fractal_octaves = 1
+
+[sub_resource type="Resource" id="Resource_orlan"]
+script = ExtResource("2")
+Noise = SubResource("FastNoiseLite_r72j2")
+TypeName = "Noise"
+Position = Vector2(260, 700)
+Id = "08a86047-dbec-43a6-8567-b29d3feafb99"
+
+[sub_resource type="Resource" id="Resource_aeu5d"]
+script = ExtResource("3")
+Min = 0.5
+TypeName = "Mask"
+Position = Vector2(640, 800)
+Id = "7d909074-2883-4738-a807-7c43ebcdd198"
+
+[resource]
+script = ExtResource("4")
+Nodes = [SubResource("Resource_wjqt8"), SubResource("Resource_orlan"), SubResource("Resource_aeu5d")]
+Connections = [{
+"from": "@GraphNode@22763",
+"from_slot": "0",
+"to": "@GraphNode@22769",
+"to_slot": "1"
+}, {
+"from": "@GraphNode@23064",
+"from_slot": "0",
+"to": "@GraphNode@23070",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@22950",
+"from_slot": "0",
+"to": "@GraphNode@22944",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@23515",
+"from_slot": "0",
+"to": "@GraphNode@23509",
+"to_slot": "0"
+}, {
+"from": "08a86047-dbec-43a6-8567-b29d3feafb99",
+"from_slot": "0",
+"to": "7d909074-2883-4738-a807-7c43ebcdd198",
+"to_slot": "0"
+}, {
+"from": "7d909074-2883-4738-a807-7c43ebcdd198",
+"from_slot": "0",
+"to": "6671b6a0-a6ba-45a9-b44d-e6a7754cb0ed",
+"to_slot": "0"
+}]
+metadata/_custom_type_script = "uid://0u05h5rw020n"

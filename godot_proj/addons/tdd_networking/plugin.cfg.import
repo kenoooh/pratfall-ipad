@@ -1,0 +1,14 @@
+[remap]
+
+importer="gdk_packaging.config_file"
+type="Resource"
+uid="uid://dyhnutyfyddfd"
+path="res://.godot/imported/plugin.cfg-3f30cfb8c287877c4f4a090e42684adc.res"
+
+[deps]
+
+source_file="res://addons/tdd_networking/plugin.cfg"
+dest_files=["res://.godot/imported/plugin.cfg-3f30cfb8c287877c4f4a090e42684adc.res"]
+
+[params]
+

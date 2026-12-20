@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d00u1r4tywnav"]
+
+[ext_resource type="PackedScene" uid="uid://docby1c4k4wth" path="res://assets/models/dogpark/halloween/pumpkin_4.glb" id="1"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2b7po"]
+radius = 0.37890625
+height = 1.0084229
+
+[node name="candle" type="StaticBody3D" unique_id=212569359]
+
+[node name="pumpkin_4" parent="." unique_id=27756189 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1382525194]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0.42868748, 0)
+shape = SubResource("CapsuleShape3D_2b7po")

@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bs6wun8kb0stl"]
+
+[ext_resource type="Texture2D" uid="uid://crm5v7nq3v2fl" path="res://assets/textures/foam2_a.png" id="1"]
+
+[resource]
+resource_name = "Material.015"
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(1.1574143, 0.48977813, 0.6233055, 1)
+albedo_texture = ExtResource("1")
+uv1_scale = Vector3(2.515, 2.515, 2.515)

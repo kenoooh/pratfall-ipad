@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://cm6dpm76b34ce"]
+
+[ext_resource type="Texture2D" uid="uid://beob33o000mrs" path="res://assets/textures/test_schwarz.png" id="1"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+PersistentId = "COSMETIC_SHIRT_02"
+SlotType = 8
+Requirement = null
+HasMesh = false
+MeshScene = null
+Texture = null
+Icon = null
+Mask = ExtResource("1")
+Emission = null
+Normal = null
+Name = "Shirt {0}"
+LockedInDemo = false
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

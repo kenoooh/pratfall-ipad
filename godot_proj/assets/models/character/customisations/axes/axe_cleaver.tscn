@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://by2ppnfcq5xgi"]
+
+[ext_resource type="PackedScene" uid="uid://ci3cx0fcem4ac" path="res://assets/models/character/customisations/axes/axe_cleaver.glb" id="1"]
+
+[node name="AxePan" type="Node3D" unique_id=711102452]
+
+[node name="axe_cleaver2" parent="." unique_id=1322846161 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0.28942865, 0)

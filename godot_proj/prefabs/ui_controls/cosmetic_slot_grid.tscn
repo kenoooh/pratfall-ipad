@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://71l0da8pqbic"]
+
+[ext_resource type="Script" uid="uid://cfp38j0g3ya8t" path="res://scripts/ui/controls/CosmeticSlotGrid.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://dkn4a7ebql1sr" path="res://prefabs/ui_controls/cosmetic_item_entry.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://dhw6ilhrojk4t" path="res://assets/sprites/head.svg" id="3"]
+
+[node name="CosmeticSlotGrid" type="MarginContainer" unique_id=361637842 node_paths=PackedStringArray("GridControl", "Label")]
+custom_minimum_size = Vector2(0, 112)
+offset_bottom = 112.0
+size_flags_horizontal = 3
+mouse_filter = 0
+script = ExtResource("1")
+CosmeticItemEntryScene = ExtResource("2")
+GridControl = NodePath("MarginContainer2/HBoxContainer/GridContainer")
+Label = NodePath("MarginContainer2/HBoxContainer/Label")
+metadata/_custom_type_script = "uid://cfp38j0g3ya8t"
+
+[node name="Panel" type="Panel" parent="." unique_id=426822142]
+visible = false
+layout_mode = 2
+theme_type_variation = &"options_focus"
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1332090267]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer2" unique_id=1828633599]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer2/HBoxContainer" unique_id=538731081]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="MarginContainer2/HBoxContainer" unique_id=1794776321]
+visible = false
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Cosmetic"
+
+[node name="Spacer" type="Control" parent="MarginContainer2/HBoxContainer" unique_id=524033581]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer2/HBoxContainer" unique_id=1781422405]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 10

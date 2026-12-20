@@ -1,0 +1,87 @@
+[gd_resource type="VisualShader" format=3 uid="uid://r48pyuvs2exf"]
+
+[ext_resource type="Texture2D" uid="uid://c1lomi2ruq6o7" path="res://assets/materials/dogpark_repitition_noise.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://bk760qjudijyr" path="res://assets/models/dogpark/Dogparktextures_Grass.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dua40rujgicyc" path="res://assets/models/dogpark/Dogparktextures_Dirt.png" id="3"]
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_or8v1"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_1h1hq"]
+texture = ExtResource("1")
+
+[sub_resource type="VisualShaderNodeColorFunc" id="VisualShaderNodeColorFunc_t0086"]
+function = 5
+
+[sub_resource type="VisualShaderNodeFloatConstant" id="VisualShaderNodeFloatConstant_t0086"]
+constant = 8.0
+
+[sub_resource type="VisualShaderNodeFloatConstant" id="VisualShaderNodeFloatConstant_ujp8t"]
+constant = 8.0
+
+[sub_resource type="VisualShaderNodeBooleanParameter" id="VisualShaderNodeBooleanParameter_ujp8t"]
+parameter_name = "UseSRGB"
+
+[sub_resource type="VisualShaderNodeSwitch" id="VisualShaderNodeSwitch_or8v1"]
+default_input_values = [0, false, 1, Vector3(1, 1, 1), 2, Vector3(0, 0, 0)]
+op_type = 4
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_ykv0b"]
+texture = ExtResource("2")
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_meerm"]
+input_name = "uv"
+
+[sub_resource type="VisualShaderNodeUVFunc" id="VisualShaderNodeUVFunc_vpwp8"]
+function = 1
+
+[sub_resource type="VisualShaderNodeFloatConstant" id="VisualShaderNodeFloatConstant_wm4rv"]
+constant = 8.0
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_a2sev"]
+input_name = "uv"
+
+[sub_resource type="VisualShaderNodeUVFunc" id="VisualShaderNodeUVFunc_j8j6s"]
+function = 1
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_gtx57"]
+texture = ExtResource("3")
+
+[sub_resource type="VisualShaderNodeFloatConstant" id="VisualShaderNodeFloatConstant_bauhw"]
+constant = 3.0
+
+[resource]
+nodes/vertex/0/position = Vector2(440, 140)
+nodes/fragment/0/position = Vector2(1220, 130)
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_ykv0b")
+nodes/fragment/2/position = Vector2(-10, -140)
+nodes/fragment/3/node = SubResource("VisualShaderNodeInput_meerm")
+nodes/fragment/3/position = Vector2(-740, -90)
+nodes/fragment/4/node = SubResource("VisualShaderNodeUVFunc_vpwp8")
+nodes/fragment/4/position = Vector2(-340, -130)
+nodes/fragment/5/node = SubResource("VisualShaderNodeFloatConstant_wm4rv")
+nodes/fragment/5/position = Vector2(-720, 50)
+nodes/fragment/6/node = SubResource("VisualShaderNodeInput_a2sev")
+nodes/fragment/6/position = Vector2(-770, 320)
+nodes/fragment/7/node = SubResource("VisualShaderNodeUVFunc_j8j6s")
+nodes/fragment/7/position = Vector2(-340, 280)
+nodes/fragment/8/node = SubResource("VisualShaderNodeTexture_gtx57")
+nodes/fragment/8/position = Vector2(10, 200)
+nodes/fragment/9/node = SubResource("VisualShaderNodeFloatConstant_bauhw")
+nodes/fragment/9/position = Vector2(-690, 420)
+nodes/fragment/10/node = SubResource("VisualShaderNodeMix_or8v1")
+nodes/fragment/10/position = Vector2(540, 290)
+nodes/fragment/11/node = SubResource("VisualShaderNodeTexture_1h1hq")
+nodes/fragment/11/position = Vector2(50, 560)
+nodes/fragment/12/node = SubResource("VisualShaderNodeColorFunc_t0086")
+nodes/fragment/12/position = Vector2(700, 120)
+nodes/fragment/13/node = SubResource("VisualShaderNodeFloatConstant_t0086")
+nodes/fragment/13/position = Vector2(-1144.4475, 47.023804)
+nodes/fragment/14/node = SubResource("VisualShaderNodeFloatConstant_ujp8t")
+nodes/fragment/14/position = Vector2(-1140.1604, 214.22388)
+nodes/fragment/15/node = SubResource("VisualShaderNodeBooleanParameter_ujp8t")
+nodes/fragment/15/position = Vector2(600, 540)
+nodes/fragment/16/node = SubResource("VisualShaderNodeSwitch_or8v1")
+nodes/fragment/16/position = Vector2(936.76715, 372.19888)
+nodes/fragment/connections = PackedInt32Array(3, 0, 4, 0, 4, 0, 2, 0, 5, 0, 4, 1, 6, 0, 7, 0, 7, 0, 8, 0, 9, 0, 7, 1, 2, 0, 10, 0, 11, 0, 10, 2, 8, 0, 10, 1, 10, 0, 12, 0, 15, 0, 16, 0, 12, 0, 16, 2, 16, 0, 0, 0, 10, 0, 16, 1)

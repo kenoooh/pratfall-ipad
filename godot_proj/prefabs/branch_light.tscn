@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://2gudckbdafm8"]
+
+[ext_resource type="Script" uid="uid://baf3cch3bt531" path="res://addons/tdd_shared_code/ecs/Node3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="3"]
+[ext_resource type="Script" uid="uid://cv644na1n4eis" path="res://scripts/gameplay/components/AudioPlayerComponent.cs" id="4"]
+[ext_resource type="AudioStream" uid="uid://cjlffn00m1r0n" path="res://assets/audio/233201__basoap__growing-bulbous-nose.wav" id="5"]
+[ext_resource type="Texture2D" uid="uid://cqq834du0c1fy" path="res://assets/sprites/circle_filled.svg" id="6"]
+
+[sub_resource type="Curve" id="Curve_1quue"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.25848946, 49.486298), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_rwe16"]
+curve = SubResource("Curve_1quue")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_0tih0"]
+lifetime_randomness = 0.76
+emission_shape_scale = Vector3(0.5, 0.5, 0.2)
+emission_shape = 1
+emission_sphere_radius = 1.0
+direction = Vector3(0, 0, -1)
+spread = 90.0
+initial_velocity_min = 5.0
+initial_velocity_max = 6.0
+damping_min = 0.15
+damping_max = 0.2
+damping_curve = SubResource("CurveTexture_rwe16")
+scale_min = 0.049999997
+scale_max = 0.099999994
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_so5is"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.3436499, 0.58180267, 0.09411184, 1)
+albedo_texture = ExtResource("6")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_5frs3"]
+material = SubResource("StandardMaterial3D_so5is")
+
+[node name="BranchLight" type="Node3D" unique_id=525941347]
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=470623847]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=1380133166]
+script = ExtResource("3")
+SyncVelocities = false
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=187728433]
+light_color = Color(0.8929478, 0.9027376, 0.6183571, 1)
+light_energy = 2.0
+light_size = 0.311
+omni_range = 3.0
+omni_attenuation = -1.0
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=895204039]
+autoplay = true
+bus = &"Effects"
+
+[node name="AudioPlayerComponent" type="Node3D" parent="." unique_id=894292531 node_paths=PackedStringArray("AudioPlayer")]
+script = ExtResource("4")
+AudioPlayer = NodePath("../AudioStreamPlayer3D")
+Tracks = [ExtResource("5"), ExtResource("5"), ExtResource("5")]
+Networked = true
+metadata/_custom_type_script = "uid://cv644na1n4eis"
+
+[node name="GPUParticles_Grow" type="GPUParticles3D" parent="." unique_id=968836710]
+amount = 32
+randomness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_0tih0")
+draw_pass_1 = SubResource("QuadMesh_5frs3")

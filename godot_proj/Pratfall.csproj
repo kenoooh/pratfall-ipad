@@ -1,0 +1,52 @@
+<Project Sdk="Godot.NET.Sdk/4.6.1">
+  <PropertyGroup>
+    <AssemblyName>Pratfall</AssemblyName>
+    <EnableDynamicLoading>True</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(GodotTargetPlatform)' == 'ios'">
+    <DefineConstants>$(DefineConstants);IOS;DISABLE_STEAMWORKS</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <PackageReference Include="K4os.Compression.LZ4" Version="1.3.8" />
+    <PackageReference Include="Sentry" Version="6.11.1" />
+    <PackageReference Include="MemoryPack.Core" Version="1.21.4" />
+    <!--The following packages are not referenced by the assembly and may be source generators. Including these may cause build errors.-->
+    <!--<PackageReference Include="MemoryPack" Version="1.21.4" />-->
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Sentry.Godot">
+      <HintPath>..\Pratfall\data_Pratfall_windows_x86_64\Sentry.Godot.dll</HintPath>
+    </Reference>
+    <Reference Include="Facepunch.Steamworks.Win64" Condition="'$(GodotTargetPlatform)' != 'ios' And !$(DefineConstants.Contains('IOS')) And !$(DefineConstants.Contains('DISABLE_STEAMWORKS'))">
+      <HintPath>..\Pratfall\data_Pratfall_windows_x86_64\Facepunch.Steamworks.Win64.dll</HintPath>
+    </Reference>
+    <!--The following references were not added to the project file because they are automatically added by the Godot SDK.-->
+    <!--
+<Reference Include="GodotSharp">
+  <HintPath>Pratfall/data_Pratfall_windows_x86_64/GodotSharp.dll</HintPath>
+</Reference>
+-->
+    <!--The following references were not added to the project file because they are part of the package references above.-->
+    <!--
+<Reference Include="K4os.Compression.LZ4">
+  <HintPath>Pratfall/data_Pratfall_windows_x86_64/K4os.Compression.LZ4.dll</HintPath>
+</Reference>
+<Reference Include="Sentry">
+  <HintPath>Pratfall/data_Pratfall_windows_x86_64/Sentry.dll</HintPath>
+</Reference>
+<Reference Include="MemoryPack.Core">
+  <HintPath>Pratfall/data_Pratfall_windows_x86_64/MemoryPack.Core.dll</HintPath>
+</Reference>
+-->
+  </ItemGroup>
+</Project>

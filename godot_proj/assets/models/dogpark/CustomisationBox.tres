@@ -1,0 +1,25 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bvqjnqgk7o41y"]
+
+[ext_resource type="Texture2D" uid="uid://ngbap2tf3hq6" path="res://assets/models/dogpark/CustomisationBox_CutomisationBox_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0fplccf8srk8" path="res://assets/models/dogpark/CustomisationBox_CutomisationBox_metal-CutomisationBox_rough.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://do56yc770tq76" path="res://assets/models/dogpark/CustomisationBox_CutomisationBox_norm.png" id="3"]
+
+[resource]
+resource_name = "CustomisationBox"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+emission_enabled = true
+emission_energy_multiplier = 0.24
+emission_texture = ExtResource("1")
+normal_enabled = true
+normal_texture = ExtResource("3")
+rim_enabled = true
+rim = 0.22
+rim_tint = 0.69
+backlight = Color(0.63134646, 0.54900897, 0.3153697, 1)

@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://8phhqsdf202o"]
+
+[ext_resource type="PackedScene" uid="uid://v0jb3poribgv" path="res://assets/models/dogpark/bench.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_64unk"]
+size = Vector3(2.0605469, 0.12402344, 0.61328125)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2xs8l"]
+size = Vector3(0.1430664, 0.38594055, 0.6312256)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3qrjc"]
+size = Vector3(0.18115234, 0.09875488, 0.90130615)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v4476"]
+size = Vector3(2.066162, 0.48736572, 0.12997437)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yd3f2"]
+size = Vector3(2.066162, 0.24856567, 0.12997437)
+
+[node name="DogparkBench" type="StaticBody3D" unique_id=155829584]
+
+[node name="bench" parent="." unique_id=1354932061 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=55163119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43798828, -0.048521936)
+shape = SubResource("BoxShape3D_64unk")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1406466031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9723437, 0.1997174, -0.046908587)
+shape = SubResource("BoxShape3D_2xs8l")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=2088504955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9764435, 0.191867, -0.047667444)
+shape = SubResource("BoxShape3D_2xs8l")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=1895852064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9724074, 0.043741345, -0.08163452)
+shape = SubResource("BoxShape3D_3qrjc")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=526104145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9667421, 0.047265977, 0)
+shape = SubResource("BoxShape3D_3qrjc")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="." unique_id=1597458615]
+transform = Transform3D(1, 0, 0, 0, 0.9763866, 0.21603069, 0, -0.21603069, 0.9763866, 0, 0.7134554, -0.36387768)
+shape = SubResource("BoxShape3D_v4476")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="." unique_id=1852009858]
+transform = Transform3D(1, 0, 0, 0, 0.723642, 0.6901755, 0, -0.6901755, 0.723642, 0, 1.01367, -0.4916101)
+shape = SubResource("BoxShape3D_yd3f2")

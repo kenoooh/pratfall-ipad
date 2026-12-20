@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dkqcxuhy68ugj"]
+
+[ext_resource type="Material" uid="uid://b1j2q5d5yg7tc" path="res://prefabs/particles/food_chest_sparkles.tres" id="1"]
+[ext_resource type="QuadMesh" uid="uid://4w6k6jvpmsaa" path="res://prefabs/chests/effects/sparkes_no_light_food_mesh.tres" id="2"]
+
+[node name="Sparkles" type="GPUParticles3D" unique_id=1090471007]
+amount = 16
+lifetime = 1.5
+speed_scale = 0.8
+process_material = ExtResource("1")
+draw_pass_1 = ExtResource("2")

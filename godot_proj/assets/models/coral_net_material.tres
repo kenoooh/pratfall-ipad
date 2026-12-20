@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://damg3ympbug4o"]
+
+[ext_resource type="Texture2D" uid="uid://c1o8gv1hhgj1o" path="res://assets/textures/voronoi_alpha.png" id="1"]
+
+[resource]
+resource_name = "coral_net_material"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0.23, 0.075899996, 0.12726669, 1)
+albedo_texture = ExtResource("1")
+emission_enabled = true
+emission = Color(0.23137255, 0.07450981, 0.1254902, 1)
+emission_energy_multiplier = 0.15
+backlight_enabled = true
+backlight = Color(0.38431373, 0.6392157, 0.6039216, 1)
+uv1_scale = Vector3(1.701, 1.701, 1.701)
+distance_fade_mode = 3
+distance_fade_min_distance = 10.0
+distance_fade_max_distance = 2.0

@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://bloy33vhqdlyw"]
+
+[ext_resource type="Script" uid="uid://cixowm6olt48d" path="res://scripts/ui/icons/IconScreenshotTaker.cs" id="1"]
+[ext_resource type="Material" uid="uid://dsrcr5d3ennmn" path="res://scenes/editor/sprite_outline.tres" id="2"]
+
+[sub_resource type="Environment" id="Environment_8x7s5"]
+background_color = Color(0, 1, 0, 1)
+ambient_light_source = 1
+reflected_light_source = 1
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_jpssn"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="QuadMesh" id="QuadMesh_8x7s5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8x7s5"]
+shading_mode = 0
+albedo_color = Color(0.33191523, 0.33489746, 0.32113862, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_i4fk1"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_b2enu"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1v6a0"]
+resource_local_to_scene = true
+transparency = 1
+albedo_texture = SubResource("ViewportTexture_b2enu")
+stencil_flags = 2
+stencil_color = Color(1, 1, 1, 1)
+stencil_outline_thickness = 0.018
+
+[node name="IconScreenshotTaker" type="Node3D" unique_id=721431808 node_paths=PackedStringArray("Icon", "SubViewport", "SubViewportOutline", "OutlineIcon", "Camera")]
+script = ExtResource("1")
+Icon = NodePath("Border/Icon")
+SubViewport = NodePath("SubViewport")
+SubViewportOutline = NodePath("SubViewport2")
+OutlineIcon = NodePath("SubViewport2/Control/TextureRect")
+Camera = NodePath("SubViewport/Camera3D")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1445245146]
+transparent_bg = true
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=804855456]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.9928792, 0, 0)
+environment = SubResource("Environment_8x7s5")
+fov = 30.0
+size = 0.6
+
+[node name="SubViewport2" type="SubViewport" parent="." unique_id=1095067276]
+transparent_bg = true
+msaa_2d = 3
+screen_space_aa = 2
+render_target_update_mode = 4
+
+[node name="Control" type="Control" parent="SubViewport2" unique_id=1254042248]
+custom_minimum_size = Vector2(512, 512)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="SubViewport2/Control" unique_id=1521595255]
+texture_filter = 4
+material = ExtResource("2")
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = SubResource("ViewportTexture_jpssn")
+
+[node name="Border" type="MeshInstance3D" parent="." unique_id=807354282]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.264418, 0)
+mesh = SubResource("QuadMesh_8x7s5")
+surface_material_override/0 = SubResource("StandardMaterial3D_8x7s5")
+
+[node name="Icon" type="MeshInstance3D" parent="Border" unique_id=1488296964]
+mesh = SubResource("QuadMesh_i4fk1")
+skeleton = NodePath("../../SubViewport")
+surface_material_override/0 = SubResource("StandardMaterial3D_1v6a0")

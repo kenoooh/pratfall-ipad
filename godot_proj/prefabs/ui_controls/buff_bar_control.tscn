@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ch5m30lj00drw"]
+
+[ext_resource type="Script" uid="uid://fpdsw8enfai4" path="res://scripts/ui/controls/BuffBarControl.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://cgtdcn8qk7xeo" path="res://assets/sprites/skull.svg" id="2"]
+
+[node name="BuffBarControl" type="MarginContainer" unique_id=2071095577 node_paths=PackedStringArray("TextureProgressBar")]
+custom_minimum_size = Vector2(150, 150)
+size_flags_horizontal = 0
+size_flags_vertical = 0
+script = ExtResource("1")
+TextureProgressBar = NodePath("TextureProgressBar")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=1536159833]
+layout_mode = 2
+value = 65.0
+fill_mode = 5
+nine_patch_stretch = true
+texture_under = ExtResource("2")
+texture_progress = ExtResource("2")
+tint_under = Color(1, 1, 1, 0.4862745)
+tint_over = Color(1, 1, 1, 0)

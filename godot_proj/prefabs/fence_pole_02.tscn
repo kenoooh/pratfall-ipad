@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://hrkxv32n08vp"]
+
+[ext_resource type="PackedScene" uid="uid://dpyjcnemb4tpv" path="res://assets/models/dogpark/FencePole02.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kjnmy"]
+size = Vector3(0.35131836, 1.6600342, 0.3408203)
+
+[node name="FencePole02" type="StaticBody3D" unique_id=464960129]
+
+[node name="FencePole02" parent="." unique_id=414419406 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=823699333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72851354, 0)
+shape = SubResource("BoxShape3D_kjnmy")

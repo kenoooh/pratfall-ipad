@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://br6mv5ocm3a1j"]
+
+[ext_resource type="PackedScene" uid="uid://bg363gu0t8mwc" path="res://assets/models/dogpark/pedestal_small.glb" id="1"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_vecrj"]
+height = 0.08984375
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_wjfbq"]
+height = 6.235608
+
+[node name="DogRamp" type="StaticBody3D" unique_id=212569359]
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1544844668]
+transform = Transform3D(1.125, 0, 0, 0, 1.083309, 0, 0, 0, 1.125, 0, 1.083309, 0)
+shape = SubResource("CylinderShape3D_vecrj")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=1711061857]
+transform = Transform3D(0.173, 0, 0, 0, 0.173, 0, 0, 0, 0.173, 0, 0.54486775, 0)
+shape = SubResource("CylinderShape3D_wjfbq")
+
+[node name="pedestal_small2" parent="." unique_id=299080834 instance=ExtResource("1")]

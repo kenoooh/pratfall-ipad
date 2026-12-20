@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bddecf07rxxl8"]
+
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_l4kj4"]
+offsets = PackedFloat32Array(0.14673913, 0.26630434, 0.7839674, 0.95108694)
+colors = PackedColorArray(1, 1, 1, 1, 0.6993975, 0.5869389, 0.29437962, 1, 0.66545254, 0.35183915, 9.62615e-08, 1, 0.15262055, 0.01312845, 6.016344e-09, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_hln8e"]
+gradient = SubResource("Gradient_l4kj4")
+
+[sub_resource type="Curve" id="Curve_ehqan"]
+_data = [Vector2(0.019379843, 1), 0.0, 0.0, 0, 0, Vector2(0.051679585, 0.13281482), 0.0, 0.0, 0, 0, Vector2(1, 0), -0.36318144, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_8f051"]
+curve = SubResource("Curve_ehqan")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_5hgse"]
+lifetime_randomness = 0.5
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 0, 1)
+spread = 18.421
+initial_velocity_min = 1.0
+initial_velocity_max = 6.0
+angular_velocity_min = -720.0
+angular_velocity_max = 719.99994
+gravity = Vector3(0, -0.5, 0)
+damping_min = 6.0000005
+damping_max = 6.0000005
+scale_min = 3.0
+scale_max = 4.0
+scale_curve = SubResource("CurveTexture_8f051")
+color_ramp = SubResource("GradientTexture1D_hln8e")
+anim_speed_min = 13.5
+anim_speed_max = 16.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ffupd"]
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(1.9927349, 1.4964969, 0.9293679, 1)
+albedo_texture = ExtResource("1")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_k55vm"]
+material = SubResource("StandardMaterial3D_ffupd")
+size = Vector2(0.1, 0.1)
+
+[node name="NailGunMuzzleParticles" type="GPUParticles3D" unique_id=901768198]
+emitting = false
+amount = 32
+one_shot = true
+speed_scale = 3.0
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_5hgse")
+draw_pass_1 = SubResource("QuadMesh_k55vm")

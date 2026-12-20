@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://3tohn5holaxg"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://cn83mc70kc3e1" path="res://data/localization/localized_strings/Flare.tres" id="4"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://bridtjfu5v5h" path="res://assets/icons/interactable_flare.png" id="7"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="8"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="9"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="10"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="13"]
+[ext_resource type="PackedScene" uid="uid://byniviv0uyl1" path="res://assets/models/glowstick.glb" id="14"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="15"]
+[ext_resource type="Script" uid="uid://dpyqfxv3cybm2" path="res://scripts/gameplay/interaction/interactables/InteractableFlareComponent.cs" id="16"]
+[ext_resource type="Script" uid="uid://cf7lk52b3eu7m" path="res://scripts/gameplay/components/DistanceLightComponent.cs" id="17"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="18"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yj10q"]
+size = Vector3(0.05, 0.3, 0.05)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_8gsf5"]
+height = 0.29721874
+radius = 0.049804688
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("10")
+Tags = [ExtResource("9")]
+
+[sub_resource type="Curve" id="Curve_yj10q"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.03479854, 1), 0.0, 0.0, 0, 0, Vector2(0.8772894, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[node name="InteractableFlare" type="RigidBody3D" unique_id=1708587961]
+collision_layer = 8
+collision_mask = 45
+continuous_cd = true
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1601511390]
+shape = SubResource("BoxShape3D_yj10q")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1179336544]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1592795193 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 2
+InteractableName = "Flare"
+LocalizedInteractableName = ExtResource("4")
+IsInteractable = false
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=205905585]
+collision_layer = 2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=45385379]
+shape = SubResource("CylinderShape3D_8gsf5")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=1706175354]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=603287535]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=590414697]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=1935426790]
+script = ExtResource("6")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=2051757260]
+script = ExtResource("8")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=547845929]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1650536675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.017, 0)
+light_color = Color(1, 0.9098039, 0.69411767, 1)
+light_energy = 2.0
+light_volumetric_fog_energy = 0.0
+light_specular = 0.3
+distance_fade_enabled = true
+distance_fade_begin = 50.0
+omni_range = 9.0
+omni_attenuation = 0.8
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=844724813]
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=136460080]
+script = ExtResource("13")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="glowstick2" parent="." unique_id=859583744 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.011658549, 0)
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=1871573335]
+script = ExtResource("15")
+EnabledOnReady = true
+ForceMultiplier = 3.0
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="InteractableFlareComponent" type="Node" parent="." unique_id=590347156 node_paths=PackedStringArray("Light", "Mesh")]
+script = ExtResource("16")
+Light = NodePath("../OmniLight3D")
+Curve = SubResource("Curve_yj10q")
+Mesh = NodePath("../glowstick2/glowstick")
+metadata/_custom_type_script = "uid://dpyqfxv3cybm2"
+
+[node name="DistanceLightComponent" type="Node3D" parent="." unique_id=1378449062 node_paths=PackedStringArray("LightNode")]
+script = ExtResource("17")
+LightNode = NodePath("../OmniLight3D")
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=2039741850]
+script = ExtResource("18")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="glowstick2"]

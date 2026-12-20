@@ -1,0 +1,81 @@
+[gd_resource type="Resource" script_class="RandomWeightedDropPool" format=3 uid="uid://bl1pww3342cti"]
+
+[ext_resource type="PackedScene" uid="uid://bqwllsb1uf0s8" path="res://prefabs/interactable_fireworks.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dp7mcdempm6dd" path="res://scripts/gameplay/interaction/interactables/RandomWeightedScene.cs" id="2"]
+[ext_resource type="PackedScene" uid="uid://btx2eqga1kfcp" path="res://prefabs/interactable_plunger.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://cxg5a2r2b5cw5" path="res://prefabs/interactable_soda_can.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://cimilio1ryrw3" path="res://prefabs/interactable_dinosaur.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dt2kj05ligbve" path="res://prefabs/interactable_toy_car.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bkvck1yh0sarh" path="res://prefabs/interactable_bouncy_ball.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://cfg7inmpofq80" path="res://prefabs/interactable_dog_poop_bag.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://x3oit8tbieyn" path="res://prefabs/interactable_beach_ball.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://dofcctm5douyd" path="res://prefabs/interactable_gumball.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://cb35lhbhotik3" path="res://prefabs/interactable_flag.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://0bl8t4yxhnte" path="res://prefabs/interactable_american_football.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://gx1ufgvav21k" path="res://prefabs/interactable_color_balloon.tscn" id="13"]
+[ext_resource type="Script" uid="uid://bunety1pb8lpb" path="res://scripts/gameplay/interaction/interactables/RandomWeightedDropPool.cs" id="14"]
+
+[sub_resource type="Resource" id="Resource_d2aw5"]
+script = ExtResource("2")
+Scene = ExtResource("1")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_y3g8k"]
+script = ExtResource("2")
+Scene = ExtResource("3")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_fnpm4"]
+script = ExtResource("2")
+Scene = ExtResource("4")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_7sq7m"]
+script = ExtResource("2")
+Scene = ExtResource("5")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_53y84"]
+script = ExtResource("2")
+Scene = ExtResource("6")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_7fk83"]
+script = ExtResource("2")
+Scene = ExtResource("7")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_kk8kj"]
+script = ExtResource("2")
+Scene = ExtResource("8")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_d5jxq"]
+script = ExtResource("2")
+Scene = ExtResource("9")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_d6lvj"]
+script = ExtResource("2")
+Scene = ExtResource("10")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_eaejq"]
+script = ExtResource("2")
+Scene = ExtResource("11")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_lam6j"]
+script = ExtResource("2")
+Scene = ExtResource("12")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[sub_resource type="Resource" id="Resource_h53p3"]
+script = ExtResource("2")
+Scene = ExtResource("13")
+metadata/_custom_type_script = "uid://dp7mcdempm6dd"
+
+[resource]
+script = ExtResource("14")
+Pool = [SubResource("Resource_d2aw5"), SubResource("Resource_y3g8k"), SubResource("Resource_fnpm4"), SubResource("Resource_7sq7m"), SubResource("Resource_53y84"), SubResource("Resource_7fk83"), SubResource("Resource_kk8kj"), SubResource("Resource_d5jxq"), SubResource("Resource_d6lvj"), SubResource("Resource_eaejq"), SubResource("Resource_lam6j"), SubResource("Resource_h53p3")]
+metadata/_custom_type_script = "uid://bunety1pb8lpb"

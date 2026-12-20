@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c01r60a2hoc1p"]
+
+[ext_resource type="PackedScene" uid="uid://cmc6vxdqrae22" path="res://assets/models/environment/Axe.glb" id="1"]
+
+[node name="AxeStandard" type="Node3D" unique_id=711102452]
+
+[node name="Axe" parent="." unique_id=1369544083 instance=ExtResource("1")]
+transform = Transform3D(1.0000007, 0, 0, 0, 1.0000004, 0, 0, 0, 1.0000006, 0, 0, 0)

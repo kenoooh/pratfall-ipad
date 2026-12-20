@@ -1,0 +1,86 @@
+[gd_resource type="Resource" format=3 uid="uid://cnmliehl2m5sg"]
+
+[ext_resource type="Script" uid="uid://cilj04548s17u" path="res://addons/tdd_noise_graph/NoiseNodeResource_MasterSelect.cs" id="1"]
+[ext_resource type="Script" uid="uid://d3necwag68u7l" path="res://addons/tdd_noise_graph/NoiseNodeResource_Noise.cs" id="2"]
+[ext_resource type="Script" uid="uid://b47flxgej1xpw" path="res://addons/tdd_noise_graph/NoiseNodeResource_Combine.cs" id="3"]
+[ext_resource type="Script" uid="uid://0u05h5rw020n" path="res://scripts/gameplay/procedural/NoiseGraphResource.cs" id="4"]
+
+[sub_resource type="Resource" id="Resource_wjqt8"]
+script = ExtResource("1")
+ValidRange = Vector2(0.8, 0.9)
+TypeName = "Master Select"
+Position = Vector2(720, 100)
+Id = "6671b6a0-a6ba-45a9-b44d-e6a7754cb0ed"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_iu6vo"]
+noise_type = 0
+seed = 689945555
+frequency = 0.3525
+fractal_octaves = 1
+
+[sub_resource type="Resource" id="Resource_ca2dh"]
+script = ExtResource("2")
+Noise = SubResource("FastNoiseLite_iu6vo")
+TypeName = "Noise"
+Position = Vector2(-40, 0)
+Id = "2dc3ebc5-77d9-4633-bca9-af7b164756aa"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ca2dh"]
+seed = 689945555
+frequency = 0.2465
+fractal_octaves = 1
+
+[sub_resource type="Resource" id="Resource_uxcha"]
+script = ExtResource("2")
+Noise = SubResource("FastNoiseLite_ca2dh")
+TypeName = "Noise"
+Position = Vector2(-40, 340)
+Id = "6e01b79f-e32c-497f-a58c-4b69f1d56d7b"
+
+[sub_resource type="Resource" id="Resource_4w858"]
+script = ExtResource("3")
+Operation = 2
+TypeName = "Combine"
+Position = Vector2(360, 140)
+Id = "f4274208-efc9-4bd4-beed-859ca7b03337"
+
+[resource]
+script = ExtResource("4")
+Nodes = [SubResource("Resource_wjqt8"), SubResource("Resource_ca2dh"), SubResource("Resource_uxcha"), SubResource("Resource_4w858")]
+Connections = [{
+"from": "@GraphNode@22763",
+"from_slot": "0",
+"to": "@GraphNode@22769",
+"to_slot": "1"
+}, {
+"from": "@GraphNode@23064",
+"from_slot": "0",
+"to": "@GraphNode@23070",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@22950",
+"from_slot": "0",
+"to": "@GraphNode@22944",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@23515",
+"from_slot": "0",
+"to": "@GraphNode@23509",
+"to_slot": "0"
+}, {
+"from": "2dc3ebc5-77d9-4633-bca9-af7b164756aa",
+"from_slot": "0",
+"to": "f4274208-efc9-4bd4-beed-859ca7b03337",
+"to_slot": "0"
+}, {
+"from": "6e01b79f-e32c-497f-a58c-4b69f1d56d7b",
+"from_slot": "0",
+"to": "f4274208-efc9-4bd4-beed-859ca7b03337",
+"to_slot": "1"
+}, {
+"from": "f4274208-efc9-4bd4-beed-859ca7b03337",
+"from_slot": "0",
+"to": "6671b6a0-a6ba-45a9-b44d-e6a7754cb0ed",
+"to_slot": "0"
+}]
+metadata/_custom_type_script = "uid://0u05h5rw020n"

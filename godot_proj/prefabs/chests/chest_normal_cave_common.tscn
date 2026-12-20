@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bxf4hheltabw2"]
+
+[ext_resource type="PackedScene" uid="uid://3qpewijh2hql" path="res://prefabs/chests/interactable_treasure_chest_base.tscn" id="1"]
+
+[node name="InteractableTreasureChestBase" unique_id=309528223 instance=ExtResource("1")]
+
+[node name="CollisionShape3D" parent="." index="3" unique_id=210991153]
+visible = false
+
+[editable path="package"]

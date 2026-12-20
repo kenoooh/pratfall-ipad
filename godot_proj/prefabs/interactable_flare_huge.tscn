@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://b224sietp7m34"]
+
+[ext_resource type="PackedScene" uid="uid://3tohn5holaxg" path="res://prefabs/interactable_flare.tscn" id="1"]
+[ext_resource type="Script" uid="uid://b0awgmohy288t" path="res://scripts/gameplay/components/InteractableBounceComponent.cs" id="2"]
+[ext_resource type="AudioStream" uid="uid://k7ddmmor821u" path="res://assets/audio/items/bomb_bounce.wav" id="3"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="4"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="5"]
+[ext_resource type="Script" uid="uid://ctapgjjb2bkpw" path="res://scripts/gameplay/components/ScaleOnStartComponent.cs" id="6"]
+[ext_resource type="Script" uid="uid://dr5wbsc6msc64" path="res://scripts/gameplay/components/EmitParticlesOnStartComponent.cs" id="7"]
+[ext_resource type="PackedScene" uid="uid://c8cynoystj1jr" path="res://prefabs/particles/huge_flare_grow_particles.tscn" id="8"]
+[ext_resource type="Script" uid="uid://bjlk8rd183hbg" path="res://scripts/gameplay/components/PlayAudioOnStartComponent.cs" id="9"]
+[ext_resource type="AudioStream" uid="uid://8mldsscnpcnr" path="res://assets/audio/items/buff_huge_flares_grow.wav" id="10"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_d7xwy"]
+bounce = 0.9
+
+[sub_resource type="Resource" id="Resource_pcouf"]
+script = ExtResource("4")
+AudioStreams = [ExtResource("3")]
+UnitSize = 3.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_v4ruf"]
+script = ExtResource("5")
+OnReady = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Curve" id="Curve_pcouf"]
+_limits = [0.0, 1.1, 0.0, 1.0]
+_data = [Vector2(0.5, 0.33), 0.0, 51.120937, 0, 0, Vector2(0.545031, 1.1), 0.0, 0.0, 0, 0, Vector2(0.59627324, 0.8692712), 0.0, 0.0, 0, 0, Vector2(0.702, 1), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Resource" id="Resource_esy82"]
+script = ExtResource("4")
+AudioStreams = [ExtResource("10")]
+UnitSize = 6.0
+PanningStrength = 1.3
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[node name="InteractableFlareHuge" unique_id=1708587961 instance=ExtResource("1")]
+physics_material_override = SubResource("PhysicsMaterial_d7xwy")
+
+[node name="CollisionShape3D" parent="." index="0" unique_id=1601511390]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D2" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(205905585) index="0" unique_id=45385379]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="glowstick" parent="glowstick2" parent_id_path=PackedInt32Array(859583744) index="0" unique_id=1840825359]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="InteractableBounceComponent" type="Node" parent="." index="15" unique_id=536245105 node_paths=PackedStringArray("RigidBody3D")]
+script = ExtResource("2")
+RigidBody3D = NodePath("..")
+BounceSound = SubResource("Resource_pcouf")
+EnableBounceSoundActivation = SubResource("Resource_v4ruf")
+metadata/_custom_type_script = "uid://b0awgmohy288t"
+
+[node name="ScaleOnStartComponent" type="Node" parent="." index="16" unique_id=1053678424 node_paths=PackedStringArray("TargetNode3D")]
+script = ExtResource("6")
+TargetNode3D = NodePath("../glowstick2")
+ScaleCurveX = SubResource("Curve_pcouf")
+ScaleCurveY = SubResource("Curve_pcouf")
+ScaleCurveZ = SubResource("Curve_pcouf")
+metadata/_custom_type_script = "uid://ctapgjjb2bkpw"
+
+[node name="EmitParticlesOnStartComponent" type="Node" parent="." index="17" unique_id=1385083541 node_paths=PackedStringArray("Particles3D")]
+script = ExtResource("7")
+Particles3D = NodePath("../HugeFlareGrowParticles")
+LifeTime = 3.0
+Delay = 0.5
+metadata/_custom_type_script = "uid://dr5wbsc6msc64"
+
+[node name="HugeFlareGrowParticles" parent="." index="18" unique_id=435366205 instance=ExtResource("8")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0, 0)
+
+[node name="PlayAudioOnStartComponent" type="Node" parent="." index="19" unique_id=1629837584 node_paths=PackedStringArray("PlayTarget")]
+script = ExtResource("9")
+AudioClip = SubResource("Resource_esy82")
+PlayTarget = NodePath("..")
+Delay = 0.5
+
+[editable path="glowstick2"]

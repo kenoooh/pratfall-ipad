@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cpr81xpm724a4"]
+
+[ext_resource type="Texture2D" uid="uid://bv5qwj2ro56op" path="res://assets/models/court/court_marks.png" id="1"]
+
+[resource]
+resource_name = "cour_marks_material"
+transparency = 4
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.9

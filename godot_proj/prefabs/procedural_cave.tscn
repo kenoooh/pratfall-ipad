@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cy8g4heprp66h"]
+
+[ext_resource type="Script" uid="uid://baf3cch3bt531" path="res://addons/tdd_shared_code/ecs/Node3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dm8w37e4dsfpi" path="res://scripts/gameplay/components/ProceduralCaveComponent.cs" id="2"]
+[ext_resource type="Resource" uid="uid://dhbnwap6y0nr8" path="res://materials/0_material_stone.tres" id="3"]
+[ext_resource type="Resource" uid="uid://c5txvsg1w3lnw" path="res://materials/1_material_crystals.tres" id="4"]
+[ext_resource type="Resource" uid="uid://bky8uc06uncgw" path="res://materials/2_material_rock_hard.tres" id="5"]
+[ext_resource type="Resource" uid="uid://se7d71s88j01" path="res://materials/3_material_rock_soft.tres" id="6"]
+[ext_resource type="Resource" uid="uid://b182g432kpndd" path="res://materials/4_material_ice.tres" id="7"]
+[ext_resource type="Resource" uid="uid://bmsgd7or4o0yw" path="res://materials/5_material_foam.tres" id="8"]
+[ext_resource type="Resource" uid="uid://rj5srhgrj64g" path="res://materials/6_material_rubber.tres" id="9"]
+[ext_resource type="Resource" uid="uid://c2wstlrns8eyk" path="res://materials/7_material_bridge.tres" id="10"]
+[ext_resource type="Resource" uid="uid://ckdl2ccbvv32" path="res://materials/8_material_lava.tres" id="11"]
+[ext_resource type="Resource" uid="uid://b51qfc1tx7q1b" path="res://materials/9_material_obsidian.tres" id="12"]
+[ext_resource type="Resource" uid="uid://gb2c2nh1g163" path="res://materials/10_material_tasty.tres" id="13"]
+[ext_resource type="Resource" uid="uid://0dve4c4hsxyq" path="res://materials/11_material_explosive.tres" id="14"]
+[ext_resource type="Resource" uid="uid://ckxh2jyys1xpf" path="res://materials/12_material_snow.tres" id="15"]
+[ext_resource type="Resource" uid="uid://df5k1vdrmc6gy" path="res://materials/13_material_clouds.tres" id="16"]
+[ext_resource type="Resource" uid="uid://ctmlos808q3pf" path="res://materials/14_material_carpet.tres" id="17"]
+[ext_resource type="Resource" uid="uid://put7xek06ctq" path="res://materials/15_material_ice_hard.tres" id="18"]
+[ext_resource type="Resource" uid="uid://dtndrt3rhlelv" path="res://materials/16_material_rock_ash.tres" id="19"]
+[ext_resource type="Resource" uid="uid://kosu7niqpuqq" path="res://materials/17_material_gold.tres" id="20"]
+[ext_resource type="Resource" uid="uid://bsjejjfa5457s" path="res://noise/gen_biome_hub.tres" id="21"]
+[ext_resource type="Resource" uid="uid://dheog6qcf137u" path="res://noise/gen_biome_default.tres" id="22"]
+[ext_resource type="Resource" uid="uid://dx4btxpgtu4ll" path="res://noise/gen_biome_speedrun_normal_cave.tres" id="23"]
+[ext_resource type="Resource" uid="uid://bylmdwugaqwbp" path="res://noise/gen_biome_speedrun_ice_cave.tres" id="24"]
+[ext_resource type="Resource" uid="uid://24e3uqiqjq86" path="res://noise/gen_biome_speedrun_lava_cave.tres" id="25"]
+[ext_resource type="Resource" uid="uid://s5a4svlke6tl" path="res://noise/biome_normal_cave.tres" id="26"]
+[ext_resource type="Resource" uid="uid://1vat2x53j776" path="res://noise/biome_frozen_cave.tres" id="27"]
+[ext_resource type="Resource" uid="uid://c4yei7mjgjppy" path="res://noise/biome_lava_cave.tres" id="28"]
+[ext_resource type="Material" uid="uid://bptvvgc3b2m0o" path="res://assets/materials/cave_material.tres" id="29"]
+[ext_resource type="Material" uid="uid://bjtoir87xmuhn" path="res://assets/materials/cave_material_switch2.tres" id="30"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="31"]
+
+[node name="ProceduralCave" type="Node3D" unique_id=669690738]
+script = ExtResource("1")
+metadata/_edit_group_ = true
+
+[node name="ProceduralCaveComponent" type="Node3D" parent="." unique_id=255096551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0129905, -2.38419e-07, -0.00709677)
+script = ExtResource("2")
+Materials = [ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15"), ExtResource("16"), ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20")]
+MaterialStone = ExtResource("3")
+MaterialRockHard = ExtResource("5")
+HubBiomeGenerationConfig = ExtResource("21")
+BiomeGenerationConfigs = [ExtResource("22"), ExtResource("23"), ExtResource("24"), ExtResource("25")]
+DefaultInfiniteBiomeConfigs = [ExtResource("26"), ExtResource("26"), ExtResource("27"), ExtResource("28")]
+DefaultBiome = ExtResource("26")
+Material = ExtResource("29")
+MaterialSwitch2 = ExtResource("30")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1005142035]
+script = ExtResource("31")
+Priority = 1
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"

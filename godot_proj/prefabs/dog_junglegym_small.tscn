@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cea4inj4d3s2q"]
+
+[ext_resource type="PackedScene" uid="uid://bm3untg8w3hji" path="res://assets/models/dogpark/junglegym_small.glb" id="1"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_rdnfy"]
+height = 2.243
+radius = 0.065
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1v3me"]
+size = Vector3(1.0692444, 0.05834961, 1.0771484)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rdnfy"]
+size = Vector3(1.065, 0.08, 0.08)
+
+[node name="DogRamp" type="StaticBody3D" unique_id=212569359]
+
+[node name="junglegym_small2" parent="." unique_id=1324987962 instance=ExtResource("1")]
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=211179379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4755066, 1.0223176, 0.45087856)
+shape = SubResource("CylinderShape3D_rdnfy")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=850345386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4749062, 1.0223176, 0.4503132)
+shape = SubResource("CylinderShape3D_rdnfy")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=1417809587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4755066, 1.0223176, -0.45098555)
+shape = SubResource("CylinderShape3D_rdnfy")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="." unique_id=69874768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4749062, 1.0223176, -0.4515509)
+shape = SubResource("CylinderShape3D_rdnfy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1553116655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00032043457, 2.1499844, -0.00012207031)
+shape = SubResource("BoxShape3D_1v3me")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=463501075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0016784668, 1.1392524, 0.45080036)
+shape = SubResource("BoxShape3D_rdnfy")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="." unique_id=1365595807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0016784668, 1.1392524, -0.45331877)
+shape = SubResource("BoxShape3D_rdnfy")

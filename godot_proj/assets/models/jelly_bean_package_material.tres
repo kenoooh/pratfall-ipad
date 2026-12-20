@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dms0yk250vwrj"]
+
+[ext_resource type="Texture2D" uid="uid://65f8u5qq4d53" path="res://assets/textures/jelly_bean_package.png" id="1"]
+
+[resource]
+resource_name = "jelly_bean_package_material"
+transparency = 4
+albedo_texture = ExtResource("1")
+roughness = 0.91

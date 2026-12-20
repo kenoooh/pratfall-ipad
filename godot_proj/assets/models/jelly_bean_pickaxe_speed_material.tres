@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://jnjab18es3jj"]
+
+[ext_resource type="Texture2D" uid="uid://c27peqc8pwfm4" path="res://assets/textures/jelly_bean_n.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bav3i68ubqung" path="res://assets/textures/jelly_bean_r.png" id="2"]
+
+[resource]
+resource_name = "jelly_bean_material"
+albedo_color = Color(0.7921569, 0.29411766, 0.6039216, 1)
+roughness_texture = ExtResource("2")
+normal_enabled = true
+normal_scale = 0.02
+normal_texture = ExtResource("1")
+backlight_enabled = true
+backlight = Color(0.39722243, 0.1438357, 0.21628624, 1)

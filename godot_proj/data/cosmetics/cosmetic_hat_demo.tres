@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://byak2u51fkbaw"]
+
+[ext_resource type="PackedScene" uid="uid://pprpj4dvhc6x" path="res://assets/models/character/customisations/hat_demo.glb" id="1"]
+[ext_resource type="Resource" uid="uid://cmr2nkdceq3ai" path="res://data/stats/stats_demo_win_no_eating.tres" id="2"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="3"]
+
+[resource]
+script = ExtResource("3")
+PersistentId = "COSMETIC_HAT_DEMO"
+SlotType = 1
+Requirement = ExtResource("2")
+MeshScene = ExtResource("1")
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "DEMOlition Crew Hat"
+LockedInDemo = false
+HideInNonDemoIfNotUnlocked = true
+IsSpecialCosmetic = true
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

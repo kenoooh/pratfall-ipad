@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c4sfxwqjknnyr"]
+
+[ext_resource type="Texture2D" uid="uid://x8tp1m7l1spa" path="res://assets/models/court/fence_grid.png" id="1"]
+
+[resource]
+resource_name = "fence_grid_material"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(0.30118775, 0.3879304, 0.28613302, 1)
+albedo_texture = ExtResource("1")
+metallic_specular = 1.0
+roughness = 0.83
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+uv1_offset = Vector3(0, -0.619, 0)

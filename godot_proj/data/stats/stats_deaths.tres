@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://d4mfllybopalu"]
+
+[ext_resource type="Resource" uid="uid://cf20m4xlty3cq" path="res://data/gameplay_tags/stats_gameplay_player_death.tres" id="1"]
+[ext_resource type="Script" uid="uid://fwutsllg3vhy" path="res://scripts/stats/StatsRuntimeBehavior_BoolAccumulation.cs" id="2"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="3"]
+
+[sub_resource type="Resource" id="Resource_ask7g"]
+script = ExtResource("2")
+EventTag = ExtResource("1")
+MinValue = 100000000
+metadata/_custom_type_script = "uid://fwutsllg3vhy"
+
+[resource]
+script = ExtResource("3")
+PersistentId = "ID_STATS_DEATHS"
+Icon = null
+BehaviorType = SubResource("Resource_ask7g")
+LoadFromSavegame = false
+ShowToastOnUnlock = false
+AllowProgressInCustomMode = true
+Achievement = null
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://cp51a02yskfbo"]
+
+[ext_resource type="PackedScene" uid="uid://bfe41o5tqrq65" path="res://prefabs/interactable_grenade_base.tscn" id="1"]
+[ext_resource type="Resource" uid="uid://cnjhae3wwkqhk" path="res://data/localization/localized_strings/Tasty Bomb.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bdmw1xajnbxq1" path="res://assets/icons/interactable_grenade_tasty.png" id="3"]
+[ext_resource type="Resource" uid="uid://gb2c2nh1g163" path="res://materials/10_material_tasty.tres" id="4"]
+[ext_resource type="Script" uid="uid://jmpagadpx55y" path="res://scripts/gameplay/components/LightBlinkComponent.cs" id="5"]
+[ext_resource type="AudioStream" uid="uid://beomanhbvkwp" path="res://assets/audio/items/beep_short.wav" id="6"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="7"]
+[ext_resource type="Script" uid="uid://bhim8ygxivgnn" path="res://scripts/gameplay/components/InteractableSpinComponent.cs" id="8"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="9"]
+[ext_resource type="PackedScene" uid="uid://cxfr236eh86a2" path="res://assets/models/cheese_bomb.glb" id="10"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ly4qn"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mbfvu"]
+points = PackedVector3Array(-0.02189418, 0.18825376, 0.122806534, 0.026082434, 0.18690526, 0.1222008, 0.07960851, 0.35356733, 0.09461483, 0.075197406, 0.3772886, 0.089869946, 0.07043057, 0.37544978, 0.089945674, -0.019095741, 0.3157481, 0.09123285, -0.023317114, 0.31427702, 0.09090474, -0.06664548, 0.18972483, 0.10503845, -0.044732288, -0.11705843, 0.1079409, -4.7013164e-06, -0.11705843, 0.11682494, 0.06976653, 0.18555677, 0.103625074, 0.04469917, -0.11705843, 0.1079409, 0.091513716, 0.35356733, 0.08350979, 0.08710263, 0.3772886, 0.0787649, 0.06312617, 0.39457396, 0.07692246, 0.059284247, 0.39150915, 0.0779825, -0.02270051, 0.3197323, 0.08880992, -0.02704046, 0.3156868, 0.08880992, -0.06401305, 0.28920722, 0.080985904, -0.10086706, 0.19119594, 0.07192519, -0.082629785, -0.11705843, 0.08260119, -0.08111198, -0.121471696, 0.08108686, -0.04390224, -0.121471696, 0.10594705, -4.7013164e-06, -0.121471696, 0.11467965, 0.102897204, 0.183534, 0.07015848, 0.08259667, -0.11705843, 0.08260119, 0.043869115, -0.121471696, 0.10594705, 0.081078865, -0.121471696, 0.08108686, 0.083142124, 0.491298, -0.10608378, 0.12089733, 0.1812048, 0.026697338, 0.120589025, 0.20222908, 0.021447673, 0.077474095, 0.49994066, -0.10573044, 0.07045429, 0.50067616, -0.08977954, 0.07503139, 0.39457396, 0.065817416, 0.054185398, 0.50043106, -0.083419375, 0.046643846, 0.40094867, 0.05923009, 0.04403513, 0.39733222, 0.061653018, -0.025759824, 0.32255188, 0.08454457, -0.028036512, 0.31911933, 0.0861851, -0.06522255, 0.29233328, 0.07884061, -0.07160203, 0.2934979, 0.072000906, -0.07798153, 0.29233328, 0.0651612, -0.08004478, 0.28920722, 0.063773066, -0.11915177, 0.19107333, 0.029322162, -0.10795802, -0.11705843, 0.044692576, -0.10596591, -0.121471696, 0.043884933, -0.10117537, -0.12324926, 0.04189107, -0.077436075, -0.12324926, 0.07740201, -0.041910127, -0.12324926, 0.10112643, -4.7013164e-06, -0.12324926, 0.10948047, 0.1079249, -0.11705843, 0.044692576, 0.04187701, -0.12324926, 0.10112643, 0.07740296, -0.12324926, 0.07740201, 0.10114225, -0.12324926, 0.04189107, 0.105932795, -0.121471696, 0.043884933, 0.07524484, 0.48952046, -0.12632526, 0.07116575, 0.49853083, -0.12195896, 0.12113448, 0.19842878, -0.024991646, 0.10429642, 0.20002246, -0.06804897, 0.12149022, 0.17722058, -0.023073502, 0.11681824, -0.11705843, -5.275011e-06, 0.06288902, 0.50184083, -0.11385732, 0.06597204, 0.5025151, -0.10595759, 0.062557004, 0.5029441, -0.09820929, 0.054635994, 0.5027603, -0.09510492, 0.046880998, 0.5022086, -0.09851216, 0.03824853, 0.49920508, -0.090410516, -0.0531276, 0.39733222, -0.04263354, -0.048123613, 0.33615947, 0.05011891, -0.059839107, 0.31728047, 0.061047286, -0.082677215, 0.31911933, 0.02755545, -0.085238494, 0.3156868, 0.026343986, -0.087064594, 0.31427702, 0.022507697, -0.08708831, 0.3157481, 0.018267587, -0.07952304, 0.37544978, -0.070951425, -0.12078815, 0.1888667, -0.018328615, -0.11685136, -0.11705843, -5.275011e-06, -0.11469325, -0.121471696, -5.275011e-06, -0.10949954, -0.12324926, -5.275011e-06, 0.11466014, -0.121471696, -5.275011e-06, 0.10946641, -0.12324926, -5.275011e-06, 0.055323742, 0.48804936, -0.13503264, 0.077521525, 0.43374166, -0.1219842, 0.08060456, 0.15515426, -0.106967136, 0.073774464, 0.15349928, -0.110222936, 0.055205174, 0.49736622, -0.12892486, 0.05513402, 0.5012891, -0.117264554, 0.1079249, -0.11705843, -0.044728354, 0.10341894, 0.17887557, -0.06994188, 0.105932795, -0.121471696, -0.043895476, 0.047236733, 0.5011666, -0.11416018, 0.043797977, 0.50153434, -0.10638665, 0.031940185, 0.4977953, -0.10661379, -0.06702493, 0.39457396, -0.06272359, -0.0505426, 0.40094867, -0.045056462, -0.068353, 0.39150915, -0.05898826, -0.080898546, 0.32255188, 0.025384918, -0.0849302, 0.3197323, 0.022053406, -0.07909616, 0.3772886, -0.07569632, -0.083507255, 0.35356733, -0.080415964, -0.10302518, 0.18574065, -0.06282455, -0.10795802, -0.11705843, -0.044728354, -0.10596591, -0.121471696, -0.043895476, -0.10117537, -0.12324926, -0.04190162, 0.10114225, -0.12324926, -0.04190162, -0.023103677, 0.17948851, -0.11789552, -0.071578324, 0.35356733, -0.09152102, 0.035023205, 0.4876816, -0.12710766, 0.04469917, -0.11705843, -0.10795145, -4.7013164e-06, -0.11705843, -0.11686073, 0.08259667, -0.11705843, -0.082636975, 0.038960002, 0.4970598, -0.12256469, 0.081078865, -0.121471696, -0.08109741, 0.07740296, -0.12324926, -0.07743779, -0.06716722, 0.3772886, -0.086801365, -0.06842415, 0.18175644, -0.09689687, -0.082629785, -0.11705843, -0.082636975, -0.08111198, -0.121471696, -0.08109741, -0.077436075, -0.12324926, -0.07743779, -0.044732288, -0.11705843, -0.10795145, -0.044732288, 0.15025064, -0.10795145, 0.043869115, -0.121471696, -0.10595759, -4.7013164e-06, -0.121471696, -0.1146902, -0.04390224, -0.121471696, -0.10595759, 0.04187701, -0.12324926, -0.101162225, -0.041910127, -0.12324926, -0.101162225, -4.7013164e-06, -0.12324926, -0.10949101)
+
+[sub_resource type="Curve" id="Curve_knu18"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.092165895, 1), 0.0, 0.0, 0, 0, Vector2(0.42857143, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Resource" id="Resource_xvvtk"]
+script = ExtResource("7")
+AudioStreams = [ExtResource("6")]
+UnitSize = 8.0
+Volume = -1.0
+PitchRange = Vector2(1.8, 1.8)
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_qyaja"]
+script = ExtResource("9")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="CheeseBomb" unique_id=595711779 instance=ExtResource("1")]
+mass = 3.0
+physics_material_override = SubResource("PhysicsMaterial_ly4qn")
+
+[node name="InteractableComponent" parent="." index="1" unique_id=1025293333]
+InteractableName = "Cheese Bomb"
+LocalizedInteractableName = ExtResource("2")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="InteractableComponent/Area3D" parent_id_path=PackedInt32Array(78338050) index="0" unique_id=1650254859]
+shape = SubResource("ConvexPolygonShape3D_mbfvu")
+
+[node name="SocketTransform" parent="InteractableComponent/Node3D" parent_id_path=PackedInt32Array(1749410437) index="0" unique_id=987574801]
+transform = Transform3D(-0.19664505, 0.18395594, -0.9630632, -0.33186063, 0.9117795, 0.24192187, 0.92260444, 0.3671755, -0.11824924, 0.032, 0.052, -0.076)
+
+[node name="IconComponent" parent="." index="3" unique_id=1041615204]
+Icon = ExtResource("3")
+
+[node name="ExplosionComponent" parent="." index="8" unique_id=221414003]
+DetonationRadius = 3.0
+MaterialConfig = ExtResource("4")
+
+[node name="LightBlinkComponent" type="Node" parent="." index="10" unique_id=1388219839 node_paths=PackedStringArray("Light")]
+script = ExtResource("5")
+Light = NodePath("../OmniLight3D")
+BlinkInterval = 0.18
+BlinkCurve = SubResource("Curve_knu18")
+Enabled = false
+IntervalDecreasePerSecond = 0.1
+BeepSound = SubResource("Resource_xvvtk")
+metadata/_custom_type_script = "uid://jmpagadpx55y"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="11" unique_id=1521305925]
+transform = Transform3D(0.9130347, 0.3996392, 0.08158534, -0.40774092, 0.88901633, 0.20832033, 0.010722269, -0.22346938, 0.974652, 0.053765588, 0.5298486, -0.1092747)
+visible = false
+light_color = Color(0.75593287, 0, 0.14203429, 1)
+light_size = 0.073
+omni_range = 1.0
+
+[node name="InteractableSpinComponent" type="Node" parent="." index="12" unique_id=146177337 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("8")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+SpinVelocity = Vector3(5, 5, 5)
+Randomize = 3.0
+SpinActivation = SubResource("Resource_qyaja")
+metadata/_custom_type_script = "uid://bhim8ygxivgnn"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="14" unique_id=2116083565]
+shape = SubResource("ConvexPolygonShape3D_mbfvu")
+
+[node name="cheese_bomb2" parent="." index="15" unique_id=1407246171 instance=ExtResource("10")]
+
+[editable path="cheese_bomb2"]

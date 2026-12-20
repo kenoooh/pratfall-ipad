@@ -1,0 +1,239 @@
+[gd_scene format=3 uid="uid://5twpx1frp71"]
+
+[ext_resource type="Script" uid="uid://6u305gkph4mv" path="res://scripts/ui/modding/ModUIViewController.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://dr8u6d6h3hrmp" path="res://prefabs/ui/mod_entry_ui.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://c8hihx0744mcr" path="res://assets/sprites/ui_border_slim_right.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://2d4j2iagg65x" path="res://prefabs/ui_controls/button_prompt.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://bp0s3j6n3wdvv" path="res://data/localization/localized_strings/Accept.tres" id="5"]
+[ext_resource type="Resource" uid="uid://bofxcb3mbkvr2" path="res://data/localization/localized_strings/UI Back.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://bok6l04jdv3yg" path="res://assets/sprites/ui_border_slim_left.png" id="7"]
+
+[node name="ModUI" type="Node" unique_id=792862546 node_paths=PackedStringArray("ModEntriesParent", "DetailTitleLabel", "DetailSubtitleLabel", "DetailBodyLabel", "BackButtonPrompt", "ShowGamepadControl", "ShowKeyboardControl", "RootLayer", "RootControl")]
+script = ExtResource("1")
+ModEntriesParent = NodePath("RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/PanelContainer/VBoxContainer")
+ModEntryPrefab = ExtResource("2")
+DetailTitleLabel = NodePath("RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2/VBoxContainer/Title")
+DetailSubtitleLabel = NodePath("RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2/VBoxContainer/Subtitle")
+DetailBodyLabel = NodePath("RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2/VBoxContainer/Body")
+BackButtonPrompt = NodePath("RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer/BackButtonPrompt")
+ShowGamepadControl = NodePath("RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer")
+ShowKeyboardControl = NodePath("RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+metadata/_custom_type_script = "uid://6u305gkph4mv"
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1838950158]
+layer = 50
+
+[node name="Root" type="Control" parent="RootCanvasLayer" unique_id=2140619448]
+texture_filter = 4
+texture_repeat = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=1416165167]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.92156863)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1440373635]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -1
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=925021298]
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 3
+
+[node name="ListMarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=269641734]
+custom_minimum_size = Vector2(1800, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer" unique_id=1824004637]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainerContent" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer" unique_id=348650079]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent" unique_id=330026940]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Title" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer" unique_id=624156450]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Mods"
+horizontal_alignment = 1
+
+[node name="ScrollContainer2" type="ScrollContainer" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer" unique_id=397768314]
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2" unique_id=2019645892]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/PanelContainer" unique_id=1677076462]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="GamepadPromptsContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer" unique_id=164049087]
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ConfirmButtonPrompt" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=1422320100 instance=ExtResource("4")]
+layout_mode = 2
+ActionName = "ui_accept"
+LocalizedDescription = ExtResource("5")
+ShowOnKeyboard = false
+
+[node name="BackButtonPrompt" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/GamepadPromptsContainer" unique_id=485190133 instance=ExtResource("4")]
+layout_mode = 2
+ActionName = "ui_cancel"
+LocalizedDescription = ExtResource("6")
+ShowOnKeyboard = false
+
+[node name="KeyboardButtonsContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer" unique_id=138686565]
+visible = false
+custom_minimum_size = Vector2(0, 92)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ButtonBack" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer" unique_id=868894441]
+layout_mode = 2
+text = "Back"
+
+[node name="DetailMarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=162711034]
+custom_minimum_size = Vector2(1200, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer" unique_id=610194884]
+layout_mode = 2
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="MarginContainerContent" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer" unique_id=51042487]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 214
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 160
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent" unique_id=1273235500]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="ScrollContainer2" type="ScrollContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer" unique_id=123201467]
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2" unique_id=617321525]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="PanelContainer" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer" unique_id=1643515152]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"options_group"
+
+[node name="Text" type="RichTextLabel" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer" unique_id=429054583]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 52
+bbcode_enabled = true
+text = "[color=yellow]Warning: Mods can run custom code on your computer. Only install mods from creators you trust. The developers of this game are not responsible for mods or their behavior.[/color]"
+fit_content = true
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer" unique_id=132444405]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2" unique_id=2083432137]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Title" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=1755980465]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="Spacer0" type="Control" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=1450729355]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Subtitle" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=2131051660]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+autowrap_mode = 2
+
+[node name="Spacer1" type="Control" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=1089930610]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="Body" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=675874612]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+autowrap_mode = 2
+
+[node name="PanelContainer3" type="PanelContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer" unique_id=900190093]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"options_group"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer3" unique_id=811828470]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="WorkshopButton" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer3/VBoxContainer" unique_id=1649307187]
+layout_mode = 2
+text = "Open Steam Workshop"
+
+[node name="TextureRect2" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1112736680]
+layout_mode = 2
+texture = ExtResource("7")
+expand_mode = 3
+
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/ListMarginContainer/MarginContainerContent/VBoxContainer/KeyboardButtonsContainer/ButtonBack" to="." method="CloseModUI"]
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/DetailMarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/VBoxContainer/PanelContainer3/VBoxContainer/WorkshopButton" to="." method="OnSteamWorkshopButtonPressed"]

@@ -1,0 +1,202 @@
+[gd_scene format=3 uid="uid://saoc0hnjywbs"]
+
+[ext_resource type="Script" uid="uid://rc3f4xcac083" path="res://scripts/ui/hud/HealthBarUIController.cs" id="1"]
+[ext_resource type="StyleBox" uid="uid://1atwxewb67rm" path="res://data/styleboxes/bar_border_stylebox.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://bs523qi576dyr" path="res://data/styleboxes/fill_bar_stylebox.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://diq2db1qnqu68" path="res://assets/sprites/heart.svg" id="4"]
+[ext_resource type="Texture2D" uid="uid://5mk7qjisiu0t" path="res://assets/textures/test_white.png" id="5"]
+
+[node name="HitPointsBarBox" type="Control" unique_id=705397234 node_paths=PackedStringArray("ReferenceBar", "HitPointsBar", "DamageIndicator", "SizeAnimationContainer")]
+texture_filter = 4
+texture_repeat = 1
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 3
+anchors_preset = 0
+offset_left = 100.0
+offset_top = 50.0
+offset_right = 180.0
+offset_bottom = 1050.0
+script = ExtResource("1")
+ReferenceBar = NodePath("BarBorder/MarginContainer2/FullBarReference")
+HitPointsBar = NodePath("BarBorder/MarginContainer2/Control/HealthBarMask")
+DamageIndicator = NodePath("BarBorder/MarginContainer2/Control/DamageBarMask")
+SizeAnimationContainer = NodePath("BarBorder")
+metadata/_custom_type_script = "uid://rc3f4xcac083"
+
+[node name="BarBorder" type="PanelContainer" parent="." unique_id=506908212]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 1000.0
+theme_override_styles/panel = ExtResource("2")
+
+[node name="MarginContainer2" type="MarginContainer" parent="BarBorder" unique_id=560937185]
+layout_mode = 2
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 7
+theme_override_constants/margin_bottom = 7
+
+[node name="FullBarReference" type="MarginContainer" parent="BarBorder/MarginContainer2" unique_id=934212333]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="BarBorder/MarginContainer2" unique_id=421265477]
+layout_mode = 2
+
+[node name="HealthBarMask" type="Control" parent="BarBorder/MarginContainer2/Control" unique_id=1361882828]
+clip_contents = true
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 8
+
+[node name="BarColorFill" type="Panel" parent="BarBorder/MarginContainer2/Control/HealthBarMask" unique_id=408988225]
+self_modulate = Color(0.8, 0.16, 0.22399993, 1)
+custom_minimum_size = Vector2(48, 966)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -466.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 0
+theme_override_styles/panel = ExtResource("3")
+
+[node name="MarginContainer" type="MarginContainer" parent="BarBorder/MarginContainer2/Control/HealthBarMask" unique_id=577283941]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -48.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 2
+
+[node name="Icon" type="TextureRect" parent="BarBorder/MarginContainer2/Control/HealthBarMask/MarginContainer" unique_id=1202405430]
+self_modulate = Color(0.55, 0.1045, 0.15647507, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="DamageBarMask" type="Control" parent="BarBorder/MarginContainer2/Control" unique_id=570906725]
+clip_contents = true
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 8
+
+[node name="BarColorFill" type="Panel" parent="BarBorder/MarginContainer2/Control/DamageBarMask" unique_id=661362712]
+custom_minimum_size = Vector2(48, 966)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -466.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 0
+theme_override_styles/panel = ExtResource("3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=337737145]
+visible = false
+layout_mode = 0
+
+[node name="Bar" type="Control" parent="VBoxContainer" unique_id=1211875572]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Background" type="TextureRect" parent="VBoxContainer/Bar" unique_id=638451552]
+self_modulate = Color(0.2592937, 0.2592937, 0.2592937, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="HealthBar" type="TextureRect" parent="VBoxContainer/Bar" unique_id=1857850105]
+self_modulate = Color(0.852639, 0.34979114, 0.3141725, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer/Bar/HealthBar" unique_id=659027879]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/Bar/HealthBar/CenterContainer" unique_id=740910560]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="FoodBar" type="TextureRect" parent="VBoxContainer/Bar" unique_id=271778585]
+self_modulate = Color(0.76033896, 0.4456004, 0.2060045, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer/Bar/FoodBar" unique_id=676447484]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/Bar/FoodBar/CenterContainer" unique_id=451603969]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+expand_mode = 1
+
+[node name="DamageIndicator" type="TextureRect" parent="VBoxContainer/Bar" unique_id=2036188373]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+expand_mode = 1

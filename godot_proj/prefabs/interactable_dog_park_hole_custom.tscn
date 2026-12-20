@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://cd2sdune2yaje"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://dojqtidbasib5" path="res://data/localization/localized_strings/Custom Mode.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dkc11osop2y5o" path="res://data/button_prompts/Open.tres" id="5"]
+[ext_resource type="Resource" uid="uid://dvpiep3ugnckh" path="res://data/localization/localized_strings/Custom Mode (Locked).tres" id="6"]
+[ext_resource type="Resource" uid="uid://gnaa3vixb1ci" path="res://data/button_prompts/Finish Ice Cave To Unlock.tres" id="7"]
+[ext_resource type="Script" uid="uid://cph5po5tvr4mi" path="res://scripts/gameplay/interaction/interactables/InteractableDogHoleComponent.cs" id="8"]
+[ext_resource type="PackedScene" uid="uid://dl35ta4k0yrvm" path="res://assets/models/dogpark/hole_custom.glb" id="9"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_wqcxr"]
+radius = 1.0750662
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_7ynsn"]
+height = 1.0135498
+radius = 0.61083984
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_t4yyq"]
+points = PackedVector3Array(0.52102655, -0.009032287, 0.6906616, 0.51534826, -0.0032544434, 0.689979, 0.51839024, -0.014762085, 0.7079545, 0.5203168, -0.06780774, 0.70818204, 0.5187958, -0.067219146, 0.6904341, 0.4580587, -0.06868463, 0.35504258, 0.46049225, -0.009596862, 0.3722217, 0.4555238, -0.0042274296, 0.37142533, 0.22007883, 0.04765305, 1.1478999, 0.19594622, 0.04170703, 0.01601046, 0.36102134, -0.01563897, 0.9675757, 0.22646683, 0.042211547, 1.1446006, 0.3502732, -0.009596862, 0.9833897, 0.51534826, -0.073213205, 0.70715815, 0.36294788, -0.06868463, 0.9678033, 0.45298886, -0.07407808, 0.3541324, 0.19513506, 9.6946955e-05, 0.007591541, 0.20172584, 9.6946955e-05, 0.01578292, 0.45623356, -0.01563897, 0.35481504, 0.4506567, -0.01017344, 0.35390487, 0.09018862, 0.048638046, 1.1589355, 0.090898395, 0.042848192, 1.1651928, 0.22038299, 0.042295627, 1.153702, -0.0623132, 0.046283662, 0.020219918, 0.20192868, 0.03626553, 0.017830767, 0.19543922, 0.03625352, 0.009639386, 0.059668005, 0.04258392, 0.011232154, 0.35777658, -0.07407808, 0.96689314, 0.22018021, 0.0010098666, 1.1510854, 0.34794104, -0.0677717, 0.9830484, -0.39915568, -0.07407808, 0.2534467, 0.22514868, -0.073213205, 0.11908532, 0.195642, -0.0052965134, 0.01328, 0.059262395, -0.004431635, 0.008501695, 0.058958173, 0.0009738356, 0.0029270053, -0.28163597, 0.039364666, 1.0844166, -0.2817374, 0.033899136, 1.0903327, -0.19260898, 0.045310676, 0.017716996, 0.09059423, 0.0015624315, 1.1626899, -0.28163597, -0.0022454262, 1.0923805, 0.059262395, 0.03711839, 0.0049748505, -0.3572785, -0.073213205, 0.9729229, -0.4746968, -0.07407808, 0.79077846, 0.34216142, -0.073189184, 0.9821382, 0.011706948, -0.0722162, 1.129128, 0.010997176, -0.06719512, 1.1340201, 0.21987599, -0.0044076145, 1.1446006, -0.40432695, -0.06868463, 0.25265032, -0.39084107, -0.0677717, 0.2361538, -0.38516283, -0.073189184, 0.23717771, -0.22901067, -0.0722162, 0.10895987, -0.5094761, -0.073213205, 0.45845875, -0.514546, -0.06780774, 0.45743483, -0.19271037, -0.00674998, 0.020788765, -0.19230479, -0.0013324991, 0.014645229, -0.19230479, 0.03994125, 0.012142308, -0.47784013, -0.0042274296, 0.7660906, -0.47226325, -0.01017344, 0.79111975, -0.4782457, -0.01563897, 0.78975457, -0.28741562, 0.033923164, 1.0820274, -0.50927335, -0.0032544434, 0.47324872, -0.19919983, 0.039869174, 0.02010615, -0.39317322, -0.009596862, 0.23581249, -0.38800192, -0.0042274296, 0.23672263, -0.28731424, -0.0022454262, 1.0839617, -0.36234838, -0.06780774, 0.971899, -0.3566701, -0.0677717, 0.97872514, -0.28153455, -0.0076508895, 1.0870333, -0.48007086, -0.06868463, 0.789527, -0.23580432, -0.067219146, 0.10782217, -0.5148502, -0.009032287, 0.47245234, -0.51261944, -0.014762085, 0.45766234, -0.48311278, -0.009596862, 0.7650666, -0.36052322, -0.014762085, 0.97212654)
+
+[node name="InteractableDogParkHole" type="StaticBody3D" unique_id=1100534106]
+collision_layer = 256
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1105036710]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="InteractableComponentUnlocked" type="Node3D" parent="." unique_id=828167214 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+script = ExtResource("3")
+LocalizedInteractableName = ExtResource("4")
+IsInteractable = false
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("5")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponentUnlocked" unique_id=484973524]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponentUnlocked/Area3D" unique_id=1804655820]
+shape = SubResource("SphereShape3D_wqcxr")
+
+[node name="InteractableComponentLocked" type="Node3D" parent="." unique_id=1984204005 node_paths=PackedStringArray("OutlineOverrideMeshes")]
+script = ExtResource("3")
+LocalizedInteractableName = ExtResource("6")
+OutlineOverrideMeshes = []
+LookAtButtonPrompt = ExtResource("7")
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponentLocked" unique_id=1423734992]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponentLocked/Area3D" unique_id=1201818158]
+shape = SubResource("SphereShape3D_wqcxr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1075939121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25457764, 0)
+shape = SubResource("CylinderShape3D_7ynsn")
+
+[node name="InteractableDogHoleComponent" type="Node" parent="." unique_id=1127642170 node_paths=PackedStringArray("InteractableLocked", "InteractableUnlocked", "Lid", "Chains", "ShowOnLocked", "ShowOnUnLocked")]
+script = ExtResource("8")
+ProgressionMode = 2
+TargetGameModeIndex = 2
+InteractableLocked = NodePath("../InteractableComponentLocked")
+InteractableUnlocked = NodePath("../InteractableComponentUnlocked")
+Lid = NodePath("../hole_custom2/hole_custom_lid")
+LidRotationOpen = Vector3(-1.6320225, 0, 0)
+Chains = NodePath("../hole_custom2/chains_custom")
+ShowOnLocked = []
+ShowOnUnLocked = []
+
+[node name="hole_custom2" parent="." unique_id=208987577 instance=ExtResource("9")]
+
+[node name="hole_custom_lid" parent="hole_custom2" index="1" unique_id=699215829]
+transform = Transform3D(1, 0, 0, 0, -0.061187927, 0.99812627, 0, -0.99812627, -0.061187927, 0.009301868, 0.7836414, -0.59105563)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="hole_custom2/hole_custom_lid" index="0" unique_id=1149612803]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hole_custom2/hole_custom_lid/StaticBody3D" unique_id=1607128453]
+shape = SubResource("ConvexPolygonShape3D_t4yyq")
+
+[editable path="hole_custom2"]

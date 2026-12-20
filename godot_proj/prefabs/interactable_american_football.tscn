@@ -1,0 +1,200 @@
+[gd_scene format=3 uid="uid://0bl8t4yxhnte"]
+
+[ext_resource type="Script" uid="uid://co1kxs85xllqp" path="res://addons/tdd_shared_code/ecs/RigidBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://bm0alfkmoo3dn" path="res://scripts/gameplay/interaction/InteractableComponent.cs" id="3"]
+[ext_resource type="Resource" uid="uid://ci8kd14pcl8wx" path="res://data/localization/localized_strings/American Football.tres" id="4"]
+[ext_resource type="Script" uid="uid://ch7yustakj3bp" path="res://scripts/gameplay/interaction/NetworkTransformComponent.cs" id="5"]
+[ext_resource type="Script" uid="uid://lgmgvbdgvfyy" path="res://scripts/gameplay/components/IconComponent.cs" id="6"]
+[ext_resource type="Texture2D" uid="uid://n6whjapj0a80" path="res://assets/icons/interactable_american_football.png" id="7"]
+[ext_resource type="Script" uid="uid://b4y21vcpjwftq" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagComponent.cs" id="8"]
+[ext_resource type="Resource" uid="uid://c5qbpxsq2bcv6" path="res://data/gameplay_tags/material_wood.tres" id="9"]
+[ext_resource type="Script" uid="uid://dbevscd5ip5os" path="res://addons/tdd_shared_code/gameplay_tags/GameplayTagContainer.cs" id="10"]
+[ext_resource type="Script" uid="uid://b62a5mgwjcye6" path="res://addons/tdd_shared_code/ecs/components/ContactListenerComponent.cs" id="11"]
+[ext_resource type="Script" uid="uid://c6d014h6k4a2n" path="res://scripts/gameplay/components/CollisionSoundComponent.cs" id="12"]
+[ext_resource type="Script" uid="uid://do462xm6x3vu" path="res://scripts/gameplay/components/DespawnWhenTooFarAwayComponent.cs" id="13"]
+[ext_resource type="Script" uid="uid://bhim8ygxivgnn" path="res://scripts/gameplay/components/InteractableSpinComponent.cs" id="14"]
+[ext_resource type="Script" uid="uid://wjav6amugks6" path="res://scripts/gameplay/activations/ActivationStrategyBasic.cs" id="15"]
+[ext_resource type="Script" uid="uid://b0awgmohy288t" path="res://scripts/gameplay/components/InteractableBounceComponent.cs" id="16"]
+[ext_resource type="AudioStream" uid="uid://bnkdgjljpji87" path="res://assets/audio/items/football_bounce_01.wav" id="17"]
+[ext_resource type="AudioStream" uid="uid://dbsyxeh5x8cni" path="res://assets/audio/items/football_bounce_02.wav" id="18"]
+[ext_resource type="AudioStream" uid="uid://2kapin0f6a8g" path="res://assets/audio/items/football_bounce_03.wav" id="19"]
+[ext_resource type="AudioStream" uid="uid://d0efdlfmih3w6" path="res://assets/audio/items/football_bounce_04.wav" id="20"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="21"]
+[ext_resource type="Script" uid="uid://b1yi6tgwmcrq5" path="res://scripts/gameplay/components/TrashableComponent.cs" id="22"]
+[ext_resource type="Script" uid="uid://ca1f76gl1ojyh" path="res://scripts/gameplay/components/DestroyWhenOutOfBoundsComponent.cs" id="23"]
+[ext_resource type="PackedScene" uid="uid://cqp4ud8obmexp" path="res://assets/models/ball_football.glb" id="24"]
+[ext_resource type="Script" uid="uid://cepsup7w64kno" path="res://scripts/gameplay/components/PickaxeHittableComponent.cs" id="25"]
+[ext_resource type="Script" uid="uid://ntnab1etp4et" path="res://scripts/gameplay/components/ProjectileRagdollComponent.cs" id="26"]
+[ext_resource type="Script" uid="uid://bxlcdntldexls" path="res://scripts/gameplay/interaction/interactables/InteractableUnlockDogBallAchievementComponent.cs" id="27"]
+[ext_resource type="Resource" uid="uid://dpjk1oul6qa54" path="res://data/gameplay_tags/stats_gameplay_ball_for_dog.tres" id="28"]
+[ext_resource type="Script" uid="uid://cwtse8enef2c3" path="res://scripts/gameplay/components/AlignWithVelocityComponent.cs" id="29"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="30"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_plety"]
+bounce = 0.7
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_l53v7"]
+points = PackedVector3Array(0.022491515, -0.00022125244, 0.7508926, -0.02263844, -0.00022125244, 0.7508926, 0.022491515, -0.19944453, 0.73780936, 0.041601956, -0.1998868, 0.7367802, 0.04174894, -0.00022125244, 0.7497166, 0.041601956, 0.19966531, 0.7367802, 0.022491515, 0.19922316, 0.73780936, -0.04204285, -0.00022125244, 0.7497166, -0.04174888, -0.1998868, 0.7367802, -0.02263844, -0.19944453, 0.73780936, -0.02263844, 0.19922316, 0.73780936, -0.04174888, 0.19966531, 0.7367802, 0.02234453, -0.40530127, 0.6832711, 0.041307926, -0.4061857, 0.6820951, 0.26416475, -0.40640682, 0.6378471, 0.28503925, -0.1998868, 0.6884162, 0.29003733, -0.00022125244, 0.7003235, 0.28503925, 0.19966531, 0.6884162, 0.26416475, 0.4061854, 0.6378471, 0.041307926, 0.40596426, 0.6820951, 0.02234453, 0.40507984, 0.6832711, -0.29018423, -0.00022125244, 0.7003235, -0.28518614, -0.1998868, 0.6884162, -0.28518614, 0.19966531, 0.6884162, -0.26431167, -0.40640682, 0.6378471, -0.041601837, -0.4061857, 0.6820951, -0.022491455, -0.40530127, 0.6832711, -0.022491455, 0.40507984, 0.6832711, -0.041601837, 0.40596426, 0.6820951, -0.26431167, 0.4061854, 0.6378471, 0.02234453, -0.6202236, 0.5928641, 0.041307926, -0.62155026, 0.5915411, 0.22947204, -0.6217714, 0.55420226, 0.42410427, -0.6219925, 0.4241045, 0.48805064, -0.40662795, 0.48805088, 0.52685946, -0.1998868, 0.5268597, 0.5359736, -0.00022125244, 0.53597397, 0.52685946, 0.19966531, 0.5268597, 0.48805064, 0.40640652, 0.48805088, 0.42410427, 0.6217711, 0.4241045, 0.22947204, 0.62154996, 0.55420226, 0.041307926, 0.62132883, 0.5915411, 0.02234453, 0.62000215, 0.5928641, -0.5362676, -0.00022125244, 0.53597397, -0.5270064, -0.1998868, 0.5268597, -0.5270064, 0.19966531, 0.5268597, -0.48834452, -0.40662795, 0.48805088, -0.42425114, -0.6219925, 0.4241045, -0.2296189, -0.6217714, 0.55420226, -0.04145485, -0.62155026, 0.5915411, -0.022491455, -0.6202236, 0.5928641, -0.022491455, 0.62000215, 0.5928641, -0.04145485, 0.62132883, 0.5915411, -0.2296189, 0.62154996, 0.55420226, -0.42425114, 0.6217711, 0.4241045, -0.48834452, 0.40640652, 0.48805088, 0.02175653, -0.78141534, 0.4777606, 0.04027891, -0.78296316, 0.47629064, 0.18551809, -0.782742, 0.44806606, 0.3429585, -0.78296316, 0.34295875, 0.554202, -0.6217714, 0.22947222, 0.6378469, -0.40640682, 0.26416498, 0.44806582, -0.78296316, 0.18551826, 0.68841594, -0.1998868, 0.28503948, 0.7003233, -0.00022125244, 0.29003757, 0.68841594, 0.19966531, 0.28503948, 0.6378469, 0.4061854, 0.26416498, 0.554202, 0.62154996, 0.22947222, 0.31752688, 0.83315563, 0.31752712, 0.17169976, 0.83315563, 0.41484326, 0.03998494, 0.83315563, 0.44027478, 0.021609545, 0.8316078, 0.44174486, -0.70061713, -0.00022125244, 0.29003757, -0.68856287, -0.1998868, 0.28503948, -0.63799375, -0.40640682, 0.26416498, -0.68856287, 0.19966531, 0.28503948, -0.63799375, 0.4061854, 0.26416498, -0.55434895, -0.6217714, 0.22947222, -0.34310538, -0.78296316, 0.34295875, -0.18566495, -0.78296316, 0.44806606, -0.040572822, -0.78296316, 0.47629064, -0.021903396, -0.78141534, 0.4777606, -0.02175641, 0.8316078, 0.44174486, -0.040131807, 0.83315563, 0.44027478, -0.17199367, 0.83315563, 0.41484326, -0.55434895, 0.62154996, 0.22947222, -0.31767383, 0.83315563, 0.31752712, 0.021609545, -0.9877143, 0.2895965, 0.040131927, -0.9897043, 0.28768545, 0.11304551, -0.9897043, 0.27313215, 0.20903856, -0.9897043, 0.2090388, 0.27313203, -0.9897043, 0.11304569, 0.5915409, -0.62155026, 0.041308165, 0.6820949, -0.4061857, 0.041308165, 0.73678, -0.1998868, 0.041602135, 0.28768533, -0.9897043, 0.040132105, 0.4762904, -0.78296316, 0.04027915, 0.74971634, -0.00022125244, 0.04174918, 0.73678, 0.19966531, 0.041602135, 0.6820949, 0.40596426, 0.041308165, 0.5915409, 0.62132883, 0.041308165, 0.41484302, 0.83315563, 0.1717, 0.27313203, 0.989483, 0.11304569, 0.20903856, 0.989483, 0.2090388, 0.11304551, 0.989483, 0.27313215, 0.040131927, 0.989483, 0.28768545, -0.7498632, -0.00022125244, 0.04174918, -0.7369269, -0.1998868, 0.041602135, -0.7369269, 0.19966531, 0.041602135, -0.68224174, -0.4061857, 0.041308165, -0.68224174, 0.40596426, 0.041308165, -0.5916878, -0.62155026, 0.041308165, -0.44821265, -0.782742, 0.18551826, -0.27327886, -0.9897043, 0.11304569, -0.20918548, -0.9897043, 0.2090388, -0.11319238, -0.9897043, 0.27313215, -0.040278852, -0.9897043, 0.28768545, -0.021903396, -0.9877143, 0.2895965, -0.040278852, 0.989483, 0.28768545, -0.11319238, 0.989483, 0.27313215, -0.20918548, 0.989483, 0.2090388, -0.5916878, 0.62132883, 0.041308165, -0.41498995, 0.83315563, 0.1717, -0.27327886, 0.989483, 0.11304569, -0.042189837, -1.0885421, 0.16728991, 0.042483985, -1.0885421, 0.16699588, 0.077323735, -1.0885421, 0.16008675, 0.12701082, -1.0885421, 0.12671703, 0.16038054, -1.0885421, 0.07702994, 0.59286386, -0.6202236, 0.022344708, 0.6832709, -0.40530127, 0.022344708, 0.737809, -0.19944453, 0.022491753, 0.75089234, -0.00022125244, 0.022491753, 0.28768533, -0.989041, -0.040278614, 0.28959638, -0.98749316, -0.021903217, 0.28959638, -0.9877143, 0.021609724, 0.16728967, -1.0885421, 0.04204315, 0.16905373, -1.0869943, 0.022638738, 0.47776037, -0.78141534, 0.021756709, 0.737809, 0.19922316, 0.022491753, 0.6832709, 0.40507984, 0.022344708, 0.59286386, 0.62000215, 0.022344708, 0.44174463, 0.8316078, 0.021609724, 0.44027454, 0.83315563, 0.03998512, 0.28768533, 0.989483, 0.040132105, 0.16038054, 1.0883206, 0.07702994, 0.12701082, 1.0883206, 0.12671703, 0.077323735, 1.0883206, 0.16008675, 0.042483985, 1.0883206, 0.16699588, -0.042189837, 1.0883206, 0.16728991, -0.7508922, -0.00022125244, 0.022491753, -0.7379559, -0.19944453, 0.022491753, -0.68341774, -0.40530127, 0.022344708, -0.7379559, 0.19922316, 0.022491753, -0.68341774, 0.40507984, 0.022344708, -0.5930108, -0.6202236, 0.022344708, -0.4765843, -0.78296316, 0.04027915, -0.2878322, -0.9897043, 0.040132105, -0.16728956, -1.0885421, 0.042484164, -0.16023344, -1.0885421, 0.07732391, -0.12686372, -1.0885421, 0.127011, -0.07717663, -1.0885421, 0.16038072, -0.07717663, 1.0883206, 0.16038072, -0.12686372, 1.0883206, 0.127011, -0.16023344, 1.0883206, 0.07732391, -0.5930108, 0.62000215, 0.022344708, -0.4404215, 0.83315563, 0.03998512, -0.44189152, 0.8316078, 0.021609724, -0.2878322, 0.989483, 0.040132105, -0.16728956, 1.0883206, 0.042484164, -0.06820941, -1.129448, 0.06923872, 0.06923854, -1.129448, 0.06806272, 0.59286386, -0.6202236, -0.022491217, 0.6832709, -0.40530127, -0.022491217, 0.737809, -0.19944453, -0.022638261, 0.75089234, -0.00022125244, -0.022638261, 0.27313203, -0.9881565, -0.1131922, 0.44806582, -0.78097314, -0.18566477, 0.4762904, -0.7825209, -0.040572643, 0.16890669, -1.086552, -0.023079276, 0.16699564, -1.0876576, -0.042630672, 0.16008651, -1.0874364, -0.07747042, 0.47776037, -0.7811942, -0.021903217, 0.068062544, -1.129448, -0.06938529, 0.737809, 0.19922316, -0.022638261, 0.6832709, 0.40507984, -0.022491217, 0.59286386, 0.619781, -0.022491217, 0.44174463, 0.8313867, -0.021756232, 0.28959638, 0.9874929, 0.021609724, 0.28768533, 0.9888195, -0.040278614, 0.16905373, 1.0867728, 0.022638738, 0.16728967, 1.0883206, 0.04204315, 0.06923854, 1.1294478, 0.06806272, -0.06820941, 1.1292266, 0.06923872, -0.7508922, -0.00022125244, -0.022638261, -0.7379559, -0.19944453, -0.022638261, -0.68341774, -0.40530127, -0.022491217, -0.7379559, 0.19922316, -0.022638261, -0.68341774, 0.40507984, -0.022491217, -0.5930108, -0.6200025, -0.022491217, -0.4780543, -0.78141534, 0.021756709, -0.2897432, -0.9877143, 0.021609724, -0.2897432, -0.987272, -0.021903217, -0.2878322, -0.98881984, -0.040278614, -0.1692006, -1.086552, -0.022785246, -0.16905361, -1.0869943, 0.022932768, -0.16758358, -1.0876576, -0.042189658, -0.06938547, -1.129448, -0.06820923, -0.5930108, 0.619781, -0.022491217, -0.2897432, 0.9874929, 0.021609724, -0.44189152, 0.8313867, -0.021756232, -0.2878322, 0.98859847, -0.040278614, -0.2897432, 0.98705065, -0.021903217, -0.16905361, 1.0867728, 0.022932768, -0.16758358, 1.0874361, -0.042189658, -0.06938547, 1.1292266, -0.06820923, 0.5915409, -0.6213292, -0.041454673, 0.6820949, -0.4059646, -0.041601658, 0.73678, -0.1998868, -0.041748643, 0.74971634, -0.00022125244, -0.042042673, 0.73678, 0.19966531, -0.041748643, 0.1267168, -1.0878787, -0.12715751, 0.20903856, -0.9885987, -0.2091853, 0.3429585, -0.7816365, -0.34310523, 0.554202, -0.6202236, -0.22961873, 0.04204297, -1.0885421, -0.1675834, 0.077029705, -1.088321, -0.16052723, 0.6820949, 0.40574312, -0.041601658, 0.5915409, 0.6208867, -0.041454673, 0.44027454, 0.83271337, -0.04013163, 0.41484302, 0.83116555, -0.1719935, 0.27313203, 0.9879352, -0.1131922, 0.16008651, 1.0872151, -0.07747042, 0.16699564, 1.0874361, -0.042630672, 0.16890669, 1.0863305, -0.023079276, 0.068062544, 1.1292266, -0.06938529, -0.7498632, -0.00022125244, -0.042042673, -0.7369269, -0.1998868, -0.041748643, -0.7369269, 0.19966531, -0.041748643, -0.68224174, -0.4059646, -0.041601658, -0.5916878, -0.62110806, -0.041454673, -0.5916878, 0.6208867, -0.041454673, -0.68224174, 0.40574312, -0.041601658, -0.4765843, -0.7825209, -0.040572643, -0.4780543, -0.7811942, -0.021903217, -0.44821265, -0.78097314, -0.18566477, -0.27327886, -0.9881565, -0.1131922, -0.16052741, -1.0876576, -0.07717645, -0.12715769, -1.0874364, -0.12686354, -0.0774706, -1.0876576, -0.16023326, -0.04263085, -1.0876576, -0.16728938, -0.4404215, 0.83271337, -0.04013163, -0.27327886, 0.9879352, -0.1131922, -0.41498995, 0.83116555, -0.1719935, -0.16052741, 1.0872151, -0.07717645, 0.04204297, 1.0883206, -0.1675834, -0.04263085, 1.0874361, -0.16728938, -0.0774706, 1.0874361, -0.16023326, -0.12715769, 1.0872151, -0.12686354, 0.6378469, -0.40552235, -0.26431152, 0.68841594, -0.1998868, -0.28518596, 0.7003233, -0.00022125244, -0.29018408, 0.68841594, 0.1994443, -0.28518596, 0.11304551, -0.9892621, -0.2732787, 0.18551809, -0.7822998, -0.4482125, 0.42410427, -0.6208869, -0.424251, 0.040131927, -0.9897043, -0.28783202, -0.023079455, -1.086552, -0.16905344, 0.02263856, -1.0869943, -0.16920042, -0.040278852, -0.989041, -0.28783202, 0.6378469, 0.40507984, -0.26431152, 0.554202, 0.62000215, -0.22961873, 0.31752688, 0.83182895, -0.31767368, 0.20903856, 0.9883772, -0.2091853, 0.1267168, 1.0876573, -0.12715751, 0.077029705, 1.0880996, -0.16052723, -0.70061713, -0.00022125244, -0.29018408, -0.68856287, -0.1998868, -0.28518596, -0.68856287, 0.1994443, -0.28518596, -0.63799375, -0.40552235, -0.26431152, -0.55434895, -0.6202236, -0.22961873, -0.55434895, 0.619781, -0.22961873, -0.63799375, 0.40507984, -0.26431152, -0.34310538, -0.78097314, -0.34310523, -0.20918548, -0.9881565, -0.2091853, -0.11319238, -0.9881565, -0.2732787, -0.20918548, 0.98771393, -0.2091853, -0.31767383, 0.83116555, -0.31767368, -0.42425114, 0.62000215, -0.424251, 0.02263856, 1.0867728, -0.16920042, -0.023079455, 1.0863305, -0.16905344, 0.11304551, 0.98904073, -0.2732787, 0.040131927, 0.989483, -0.28783202, -0.040278852, 0.9888195, -0.28783202, -0.11319238, 0.9879352, -0.2732787, 0.48805064, -0.4059646, -0.4883444, 0.52685946, -0.1998868, -0.5270062, 0.5359736, -0.00022125244, -0.5362674, 0.52685946, 0.19966531, -0.5270062, 0.48805064, 0.40574312, -0.4883444, 0.04027891, -0.78296316, -0.47658414, 0.041307926, -0.62155026, -0.5916876, 0.22947204, -0.6213292, -0.5543488, 0.021609545, -0.9877143, -0.28974307, -0.021903396, -0.98749316, -0.28974307, -0.18566495, -0.78097314, -0.4482125, -0.040572822, -0.7825209, -0.47658414, 0.42410427, 0.62066555, -0.424251, 0.17169976, 0.83249223, -0.4149898, -0.5362676, -0.00022125244, -0.5362674, -0.5270064, -0.1998868, -0.5270062, -0.48834452, -0.40552235, -0.4883444, -0.48834452, 0.40530097, -0.4883444, -0.5270064, 0.1994443, -0.5270062, -0.42425114, -0.6202236, -0.424251, -0.17199367, 0.83116555, -0.4149898, -0.2296189, 0.619781, -0.5543488, 0.03998494, 0.83315563, -0.44042134, 0.021609545, 0.9874929, -0.28974307, -0.040131807, 0.83271337, -0.44042134, 0.26416475, -0.4061857, -0.63799363, 0.28503925, -0.1998868, -0.68856275, 0.29003733, -0.00022125244, -0.700617, 0.28503925, 0.19966531, -0.68856275, 0.26416475, 0.40596426, -0.63799363, 0.22947204, 0.6211077, -0.5543488, 0.02175653, -0.78141534, -0.47805417, 0.02234453, -0.6202236, -0.59301066, 0.02234453, -0.40530127, -0.6834176, 0.041307926, -0.4061857, -0.6822416, -0.021903396, -0.7811942, -0.47805417, -0.2296189, -0.6200025, -0.5543488, -0.04145485, -0.6213292, -0.5916876, -0.022491455, -0.6202236, -0.59301066, 0.041307926, 0.62132883, -0.5916876, -0.28518614, 0.1994443, -0.68856275, -0.29018423, -0.00022125244, -0.700617, -0.28518614, -0.1998868, -0.68856275, -0.26431167, -0.40552235, -0.63799363, -0.26431167, 0.40507984, -0.63799363, -0.04145485, 0.6208867, -0.5916876, 0.021609545, 0.8316078, -0.44189137, -0.02175641, 0.8313867, -0.44189137, 0.041601956, -0.1998868, -0.7369268, 0.04174894, -0.00022125244, -0.7498631, 0.041601956, 0.19966531, -0.7369268, 0.041307926, 0.40596426, -0.6822416, 0.022491515, -0.19944453, -0.7379558, -0.022491455, -0.40530127, -0.6834176, -0.041601837, -0.4059646, -0.6822416, 0.02234453, 0.40507984, -0.6834176, 0.02234453, 0.62000215, -0.59301066, -0.041601837, 0.40574312, -0.6822416, -0.04174888, 0.19966531, -0.7369268, -0.04204285, -0.00022125244, -0.7498631, -0.04174888, -0.1998868, -0.7369268, -0.022491455, 0.619781, -0.59301066, -0.022491455, 0.40507984, -0.6834176, 0.022491515, -0.00022125244, -0.7508921, 0.022491515, 0.19922316, -0.7379558, -0.02263844, -0.19944453, -0.7379558, -0.02263844, 0.19922316, -0.7379558, -0.02263844, -0.00022125244, -0.7508921)
+
+[sub_resource type="Resource" id="Resource_8b0kf"]
+script = ExtResource("10")
+Tags = [ExtResource("9")]
+
+[sub_resource type="Resource" id="Resource_hq6od"]
+script = ExtResource("15")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_kxjhf"]
+script = ExtResource("21")
+AudioStreams = [ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20")]
+PitchRange = Vector2(0.8, 0.9)
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="Resource" id="Resource_mpiaj"]
+script = ExtResource("15")
+OnReady = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_tauus"]
+script = ExtResource("15")
+OnThrow = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[sub_resource type="Resource" id="Resource_u7r54"]
+script = ExtResource("15")
+OnPickup = true
+metadata/_custom_type_script = "uid://wjav6amugks6"
+
+[node name="AmericanFootball" type="RigidBody3D" unique_id=1058509018]
+collision_layer = 8200
+collision_mask = 45
+physics_material_override = SubResource("PhysicsMaterial_plety")
+can_sleep = false
+continuous_cd = true
+linear_damp = 0.2
+angular_damp = 0.3
+script = ExtResource("1")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1562912546]
+script = ExtResource("2")
+
+[node name="InteractableComponent" type="Node3D" parent="." unique_id=1025293333 node_paths=PackedStringArray("SocketTransform", "OutlineOverrideMeshes")]
+script = ExtResource("3")
+SocketTransform = NodePath("Node3D/SocketTransform")
+SlotType = 1
+LocalizedInteractableName = ExtResource("4")
+CanBePickedUp = true
+RequestAuthorityOnInteraction = true
+OutlineOverrideMeshes = []
+HoldingPromptThrow = true
+HoldingButtonPrompts = []
+metadata/_custom_type_script = "uid://bm0alfkmoo3dn"
+
+[node name="Area3D" type="Area3D" parent="InteractableComponent" unique_id=78338050]
+collision_layer = 2
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="InteractableComponent/Area3D" unique_id=1380709956]
+transform = Transform3D(0.2150709, -9.401048e-09, 1.2819225e-08, -1.2819225e-08, -7.6408534e-16, 0.2150709, -9.401048e-09, -0.2150709, -5.603461e-16, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_l53v7")
+
+[node name="Node3D" type="Node3D" parent="InteractableComponent" unique_id=1749410437]
+
+[node name="SocketTransform" type="Node3D" parent="InteractableComponent/Node3D" unique_id=987574801]
+transform = Transform3D(0.37365806, 0.11423875, -0.92050487, 0.88028324, 0.2691295, 0.39073113, 0.2923717, -0.9563047, -4.0236547e-08, 0.003, -0.113, 0.02)
+
+[node name="NetworkTransformComponent" type="Node" parent="." unique_id=12012095]
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://ch7yustakj3bp"
+
+[node name="IconComponent" type="Node" parent="." unique_id=1041615204]
+script = ExtResource("6")
+Icon = ExtResource("7")
+metadata/_custom_type_script = "uid://lgmgvbdgvfyy"
+
+[node name="GameplayTagComponent" type="Node" parent="." unique_id=990216172]
+script = ExtResource("8")
+Tags = SubResource("Resource_8b0kf")
+metadata/_custom_type_script = "uid://b4y21vcpjwftq"
+
+[node name="ContactListenerComponent" type="Node" parent="." unique_id=479448455]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://b62a5mgwjcye6"
+
+[node name="CollisionSoundComponent" type="Node" parent="." unique_id=1510173895]
+script = ExtResource("12")
+Enabled = false
+metadata/_custom_type_script = "uid://c6d014h6k4a2n"
+
+[node name="DespawnWhenTooFarAwayComponent" type="Node" parent="." unique_id=497944924]
+script = ExtResource("13")
+metadata/_custom_type_script = "uid://do462xm6x3vu"
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1216121182]
+transform = Transform3D(0.2150709, -9.401048e-09, 1.2819225e-08, -1.2819225e-08, -7.6408534e-16, 0.2150709, -9.401048e-09, -0.2150709, -5.603461e-16, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_l53v7")
+
+[node name="InteractableSpinComponent" type="Node" parent="." unique_id=1246141218 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("14")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+SpinVelocity = Vector3(2.5, 2.5, 2.5)
+Randomize = 3.0
+SpinActivation = SubResource("Resource_hq6od")
+metadata/_custom_type_script = "uid://bhim8ygxivgnn"
+
+[node name="InteractableBounceComponent" type="Node" parent="." unique_id=817973770 node_paths=PackedStringArray("InteractableComponent", "RigidBody3D")]
+script = ExtResource("16")
+InteractableComponent = NodePath("../InteractableComponent")
+RigidBody3D = NodePath("..")
+BounceSound = SubResource("Resource_kxjhf")
+SoundVelocityThreshold = 0.5
+TargetBounce = 0.5
+EnableBounceSoundActivation = SubResource("Resource_mpiaj")
+metadata/_custom_type_script = "uid://b0awgmohy288t"
+
+[node name="TrashableComponent" type="Node" parent="." unique_id=321880883]
+script = ExtResource("22")
+metadata/_custom_type_script = "uid://b1yi6tgwmcrq5"
+
+[node name="DestroyWhenOutOfBoundsComponent" type="Node" parent="." unique_id=124374377]
+script = ExtResource("23")
+
+[node name="ball_football2" parent="." unique_id=248339051 instance=ExtResource("24")]
+transform = Transform3D(-4.9612424e-08, 0, 1.135, 0, 1.135, 0, -1.135, 0, -4.9612424e-08, 0, 0, 0)
+
+[node name="PickaxeHittableComponent" type="Node" parent="." unique_id=1432433652]
+script = ExtResource("25")
+CanBreak = false
+ApplyForceOnHit = true
+ForceOnHit = 5.0
+metadata/_custom_type_script = "uid://cepsup7w64kno"
+
+[node name="ProjectileRagdollComponent" type="Node" parent="." unique_id=749587750 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("26")
+InteractableComponent = NodePath("../InteractableComponent")
+ActivationStrategy = SubResource("Resource_tauus")
+ResetStrategy = SubResource("Resource_u7r54")
+metadata/_custom_type_script = "uid://ntnab1etp4et"
+
+[node name="InteractableUnlockDogBallAchievementComponent" type="Node" parent="." unique_id=2036668904 node_paths=PackedStringArray("Interactable")]
+script = ExtResource("27")
+Interactable = NodePath("../InteractableComponent")
+TagToUnlock = ExtResource("28")
+metadata/_custom_type_script = "uid://bxlcdntldexls"
+
+[node name="AlignWithVelocityComponent" type="Node" parent="." unique_id=1568972932 node_paths=PackedStringArray("InteractableComponent")]
+script = ExtResource("29")
+InteractableComponent = NodePath("../InteractableComponent")
+RotateAfterAlign = true
+RotationSpeed = 540.0
+metadata/_custom_type_script = "uid://cwtse8enef2c3"
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=1430576202]
+script = ExtResource("30")
+IsSelfNetworkComponent = true
+Amount = 1
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="ball_football2"]

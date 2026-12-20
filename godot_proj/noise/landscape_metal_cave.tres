@@ -1,0 +1,310 @@
+[gd_resource type="Resource" format=3 uid="uid://b0twa2x6ktgme"]
+
+[ext_resource type="Script" uid="uid://b71arcu6158ml" path="res://addons/tdd_noise_graph/NoiseNodeResource_Master.cs" id="1"]
+[ext_resource type="Script" uid="uid://d3necwag68u7l" path="res://addons/tdd_noise_graph/NoiseNodeResource_Noise.cs" id="2"]
+[ext_resource type="Script" uid="uid://djmhl81ter3e7" path="res://addons/tdd_noise_graph/NoiseNodeResource_Abs.cs" id="3"]
+[ext_resource type="Script" uid="uid://bfg3sy4yevufo" path="res://addons/tdd_noise_graph/NoiseNodeResource_Mask.cs" id="4"]
+[ext_resource type="Script" uid="uid://b47flxgej1xpw" path="res://addons/tdd_noise_graph/NoiseNodeResource_Combine.cs" id="5"]
+[ext_resource type="Script" uid="uid://cvrte8qupdbd4" path="res://addons/tdd_noise_graph/NoiseNodeResource_Remap.cs" id="6"]
+[ext_resource type="Script" uid="uid://b3dsykdfdnxq" path="res://addons/tdd_noise_graph/NoiseNodeResource_SetMaterial.cs" id="7"]
+[ext_resource type="Script" uid="uid://cehy7ccb133xr" path="res://addons/tdd_noise_graph/NoiseNodeResource_Const.cs" id="8"]
+[ext_resource type="Script" uid="uid://0u05h5rw020n" path="res://scripts/gameplay/procedural/NoiseGraphResource.cs" id="9"]
+
+[sub_resource type="Resource" id="Resource_dqix5"]
+script = ExtResource("1")
+TypeName = "Master"
+Position = Vector2(3660, 1200)
+Id = "7967d71f-5727-4f6a-b0cc-6583a1ad7419"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1lkss"]
+noise_type = 2
+seed = -2102565421
+frequency = 0.0774
+fractal_octaves = 1
+cellular_distance_function = 2
+cellular_jitter = 0.77
+cellular_return_type = 3
+
+[sub_resource type="Resource" id="Resource_rjufa"]
+script = ExtResource("2")
+Noise = SubResource("FastNoiseLite_1lkss")
+TypeName = "Noise"
+Position = Vector2(920, 1100)
+Id = "ba2541bb-4248-42b6-90c9-f0a49c73a8ac"
+
+[sub_resource type="Resource" id="Resource_wxw3r"]
+script = ExtResource("3")
+TypeName = "Abs"
+Position = Vector2(1320, 1200)
+Id = "400f544a-704e-4ce6-bf10-5b96ec5a1925"
+
+[sub_resource type="Resource" id="Resource_8hy7a"]
+script = ExtResource("4")
+Min = 0.23
+Max = 0.3
+TypeName = "Mask"
+Position = Vector2(1680, 1200)
+Id = "c2eebe16-0d33-42d0-9758-03ce108ee1cb"
+
+[sub_resource type="Resource" id="Resource_x0ydt"]
+script = ExtResource("5")
+TypeName = "Combine"
+Position = Vector2(2500, 1200)
+Id = "6e60a017-81ca-46b6-bab0-fb6838602162"
+
+[sub_resource type="Resource" id="Resource_dvsti"]
+script = ExtResource("6")
+ToMin = -0.5
+TypeName = "Remap"
+Position = Vector2(1720, 1620)
+Id = "9236c5ab-c1b1-46bf-953a-44abaad08575"
+
+[sub_resource type="Resource" id="Resource_nxlyk"]
+script = ExtResource("7")
+Material = 18.0
+TypeName = "Set Material"
+Position = Vector2(2880, 1200)
+Id = "02008501-ce3c-4ff1-a7c4-908b7f277e1a"
+
+[sub_resource type="Resource" id="Resource_7hbkw"]
+script = ExtResource("7")
+MinThreshold = 0.5
+TypeName = "Set Material"
+Position = Vector2(3260, 1200)
+Id = "13437ce0-cde9-4b17-ae24-f4f3f4fbbb93"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_tugca"]
+noise_type = 2
+seed = -2102564206
+frequency = 0.0747
+fractal_type = 0
+cellular_jitter = 0.0
+cellular_return_type = 0
+
+[sub_resource type="Resource" id="Resource_wfgqi"]
+script = ExtResource("2")
+SeedOffset = 1215
+Noise = SubResource("FastNoiseLite_tugca")
+TypeName = "Noise"
+Position = Vector2(1200, 2240)
+Id = "69eeaa28-a640-4571-8903-5c324403e608"
+
+[sub_resource type="Resource" id="Resource_crh56"]
+script = ExtResource("4")
+Min = 0.4
+Max = 0.6
+TypeName = "Mask"
+Position = Vector2(1640, 2380)
+Id = "ec7754d3-b34d-44f7-888e-963bd52c7362"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_j3v3n"]
+noise_type = 2
+seed = -2102564206
+frequency = 0.0747
+fractal_type = 0
+fractal_octaves = 2
+cellular_distance_function = 2
+cellular_jitter = 0.0
+cellular_return_type = 4
+
+[sub_resource type="Resource" id="Resource_tqrxr"]
+script = ExtResource("2")
+SeedOffset = 1215
+Noise = SubResource("FastNoiseLite_j3v3n")
+TypeName = "Noise"
+Position = Vector2(1240, 2680)
+Id = "fe301740-283e-49f3-96b7-943617d654ef"
+
+[sub_resource type="Resource" id="Resource_771rm"]
+script = ExtResource("5")
+Operation = 2
+TypeName = "Combine"
+Position = Vector2(2060, 2740)
+Id = "933dba0f-8a67-4bca-8dd6-b1fa585dc59b"
+
+[sub_resource type="Resource" id="Resource_8q2vr"]
+script = ExtResource("8")
+Value = 1.0
+CoordCurveY = null
+TypeName = "Const"
+Position = Vector2(1320, 3060)
+Id = "6ebf0e05-0e26-41d3-a1cc-1a5bc54112ad"
+
+[sub_resource type="Resource" id="Resource_6d2ym"]
+script = ExtResource("5")
+TypeName = "Combine"
+Position = Vector2(1680, 3000)
+Id = "b7ef96e1-2503-4ff9-94a2-db4430320cda"
+
+[sub_resource type="Resource" id="Resource_8ymqy"]
+script = ExtResource("4")
+Min = 0.15
+TypeName = "Mask"
+Position = Vector2(2740, 2720)
+Id = "704690f0-0797-47c0-a1f5-0faec5a75ee5"
+
+[sub_resource type="Resource" id="Resource_rc2eu"]
+script = ExtResource("4")
+Min = 0.3
+TypeName = "Mask"
+Position = Vector2(2740, 2140)
+Id = "14a7a374-6c9c-4af7-b354-321501550074"
+
+[sub_resource type="Resource" id="Resource_6nbkb"]
+script = ExtResource("4")
+TypeName = "Mask"
+Position = Vector2(2100, 2340)
+Id = "e9c1476e-2202-4cb2-a783-07741a6ea930"
+
+[sub_resource type="Resource" id="Resource_tugca"]
+script = ExtResource("5")
+Operation = 2
+TypeName = "Combine"
+Position = Vector2(2160, 1500)
+Id = "645c5695-5ff1-48fb-9798-a58631a1ffb5"
+
+[sub_resource type="Resource" id="Resource_j3v3n"]
+script = ExtResource("8")
+Value = 1.0
+CoordCurveY = null
+TypeName = "Const"
+Position = Vector2(1840, 2060)
+Id = "9f35f461-6e32-4b21-8b8c-d67b1adaa3ca"
+
+[sub_resource type="Resource" id="Resource_66blc"]
+script = ExtResource("5")
+Operation = 1
+TypeName = "Combine"
+Position = Vector2(2240, 1940)
+Id = "d8fdc454-9157-4451-bcbf-f2ead1a8b32d"
+
+[resource]
+script = ExtResource("9")
+Nodes = [SubResource("Resource_dqix5"), SubResource("Resource_rjufa"), SubResource("Resource_wxw3r"), SubResource("Resource_8hy7a"), SubResource("Resource_x0ydt"), SubResource("Resource_dvsti"), SubResource("Resource_nxlyk"), SubResource("Resource_7hbkw"), SubResource("Resource_wfgqi"), SubResource("Resource_crh56"), SubResource("Resource_tqrxr"), SubResource("Resource_771rm"), SubResource("Resource_8q2vr"), SubResource("Resource_6d2ym"), SubResource("Resource_8ymqy"), SubResource("Resource_rc2eu"), SubResource("Resource_6nbkb"), SubResource("Resource_tugca"), SubResource("Resource_j3v3n"), SubResource("Resource_66blc")]
+Connections = [{
+"from": "@GraphNode@22763",
+"from_slot": "0",
+"to": "@GraphNode@22769",
+"to_slot": "1"
+}, {
+"from": "@GraphNode@23064",
+"from_slot": "0",
+"to": "@GraphNode@23070",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@22950",
+"from_slot": "0",
+"to": "@GraphNode@22944",
+"to_slot": "0"
+}, {
+"from": "@GraphNode@23515",
+"from_slot": "0",
+"to": "@GraphNode@23509",
+"to_slot": "0"
+}, {
+"from": "ba2541bb-4248-42b6-90c9-f0a49c73a8ac",
+"from_slot": "0",
+"to": "400f544a-704e-4ce6-bf10-5b96ec5a1925",
+"to_slot": "0"
+}, {
+"from": "400f544a-704e-4ce6-bf10-5b96ec5a1925",
+"from_slot": "0",
+"to": "c2eebe16-0d33-42d0-9758-03ce108ee1cb",
+"to_slot": "0"
+}, {
+"from": "c2eebe16-0d33-42d0-9758-03ce108ee1cb",
+"from_slot": "0",
+"to": "9236c5ab-c1b1-46bf-953a-44abaad08575",
+"to_slot": "0"
+}, {
+"from": "6e60a017-81ca-46b6-bab0-fb6838602162",
+"from_slot": "0",
+"to": "02008501-ce3c-4ff1-a7c4-908b7f277e1a",
+"to_slot": "0"
+}, {
+&"from": "02008501-ce3c-4ff1-a7c4-908b7f277e1a",
+&"from_slot": "0",
+&"to": "13437ce0-cde9-4b17-ae24-f4f3f4fbbb93",
+&"to_slot": "0"
+}, {
+&"from": "13437ce0-cde9-4b17-ae24-f4f3f4fbbb93",
+&"from_slot": "0",
+&"to": "7967d71f-5727-4f6a-b0cc-6583a1ad7419",
+&"to_slot": "0"
+}, {
+&"from": "fe301740-283e-49f3-96b7-943617d654ef",
+&"from_slot": "0",
+&"to": "b7ef96e1-2503-4ff9-94a2-db4430320cda",
+&"to_slot": "0"
+}, {
+&"from": "6ebf0e05-0e26-41d3-a1cc-1a5bc54112ad",
+&"from_slot": "0",
+&"to": "b7ef96e1-2503-4ff9-94a2-db4430320cda",
+&"to_slot": "1"
+}, {
+&"from": "b7ef96e1-2503-4ff9-94a2-db4430320cda",
+&"from_slot": "0",
+&"to": "933dba0f-8a67-4bca-8dd6-b1fa585dc59b",
+&"to_slot": "1"
+}, {
+&"from": "933dba0f-8a67-4bca-8dd6-b1fa585dc59b",
+&"from_slot": "0",
+&"to": "704690f0-0797-47c0-a1f5-0faec5a75ee5",
+&"to_slot": "0"
+}, {
+&"from": "704690f0-0797-47c0-a1f5-0faec5a75ee5",
+&"from_slot": "0",
+&"to": "13437ce0-cde9-4b17-ae24-f4f3f4fbbb93",
+&"to_slot": "1"
+}, {
+&"from": "69eeaa28-a640-4571-8903-5c324403e608",
+&"from_slot": "0",
+&"to": "ec7754d3-b34d-44f7-888e-963bd52c7362",
+&"to_slot": "0"
+}, {
+&"from": "ec7754d3-b34d-44f7-888e-963bd52c7362",
+&"from_slot": "0",
+&"to": "933dba0f-8a67-4bca-8dd6-b1fa585dc59b",
+&"to_slot": "0"
+}, {
+&"from": "933dba0f-8a67-4bca-8dd6-b1fa585dc59b",
+&"from_slot": "0",
+&"to": "14a7a374-6c9c-4af7-b354-321501550074",
+&"to_slot": "0"
+}, {
+&"from": "14a7a374-6c9c-4af7-b354-321501550074",
+&"from_slot": "0",
+&"to": "6e60a017-81ca-46b6-bab0-fb6838602162",
+&"to_slot": "1"
+}, {
+&"from": "933dba0f-8a67-4bca-8dd6-b1fa585dc59b",
+&"from_slot": "0",
+&"to": "e9c1476e-2202-4cb2-a783-07741a6ea930",
+&"to_slot": "0"
+}, {
+&"from": "9236c5ab-c1b1-46bf-953a-44abaad08575",
+&"from_slot": "0",
+&"to": "645c5695-5ff1-48fb-9798-a58631a1ffb5",
+&"to_slot": "0"
+}, {
+&"from": "645c5695-5ff1-48fb-9798-a58631a1ffb5",
+&"from_slot": "0",
+&"to": "6e60a017-81ca-46b6-bab0-fb6838602162",
+&"to_slot": "0"
+}, {
+&"from": "9f35f461-6e32-4b21-8b8c-d67b1adaa3ca",
+&"from_slot": "0",
+&"to": "d8fdc454-9157-4451-bcbf-f2ead1a8b32d",
+&"to_slot": "0"
+}, {
+&"from": "e9c1476e-2202-4cb2-a783-07741a6ea930",
+&"from_slot": "0",
+&"to": "d8fdc454-9157-4451-bcbf-f2ead1a8b32d",
+&"to_slot": "1"
+}, {
+&"from": "d8fdc454-9157-4451-bcbf-f2ead1a8b32d",
+&"from_slot": "0",
+&"to": "645c5695-5ff1-48fb-9798-a58631a1ffb5",
+&"to_slot": "1"
+}]
+metadata/_custom_type_script = "uid://0u05h5rw020n"

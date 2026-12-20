@@ -1,0 +1,134 @@
+name: Build iPadOS IPA (Unsigned)
+
+on:
+  push:
+    branches:
+      # Repository at D:\port pratfall was not initialized with .git locally;
+      # listening on both standard default branch names until pushed to GitHub.
+      - main
+      - master
+  workflow_dispatch:
+
+env:
+  GODOT_VERSION: "4.6.1"
+  GODOT_RELEASE: "4.6.1-stable"
+  GODOT_TEMPLATES_DIR: "4.6.1.stable.mono"
+  PROJECT_DIR: "godot_proj"
+  EXPORT_PRESET: "iOS"
+  XCODE_OUTPUT_DIR: "build/xcode"
+  XCODE_PROJECT: "build/xcode/Pratfall.xcodeproj"
+  IPA_NAME: "Pratfall-iPadOS-unsigned.ipa"
+
+jobs:
+  build-ipad:
+    name: Export & Build Unsigned ARM64 IPA
+    runs-on: macos-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Setup .NET 8 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Download & install Godot 4.6.1-stable-mono and export templates
+        run: |
+          set -euo pipefail
+          GODOT_ZIP="Godot_v${GODOT_RELEASE}_mono_macos.universal.zip"
+          TEMPLATES_TPZ="Godot_v${GODOT_RELEASE}_mono_export_templates.tpz"
+          BASE_URL="https://github.com/godotengine/godot/releases/download/${GODOT_RELEASE}"
+
+          echo "Downloading ${GODOT_ZIP}..."
+          curl -fsSL -o "${RUNNER_TEMP}/${GODOT_ZIP}" "${BASE_URL}/${GODOT_ZIP}"
+          unzip -q "${RUNNER_TEMP}/${GODOT_ZIP}" -d "${RUNNER_TEMP}/godot"
+          mv "${RUNNER_TEMP}/godot/Godot_mono.app" /Applications/Godot_mono.app
+          echo "/Applications/Godot_mono.app/Contents/MacOS" >> "$GITHUB_PATH"
+
+          echo "Downloading ${TEMPLATES_TPZ}..."
+          curl -fsSL -o "${RUNNER_TEMP}/${TEMPLATES_TPZ}" "${BASE_URL}/${TEMPLATES_TPZ}"
+          TEMPLATES_DEST="$HOME/Library/Application Support/Godot/export_templates/${GODOT_TEMPLATES_DIR}"
+          mkdir -p "${TEMPLATES_DEST}"
+          unzip -q "${RUNNER_TEMP}/${TEMPLATES_TPZ}" -d "${RUNNER_TEMP}/templates"
+          mv "${RUNNER_TEMP}/templates/templates/"* "${TEMPLATES_DEST}/"
+
+          ls -la "${TEMPLATES_DEST}/ios.zip"
+
+      - name: Handle missing Sentry iOS binaries
+        run: |
+          set -euo pipefail
+          if [ ! -d "${PROJECT_DIR}/addons/sentry/bin/ios" ]; then
+            echo "addons/sentry/bin/ios not found; temporarily removing addons/sentry for iOS export."
+            rm -rf "${PROJECT_DIR}/addons/sentry"
+          else
+            echo "Sentry iOS binaries detected."
+          fi
+
+      - name: Restore .NET dependencies (iOS / Steamworks disabled)
+        run: |
+          set -euo pipefail
+          dotnet restore "${PROJECT_DIR}/Pratfall.csproj"
+
+      - name: Export Xcode project via Godot headless
+        run: |
+          set -euo pipefail
+          mkdir -p "${XCODE_OUTPUT_DIR}"
+          GODOT_BIN="/Applications/Godot_mono.app/Contents/MacOS/Godot"
+          "${GODOT_BIN}" --headless --path "${PROJECT_DIR}" --export-release "${EXPORT_PRESET}" "../${XCODE_PROJECT}"
+
+      - name: Copy native MetalFX bridge files into Xcode output
+        run: |
+          set -euo pipefail
+          if [ -d "${PROJECT_DIR}/native/ios" ]; then
+            mkdir -p "${XCODE_OUTPUT_DIR}/native/ios"
+            cp -f "${PROJECT_DIR}/native/ios/MetalFXBridge.h" "${XCODE_OUTPUT_DIR}/native/ios/" 2>/dev/null || true
+            cp -f "${PROJECT_DIR}/native/ios/MetalFXBridge.mm" "${XCODE_OUTPUT_DIR}/native/ios/" 2>/dev/null || true
+            echo "Copied native MetalFX bridge sources to ${XCODE_OUTPUT_DIR}/native/ios/"
+          fi
+
+      - name: Build unsigned ARM64 .app with xcodebuild
+        run: |
+          set -euo pipefail
+          DERIVED_DATA="${RUNNER_TEMP}/DerivedData"
+          xcodebuild \
+            -project "${XCODE_PROJECT}" \
+            -scheme "Pratfall" \
+            -configuration Release \
+            -sdk iphoneos \
+            -arch arm64 \
+            -derivedDataPath "${DERIVED_DATA}" \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            ONLY_ACTIVE_ARCH=NO \
+            clean build
+
+          APP_PATH="$(find "${DERIVED_DATA}/Build/Products" -maxdepth 2 -name '*.app' | head -n 1)"
+          if [ -z "${APP_PATH}" ] || [ ! -d "${APP_PATH}" ]; then
+            echo "ERROR: Built .app bundle not found in ${DERIVED_DATA}/Build/Products"
+            exit 1
+          fi
+          echo "Found built app: ${APP_PATH}"
+          echo "APP_PATH=${APP_PATH}" >> "$GITHUB_ENV"
+
+      - name: Package unsigned IPA for Sideloadly / SideStore
+        run: |
+          set -euo pipefail
+          STAGE_DIR="${RUNNER_TEMP}/ipa_stage"
+          rm -rf "${STAGE_DIR}"
+          mkdir -p "${STAGE_DIR}/Payload"
+          cp -R "${APP_PATH}" "${STAGE_DIR}/Payload/"
+          (cd "${STAGE_DIR}" && zip -qry "${GITHUB_WORKSPACE}/${IPA_NAME}" Payload)
+          ls -lh "${GITHUB_WORKSPACE}/${IPA_NAME}"
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Pratfall-iPadOS-unsigned
+          path: "${{ env.IPA_NAME }}"
+          if-no-files-found: error
+          retention-days: 30

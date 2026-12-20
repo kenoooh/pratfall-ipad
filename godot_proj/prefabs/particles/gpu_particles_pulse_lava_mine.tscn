@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://cibe5q3x0gisj"]
+
+[ext_resource type="Texture2D" uid="uid://den8k6njqcphe" path="res://assets/sprites/eat_circle_full.svg" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_n86it"]
+offsets = PackedFloat32Array(0, 0.2576923, 0.4019231)
+colors = PackedColorArray(0.23678303, 0.19561175, 0.24915123, 1, 0.18116334, 0.14049345, 0.1933479, 1, 0.67740244, 0.021565463, 0.023405215, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_xijmx"]
+gradient = SubResource("Gradient_n86it")
+
+[sub_resource type="Curve" id="Curve_rtsem"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 8), 0.0, 0.0, 0, 0, Vector2(0.23641524, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_njyo8"]
+curve = SubResource("Curve_rtsem")
+
+[sub_resource type="Curve" id="Curve_etlj1"]
+_data = [Vector2(0, 0.48734713), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ohkfn"]
+curve = SubResource("Curve_etlj1")
+
+[sub_resource type="Curve" id="Curve_8oo4d"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.62903225, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -5.108341, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_dajxp"]
+curve = SubResource("Curve_8oo4d")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_6jyvq"]
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 1, 0)
+initial_velocity_min = 4.0
+initial_velocity_max = 6.0
+damping_min = 1.0
+damping_max = 2.0
+damping_curve = SubResource("CurveTexture_njyo8")
+scale_min = 0.049999997
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_dajxp")
+color = Color(0.7162962, 0.7162962, 0.7162962, 1)
+color_initial_ramp = SubResource("GradientTexture1D_xijmx")
+emission_curve = SubResource("CurveTexture_ohkfn")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r8lcj"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_wo3j1"]
+material = SubResource("StandardMaterial3D_r8lcj")
+
+[node name="GPUParticles_Pulse" type="GPUParticles3D" unique_id=16719610]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+amount = 3
+explosiveness = 0.15
+randomness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_6jyvq")
+draw_pass_1 = SubResource("QuadMesh_wo3j1")

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BiomeConfig" format=3 uid="uid://bvadqyned0q6"]
+
+[ext_resource type="Resource" uid="uid://bky8uc06uncgw" path="res://materials/2_material_rock_hard.tres" id="1"]
+[ext_resource type="Resource" uid="uid://bimasc6bgldip" path="res://noise/landscape_hub.tres" id="2"]
+[ext_resource type="Script" uid="uid://dr06y8ehvo8jg" path="res://scripts/gameplay/procedural/Generators/BiomeConfig.cs" id="3"]
+
+[resource]
+script = ExtResource("3")
+Generators = []
+NoiseGraph = ExtResource("2")
+Environment = null
+BackgroundTexture = null
+AmbientParticlesScene = null
+DefaultBiomeMaterial = ExtResource("1")
+metadata/_custom_type_script = "uid://dr06y8ehvo8jg"

@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c7jwuwr7csxg7"]
+
+[ext_resource type="Texture2D" uid="uid://dohs7sstvtme1" path="res://assets/models/character/customisations/hair_ponytail_ponytail_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://8n63ra8hr0tp" path="res://assets/models/character/customisations/hair_ponytail_ponytail_rough.png" id="2"]
+
+[resource]
+resource_name = "ponytail"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1

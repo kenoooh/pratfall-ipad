@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://56wklaern2b"]
+
+[ext_resource type="Texture2D" uid="uid://78hm2lov7jsw" path="res://assets/textures/cloud_01_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://ds2thbaeh6h01" path="res://assets/textures/coral_02_a.png" id="2"]
+
+[resource]
+resource_name = "ball_rack_material"
+cull_mode = 2
+albedo_color = Color(0.04625977, 0.04625977, 0.04625977, 1)
+albedo_texture = ExtResource("1")
+metallic = 0.11610488
+roughness = 0.65
+roughness_texture = ExtResource("2")
+uv1_triplanar = true
+uv1_triplanar_sharpness = 3.0314333

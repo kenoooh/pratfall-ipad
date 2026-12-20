@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bg0bb5hwivepy"]
+
+[ext_resource type="Texture2D" uid="uid://ro7f7r84uc5a" path="res://assets/textures/rock_ash_01_a.png" id="1"]
+
+[resource]
+resource_name = "bench_seat_material"
+cull_mode = 2
+albedo_color = Color(0.21176471, 0.30588236, 0.30588236, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.76
+uv1_scale = Vector3(1.522, 1.849, 0.197)
+uv1_offset = Vector3(0, 0, 0.215)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 4.7568307
+uv1_world_triplanar = true

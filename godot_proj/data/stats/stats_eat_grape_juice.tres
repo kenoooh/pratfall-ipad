@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StatsConfig" format=3 uid="uid://bkvnn8knvscor"]
+
+[ext_resource type="Script" uid="uid://b16v3wmoqwjgw" path="res://addons/tdd_shared_code/achievements/Achievement.cs" id="1"]
+[ext_resource type="Resource" uid="uid://w2780qukcxfe" path="res://data/gameplay_tags/stats_gameplay_ate_grape_juice.tres" id="2"]
+[ext_resource type="Script" uid="uid://fwutsllg3vhy" path="res://scripts/stats/StatsRuntimeBehavior_BoolAccumulation.cs" id="3"]
+[ext_resource type="Texture2D" uid="uid://dwryu13iyd052" path="res://assets/sprites/achievements/Hair of the dog.png" id="4"]
+[ext_resource type="Script" uid="uid://bxppfw1u4l03k" path="res://scripts/stats/StatsConfig.cs" id="5"]
+
+[sub_resource type="Resource" id="Resource_ngnwm"]
+script = ExtResource("1")
+SteamAchievementId = "EAT_GRAPE_JUICE"
+Ps5TrophyId = 9
+GdkAchievementId = "9"
+metadata/_custom_type_script = "uid://b16v3wmoqwjgw"
+
+[sub_resource type="Resource" id="Resource_uhosr"]
+script = ExtResource("3")
+EventTag = ExtResource("2")
+MinValue = 5
+metadata/_custom_type_script = "uid://fwutsllg3vhy"
+
+[resource]
+script = ExtResource("5")
+PersistentId = "ID_STATS_EAT_GRAPE_JUICE"
+Name = "Hair of the dog"
+Description = "Drink 5 Grape Juices in a single run"
+Icon = ExtResource("4")
+BehaviorType = SubResource("Resource_uhosr")
+ShowProgressbarIfAvailable = false
+Achievement = SubResource("Resource_ngnwm")
+metadata/_custom_type_script = "uid://bxppfw1u4l03k"

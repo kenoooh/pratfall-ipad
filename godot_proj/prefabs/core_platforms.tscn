@@ -1,0 +1,418 @@
+[gd_scene format=3 uid="uid://twhikwqyk745"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://cepsup7w64kno" path="res://scripts/gameplay/components/PickaxeHittableComponent.cs" id="2"]
+[ext_resource type="AudioStream" uid="uid://dw0h1nt4iib2w" path="res://assets/audio/pickaxe/weapon-axe-hit-01-153372_short.wav" id="3"]
+[ext_resource type="Script" uid="uid://bexs814rufq8f" path="res://scripts/audio/AudioClip.cs" id="4"]
+[ext_resource type="PackedScene" uid="uid://bu3ag25puyhg5" path="res://assets/models/cat_tree_base.glb" id="5"]
+[ext_resource type="Texture2D" uid="uid://dsn567abn56n2" path="res://assets/models/dogpark/dogpark_ground_colormap_02.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://du3w4pxnrfoch" path="res://assets/textures/snow_a.png" id="7"]
+[ext_resource type="PackedScene" uid="uid://wbd3hhv13fe5" path="res://assets/models/cat_tree_house.glb" id="8"]
+[ext_resource type="PackedScene" uid="uid://h6k8glgnu0to" path="res://assets/models/cat_tree_platform_01.glb" id="9"]
+[ext_resource type="PackedScene" uid="uid://1b14iptcwp5k" path="res://assets/models/cat_tree_platform_02.glb" id="10"]
+[ext_resource type="PackedScene" uid="uid://c2rcfjdv8p0l2" path="res://assets/models/cat_tree_platform_03.glb" id="11"]
+[ext_resource type="PackedScene" uid="uid://ckwmwqyancadp" path="res://assets/models/cat_tree_platform_04.glb" id="12"]
+[ext_resource type="PackedScene" uid="uid://c0ha082jfn5k6" path="res://assets/models/cat_tree_platform_05.glb" id="13"]
+[ext_resource type="PackedScene" uid="uid://0lojrp2fg5cn" path="res://assets/models/cat_tree_pole.glb" id="14"]
+[ext_resource type="Texture2D" uid="uid://be42a016fjnuq" path="res://assets/textures/Rock01_a_diff.png" id="15"]
+[ext_resource type="PackedScene" uid="uid://c8vtgt3e6yjp8" path="res://assets/models/cat_tree_base_small.glb" id="16"]
+[ext_resource type="PackedScene" uid="uid://cfmy5ersmgvt7" path="res://assets/models/fairy_lights.glb" id="17"]
+[ext_resource type="Script" uid="uid://bf8ootcxdvo74" path="res://scripts/gameplay/interaction/interactables/ExtractableComponent.cs" id="18"]
+[ext_resource type="Resource" uid="uid://ctmlos808q3pf" path="res://materials/14_material_carpet.tres" id="19"]
+
+[sub_resource type="Resource" id="Resource_bsycc"]
+script = ExtResource("4")
+AudioStreams = [ExtResource("3")]
+UnitSize = 3.0
+MaxDB = 0.0
+metadata/_custom_type_script = "uid://bexs814rufq8f"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0kkgh"]
+resource_name = "rough_material"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.74138474, 0.7413847, 0.74138457, 1)
+albedo_texture = ExtResource("6")
+metallic_specular = 0.0
+detail_enabled = true
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("7")
+uv2_scale = Vector3(0.43, 0.43, 0.43)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 1.2311454
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mx01p"]
+resource_name = "rough_material"
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.77062577, 0.7236759, 0.7779273, 1)
+albedo_texture = ExtResource("6")
+metallic_specular = 0.0
+detail_enabled = true
+detail_blend_mode = 1
+detail_uv_layer = 1
+detail_albedo = ExtResource("15")
+uv2_scale = Vector3(0.1, 0.755, 0.1)
+uv2_offset = Vector3(0, 0, 0.11)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 1.2311454
+uv2_world_triplanar = true
+
+[node name="CorePlatforms" type="StaticBody3D" unique_id=138072701]
+script = ExtResource("1")
+
+[node name="PickaxeHittableComponent" type="Node" parent="." unique_id=52977344]
+script = ExtResource("2")
+HitSound = SubResource("Resource_bsycc")
+CanBreak = false
+metadata/_custom_type_script = "uid://cepsup7w64kno"
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1160734192]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -2.8523126, 8.21596, -7.8402357)
+light_color = Color(0.83, 0.728325, 0.4233, 1)
+light_energy = 3.421
+omni_range = 9.768876
+omni_attenuation = 0.2
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="." unique_id=1667395769]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.37505198, 9.086459, 0.5794739)
+light_color = Color(0.5339074, 0.7053647, 0.72666895, 1)
+light_energy = 3.123
+light_size = 0.558
+omni_range = 6.1394453
+omni_attenuation = 0.2
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="." unique_id=794562538]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.37505198, 3.3943777, 0.57947415)
+light_color = Color(0.83209574, 0.5971687, 0.6238526, 1)
+light_energy = 3.045
+omni_range = 5.7696986
+omni_attenuation = 0.2
+
+[node name="OmniLight3D7" type="OmniLight3D" parent="." unique_id=1846358516]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.37505198, 14.4162855, 0.5794737)
+light_color = Color(0.8640957, 0.6147414, 0.19999036, 1)
+light_energy = 0.948
+omni_range = 7.0671997
+omni_attenuation = 0.2
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="." unique_id=1593125221]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 9.443344, 6.939066, -5.6726637)
+light_color = Color(0.89, 0.5607, 0.6485132, 1)
+light_energy = 4.521
+omni_range = 11.044
+omni_attenuation = 0.2
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="." unique_id=1867371901]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.3939567, 7.2179527, 10.526835)
+light_color = Color(0.34801844, 0.7872161, 0.9567725, 1)
+light_energy = 3.822
+omni_range = 10.076697
+omni_attenuation = 0.2
+
+[node name="cat_tree_base" parent="." unique_id=356387622 instance=ExtResource("5")]
+
+[node name="cat_tree_base" parent="cat_tree_base" index="0" unique_id=467729829]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_house" parent="." unique_id=47718599 instance=ExtResource("8")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 2.4751184, 6.8065777, -2.3432703)
+
+[node name="cat_tree_house" parent="cat_tree_house" index="0" unique_id=1266666922]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_01" parent="." unique_id=970964331 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.689783, 8.675059, -3.6451073)
+
+[node name="cat_tree_platform_01" parent="cat_tree_platform_01" index="0" unique_id=822370414]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_08" parent="." unique_id=1023862732 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.710332, 2.7809937, -3.6451073)
+
+[node name="cat_tree_platform_01" parent="cat_tree_platform_08" index="0" unique_id=822370414]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_02" parent="." unique_id=538044606 instance=ExtResource("10")]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, 2.9933195, 13.517322, 2.959435)
+
+[node name="cat_tree_platform_02" parent="cat_tree_platform_02" index="0" unique_id=1910160161]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_03" parent="." unique_id=1103343571 instance=ExtResource("11")]
+transform = Transform3D(0.93512905, 0, 0.35430735, 0, 1, 0, -0.35430735, 0, 0.93512905, 3.049488, 8.414877, 2.9232697)
+
+[node name="cat_tree_platform_03" parent="cat_tree_platform_03" index="0" unique_id=202543186]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_07" parent="." unique_id=80753652 instance=ExtResource("11")]
+transform = Transform3D(-0.70734125, 0, -0.7068722, 0, 1, 0, 0.7068722, 0, -0.70734125, -3.0508862, 13.486191, -3.0420146)
+
+[node name="cat_tree_platform_03" parent="cat_tree_platform_07" index="0" unique_id=202543186]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_04" parent="." unique_id=298435431 instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15.822181, -2.9763474)
+metadata/_edit_group_ = true
+
+[node name="cat_tree_platform_04" parent="cat_tree_platform_04" index="0" unique_id=31565719]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_05" parent="." unique_id=261373851 instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.033491, 0)
+metadata/_edit_group_ = true
+
+[node name="cat_tree_platform_05" parent="cat_tree_platform_05" index="0" unique_id=820358236]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_06" parent="." unique_id=167009982 instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.369776, 0)
+metadata/_edit_group_ = true
+
+[node name="cat_tree_platform_05" parent="cat_tree_platform_06" index="0" unique_id=820358236]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_pole" parent="." unique_id=1181297100 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1.1141685, 0, 0, 0, 1, -3.0057635, 0.27802277, -2.972045)
+
+[node name="cat_tree_pole" parent="cat_tree_pole" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole2" parent="." unique_id=1039264159 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1.1141685, 0, 0, 0, 1, 2.948845, 0.27802277, -2.972045)
+
+[node name="cat_tree_pole" parent="cat_tree_pole2" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole3" parent="." unique_id=1185227800 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1.1141685, 0, 0, 0, 1, 2.948845, 0.27802277, 2.9748154)
+
+[node name="cat_tree_pole" parent="cat_tree_pole3" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole4" parent="." unique_id=656704086 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1.038313, 0, 0, 0, 1, -3.0057635, 6.0433493, -2.972045)
+
+[node name="cat_tree_pole" parent="cat_tree_pole4" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole5" parent="." unique_id=328326981 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 0.13574104, 0, 0, 0, 1, 2.948845, 6.0724025, -2.972045)
+
+[node name="cat_tree_pole" parent="cat_tree_pole5" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole10" parent="." unique_id=453471960 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 0.22492269, 0, 0, 0, 1, 2.948845, 10.228727, -2.972045)
+
+[node name="cat_tree_pole" parent="cat_tree_pole10" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole6" parent="." unique_id=254072690 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1.038313, 0, 0, 0, 1, 2.948845, 6.0433493, 2.9748154)
+
+[node name="cat_tree_pole" parent="cat_tree_pole6" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole7" parent="." unique_id=2086049689 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 0.8628558, 0, 0, 0, 1, -3.0057635, 11.321749, -2.972045)
+
+[node name="cat_tree_pole" parent="cat_tree_pole7" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole8" parent="." unique_id=662133291 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 0.8628558, 0, 0, 0, 1, 2.948845, 11.321749, -2.972045)
+
+[node name="cat_tree_pole" parent="cat_tree_pole8" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole9" parent="." unique_id=2063977331 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 0.4001938, 0, 0, 0, 1, 2.948845, 11.321749, 2.9748154)
+
+[node name="cat_tree_pole" parent="cat_tree_pole9" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_small" type="Node3D" parent="." unique_id=1003417831]
+transform = Transform3D(-0.5032311, 0, -0.8641518, 0, 1, 0, 0.8641518, 0, -0.5032311, 1.340127, 0, 14.82481)
+metadata/_edit_group_ = true
+
+[node name="cat_tree_house2" parent="cat_tree_small" unique_id=1696132206 instance=ExtResource("8")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 0.16170311, 5.373377, -0.043625355)
+
+[node name="cat_tree_house" parent="cat_tree_small/cat_tree_house2" index="0" unique_id=1266666922]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_10" parent="cat_tree_small" unique_id=2080851927 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8122902, 2.9215093, 0.03829336)
+
+[node name="cat_tree_platform_01" parent="cat_tree_small/cat_tree_platform_10" index="0" unique_id=822370414]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_09" parent="cat_tree_small" unique_id=12477289 instance=ExtResource("10")]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, 0.1444416, 10.592446, -0.091720104)
+
+[node name="cat_tree_platform_02" parent="cat_tree_small/cat_tree_platform_09" index="0" unique_id=1910160161]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_pole4" parent="cat_tree_small" unique_id=1917561961 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12929916, 0.27802277, -0.04255724)
+
+[node name="cat_tree_pole" parent="cat_tree_small/cat_tree_pole4" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_pole5" parent="cat_tree_small" unique_id=1430322402 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 0.3353848, 0, 0, 0, 1, 0.12929916, 8.708649, -0.04255724)
+
+[node name="cat_tree_pole" parent="cat_tree_small/cat_tree_pole5" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_base_small2" parent="cat_tree_small" unique_id=1698533392 instance=ExtResource("16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11336517, 0, 0.049784184)
+
+[node name="cat_tree_base_small" parent="cat_tree_small/cat_tree_base_small2" index="0" unique_id=800882223]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_small2" type="Node3D" parent="." unique_id=45452738]
+transform = Transform3D(0.14656642, 0, 0.9892008, 0, 1, 0, -0.9892008, 0, 0.14656642, -3.5453386, 0, -13.309727)
+metadata/_edit_group_ = true
+
+[node name="cat_tree_house2" parent="cat_tree_small2" unique_id=571527558 instance=ExtResource("8")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 0.16170311, 5.373377, -0.043625355)
+
+[node name="cat_tree_house" parent="cat_tree_small2/cat_tree_house2" index="0" unique_id=1266666922]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_10" parent="cat_tree_small2" unique_id=602666907 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8122902, 2.9215093, 0.03829336)
+
+[node name="cat_tree_platform_01" parent="cat_tree_small2/cat_tree_platform_10" index="0" unique_id=822370414]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_pole4" parent="cat_tree_small2" unique_id=853752870 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12929916, 0.27802277, -0.04255724)
+
+[node name="cat_tree_pole" parent="cat_tree_small2/cat_tree_pole4" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_base_small2" parent="cat_tree_small2" unique_id=438401658 instance=ExtResource("16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11336517, 0, 0.049784184)
+
+[node name="cat_tree_base_small" parent="cat_tree_small2/cat_tree_base_small2" index="0" unique_id=800882223]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_small3" type="Node3D" parent="." unique_id=350690556]
+transform = Transform3D(0.7839318, 0, -0.62084687, 0, 1, 0, 0.62084687, 0, 0.7839318, 16.555355, 0, -8.522673)
+metadata/_edit_group_ = true
+
+[node name="cat_tree_house2" parent="cat_tree_small3" unique_id=356190089 instance=ExtResource("8")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 0.16170263, 7.624956, -0.043624878)
+
+[node name="cat_tree_house" parent="cat_tree_small3/cat_tree_house2" index="0" unique_id=1266666922]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_10" parent="cat_tree_small3" unique_id=501162492 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8122902, 2.9215093, 0.03829336)
+
+[node name="cat_tree_platform_01" parent="cat_tree_small3/cat_tree_platform_10" index="0" unique_id=822370414]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_platform_11" parent="cat_tree_small3" unique_id=1941628514 instance=ExtResource("9")]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, 1, -0.05166149, 5.5048404, 0.930521)
+
+[node name="cat_tree_platform_01" parent="cat_tree_small3/cat_tree_platform_11" index="0" unique_id=822370414]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="cat_tree_pole4" parent="cat_tree_small3" unique_id=1621214240 instance=ExtResource("14")]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1.4339595, 0, 2.9802322e-08, 0, 1, 0.12929821, 0.27802277, -0.042552948)
+
+[node name="cat_tree_pole" parent="cat_tree_small3/cat_tree_pole4" index="0" unique_id=1014068774]
+surface_material_override/0 = SubResource("StandardMaterial3D_mx01p")
+
+[node name="cat_tree_base_small2" parent="cat_tree_small3" unique_id=773240454 instance=ExtResource("16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11336517, 0, 0.049784184)
+
+[node name="cat_tree_base_small" parent="cat_tree_small3/cat_tree_base_small2" index="0" unique_id=800882223]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kkgh")
+
+[node name="fairy_lights" parent="." unique_id=406298848 instance=ExtResource("17")]
+transform = Transform3D(0.76992357, 0.16199927, -0.6493692, -0.22503038, 1.045081, -0.022740915, 0.6510002, 0.16965882, 0.7601338, -2.3225937, 15.719341, -2.4280262)
+
+[node name="fairy_lights6" parent="." unique_id=1250861524 instance=ExtResource("17")]
+transform = Transform3D(0.009002852, -0.0070407414, -0.99994767, 0.6563923, 0.9232193, 5.7851132e-08, 0.880219, -0.6883863, 0.010227321, -3.2365954, 5.170348, -12.093926)
+
+[node name="fairy_lights8" parent="." unique_id=357514600 instance=ExtResource("17")]
+transform = Transform3D(0.5919181, -0.33003953, -0.84408474, 0.6155043, 1.1038927, 4.284084e-08, 0.9317791, -0.51953816, 0.5362098, -1.8390489, 5.429163, -12.729987)
+
+[node name="fairy_lights7" parent="." unique_id=1000780480 instance=ExtResource("17")]
+transform = Transform3D(-0.41859415, 0.30725792, -0.8589145, 0.8606961, 0.81366944, -0.04916601, 0.77248746, -0.7400844, -0.41064674, -3.5321589, 5.170348, -12.090903)
+
+[node name="fairy_lights10" parent="." unique_id=1593815270 instance=ExtResource("17")]
+transform = Transform3D(0.27288043, -0.09350605, 0.9601573, 0.3105669, 1.0254892, 0.002670387, -0.9405637, 0.3114803, 0.2794468, 1.7094438, 10.405684, 12.991972)
+
+[node name="fairy_lights12" parent="." unique_id=1340106751 instance=ExtResource("17")]
+transform = Transform3D(0.37263763, -0.26212642, 0.90308034, 0.57075256, 0.92785716, 5.7741975e-08, -0.78357285, 0.55119216, 0.42947096, 2.7574544, 2.8721893, 12.439253)
+
+[node name="fairy_lights13" parent="." unique_id=1857192952 instance=ExtResource("17")]
+transform = Transform3D(0.22216421, 0.19644149, 0.85061055, -0.29236555, 0.6612779, -0.049165957, -0.47558364, -0.31475532, 0.42757896, 2.0510786, 10.733376, 12.924353)
+
+[node name="fairy_lights9" parent="." unique_id=1349798852 instance=ExtResource("17")]
+transform = Transform3D(-1.0656059, 0.57420164, -0.3248418, 0.60712695, 1.126709, 5.8673322e-08, 0.3660023, -0.1972203, -0.94576836, 13.869281, 5.5282097, -7.455236)
+
+[node name="fairy_lights11" parent="." unique_id=175978489 instance=ExtResource("17")]
+transform = Transform3D(-0.89970237, -0.36368877, -0.32484153, -0.3096629, 1.1813275, 6.053597e-08, 0.3090196, 0.12491567, -0.9457676, 14.024797, 5.5282097, -7.0024543)
+
+[node name="fairy_lights2" parent="." unique_id=1969945141 instance=ExtResource("17")]
+transform = Transform3D(0.6691878, -0.20388232, -0.7145767, 0.275262, 0.961228, -0.016478937, 0.6902309, -0.1856683, 0.6993631, -3.054906, 8.4219, -3.0949166)
+
+[node name="fairy_lights4" parent="." unique_id=106864318 instance=ExtResource("17")]
+transform = Transform3D(0.6967049, 0.044102516, -0.716001, -0.07985875, 0.9966727, -0.016315885, 0.71289897, 0.06854625, 0.6979088, -3.2907948, 5.107731, -3.3310847)
+
+[node name="fairy_lights3" parent="." unique_id=16621683 instance=ExtResource("17")]
+transform = Transform3D(0.017259363, 0.0008917805, -0.99966896, 0.2133438, 0.85846496, 0.009107405, 0.63627934, -0.28786656, 0.024062783, 2.9553602, 2.6168854, -2.4566166)
+
+[node name="fairy_lights5" parent="." unique_id=743586144 instance=ExtResource("17")]
+transform = Transform3D(0.43431622, -0.21284822, -0.72538173, 0.23529512, 0.84796613, 0.009107407, 0.45461023, -0.23553991, 0.6882865, 0.96586084, 5.918433, 4.176712)
+
+[node name="ExtractableComponent" type="Node" parent="." unique_id=1716933607]
+script = ExtResource("18")
+MaterialOverride = ExtResource("19")
+metadata/_custom_type_script = "uid://bf8ootcxdvo74"
+
+[editable path="cat_tree_base"]
+[editable path="cat_tree_house"]
+[editable path="cat_tree_platform_01"]
+[editable path="cat_tree_platform_08"]
+[editable path="cat_tree_platform_02"]
+[editable path="cat_tree_platform_03"]
+[editable path="cat_tree_platform_07"]
+[editable path="cat_tree_platform_04"]
+[editable path="cat_tree_platform_05"]
+[editable path="cat_tree_platform_06"]
+[editable path="cat_tree_pole"]
+[editable path="cat_tree_pole2"]
+[editable path="cat_tree_pole3"]
+[editable path="cat_tree_pole4"]
+[editable path="cat_tree_pole5"]
+[editable path="cat_tree_pole10"]
+[editable path="cat_tree_pole6"]
+[editable path="cat_tree_pole7"]
+[editable path="cat_tree_pole8"]
+[editable path="cat_tree_pole9"]
+[editable path="cat_tree_small/cat_tree_house2"]
+[editable path="cat_tree_small/cat_tree_platform_10"]
+[editable path="cat_tree_small/cat_tree_platform_09"]
+[editable path="cat_tree_small/cat_tree_pole4"]
+[editable path="cat_tree_small/cat_tree_pole5"]
+[editable path="cat_tree_small/cat_tree_base_small2"]
+[editable path="cat_tree_small2/cat_tree_house2"]
+[editable path="cat_tree_small2/cat_tree_platform_10"]
+[editable path="cat_tree_small2/cat_tree_pole4"]
+[editable path="cat_tree_small2/cat_tree_base_small2"]
+[editable path="cat_tree_small3/cat_tree_house2"]
+[editable path="cat_tree_small3/cat_tree_platform_10"]
+[editable path="cat_tree_small3/cat_tree_platform_11"]
+[editable path="cat_tree_small3/cat_tree_pole4"]
+[editable path="cat_tree_small3/cat_tree_base_small2"]

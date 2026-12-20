@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://o5bkch1lbllw"]
+
+[ext_resource type="PackedScene" uid="uid://dlrtwg3hxt1qf" path="res://prefabs/interactable_material_chunk.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bsv5ffsmlya2e" path="res://assets/icons/interactable_material_chunk_tasty.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://fkp5pn4qmnt6" path="res://assets/textures/cheese_a.png" id="4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qlpae"]
+resource_name = "rough_material"
+specular_mode = 1
+albedo_color = Color(0.90588236, 0.79607844, 0.15686275, 1)
+albedo_texture = ExtResource("3")
+backlight_enabled = true
+backlight = Color(1, 0.57254905, 0.105882354, 1)
+detail_enabled = true
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("4")
+uv2_scale = Vector3(2.245, 2.245, 2.245)
+uv2_offset = Vector3(0, 15, 40.28)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 150.0
+
+[node name="CheeseClod" unique_id=1255002759 instance=ExtResource("1")]
+
+[node name="IconComponent" parent="." index="4" unique_id=1314021892]
+Icon = ExtResource("2")
+
+[node name="clod" parent="clod" parent_id_path=PackedInt32Array(2014402211) index="0" unique_id=743605527]
+surface_material_override/0 = SubResource("StandardMaterial3D_qlpae")
+
+[editable path="clod"]

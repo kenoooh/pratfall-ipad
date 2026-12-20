@@ -1,0 +1,82 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://b72b72cmrb6h0"
+path="res://.godot/imported/sports_court_01.glb-b2c95a3035e370c4fc1eb6dd32c5f394.scn"
+
+[deps]
+
+source_file="res://assets/models/court/sports_court_01.glb"
+dest_files=["res://.godot/imported/sports_court_01.glb-b2c95a3035e370c4fc1eb6dd32c5f394.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="sports_court_01"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"billboard_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/court/billboard_material.tres",
+"use_external/path": "uid://dsy13jcdxrqeq"
+},
+"cour_marks_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/court/cour_marks_material.tres",
+"use_external/path": "uid://cpr81xpm724a4"
+},
+"court_ground_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/court/court_ground_material.tres",
+"use_external/path": "uid://cnh31s00ntop6"
+},
+"fence_grid_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/court/fence_grid_material.tres",
+"use_external/path": "uid://c4sfxwqjknnyr"
+},
+"fence_structure_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/court/fence_structure_material.tres",
+"use_external/path": "uid://bammdv2wqt83k"
+},
+"house_wall_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/models/court/house_wall_material.tres",
+"use_external/path": "uid://d1v78hltcg1ck"
+}
+},
+"meshes": {
+"sports_court_01_houses": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

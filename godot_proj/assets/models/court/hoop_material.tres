@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dge4qhh3antt4"]
+
+[ext_resource type="Texture2D" uid="uid://cdgi35txgqtnl" path="res://assets/models/court/hoop.png" id="1"]
+
+[resource]
+resource_name = "hoop_material"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.92

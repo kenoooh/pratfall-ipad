@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ce3u5ia8d5fqx"]
+
+[ext_resource type="Texture2D" uid="uid://ckmx5vqoibhou" path="res://assets/models/environment/level_rocks.png" id="1"]
+
+[resource]
+resource_name = "Material.002"
+albedo_texture = ExtResource("1")
+texture_filter = 2

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="GameModeCustomConfig" format=3 uid="uid://b14jx8o40ljm3"]
+
+[ext_resource type="Resource" uid="uid://c2goj5ouiqyol" path="res://noise/gen_biome_demo.tres" id="1"]
+[ext_resource type="Resource" uid="uid://dheog6qcf137u" path="res://noise/gen_biome_default.tres" id="2"]
+[ext_resource type="Resource" uid="uid://00wesxe2xidf" path="res://data/localization/localized_strings/Custom.tres" id="3"]
+[ext_resource type="Script" uid="uid://qpws37fd434u" path="res://scripts/gameplay/mode/GameModeCustomConfig.cs" id="4"]
+
+[resource]
+script = ExtResource("4")
+BiomeGenerationConfig = ExtResource("2")
+BiomeDemoGenerationConfig = ExtResource("1")
+Name = ExtResource("3")
+ModeType = 2

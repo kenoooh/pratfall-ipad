@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://citvsworsvtxr"]
+
+[ext_resource type="Script" uid="uid://crqcnum7jwjur" path="res://addons/tdd_shared_code/ecs/StaticBody3DEntity.cs" id="1"]
+[ext_resource type="Script" uid="uid://dpbe8xo0phl70" path="res://addons/tdd_networking/components/NetworkComponent.cs" id="2"]
+[ext_resource type="Script" uid="uid://cb17xi2bd011l" path="res://scripts/gameplay/components/LineComponent.cs" id="3"]
+[ext_resource type="Texture2D" uid="uid://cqq834du0c1fy" path="res://assets/sprites/circle_filled.svg" id="4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dflsa"]
+shading_mode = 0
+specular_mode = 2
+albedo_color = Color(0.76555294, 1.9757694, 2.454227, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_e4to5"]
+material = SubResource("StandardMaterial3D_dflsa")
+size = Vector3(0.04, 0.04, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_el47d"]
+size = Vector3(0.1, 0.1, 1)
+
+[sub_resource type="Curve" id="Curve_j1w4v"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_kkapo"]
+curve = SubResource("Curve_j1w4v")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_j1w4v"]
+emission_shape = 3
+emission_box_extents = Vector3(0.01, 0.01, 0.5)
+angle_min = -720.0
+angle_max = 720.0
+initial_velocity_min = -0.5
+initial_velocity_max = 0.5
+gravity = Vector3(0, 0, 0)
+damping_min = 0.5
+damping_max = 0.5
+scale_min = 0.01
+scale_max = 0.04
+scale_curve = SubResource("CurveTexture_kkapo")
+hue_variation_min = -0.35000002
+hue_variation_max = 0.09999997
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kkapo"]
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(1.3839406, 2.454227, 2.454227, 1)
+albedo_texture = ExtResource("4")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_dcsu3"]
+material = SubResource("StandardMaterial3D_kkapo")
+
+[node name="LaserLine" type="StaticBody3D" unique_id=265534256]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=366180148]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("BoxMesh_e4to5")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=128534165]
+shape = SubResource("BoxShape3D_el47d")
+
+[node name="NetworkComponent" type="Node" parent="." unique_id=1082583009]
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://dpbe8xo0phl70"
+
+[node name="LineComponent" type="Node3D" parent="." unique_id=1760588716 node_paths=PackedStringArray("Mesh", "CollisionShape", "Particles")]
+script = ExtResource("3")
+Mesh = NodePath("../MeshInstance3D")
+CollisionShape = NodePath("../CollisionShape3D2")
+Particles = NodePath("../GPUParticles3D")
+metadata/_custom_type_script = "uid://cb17xi2bd011l"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=185579600]
+light_color = Color(0.5529412, 1, 1, 1)
+omni_range = 12.773335
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=887666044]
+emitting = false
+amount = 64
+lifetime = 1.5
+one_shot = true
+explosiveness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_j1w4v")
+draw_pass_1 = SubResource("QuadMesh_dcsu3")

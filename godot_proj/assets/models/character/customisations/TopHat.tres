@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dxock8yb8kq01"]
+
+[ext_resource type="Texture2D" uid="uid://rio0p3bflnto" path="res://assets/models/character/customisations/hat04_Tophat_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dxrxfsumgx8pk" path="res://assets/models/character/customisations/hat04_Tophat_metall-Tophat_rough.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ci1egy5xaeyo0" path="res://assets/models/character/customisations/hat04_Tophat_norm.png" id="3"]
+
+[resource]
+resource_name = "TopHat"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+metallic = 1.0
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3")

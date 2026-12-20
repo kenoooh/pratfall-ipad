@@ -1,0 +1,26 @@
+[gd_resource type="QuadMesh" format=3 uid="uid://dvmymsv854r18"]
+
+[ext_resource type="Texture2D" uid="uid://c8shk2upti0vg" path="res://assets/textures/star_atlas.png" id="1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5wosu"]
+blend_mode = 1
+shading_mode = 0
+specular_mode = 2
+disable_ambient_light = true
+disable_fog = true
+disable_specular_occlusion = true
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(0.04000002, 0.536, 1, 1)
+albedo_texture = ExtResource("1")
+disable_receive_shadows = true
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+distance_fade_min_distance = 2.0
+distance_fade_max_distance = 5.0
+
+[resource]
+material = SubResource("StandardMaterial3D_5wosu")

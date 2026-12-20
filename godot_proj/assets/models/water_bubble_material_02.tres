@@ -1,0 +1,24 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cj0r1i0okk6gn"]
+
+[ext_resource type="Texture2D" uid="uid://qho54vtqf42m" path="res://assets/textures/water_01_n.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://gdxdpmux6768" path="res://assets/textures/water_01_r.png" id="2"]
+
+[resource]
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0.19680001, 0.37143996, 0.48, 0)
+roughness = 0.22
+roughness_texture = ExtResource("2")
+normal_enabled = true
+normal_scale = 1.71
+normal_texture = ExtResource("1")
+rim_enabled = true
+rim = 0.61
+rim_tint = 0.0
+backlight = Color(0.47989237, 0.6157726, 0.7167778, 1)
+refraction_enabled = true
+refraction_scale = 0.08
+refraction_texture = ExtResource("1")
+uv1_scale = Vector3(0.983, 0.983, 0.983)
+uv1_triplanar = true
+grow_amount = 0.102

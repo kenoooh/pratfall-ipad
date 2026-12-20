@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dsy13jcdxrqeq"]
+
+[ext_resource type="Texture2D" uid="uid://dui4ono41fa41" path="res://assets/models/court/silly_billboard.png" id="1"]
+
+[resource]
+resource_name = "billboard_material"
+cull_mode = 2
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.5

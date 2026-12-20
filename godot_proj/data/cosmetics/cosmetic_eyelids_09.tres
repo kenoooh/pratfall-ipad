@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://c4d58htirlvka"]
+
+[ext_resource type="Resource" uid="uid://d2hbjeq4hq6r1" path="res://data/stats/stats_eat_freeze_pop.tres" id="1"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+PersistentId = "COSMETIC_EYELIDS_09"
+SlotType = 6
+Requirement = ExtResource("1")
+MeshScene = null
+Texture = null
+Icon = null
+Mask = null
+Emission = null
+Normal = null
+Name = "Eyelids {0}"
+SpecialCosmeticIcon = null
+ButtonIcon = null
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

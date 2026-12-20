@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="PotGenerationConfig" format=3 uid="uid://b1rsoj7ir2g2d"]
+
+[ext_resource type="Script" uid="uid://d250a22inwbsk" path="res://addons/tdd_shared_code/localization/PotGenerationConfig.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://d250a22inwbsk"

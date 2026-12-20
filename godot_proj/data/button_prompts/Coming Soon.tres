@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ButtonPromptOptions" format=3 uid="uid://c38bmnauc8r8a"]
+
+[ext_resource type="Resource" uid="uid://co8kwb6d741rn" path="res://data/localization/localized_strings/Coming Soon.tres" id="1"]
+[ext_resource type="Script" uid="uid://c4yu275whs2kp" path="res://scripts/ui/hud/ButtonPromptOptions.cs" id="2"]
+
+[resource]
+script = ExtResource("2")
+LocalizedDescription = ExtResource("1")
+ShowEvenWithoutButton = true
+metadata/_custom_type_script = "uid://c4yu275whs2kp"

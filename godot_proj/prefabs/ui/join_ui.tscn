@@ -1,0 +1,241 @@
+[gd_scene format=3 uid="uid://buupl6644avhq"]
+
+[ext_resource type="Script" uid="uid://d12dy5cuvp0ne" path="res://scripts/ui/main_menu/JoinUIViewController.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://bdw4e3jvlh4me" path="res://assets/sprites/ui_border_right.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cdcc6bky8rrmd" path="res://assets/sprites/ui_border_panel.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://ctgy1mnjjsdnm" path="res://assets/sprites/ui_border_left.png" id="4"]
+
+[node name="JoinUI" type="Node" unique_id=424873260 node_paths=PackedStringArray("RoomNameLineEdit", "FriendsListControls", "JoinButton", "RootLayer", "RootControl", "DefaultFocusControl")]
+script = ExtResource("1")
+RoomNameLineEdit = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/Container/RoomNameTextEdit")
+FriendsListControls = [NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2"), NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/Label2")]
+JoinButton = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/Container/OkButton")
+RootLayer = NodePath("RootCanvasLayer")
+RootControl = NodePath("RootCanvasLayer/Root")
+DefaultFocusControl = NodePath("RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2/MarginContainer/Container/OkButton")
+metadata/_custom_type_script = "uid://d12dy5cuvp0ne"
+
+[node name="RootCanvasLayer" type="CanvasLayer" parent="." unique_id=1132596338]
+layer = 10
+
+[node name="Root" type="MarginContainer" parent="RootCanvasLayer" unique_id=2062579619]
+texture_filter = 4
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="RootCanvasLayer/Root" unique_id=699785201]
+layout_mode = 2
+color = Color(0.043137256, 0.09411765, 0.10980392, 0.5019608)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root" unique_id=1973902125]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=283194283]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[node name="TextureRect3" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=375737507]
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 3
+flip_h = true
+flip_v = true
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1384260889]
+layout_mode = 2
+theme_override_constants/margin_top = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer" unique_id=696806346]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer" unique_id=2011512893]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=958364801]
+layout_mode = 2
+texture = ExtResource("3")
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1869652756]
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer" unique_id=236317236]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Label" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=635931318]
+layout_mode = 2
+theme_type_variation = &"headline_large"
+text = "Join A Game"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=1091777179]
+layout_mode = 2
+theme_type_variation = &"label_list_value"
+text = "How do you want to join?"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=1797140546]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MarginContainer2" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1791091879]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2" unique_id=356633464]
+layout_mode = 2
+theme_type_variation = &"panel_midbox"
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2" unique_id=551577844]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="Container" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2/MarginContainer" unique_id=1577642161]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="MessageLabel" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2/MarginContainer/Container" unique_id=1458497787]
+visible = false
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"label_list_value"
+text = "Alternative"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="MessageLabel2" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2/MarginContainer/Container" unique_id=1631413328]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"label_list"
+text = "Join a Steam friend"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="OkButton" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2/MarginContainer/Container" unique_id=1369004021]
+custom_minimum_size = Vector2(400, 128)
+layout_mode = 2
+text = "Open Friends List"
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1950219218]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer" unique_id=900759730]
+layout_mode = 2
+theme_type_variation = &"panel_midbox"
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer" unique_id=189265095]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="Container" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer" unique_id=626663471]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/Container" unique_id=1908436059]
+visible = false
+layout_mode = 2
+theme_type_variation = &"label_headline"
+text = "Steam"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="MessageLabel" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/Container" unique_id=1633650838]
+visible = false
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"label_list_value"
+text = "Default"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="MessageLabel2" type="Label" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/Container" unique_id=1806172319]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"label_list"
+text = "Join anyone with a lobby code"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="RoomNameTextEdit" type="LineEdit" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/Container" unique_id=1861930648]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Enter Lobby Code"
+emoji_menu_enabled = false
+drag_and_drop_selection_enabled = false
+select_all_on_focus = true
+
+[node name="OkButton" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/Container" unique_id=1566419835]
+custom_minimum_size = Vector2(400, 128)
+layout_mode = 2
+text = "Join"
+
+[node name="MarginContainer3" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer" unique_id=157306743]
+layout_mode = 2
+theme_override_constants/margin_bottom = 50
+
+[node name="Panel" type="Panel" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer3" unique_id=1174224568]
+layout_mode = 2
+theme_type_variation = &"panel_midbox"
+
+[node name="MarginContainer" type="MarginContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer3" unique_id=1599658168]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="Container" type="VBoxContainer" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer3/MarginContainer" unique_id=1473067820]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="BackButton" type="Button" parent="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer3/MarginContainer/Container" unique_id=1553780759]
+custom_minimum_size = Vector2(400, 128)
+layout_mode = 2
+text = "Back"
+
+[node name="TextureRect4" type="TextureRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=1247140400]
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 3
+flip_h = true
+
+[node name="ColorRect3" type="ColorRect" parent="RootCanvasLayer/Root/HBoxContainer" unique_id=2104386933]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.050980393, 0.12156863, 0.13725491, 1)
+
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2/MarginContainer/Container/OkButton" to="." method="OnOpenFriendsListButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/Container/OkButton" to="." method="OnJoinButtonClicked"]
+[connection signal="pressed" from="RootCanvasLayer/Root/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/MarginContainer3/MarginContainer/Container/BackButton" to="." method="OnBackButtonClicked"]

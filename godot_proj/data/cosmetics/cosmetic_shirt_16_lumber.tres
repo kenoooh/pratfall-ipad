@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CosmeticConfig" format=3 uid="uid://dmiyw1phdrlvl"]
+
+[ext_resource type="Texture2D" uid="uid://5acycmwtsbjs" path="res://assets/sprites/achievements/hungry_ingame.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bij4fsvs0d034" path="res://assets/icons/screenshot_shirt_lumber.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dxbab8bhchl0w" path="res://assets/models/character/customisations/shirt_print27_mask.png" id="3"]
+[ext_resource type="Resource" uid="uid://bgxchjvymvq2h" path="res://data/stats/stats_progression_1.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://6ak7tt6c1l5t" path="res://assets/models/character/customisations/shirt_print_pixel.png" id="5"]
+[ext_resource type="Script" uid="uid://d8c0p0ddqvkd" path="res://scripts/gameplay/components/cosmetics/CosmeticConfig.cs" id="6"]
+
+[resource]
+script = ExtResource("6")
+PersistentId = "COSMETIC_SHIRT_16"
+ForceDisplayId = 16
+SlotType = 8
+Requirement = ExtResource("4")
+HasMesh = false
+MeshScene = null
+Texture = ExtResource("5")
+Icon = ExtResource("2")
+Mask = ExtResource("3")
+Emission = null
+Normal = null
+Name = "Shirt {0}"
+HideInNonDemoIfNotUnlocked = true
+SpecialCosmeticIcon = null
+ButtonIcon = ExtResource("1")
+metadata/_custom_type_script = "uid://d8c0p0ddqvkd"

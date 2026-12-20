@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://biwfohuejjkma"]
+
+[ext_resource type="PackedScene" uid="uid://cbniakyjjjk6a" path="res://assets/models/character/customisations/axes/axe_crowbar.glb" id="1"]
+
+[node name="AxeCrowbar" type="Node3D" unique_id=711102452]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, -0.12699062, 0)
+
+[node name="axe_crowbar2" parent="." unique_id=547043581 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0.41476825, 0)

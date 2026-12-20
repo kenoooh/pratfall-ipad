@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d1v78hltcg1ck"]
+
+[ext_resource type="Texture2D" uid="uid://6iq6wqx6qims" path="res://assets/textures/colormap_02.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://78hm2lov7jsw" path="res://assets/textures/cloud_01_a.png" id="2"]
+
+[resource]
+resource_name = "house_wall_material"
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1")
+detail_enabled = true
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("2")
+uv2_scale = Vector3(1.525, 1.525, 1.525)
+uv2_triplanar = true
+uv2_triplanar_sharpness = 3.2490098

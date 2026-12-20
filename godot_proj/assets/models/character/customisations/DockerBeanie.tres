@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://de0c1lakl1t3h"]
+
+[ext_resource type="Texture2D" uid="uid://ca3xvab2vtqme" path="res://assets/models/character/customisations/hat05_DockerBeanie_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cl316eco3vsic" path="res://assets/models/character/customisations/hat05_DockerBeanie_norm.png" id="2"]
+
+[resource]
+resource_name = "DockerBeanie"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+normal_enabled = true
+normal_texture = ExtResource("2")

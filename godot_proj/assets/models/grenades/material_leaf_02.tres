@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d1vatfqfmikq6"]
+
+[ext_resource type="Texture2D" uid="uid://c20jhhox071ib" path="res://assets/models/grenades/leaves_02_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c4q7mgq307lb1" path="res://assets/models/grenades/leaves_02_e.png" id="2"]
+
+[resource]
+resource_name = "leaf_02"
+transparency = 3
+alpha_hash_scale = 1.0
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0.24674001, 0.39, 0.1638, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.5
+emission_enabled = true
+emission = Color(0.98029953, 0.71806484, 0.37768525, 1)
+emission_energy_multiplier = 33.05
+emission_operator = 1
+emission_texture = ExtResource("2")
+backlight_enabled = true
+backlight = Color(0.6039216, 0.8392157, 0.63529414, 1)

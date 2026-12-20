@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://qvby5by1kt8s"]
+
+[ext_resource type="Texture2D" uid="uid://bm6cxp6hjsnq2" path="res://assets/models/character/customisations/hat_cat_cathat_diff.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bw1q72cyvna7p" path="res://assets/models/character/customisations/hat_cat_cathat_rough.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dom1sjuxxtom1" path="res://assets/models/character/customisations/hat_cat_cathat_norm.png" id="3"]
+
+[resource]
+resource_name = "cathat"
+cull_mode = 2
+albedo_texture = ExtResource("1")
+metallic_texture = ExtResource("2")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3")

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="LocalizedString" format=3 uid="uid://cij0f4xse4o52"]
+
+[ext_resource type="Script" uid="uid://ccn8kwyxsifh1" path="res://addons/tdd_shared_code/localization/LocalizedString.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Value = &"Time Bomb"
+metadata/_custom_type_script = "uid://ccn8kwyxsifh1"
