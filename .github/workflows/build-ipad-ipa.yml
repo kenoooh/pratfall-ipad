@@ -90,30 +90,29 @@ jobs:
           grep -q '^name="iOS"$' "${PROJECT_DIR}/export_presets.cfg"
           "${GODOT_BIN}" --headless --path "${PROJECT_DIR}" --import
 
-      - name: Configure optional iOS Team ID
+      - name: Configure iOS Team ID for unsigned export
         env:
-          IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
+          TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
         run: |
           set -euo pipefail
-          if [[ -z "${IOS_TEAM_ID:-}" ]]; then
-            echo "IOS_TEAM_ID not configured; continuing with unsigned export."
-            exit 0
+          if [ -z "${TEAM_ID:-}" ]; then
+            TEAM_ID="0000000000"
           fi
-          if [[ ! "${IOS_TEAM_ID}" =~ ^[A-Za-z0-9]{10}$ ]]; then
+          if [[ ! "${TEAM_ID}" =~ ^[A-Za-z0-9]{10}$ ]]; then
             echo "ERROR: IOS_TEAM_ID must contain exactly 10 alphanumeric characters."
             exit 1
           fi
           PRESET_FILE="${PROJECT_DIR}/export_presets.cfg"
-          python3 - "${PRESET_FILE}" "${IOS_TEAM_ID}" <<'PY'
-          import pathlib, sys
+          python3 - "${PRESET_FILE}" "${TEAM_ID}" <<'PY'
+          import pathlib, re, sys
           path = pathlib.Path(sys.argv[1])
           team_id = sys.argv[2]
           text = path.read_text()
-          old = 'application/app_store_team_id=""'
           new = f'application/app_store_team_id="{team_id}"'
-          if text.count(old) != 1:
-              raise SystemExit("Expected exactly one blank application/app_store_team_id in export_presets.cfg")
-          path.write_text(text.replace(old, new, 1))
+          updated, count = re.subn(r'^application/app_store_team_id="[^"]*"$', new, text, count=1, flags=re.MULTILINE)
+          if count != 1:
+              raise SystemExit("Expected exactly one application/app_store_team_id in export_presets.cfg")
+          path.write_text(updated)
           PY
 
       - name: Export Xcode project via Godot headless
