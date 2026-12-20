@@ -103,8 +103,9 @@ func _exit_tree() -> void:
 		RenderingServer.viewport_set_measure_render_time(vp.get_viewport_rid(), false)
 
 func _unhandled_key_input(event: InputEvent) -> void:
-	if event is InputEventKey key and key.pressed and not key.echo:
-		if key.keycode == KEY_F3:
+	var key_event := event as InputEventKey
+	if key_event != null and key_event.pressed and not key_event.echo:
+		if key_event.keycode == KEY_F3:
 			_on_toggle_drawer()
 			get_viewport().set_input_as_handled()
 
