@@ -90,6 +90,32 @@ jobs:
           grep -q '^name="iOS"$' "${PROJECT_DIR}/export_presets.cfg"
           "${GODOT_BIN}" --headless --path "${PROJECT_DIR}" --import
 
+      - name: Validate iOS Team ID secret and configure export preset
+        env:
+          IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${IOS_TEAM_ID:-}" ]]; then
+            echo "ERROR: GitHub repository secret IOS_TEAM_ID is missing. Add it at Settings → Secrets and variables → Actions → Repository secrets."
+            exit 1
+          fi
+          if [[ ! "${IOS_TEAM_ID}" =~ ^[A-Za-z0-9]{10}$ ]]; then
+            echo "ERROR: IOS_TEAM_ID must contain exactly 10 alphanumeric characters."
+            exit 1
+          fi
+          PRESET_FILE="${PROJECT_DIR}/export_presets.cfg"
+          python3 - "${PRESET_FILE}" "${IOS_TEAM_ID}" <<'PY'
+          import pathlib, sys
+          path = pathlib.Path(sys.argv[1])
+          team_id = sys.argv[2]
+          text = path.read_text()
+          old = 'application/app_store_team_id=""'
+          new = f'application/app_store_team_id="{team_id}"'
+          if text.count(old) != 1:
+              raise SystemExit("Expected exactly one blank application/app_store_team_id in export_presets.cfg")
+          path.write_text(text.replace(old, new, 1))
+          PY
+
       - name: Export Xcode project via Godot headless
         run: |
           set -euo pipefail
