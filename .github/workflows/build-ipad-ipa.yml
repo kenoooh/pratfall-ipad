@@ -90,14 +90,14 @@ jobs:
           grep -q '^name="iOS"$' "${PROJECT_DIR}/export_presets.cfg"
           "${GODOT_BIN}" --headless --path "${PROJECT_DIR}" --import
 
-      - name: Validate iOS Team ID secret and configure export preset
+      - name: Configure optional iOS Team ID
         env:
           IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
         run: |
           set -euo pipefail
           if [[ -z "${IOS_TEAM_ID:-}" ]]; then
-            echo "ERROR: GitHub repository secret IOS_TEAM_ID is missing. Add it at Settings → Secrets and variables → Actions → Repository secrets."
-            exit 1
+            echo "IOS_TEAM_ID not configured; continuing with unsigned export."
+            exit 0
           fi
           if [[ ! "${IOS_TEAM_ID}" =~ ^[A-Za-z0-9]{10}$ ]]; then
             echo "ERROR: IOS_TEAM_ID must contain exactly 10 alphanumeric characters."
