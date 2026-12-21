@@ -115,6 +115,19 @@ jobs:
           path.write_text(updated)
           PY
 
+      - name: Validate iOS NativeAOT publish with visible MSBuild output
+        run: |
+          set -euo pipefail
+          AOT_DIAGNOSTIC_DIR="${RUNNER_TEMP}/pratfall-ios-aot-diagnostic"
+          dotnet publish "${PROJECT_DIR}/Pratfall.csproj" \
+            --configuration ExportRelease \
+            --runtime ios-arm64 \
+            --self-contained true \
+            --verbosity normal \
+            -p:GodotTargetPlatform=ios \
+            --output "${AOT_DIAGNOSTIC_DIR}"
+          test -s "${AOT_DIAGNOSTIC_DIR}/Pratfall.dylib"
+
       - name: Export Xcode project via Godot headless
         run: |
           set -euo pipefail
