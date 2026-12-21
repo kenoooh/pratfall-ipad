@@ -39,10 +39,10 @@ jobs:
           restore-keys: |
             godot-imported-${{ runner.os }}-4.6.1-
 
-      - name: Setup .NET 8 SDK
+      - name: Setup .NET 9 SDK for iOS NativeAOT
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: "8.0.x"
+          dotnet-version: "9.0.x"
 
       - name: Download & install Godot 4.6.1-stable-mono and export templates
         run: |
@@ -79,7 +79,7 @@ jobs:
       - name: Restore .NET dependencies (iOS / Steamworks disabled)
         run: |
           set -euo pipefail
-          dotnet restore "${PROJECT_DIR}/Pratfall.csproj"
+          dotnet restore "${PROJECT_DIR}/Pratfall.csproj" -p:GodotTargetPlatform=ios -r ios-arm64
 
       - name: Pre-import Godot project assets
         run: |
@@ -123,6 +123,18 @@ jobs:
           GODOT_BIN="/Applications/Godot_mono.app/Contents/MacOS/Godot"
           "${GODOT_BIN}" --headless --path "${PROJECT_DIR}" --export-release "${EXPORT_PRESET}" "../${XCODE_PROJECT}"
 
+          AOT_XCFRAMEWORK="${PROJECT_DIR}/.godot/mono/temp/bin/ExportRelease/Pratfall_aot.xcframework"
+          if [ ! -d "${AOT_XCFRAMEWORK}" ]; then
+            echo "ERROR: Godot did not generate the iOS NativeAOT xcframework: ${AOT_XCFRAMEWORK}"
+            find "${PROJECT_DIR}/.godot/mono/temp/bin" -maxdepth 5 -print 2>/dev/null || true
+            exit 1
+          fi
+          if ! find "${AOT_XCFRAMEWORK}" -type f -name "Pratfall.dylib" -print -quit | grep -q .; then
+            echo "ERROR: Pratfall.dylib is missing from the iOS NativeAOT xcframework."
+            find "${AOT_XCFRAMEWORK}" -maxdepth 5 -print
+            exit 1
+          fi
+
       - name: Copy native MetalFX bridge files into Xcode output
         run: |
           set -euo pipefail
@@ -156,6 +168,11 @@ jobs:
             exit 1
           fi
           echo "Found built app: ${APP_PATH}"
+          if ! find "${APP_PATH}" -type f -name "Pratfall.dylib" -print -quit | grep -q .; then
+            echo "ERROR: The built iOS app does not embed Pratfall.dylib; refusing to package a broken IPA."
+            find "${APP_PATH}" -maxdepth 5 -print
+            exit 1
+          fi
           echo "APP_PATH=${APP_PATH}" >> "$GITHUB_ENV"
 
       - name: Package unsigned IPA for Sideloadly / SideStore

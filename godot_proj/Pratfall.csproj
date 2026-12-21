@@ -7,7 +7,10 @@
   </PropertyGroup>
   <PropertyGroup Condition="'$(GodotTargetPlatform)' == 'ios'">
     <DefineConstants>$(DefineConstants);IOS;DISABLE_STEAMWORKS</DefineConstants>
+    <TargetFramework>net9.0</TargetFramework>
     <PublishAot>true</PublishAot>
+    <PublishAotUsingRuntimePack>true</PublishAotUsingRuntimePack>
+    <UseNativeAOTRuntime>true</UseNativeAOTRuntime>
   </PropertyGroup>
   <PropertyGroup Condition="'$(GodotTargetPlatform)' == 'android'">
     <DefineConstants>$(DefineConstants);ANDROID;DISABLE_STEAMWORKS</DefineConstants>
