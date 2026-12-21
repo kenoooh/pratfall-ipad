@@ -7,7 +7,15 @@
   </PropertyGroup>
   <PropertyGroup Condition="'$(GodotTargetPlatform)' == 'ios'">
     <DefineConstants>$(DefineConstants);IOS;DISABLE_STEAMWORKS</DefineConstants>
+    <PublishAot>true</PublishAot>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(GodotTargetPlatform)' == 'android'">
+    <DefineConstants>$(DefineConstants);ANDROID;DISABLE_STEAMWORKS</DefineConstants>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(GodotTargetPlatform)' == 'android'">
+    <Compile Remove="addons/sentry/dotnet/SentryAutoInit.cs" />
+  </ItemGroup>
   <PropertyGroup>
     <LangVersion>12.0</LangVersion>
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
@@ -27,7 +35,7 @@
     <Reference Include="Sentry.Godot">
       <HintPath>..\Pratfall\data_Pratfall_windows_x86_64\Sentry.Godot.dll</HintPath>
     </Reference>
-    <Reference Include="Facepunch.Steamworks.Win64" Condition="'$(GodotTargetPlatform)' != 'ios' And !$(DefineConstants.Contains('IOS')) And !$(DefineConstants.Contains('DISABLE_STEAMWORKS'))">
+    <Reference Include="Facepunch.Steamworks.Win64" Condition="'$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android' And !$(DefineConstants.Contains('IOS')) And !$(DefineConstants.Contains('DISABLE_STEAMWORKS'))">
       <HintPath>..\Pratfall\data_Pratfall_windows_x86_64\Facepunch.Steamworks.Win64.dll</HintPath>
     </Reference>
     <!--The following references were not added to the project file because they are automatically added by the Godot SDK.-->

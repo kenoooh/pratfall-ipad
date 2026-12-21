@@ -45,7 +45,6 @@ buses/default_bus_layout="res://assets/audio/default_bus_layout.tres"
 
 [autoload]
 
-PortScreenshot="*res://scripts/tools/PortScreenshot.gd"
 UpscaleAndFrameGenManager="*res://scripts/graphics/UpscaleAndFrameGenManager.gd"
 TelemetryOverlay="*res://scenes/ui/TelemetryOverlay.tscn"
 
