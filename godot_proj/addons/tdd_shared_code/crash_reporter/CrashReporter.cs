@@ -1,3 +1,4 @@
+#if !IOS && !ANDROID
 #define INCLUDE_LOGGING
 using System;
 using System.Collections.Generic;
@@ -264,3 +265,4 @@ public static class CrashReporter
 		return false;
 	}
 }
+#endif

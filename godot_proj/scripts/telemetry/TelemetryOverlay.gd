@@ -49,6 +49,7 @@ var _accum: float = 0.0
 var _panel_open: bool = false
 
 @onready var _safe_root: MarginContainer = $SafeRoot
+@onready var _anchor: VBoxContainer = $SafeRoot/Anchor
 @onready var _metrics_box: VBoxContainer = $SafeRoot/Anchor/MetricsPanel/MetricsVBox
 @onready var _metrics_panel: PanelContainer = $SafeRoot/Anchor/MetricsPanel
 @onready var _fps_label: Label = $SafeRoot/Anchor/MetricsPanel/MetricsVBox/FpsLabel
@@ -84,6 +85,7 @@ const OUTPUT_PRESETS := [
 func _ready() -> void:
 	layer = 120000
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	_apply_mobile_ui_scale()
 	_load_config()
 	_populate_presets()
 	_sync_ui_states()
@@ -94,6 +96,14 @@ func _ready() -> void:
 	_update_active_processing()
 	if _is_any_sensor_enabled():
 		_refresh_metrics()
+
+func _apply_mobile_ui_scale() -> void:
+	if not _anchor:
+		return
+	var platform := OS.get_name()
+	var scale := 1.6 if platform == "Android" or platform == "iOS" else 1.0
+	_anchor.pivot_offset = Vector2.ZERO
+	_anchor.scale = Vector2.ONE * scale
 
 func _exit_tree() -> void:
 	if get_viewport() and get_viewport().size_changed.is_connected(_apply_safe_area):

@@ -303,7 +303,7 @@ public partial class TouchLayoutEditor : UIViewControllerBase
 		if (_pinchIndex != -1)
 		{
 			float scale = _pinchStartScale * _dragPosition.DistanceTo(_pinchPosition) / _pinchStartDistance;
-			_selected.UpdateScale(Mathf.Clamp(scale, 0.4f, 2f));
+			_selected.UpdateScale(TouchControlsController.GetEffectiveTouchScale(scale));
 		}
 		else
 		{
@@ -316,7 +316,7 @@ public partial class TouchLayoutEditor : UIViewControllerBase
 	{
 		if (_selected.IsValid())
 		{
-			_selected.UpdateScale(Mathf.Clamp(percent / 100f, 0.4f, 2f));
+			_selected.UpdateScale(TouchControlsController.GetEffectiveTouchScale(percent / 100f));
 			UpdatePanelPosition();
 		}
 	}

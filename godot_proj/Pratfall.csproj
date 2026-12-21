@@ -16,7 +16,7 @@
     <DefineConstants>$(DefineConstants);ANDROID;DISABLE_STEAMWORKS</DefineConstants>
     <TargetFramework>net9.0</TargetFramework>
   </PropertyGroup>
-  <ItemGroup Condition="'$(GodotTargetPlatform)' == 'android'">
+  <ItemGroup Condition="'$(GodotTargetPlatform)' == 'ios' Or '$(GodotTargetPlatform)' == 'android'">
     <Compile Remove="addons/sentry/dotnet/SentryAutoInit.cs" />
   </ItemGroup>
   <PropertyGroup>
@@ -29,13 +29,13 @@
   <ItemGroup />
   <ItemGroup>
     <PackageReference Include="K4os.Compression.LZ4" Version="1.3.8" />
-    <PackageReference Include="Sentry" Version="6.11.1" />
+    <PackageReference Include="Sentry" Version="6.11.1" Condition="'$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android'" />
     <PackageReference Include="MemoryPack.Core" Version="1.21.4" />
     <!--The following packages are not referenced by the assembly and may be source generators. Including these may cause build errors.-->
     <!--<PackageReference Include="MemoryPack" Version="1.21.4" />-->
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Sentry.Godot">
+    <Reference Include="Sentry.Godot" Condition="'$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android'">
       <HintPath>..\Pratfall\data_Pratfall_windows_x86_64\Sentry.Godot.dll</HintPath>
     </Reference>
     <Reference Include="Facepunch.Steamworks.Win64" Condition="'$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android' And !$(DefineConstants.Contains('IOS')) And !$(DefineConstants.Contains('DISABLE_STEAMWORKS'))">

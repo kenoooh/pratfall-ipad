@@ -125,6 +125,7 @@ jobs:
             --self-contained true \
             --verbosity normal \
             -p:GodotTargetPlatform=ios \
+            -p:NativeLib=Shared \
             --output "${AOT_DIAGNOSTIC_DIR}"
           test -s "${AOT_DIAGNOSTIC_DIR}/Pratfall.dylib"
 

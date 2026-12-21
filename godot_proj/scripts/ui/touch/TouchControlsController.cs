@@ -266,7 +266,7 @@ public partial class TouchControlsController : Node
 			if (config.Items.TryGetValue(button.Id, out var item) && item.IsValid())
 			{
 				button.UpdatePosition(item.Position);
-				button.UpdateScale(item.Scale);
+				button.UpdateScale(GetEffectiveTouchScale(item.Scale));
 				button.UpdateOpacity(item.Opacity);
 				button.UpdateHidden(isHidden: false);
 			}
@@ -295,7 +295,7 @@ public partial class TouchControlsController : Node
 			{
 				if (control.IsValid() && control.Id == entry.Id)
 				{
-					control.UpdateScale(entry.Scale);
+					control.UpdateScale(GetEffectiveTouchScale(entry.Scale));
 					control.UpdatePosition(entry.Position);
 					if (entry.HasAppearance)
 					{
@@ -375,6 +375,10 @@ public partial class TouchControlsController : Node
 
 	public void ReleaseAll()
 	{
+		if (CameraLook.IsValid())
+		{
+			CameraLook.ClearOutput();
+		}
 		if (MovementJoystick.IsValid())
 		{
 			MovementJoystick.ReleaseTouch();
@@ -467,6 +471,13 @@ public partial class TouchControlsController : Node
 		return result;
 	}
 
+	public static float GetEffectiveTouchScale(float scale)
+	{
+		// Preserve small saved desktop layouts while keeping mobile hit targets practical.
+		float minimumScale = Game.IsRunningOnMobile ? 1.2f : 0.4f;
+		return Mathf.Clamp(Mathf.Max(scale, minimumScale), minimumScale, 2f);
+	}
+
 	private static bool TryParseFloat(string text, out float value)
 	{
 		return float.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value);
@@ -491,7 +502,7 @@ public partial class TouchControlsController : Node
 		button.Title = string.IsNullOrWhiteSpace(title) ? action.ToString() : title;
 		button.IsCustomLayoutButton = true;
 		RootLayer.AddChild(button, forceReadableName: false, InternalMode.Disabled);
-		button.UpdateScale(0.55f);
+		button.UpdateScale(GetEffectiveTouchScale(0.55f));
 		button.UpdateOpacity(0.9f);
 		button.UpdatePosition(new Vector2(0.82f, 0.82f));
 
