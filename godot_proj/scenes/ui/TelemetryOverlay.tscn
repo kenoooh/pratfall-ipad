@@ -122,6 +122,11 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 16
 text = "Super Resolution & Frame Gen"
 
+[node name="GfxStatusLabel" type="Label" parent="SafeRoot/Anchor/DrawerPanel/DrawerVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Upscale: disabled"
+
 [node name="SrCheck" type="CheckButton" parent="SafeRoot/Anchor/DrawerPanel/DrawerVBox"]
 custom_minimum_size = Vector2(220, 48)
 layout_mode = 2
@@ -130,7 +135,7 @@ text = "Super Resolution"
 [node name="FgCheck" type="CheckButton" parent="SafeRoot/Anchor/DrawerPanel/DrawerVBox"]
 custom_minimum_size = Vector2(220, 48)
 layout_mode = 2
-text = "Frame Generation (2x)"
+text = "FPS Cap (no interpolation)"
 
 [node name="LlCheck" type="CheckButton" parent="SafeRoot/Anchor/DrawerPanel/DrawerVBox"]
 custom_minimum_size = Vector2(220, 48)
