@@ -33,6 +33,7 @@ jobs:
         with:
           path: godot_proj/.godot/imported
           key: godot-imported-${{ runner.os }}-4.6.1-${{ hashFiles('godot_proj/**/*.import') }}
+          save-always: true
           restore-keys: |
             godot-imported-${{ runner.os }}-4.6.1-
 
@@ -80,7 +81,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p build/android
-          "$GODOT_BIN" --headless --path "${PROJECT_DIR}" --editor --quit --verbose 2>&1 | tee build/android/import.log
+          "$GODOT_BIN" --headless --path "${PROJECT_DIR}" --editor --quit 2>&1 | tee build/android/import.log
 
       - name: Export ARM64 APK
         run: |
