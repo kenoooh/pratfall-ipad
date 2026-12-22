@@ -16,6 +16,15 @@ public static class InputHelper
 
 	public static Vector2 GetMovementInput()
 	{
+		TouchControlsController touchControls = TouchControlsController.Instance;
+		if (TouchControlsController.IsAcceptingInput && touchControls.IsValid())
+		{
+			Vector2 touchMovement = touchControls.GetMovementInput();
+			if (touchMovement.LengthSquared() > 0.0001f)
+			{
+				return touchMovement;
+			}
+		}
 		return ApplyOuterDeadzone(Input.GetVector(InputActions.MoveLeft, InputActions.MoveRight, InputActions.MoveBackward, InputActions.MoveForward));
 	}
 
@@ -26,11 +35,29 @@ public static class InputHelper
 
 	public static Vector2 GetMovementStickScreen()
 	{
+		TouchControlsController touchControls = TouchControlsController.Instance;
+		if (TouchControlsController.IsAcceptingInput && touchControls.IsValid())
+		{
+			Vector2 touchMovement = touchControls.GetMovementInput();
+			if (touchMovement.LengthSquared() > 0.0001f)
+			{
+				return new Vector2(touchMovement.X, -touchMovement.Y);
+			}
+		}
 		return Input.GetVector(InputActions.MoveLeft, InputActions.MoveRight, InputActions.MoveForward, InputActions.MoveBackward);
 	}
 
 	public static Vector2 GetLookInput()
 	{
+		TouchControlsController touchControls = TouchControlsController.Instance;
+		if (TouchControlsController.IsAcceptingInput && touchControls.IsValid())
+		{
+			Vector2 touchLook = touchControls.GetLookInput();
+			if (touchLook.LengthSquared() > 0.0001f)
+			{
+				return touchLook;
+			}
+		}
 		return ShapeStickLook(ApplyOuterDeadzone(Input.GetVector(InputActions.LookLeft, InputActions.LookRight, InputActions.LookUp, InputActions.LookDown)));
 	}
 
@@ -84,7 +111,8 @@ public static class InputHelper
 		{
 			return false;
 		}
-		return Input.IsActionPressed(InputActions.UsePickaxe);
+		TouchControlsController touchControls = TouchControlsController.Instance;
+		return Input.IsActionPressed(InputActions.UsePickaxe) || (TouchControlsController.IsAcceptingInput && touchControls.IsValid() && touchControls.IsUsePickaxeButtonPressed());
 	}
 
 	public static bool IsThrowFlareActionPressed()
@@ -102,7 +130,8 @@ public static class InputHelper
 		{
 			return false;
 		}
-		return Input.IsActionPressed(InputActions.Interact);
+		TouchControlsController touchControls = TouchControlsController.Instance;
+		return Input.IsActionPressed(InputActions.Interact) || (TouchControlsController.IsAcceptingInput && touchControls.IsValid() && touchControls.IsInteractButtonPressed());
 	}
 
 	public static bool IsSprintToggleActive()
@@ -112,11 +141,17 @@ public static class InputHelper
 
 	public static bool IsTouchSprintActive()
 	{
-		return false;
+		TouchControlsController touchControls = TouchControlsController.Instance;
+		return TouchControlsController.IsAcceptingInput && touchControls.IsValid() && touchControls.IsSprintToggleActive();
 	}
 
 	public static void ResetTouchSprint()
 	{
+		TouchControlsController touchControls = TouchControlsController.Instance;
+		if (touchControls.IsValid() && touchControls.SprintToggle.IsValid())
+		{
+			touchControls.SprintToggle.SetActive(active: false);
+		}
 	}
 
 	public static bool IsPauseActionPressed()

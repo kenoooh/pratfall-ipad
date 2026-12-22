@@ -28,10 +28,11 @@ public partial class DemoEndScreenUIController : UIViewControllerBase, ILifecycl
 	{
 		base._EnterTree();
 		Instance = this;
-		if (VideoPlayer.Stream == null)
+		var path = Game.Platform.IsHandheld() ? SmallVideoPath : FullVideoPath;
+		if (VideoPlayer.Stream == null && !string.IsNullOrEmpty(path) && Godot.FileAccess.FileExists(path))
 		{
 			VideoStreamTheora stream = new VideoStreamTheora();
-			stream.File = ((!Game.Platform.IsHandheld()) ? FullVideoPath : SmallVideoPath);
+			stream.File = path;
 			VideoPlayer.Stream = stream;
 		}
 	}
@@ -83,7 +84,8 @@ public partial class DemoEndScreenUIController : UIViewControllerBase, ILifecycl
 				LevelManager instance = LevelManager.Instance;
 				instance.OnPostLevelLoad = (Action)Delegate.Combine(instance.OnPostLevelLoad, new Action(OnPostLevelLoad));
 			}
-			VideoPlayer.Play();
+			VideoPlayer.Visible = VideoPlayer.Stream != null;
+			if (VideoPlayer.Visible) VideoPlayer.Play();
 			int modeIndex = -1;
 			if (GameModeManager.Instance.IsValid())
 			{

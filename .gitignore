@@ -47,3 +47,9 @@ Thumbs.db
 !.github/workflows/
 !.github/workflows/build-ipad-ipa.yml
 ipa_download/
+
+/logs_device/
+/__pycache__/
+
+/ANDROID/*.apk
+/ANDROID/*.apk.idsig

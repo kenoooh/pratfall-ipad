@@ -5,6 +5,13 @@ public static class EosHelper
 {
 	public static void Initialize(string productId, string sandboxId, string deploymentId, string clientId, string clientSecret)
 	{
+		// The current mobile exports do not package EOS native libraries, so do not
+		// initialize the unavailable online backend while starting local play.
+		if (Godot.OS.HasFeature("android") || Godot.OS.HasFeature("ios"))
+		{
+			Log.Always("EOS login is unavailable in this mobile build; starting in offline mode.", Log.LogLevel.Warning);
+			return;
+		}
 		try
 		{
 			if (!IsLoginDisabledByArgument() && BuildHelper.IsValid())

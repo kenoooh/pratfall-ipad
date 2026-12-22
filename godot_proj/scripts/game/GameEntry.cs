@@ -42,6 +42,8 @@ public partial class GameEntry : Node
 	public override void _Ready()
 	{
 		base._Ready();
+		MobileDiagnostics.Start();
+		MobileDiagnostics.Mark("GameEntry._Ready");
 		RootNode = this;
 		CrashReporter.AddSkipReportFilter(() => ModManager.IsLoading || ModManager.EnabledModCount > 0);
 		if (SettingsManager.PeekIsAnalyticsEnabled())
@@ -49,6 +51,7 @@ public partial class GameEntry : Node
 			CrashReporter.Initialize();
 		}
 		Network.Initialize();
+		MobileDiagnostics.Mark("Network.Initialize complete");
 		RenderingServer.SetDefaultClearColor(ClearColor);
 		Game.OnQuit = (Action)Delegate.Combine(Game.OnQuit, (Action)delegate
 		{
@@ -69,10 +72,12 @@ public partial class GameEntry : Node
 			}
 		};
 		Game.Start(this, gameConfig, OnGameSetupCompleted);
+		MobileDiagnostics.Mark("Game.Start returned");
 	}
 
 	private void OnGameSetupCompleted()
 	{
+		MobileDiagnostics.Mark("OnGameSetupCompleted");
 		Analytics.Setup(new AnalyticsConfig
 		{
 			UseHeartbeat = true,
@@ -121,8 +126,10 @@ public partial class GameEntry : Node
 
 	private void SetupSavegame()
 	{
+		MobileDiagnostics.Mark("SetupSavegame");
 		SavegameManager.Setup(Helper.GetSavegameName(), delegate(SaveDataLoadResult result, Savegame savegame)
 		{
+			MobileDiagnostics.Mark($"Savegame callback result={result}");
 			if (result != SaveDataLoadResult.Success && result != SaveDataLoadResult.DataDoesNotExist)
 			{
 				Log.Error($"Failed to load savegame: {result}", null, "C:\\Dev\\pratfall\\Project\\scripts\\game\\GameEntry.cs", 371);

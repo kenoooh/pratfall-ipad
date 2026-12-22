@@ -1,4 +1,4 @@
-#if IOS || ANDROID
+#if IOS || ANDROID || NO_DESKTOP_PLUGIN
 using System;
 using System.Collections.Generic;
 

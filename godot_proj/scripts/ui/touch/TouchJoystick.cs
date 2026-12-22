@@ -6,7 +6,7 @@ public partial class TouchJoystick : Control
 	private static readonly NodePath GlobalPositionPath = new NodePath("global_position");
 
 	[Export(PropertyHint.None, "")]
-	public float ClampRadius = 80f;
+	public float ClampRadius = 120f;
 
 	[Export(PropertyHint.None, "")]
 	public float DeadZone = 0.15f;

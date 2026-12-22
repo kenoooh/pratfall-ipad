@@ -63,7 +63,7 @@ file_logging/enable_file_logging.ounce=false
 
 [debug_draw_3d]
 
-settings/addon_root_folder="res://addons/debug_draw_3d"
+
 settings/updates/check_for_updates=false
 
 [display]
@@ -467,7 +467,7 @@ pointing/emulate_touch_from_mouse.mobile_emulation=true
 [internationalization]
 
 locale/translations=PackedStringArray("res://data/localization/de/game.po", "res://data/localization/es/game.po", "res://data/localization/es_MX/game.po", "res://data/localization/fr/game.po", "res://data/localization/pl/game.po", "res://data/localization/pt_BR/game.po", "res://data/localization/tr/game.po", "res://data/localization/ru/game.po", "res://data/localization/th/game.po", "res://data/localization/ja/game.po", "res://data/localization/ko/game.po", "res://data/localization/zh_Hans/game.po", "res://data/localization/zh_Hant/game.po")
-locale/translations_pot_files=PackedStringArray("res://scripts/localization/Localization.cs", "res://addons/tdd_networking/helper/NetworkLocalization.cs", "res://addons/tdd_shared_code/localization/Localization.cs", "res://data/localization/pot_generation_config.tres", "res://prefabs/ui/main_menu_ui.tscn", "res://prefabs/ui/character_editor_ui.tscn", "res://prefabs/ui/game_over_ui.tscn", "res://prefabs/ui/options_ui.tscn", "res://prefabs/ui/pause_ui.tscn", "res://prefabs/ui/player_hud.tscn", "res://prefabs/ui/story_panel_ui.tscn", "res://prefabs/dogpark_sign.tscn", "res://prefabs/ui/demo_endscreen_ui.tscn", "res://prefabs/ui/game_customizer_ui.tscn", "res://prefabs/ui/end_run_gif_capture_ui.tscn", "res://prefabs/ui/mod_ui.tscn", "res://scenes/intro.tscn", "res://prefabs/ui_controls/input_remapping_control.tscn", "res://prefabs/ui/rescue_victory_ui.tscn", "res://prefabs/ui/game_start_progress_ui.tscn", "res://prefabs/ui/toast_ui.tscn", "res://prefabs/interactable_character_editor.tscn", "res://prefabs/ui/host_ui.tscn", "res://prefabs/ui/join_ui.tscn", "res://prefabs/ui/custom_gamemode_ui.tscn", "res://prefabs/ui/manage_blocked_players_ui.tscn", "res://prefabs/ui_controls/blocked_player_entry_ui.tscn", "res://prefabs/ui/report_player_ui.tscn", "res://prefabs/ui/manage_player_ui.tscn")
+locale/translations_pot_files=PackedStringArray("res://scripts/localization/Localization.cs", "res://addons/tdd_networking/helper/NetworkLocalization.cs", "res://addons/tdd_shared_code/localization/Localization.cs", "res://data/localization/pot_generation_config.tres", "res://prefabs/ui/main_menu_ui.tscn", "res://prefabs/ui/character_editor_ui.tscn", "res://prefabs/ui/game_over_ui.tscn", "res://prefabs/ui/options_ui.tscn", "res://prefabs/ui/pause_ui.tscn", "res://prefabs/ui/player_hud.tscn", "res://prefabs/ui/story_panel_ui.tscn", "res://prefabs/dogpark_sign.tscn", "res://prefabs/ui/demo_endscreen_ui.tscn", "res://prefabs/ui/end_run_gif_capture_ui.tscn", "res://prefabs/ui/mod_ui.tscn", "res://scenes/intro.tscn", "res://prefabs/ui_controls/input_remapping_control.tscn", "res://prefabs/ui/rescue_victory_ui.tscn", "res://prefabs/ui/game_start_progress_ui.tscn", "res://prefabs/ui/toast_ui.tscn", "res://prefabs/interactable_character_editor.tscn", "res://prefabs/ui/host_ui.tscn", "res://prefabs/ui/join_ui.tscn", "res://prefabs/ui/custom_gamemode_ui.tscn", "res://prefabs/ui/manage_blocked_players_ui.tscn", "res://prefabs/ui_controls/blocked_player_entry_ui.tscn", "res://prefabs/ui/report_player_ui.tscn", "res://prefabs/ui/manage_player_ui.tscn")
 locale/include_text_server_data=true
 
 [layer_names]
@@ -504,6 +504,7 @@ build_pipeline/enable_fast_build=false
 renderer/rendering_method.mobile="mobile"
 textures/canvas_textures/default_texture_filter=2
 textures/vram_compression/import_etc2_astc=true
+textures/vram_compression/import_s3tc_bptc.mobile=false
 lights_and_shadows/directional_shadow/size.mobile=1024
 limits/opengl/max_renderable_lights=256
 limits/opengl/max_lights_per_object=128

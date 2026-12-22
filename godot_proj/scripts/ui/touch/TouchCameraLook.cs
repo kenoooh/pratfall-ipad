@@ -4,6 +4,8 @@ using Godot;
 [GlobalClass]
 public partial class TouchCameraLook : Node
 {
+	private const float PixelsPerSecondAtFullOutput = 500f;
+
 	[Export(PropertyHint.None, "")]
 	public bool IsEnabled = true;
 
@@ -58,7 +60,7 @@ public partial class TouchCameraLook : Node
 		{
 			if (inputEvent is InputEventScreenDrag drag && drag.Index == _touchIndex)
 			{
-				_rawDelta += drag.Relative * TouchSensitivity;
+			_rawDelta += drag.Relative;
 			}
 		}
 		else
@@ -71,8 +73,9 @@ public partial class TouchCameraLook : Node
 	{
 		if (IsEnabled)
 		{
-			float weight = 1f - Mathf.Exp((0f - SmoothingSpeed) * (float)delta);
-			Vector2 target = _rawDelta.LimitLength();
+			float frameDelta = Mathf.Max((float)delta, 1f / 240f);
+			float weight = 1f - Mathf.Exp((0f - SmoothingSpeed) * frameDelta);
+			Vector2 target = (_rawDelta * TouchSensitivity / (PixelsPerSecondAtFullOutput * frameDelta)).LimitLength();
 			_output = _output.Lerp(target, weight);
 			_rawDelta = Vector2.Zero;
 		}
@@ -80,8 +83,10 @@ public partial class TouchCameraLook : Node
 
 	public void ClearOutput()
 	{
+		_touchIndex = -1;
 		_output = Vector2.Zero;
 		_rawDelta = Vector2.Zero;
+		_lastTapTimeMsec = 0uL;
 	}
 
 	private void HandleTouch(InputEventScreenTouch touch)
@@ -98,7 +103,10 @@ public partial class TouchCameraLook : Node
 		else if (touch.Index == _touchIndex)
 		{
 			_touchIndex = -1;
-			EvaluateTap(touch.Position);
+			if (!touch.Canceled)
+			{
+				EvaluateTap(touch.Position);
+			}
 		}
 	}
 

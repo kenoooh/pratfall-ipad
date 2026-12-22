@@ -6,85 +6,85 @@
 [sub_resource type="Resource" id="Resource_tc00"]
 script = ExtResource("1")
 Position = Vector2(0.92, 0.78)
-Scale = 0.8
+Scale = 1.2
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc01"]
 script = ExtResource("1")
 Position = Vector2(0.74, 0.83)
-Scale = 0.7
+Scale = 1.1
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc02"]
 script = ExtResource("1")
 Position = Vector2(0.93, 0.52)
-Scale = 0.6
+Scale = 1.0
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc03"]
 script = ExtResource("1")
 Position = Vector2(0.07, 0.4)
-Scale = 0.6
+Scale = 1.0
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc04"]
 script = ExtResource("1")
 Position = Vector2(0.93, 0.33)
-Scale = 0.5
+Scale = 0.9
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc06"]
 script = ExtResource("1")
 Position = Vector2(0.84, 0.89)
-Scale = 0.62
+Scale = 1.0
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc07"]
 script = ExtResource("1")
 Position = Vector2(0.89, 0.22)
-Scale = 0.4
+Scale = 0.8
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc08"]
 script = ExtResource("1")
 Position = Vector2(0.09, 0.09)
-Scale = 0.4
+Scale = 0.75
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc09"]
 script = ExtResource("1")
 Position = Vector2(0.8, 0.62)
-Scale = 0.8
+Scale = 1.2
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc10"]
 script = ExtResource("1")
 Position = Vector2(0.69, 0.62)
-Scale = 0.55
+Scale = 0.95
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc11"]
 script = ExtResource("1")
 Position = Vector2(0.75, 0.49)
-Scale = 0.45
+Scale = 0.8
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc13"]
 script = ExtResource("1")
 Position = Vector2(0.95, 0.22)
-Scale = 0.4
+Scale = 0.8
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc14"]
 script = ExtResource("1")
 Position = Vector2(0.12, 0.55)
-Scale = 0.7
+Scale = 1.0
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [sub_resource type="Resource" id="Resource_tc15"]
 script = ExtResource("1")
 Position = Vector2(0.88, 0.55)
-Scale = 0.7
+Scale = 1.0
 metadata/_custom_type_script = "uid://blwtma1ebvxej"
 
 [resource]

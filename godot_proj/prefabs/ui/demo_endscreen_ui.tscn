@@ -8,8 +8,6 @@
 [node name="DemoEndscreenUI" type="Node" unique_id=603648430 node_paths=PackedStringArray("VideoPlayer", "ContinueButton", "RootLayer", "RootControl", "DefaultFocusControl")]
 script = ExtResource("1")
 VideoPlayer = NodePath("RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/VideoStreamPlayer")
-FullVideoPath = "res://videos/pratfall_trailer_01_full.ogv"
-SmallVideoPath = "res://videos/pratfall_trailer_01_small.ogv"
 ContinueButton = NodePath("RootCanvasLayer/Root/Control/MarginContainer/HBoxContainer/Summary/Continue")
 RootLayer = NodePath("RootCanvasLayer")
 RootControl = NodePath("RootCanvasLayer/Root")

@@ -8,6 +8,7 @@
   <PropertyGroup Condition="'$(GodotTargetPlatform)' == 'ios'">
     <DefineConstants>$(DefineConstants);IOS;DISABLE_STEAMWORKS</DefineConstants>
     <TargetFramework>net9.0</TargetFramework>
+    <NativeLib>Shared</NativeLib>
     <PublishAot>true</PublishAot>
     <PublishAotUsingRuntimePack>true</PublishAotUsingRuntimePack>
     <UseNativeAOTRuntime>true</UseNativeAOTRuntime>
@@ -24,21 +25,26 @@
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
     <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
   </PropertyGroup>
-  <PropertyGroup />
+  <PropertyGroup Condition="'$(RuntimeIdentifier)' != 'win-x64' And ('$(RuntimeIdentifier)' != '' Or '$(OS)' != 'Windows_NT')">
+    <DefineConstants>$(DefineConstants);NO_DESKTOP_PLUGIN;DISABLE_STEAMWORKS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="$(DefineConstants.Contains('NO_DESKTOP_PLUGIN'))">
+    <Compile Remove="addons/sentry/dotnet/SentryAutoInit.cs" />
+  </ItemGroup>
   <ItemGroup />
   <ItemGroup />
   <ItemGroup>
     <PackageReference Include="K4os.Compression.LZ4" Version="1.3.8" />
-    <PackageReference Include="Sentry" Version="6.11.1" Condition="'$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android'" />
+    <PackageReference Include="Sentry" Version="6.11.1" Condition="('$(RuntimeIdentifier)' == 'win-x64' Or ('$(RuntimeIdentifier)' == '' And '$(OS)' == 'Windows_NT')) And '$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android'" />
     <PackageReference Include="MemoryPack.Core" Version="1.21.4" />
     <!--The following packages are not referenced by the assembly and may be source generators. Including these may cause build errors.-->
     <!--<PackageReference Include="MemoryPack" Version="1.21.4" />-->
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Sentry.Godot" Condition="'$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android'">
+    <Reference Include="Sentry.Godot" Condition="('$(RuntimeIdentifier)' == 'win-x64' Or ('$(RuntimeIdentifier)' == '' And '$(OS)' == 'Windows_NT')) And '$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android'">
       <HintPath>..\Pratfall\data_Pratfall_windows_x86_64\Sentry.Godot.dll</HintPath>
     </Reference>
-    <Reference Include="Facepunch.Steamworks.Win64" Condition="'$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android' And !$(DefineConstants.Contains('IOS')) And !$(DefineConstants.Contains('DISABLE_STEAMWORKS'))">
+    <Reference Include="Facepunch.Steamworks.Win64" Condition="('$(RuntimeIdentifier)' == 'win-x64' Or ('$(RuntimeIdentifier)' == '' And '$(OS)' == 'Windows_NT')) And '$(GodotTargetPlatform)' != 'ios' And '$(GodotTargetPlatform)' != 'android' And !$(DefineConstants.Contains('IOS')) And !$(DefineConstants.Contains('DISABLE_STEAMWORKS'))">
       <HintPath>..\Pratfall\data_Pratfall_windows_x86_64\Facepunch.Steamworks.Win64.dll</HintPath>
     </Reference>
     <!--The following references were not added to the project file because they are automatically added by the Godot SDK.-->

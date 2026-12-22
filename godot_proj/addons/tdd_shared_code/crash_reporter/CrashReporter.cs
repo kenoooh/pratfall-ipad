@@ -1,4 +1,4 @@
-#if !IOS && !ANDROID
+#if !IOS && !ANDROID && !NO_DESKTOP_PLUGIN
 #define INCLUDE_LOGGING
 using System;
 using System.Collections.Generic;

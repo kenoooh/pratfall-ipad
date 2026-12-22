@@ -17,7 +17,7 @@ const UPDATE_INTERVAL := 0.25 # 4 Hz refresh keeps overhead negligible.
 		show_fps = value
 		_on_sensor_changed("fps", value)
 
-@export var show_ram: bool = false:
+@export var show_ram: bool = true:
 	set(value):
 		if show_ram == value:
 			return
@@ -31,7 +31,7 @@ const UPDATE_INTERVAL := 0.25 # 4 Hz refresh keeps overhead negligible.
 		show_cpu = value
 		_on_sensor_changed("cpu", value)
 
-@export var show_gpu: bool = false:
+@export var show_gpu: bool = true:
 	set(value):
 		if show_gpu == value:
 			return
@@ -97,13 +97,36 @@ func _ready() -> void:
 	if _is_any_sensor_enabled():
 		_refresh_metrics()
 
+var zoom := 1.0
+var spikes := 0
+var last_tick := 0
+
 func _apply_mobile_ui_scale() -> void:
-	if not _anchor:
-		return
-	var platform := OS.get_name()
-	var scale := 1.6 if platform == "Android" or platform == "iOS" else 1.0
-	_anchor.pivot_offset = Vector2.ZERO
-	_anchor.scale = Vector2.ONE * scale
+	var mobile := OS.has_feature("mobile")
+	zoom = 1.6 if mobile else 1.0
+	# Containers reset child scale. Scale the layer and compensate safe margins.
+	for step in [-1, 1]:
+		var button := Button.new()
+		button.text = "-" if step < 0 else "+"
+		button.pressed.connect(_resize_perf.bind(step))
+		_toggle_button.get_parent().add_child(button)
+	for button in _toggle_button.get_parent().get_children():
+		button.custom_minimum_size = Vector2(164 if button == _toggle_button else 112, 112)
+		button.add_theme_font_size_override("font_size", 40)
+	for label in _metrics_box.get_children():
+		label.add_theme_font_size_override("font_size", 28)
+	var scroll := ScrollContainer.new()
+	_anchor.remove_child(_drawer)
+	_anchor.add_child(scroll)
+	scroll.add_child(_drawer)
+	scroll.name = "OptionsScroll"
+	scroll.visible = false
+	_resize_perf(0)
+
+func _resize_perf(step: int) -> void:
+	zoom = clampf(zoom + step * 0.1, 0.6, 2.5)
+	_anchor.scale = Vector2.ONE * zoom
+	_apply_safe_area()
 
 func _exit_tree() -> void:
 	if get_viewport() and get_viewport().size_changed.is_connected(_apply_safe_area):
@@ -123,6 +146,10 @@ func _process(delta: float) -> void:
 	if not _is_any_sensor_enabled():
 		set_process(false)
 		return
+	var now := Time.get_ticks_usec()
+	if last_tick > 0 and now - last_tick > 33300:
+		spikes += 1
+	last_tick = now
 	_accum += delta
 	if _accum < UPDATE_INTERVAL:
 		return
@@ -143,6 +170,7 @@ func _on_sensor_changed(sensor_name: String, enabled: bool) -> void:
 
 func _update_active_processing() -> void:
 	var any_enabled := _is_any_sensor_enabled()
+	last_tick = 0
 	set_process(any_enabled)
 	if _metrics_panel:
 		_metrics_panel.visible = any_enabled
@@ -172,7 +200,7 @@ func _refresh_metrics() -> void:
 			if mult > 1.01:
 				fg_tag = " (Eff %.0f)" % effective_fps
 		var frame_ms: float = (1000.0 / base_fps) if base_fps > 0.01 else 0.0
-		_fps_label.text = "FPS: %.0f%s | %.1f ms" % [base_fps, fg_tag, frame_ms]
+		_fps_label.text = "FPS: %.0f%s | %.1f ms" % [base_fps, fg_tag, frame_ms] + " | >33.3 ms: %d" % spikes
 
 	if show_ram and _ram_label:
 		var static_mb: float = float(OS.get_static_memory_usage()) / 1048576.0
@@ -196,12 +224,12 @@ func _refresh_metrics() -> void:
 			gpu_ms = RenderingServer.viewport_get_measured_render_time_gpu(vp.get_viewport_rid())
 		var draws: int = int(Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME))
 		var objs: int = int(Performance.get_monitor(Performance.RENDER_TOTAL_OBJECTS_IN_FRAME))
-		_gpu_label.text = "GPU: %.2f ms | Draws %d | Objs %d" % [gpu_ms, draws, objs]
+		_gpu_label.text = "GPU: %.2f ms | Draws %d | Objs %d" % [gpu_ms, draws, objs] + " | " + RenderingServer.get_video_adapter_name()
 
 func _apply_safe_area() -> void:
 	if not _safe_root:
 		return
-	var vp_size := get_viewport().get_visible_rect().size
+	var vp_size := get_viewport().get_visible_rect().size / zoom
 	var win_size := Vector2(DisplayServer.window_get_size())
 	var top_margin := 12
 	var left_margin := 12
@@ -217,6 +245,9 @@ func _apply_safe_area() -> void:
 			top_margin = maxi(12, int(round((safe.position.y - win_pos.y) * sy)) + 8)
 			right_margin = maxi(12, int(round((win_pos.x + win_size.x - safe.end.x) * sx)) + 8)
 			bottom_margin = maxi(12, int(round((win_pos.y + win_size.y - safe.end.y) * sy)) + 8)
+	var scroll := _anchor.get_node_or_null("OptionsScroll") as ScrollContainer
+	if scroll:
+		scroll.custom_minimum_size = Vector2(minf(640, vp_size.x - left_margin - right_margin), clampf(vp_size.y - top_margin - bottom_margin - 370, 120, 980))
 	_safe_root.add_theme_constant_override("margin_left", left_margin)
 	_safe_root.add_theme_constant_override("margin_top", top_margin)
 	_safe_root.add_theme_constant_override("margin_right", right_margin)
@@ -285,6 +316,7 @@ func _on_toggle_drawer() -> void:
 	_panel_open = not _panel_open
 	if _drawer:
 		_drawer.visible = _panel_open
+		_drawer.get_parent().visible = _panel_open
 	if _panel_open:
 		_sync_ui_states()
 

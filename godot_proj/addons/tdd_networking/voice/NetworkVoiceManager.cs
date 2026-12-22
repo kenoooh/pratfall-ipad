@@ -54,6 +54,7 @@ public class NetworkVoiceManager
 		{
 			CrashReporter.CaptureException(exception);
 		}
+#if !ANDROID && !IOS
 		try
 		{
 			_eosRecorder = new NetworkEosVoiceRecorder();
@@ -62,6 +63,7 @@ public class NetworkVoiceManager
 		{
 			CrashReporter.CaptureException(exception2);
 		}
+#endif
 	}
 
 	public void Cleanup()
