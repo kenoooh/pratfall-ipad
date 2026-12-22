@@ -81,7 +81,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p build/android
-          "$GODOT_BIN" --headless --path "${PROJECT_DIR}" --editor --quit 2>&1 | tee build/android/import.log
+          "$GODOT_BIN" --headless --path "${PROJECT_DIR}" --import 2>&1 | tee build/android/import.log
 
       - name: Export ARM64 APK
         run: |
