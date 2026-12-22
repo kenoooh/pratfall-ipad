@@ -182,6 +182,19 @@ public partial class PlayerHudController : Node
 		SpectatorRoot.SetVisible(visible: false);
 		NetworkProblemIndicator.Visible = false;
 		VoiceSpeakingOverlay.SetHudAnchor(SpeakingListAnchor);
+		if (Game.IsRunningOnMobile && TouchControlsPrefab.IsValid())
+		{
+			_touchControls = TouchControlsPrefab.Instantiate<TouchControlsController>(PackedScene.GenEditState.Disabled);
+			if (_touchControls.IsValid())
+			{
+				AddChild(_touchControls, forceReadableName: false, InternalMode.Disabled);
+				_touchControls.SetEnabled(_isVisible);
+			}
+		}
+		else if (Game.IsRunningOnMobile)
+		{
+			GD.PushWarning("Touch controls scene is not assigned to PlayerHudController.");
+		}
 	}
 
 	public override void _ExitTree()
