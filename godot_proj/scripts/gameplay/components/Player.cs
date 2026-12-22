@@ -758,10 +758,34 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 		if (base.NetworkComponent.HasAuthority())
 		{
 			SetNodesHiddenLocally(hidden: true);
+			if (Game.IsRunningOnMobile)
+			{
+				// Some Android exports lose the serialized NodePath array for this
+				// model. Hide the local character meshes by walking the imported GLB;
+				// keep the hand meshes so first-person actions remain visible.
+				Node3D model = GetNodeOrNull<Node3D>("diggahChar02");
+				if (model.IsValid())
+				{
+					HideMobileFirstPersonMeshes(model);
+				}
+			}
 			return;
 		}
 		Camera.QueueFree();
 		Camera = null;
+	}
+
+	private static void HideMobileFirstPersonMeshes(Node parent)
+	{
+		foreach (Node child in parent.GetChildren())
+		{
+			if (child is GeometryInstance3D geometry)
+			{
+				string nodeName = child.Name.ToString();
+				geometry.Visible = nodeName.StartsWith("char_hands", StringComparison.Ordinal);
+			}
+			HideMobileFirstPersonMeshes(child);
+		}
 	}
 
 	public byte GetPlayerId()

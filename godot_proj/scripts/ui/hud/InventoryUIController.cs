@@ -92,6 +92,10 @@ public partial class InventoryUIController : Node
 
 	private void SetSlotHighlight(int slot, bool isValidInteractable)
 	{
+		if (Slots == null || Slots.Length == 0)
+		{
+			return;
+		}
 		if (slot != _lastHighlight)
 		{
 			_lastHighlight = slot;
@@ -105,8 +109,14 @@ public partial class InventoryUIController : Node
 			}
 		}
 		bool isHandSlotVisible = (slot == HandSlot) & isValidInteractable;
-		Slots[HandSlot].Visible = isHandSlotVisible;
-		HandSlotSpacer.Visible = isHandSlotVisible;
+		if (HandSlot >= 0 && HandSlot < Slots.Length && Slots[HandSlot].IsValid())
+		{
+			Slots[HandSlot].Visible = isHandSlotVisible;
+		}
+		if (HandSlotSpacer.IsValid())
+		{
+			HandSlotSpacer.Visible = isHandSlotVisible;
+		}
 	}
 
 	private void SetSlotIcon(int slot, Texture2D icon, string text)
