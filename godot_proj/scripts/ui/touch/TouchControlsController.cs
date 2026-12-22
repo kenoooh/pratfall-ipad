@@ -105,6 +105,7 @@ public partial class TouchControlsController : Node
 	public override void _Ready()
 	{
 		base._Ready();
+		ResolveSceneReferences();
 		TouchControl[] allControls;
 		if (IsLayoutEditor)
 		{
@@ -134,6 +135,31 @@ public partial class TouchControlsController : Node
 		SetEnabled(isEnabled: false);
 		SetSpectating(isSpectating: false);
 		ApplyLayout(SettingsManager.Current.Input.TouchLayout);
+	}
+
+	private void ResolveSceneReferences()
+	{
+		RootLayer ??= GetNodeOrNull<CanvasLayer>("CanvasLayer");
+		CameraLook ??= GetNodeOrNull<TouchCameraLook>("TouchCameraLook");
+		MovementJoystick ??= GetNodeOrNull<TouchJoystick>("CanvasLayer/MovementJoystick");
+		if (AllControls == null || AllControls.Length == 0)
+		{
+			var controls = new List<TouchControl>();
+			CollectTouchControls(this, controls);
+			AllControls = controls.ToArray();
+		}
+	}
+
+	private static void CollectTouchControls(Node parent, List<TouchControl> controls)
+	{
+		foreach (Node child in parent.GetChildren())
+		{
+			if (child is TouchControl touchControl)
+			{
+				controls.Add(touchControl);
+			}
+			CollectTouchControls(child, controls);
+		}
 	}
 
 	public override void _Process(double delta)
@@ -247,6 +273,10 @@ public partial class TouchControlsController : Node
 
 	private void UpdateVisibility()
 	{
+		if (!RootLayer.IsValid())
+		{
+			return;
+		}
 		RootLayer.Visible = IsEnabled && !_isPauseMenuOpen && !_isDebugUIOpen;
 		if (!RootLayer.Visible)
 		{
@@ -260,7 +290,7 @@ public partial class TouchControlsController : Node
 		{
 			return;
 		}
-		TouchControl[] allControls = AllControls;
+		TouchControl[] allControls = AllControls ?? Array.Empty<TouchControl>();
 		foreach (TouchControl button in allControls)
 		{
 			if (config.Items.TryGetValue(button.Id, out var item) && item.IsValid())
@@ -363,7 +393,7 @@ public partial class TouchControlsController : Node
 				MovementJoystick.ReleaseTouch();
 			}
 		}
-		TouchControl[] allControls = AllControls;
+		TouchControl[] allControls = AllControls ?? Array.Empty<TouchControl>();
 		foreach (TouchControl control in allControls)
 		{
 			if (control.IsValid())
