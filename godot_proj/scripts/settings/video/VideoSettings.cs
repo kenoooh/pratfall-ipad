@@ -204,6 +204,21 @@ public class VideoSettings
 		{
 			ShadowQuality = ShadowQuality.Medium;
 		}
+		if (Game.Platform.IsMobile())
+		{
+			// Keep sustained GPU load and heat within a conservative mobile budget.
+			VSync = false;
+			MaxFps = 30;
+			ResolutionScaleFactor = Mathf.Min(ResolutionScaleFactor, 0.4f);
+			ShadowQuality = ShadowQuality.VeryLow;
+			AmbientOcclusion = EffectQuality.Off;
+			VolumetricFog = EffectQuality.Off;
+			PlayerLightShadows = PlayerLightShadows.Own;
+			FoliageDensity = FoliageDensity.Low;
+			MeshDetail = MeshDetail.Low;
+			AnisotropicFiltering = AnisotropicFiltering.Off;
+			ItemLightBudget = Mathf.Min(ItemLightBudget, 2);
+		}
 		if (Game.Platform.IsConsole())
 		{
 			ShadowQuality = Defaults.ShadowQuality;

@@ -411,7 +411,7 @@ public partial class PlayerHudController : Node
 	{
 		if (Player.LocalPlayer.IsValid())
 		{
-			if (Input.IsActionJustPressed(InputActions.HideHud))
+			if (!Game.IsRunningOnMobile && Input.IsActionJustPressed(InputActions.HideHud))
 			{
 				SetHidden(!_isHidden);
 			}
