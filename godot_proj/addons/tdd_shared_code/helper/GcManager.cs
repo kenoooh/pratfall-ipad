@@ -139,7 +139,9 @@ public partial class GcManager : Node
 				CrashReporter.CaptureException(exception);
 			}
 		}
-		if (TryStartNoGcRegion(268435456))
+		// Mobile devices have a tighter memory budget. A 256 MiB no-GC region can be rejected by the runtime during startup.
+		int gcBudget = Game.IsRunningOnMobile ? 16 * 1024 * 1024 : InitialGcBudget;
+		if (TryStartNoGcRegion(gcBudget))
 		{
 			_activeBlockMode = GcBlockMode.NoGcRegion;
 			return;
