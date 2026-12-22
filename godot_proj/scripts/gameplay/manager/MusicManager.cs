@@ -28,20 +28,26 @@ public partial class MusicManager : Node
 	{
 		base._EnterTree();
 		Instance = this;
-		if (HalloweenManager.IsHalloweenEvent())
+		if (MusicPlayerArray == null || MusicPlayerArray.Length == 0)
+		{
+			GD.PushWarning("MusicManager has no exported music players. Continuing with music disabled.");
+			return;
+		}
+		if (HalloweenManager.IsHalloweenEvent() && MusicPlayerArray.Length > 1 && !string.IsNullOrEmpty(SpookyMusicPath))
 		{
 			AudioStream spookyMusic = SeasonalEvents.LoadContent<AudioStream>(SpookyMusicPath);
-			if (spookyMusic.IsValid() && MusicPlayerArray[1].IsValid())
+			if (spookyMusic.IsValid() && MusicPlayerArray[1] != null && MusicPlayerArray[1].IsValid())
 			{
 				MusicPlayerArray[1].Stream = spookyMusic;
 			}
 		}
 		for (int i = 0; i < MusicPlayerArray.Length; i++)
 		{
-			if (MusicPlayerArray[i].IsValid())
+			AudioStreamPlayer player = MusicPlayerArray[i];
+			if (player != null && player.IsValid())
 			{
-				_musicPlayer.Add((MusicType)i, MusicPlayerArray[i]);
-				_targetVolumes.Add((MusicType)i, MusicPlayerArray[i].GetVolumeDb());
+				_musicPlayer.Add((MusicType)i, player);
+				_targetVolumes.Add((MusicType)i, player.GetVolumeDb());
 			}
 		}
 	}
