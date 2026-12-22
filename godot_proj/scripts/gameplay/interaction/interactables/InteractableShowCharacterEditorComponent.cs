@@ -27,10 +27,18 @@ public partial class InteractableShowCharacterEditorComponent : Node, IComponent
 
 	public override void _Process(double delta)
 	{
+		CharacterEditorUIController editor = CharacterEditorUIController.Instance;
+		if (editor == null || !editor.IsValid() || NodesToHide == null)
+		{
+			return;
+		}
 		Node3D[] nodesToHide = NodesToHide;
 		for (int i = 0; i < nodesToHide.Length; i++)
 		{
-			nodesToHide[i].Visible = !CharacterEditorUIController.Instance.IsVisible();
+			if (nodesToHide[i] != null && nodesToHide[i].IsValid())
+			{
+				nodesToHide[i].Visible = !editor.IsVisible();
+			}
 		}
 	}
 

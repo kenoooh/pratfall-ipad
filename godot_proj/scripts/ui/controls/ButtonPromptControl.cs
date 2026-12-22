@@ -129,6 +129,12 @@ public partial class ButtonPromptControl : MarginContainer
 
 	private void UpdateContent(bool force = false)
 	{
+		if (InputButtonMappingManager.Instance == null || !InputButtonMappingManager.Instance.IsValid() ||
+			!IconBackground.IsValid() || !PromptControl.IsValid() || !ActionText.IsValid() ||
+			!Background.IsValid() || Spacers == null || !Text.IsValid() || !TextHolder.IsValid() || !Icon.IsValid())
+		{
+			return;
+		}
 		InputSource inputSource = InputManager.LastInputSource;
 		if (inputSource == _lastInputSource && !force)
 		{

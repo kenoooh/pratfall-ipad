@@ -130,11 +130,11 @@ public partial class SceneManager : Node
 		}
 		Time.GetTicksUsec();
 		PackedScene loadedResource = ((!_currentLoadingSceneSettings.LoadAsync) ? ResourceLoader.Load<PackedScene>(_currentLoadingScenePath, null, ResourceLoader.CacheMode.Reuse) : ((PackedScene)ResourceLoader.LoadThreadedGet(_currentLoadingScenePath)));
-		if (!loadedResource.IsValid())
+		if (loadedResource == null || !loadedResource.IsValid())
 		{
 			loadedResource = ResourceLoader.Load<PackedScene>(_currentLoadingScenePath, null, ResourceLoader.CacheMode.Reuse);
 		}
-		if (!loadedResource.IsValid())
+		if (loadedResource == null || !loadedResource.IsValid())
 		{
 			if (_loadTryCount > 3)
 			{
@@ -154,12 +154,12 @@ public partial class SceneManager : Node
 		}
 		Time.GetTicksUsec();
 		Node instantiatedScene = loadedResource.Instantiate(PackedScene.GenEditState.Disabled);
-		if (!instantiatedScene.IsValid())
+		if (instantiatedScene == null || !instantiatedScene.IsValid())
 		{
 			instantiatedScene = loadedResource.Instantiate(PackedScene.GenEditState.Disabled);
 		}
 		Time.GetTicksUsec();
-		if (!instantiatedScene.IsValid())
+		if (instantiatedScene == null || !instantiatedScene.IsValid())
 		{
 			if (_instantiateTryCount > 3)
 			{
@@ -180,6 +180,12 @@ public partial class SceneManager : Node
 		if (_currentLoadingSceneSettings.LoadMode == SceneLoadMode.Single)
 		{
 			UnloadAllScenes();
+		}
+		if (!World.IsValid())
+		{
+			Log.Error("Cannot activate scene because the World node is unavailable:", null, "C:\\Dev\\pratfall\\Project\\scripts\\scenes\\SceneManager.cs", 176);
+			HandleSceneLoadError();
+			return;
 		}
 		LoadedSceneData loadedScene = new LoadedSceneData
 		{

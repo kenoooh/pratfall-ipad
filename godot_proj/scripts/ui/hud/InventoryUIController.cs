@@ -22,8 +22,14 @@ public partial class InventoryUIController : Node
 	{
 		base._EnterTree();
 		Instance = this;
-		HandSlotSpacer.Visible = false;
-		Slots[HandSlot].Visible = false;
+		if (HandSlotSpacer.IsValid())
+		{
+			HandSlotSpacer.Visible = false;
+		}
+		if (Slots != null && HandSlot >= 0 && HandSlot < Slots.Length && Slots[HandSlot].IsValid())
+		{
+			Slots[HandSlot].Visible = false;
+		}
 	}
 
 	public void SetTargetPlayer(Player player)

@@ -28,9 +28,26 @@ public partial class MusicManager : Node
 	{
 		base._EnterTree();
 		Instance = this;
+		// Godot can fail to resolve exported NodePath arrays while loading the C#
+		// scene on Android. Recover the players from this node's children so the
+		// menu does not request a missing MusicType and throw during _Ready().
 		if (MusicPlayerArray == null || MusicPlayerArray.Length == 0)
 		{
-			GD.PushWarning("MusicManager has no exported music players. Continuing with music disabled.");
+			var children = GetChildren();
+			// MusicType.None occupies enum index zero.
+			var recoveredPlayers = new List<AudioStreamPlayer> { null };
+			foreach (Node child in children)
+			{
+				if (child is AudioStreamPlayer player)
+				{
+					recoveredPlayers.Add(player);
+				}
+			}
+			MusicPlayerArray = recoveredPlayers.ToArray();
+		}
+		if (MusicPlayerArray.Length == 0)
+		{
+			GD.PushWarning("MusicManager has no music players. Music will remain disabled.");
 			return;
 		}
 		if (HalloweenManager.IsHalloweenEvent() && MusicPlayerArray.Length > 1 && !string.IsNullOrEmpty(SpookyMusicPath))
@@ -62,6 +79,11 @@ public partial class MusicManager : Node
 
 	private void StartFade(MusicType type)
 	{
+		if (!_musicPlayer.ContainsKey(type))
+		{
+			GD.PushWarning($"Music player for '{type}' is unavailable; skipping music transition.");
+			return;
+		}
 		_lastMusicType = type;
 		Job.Cancel(ref _fadeJob);
 		Godot.Collections.Dictionary<MusicType, float> volumes = new Godot.Collections.Dictionary<MusicType, float>();
