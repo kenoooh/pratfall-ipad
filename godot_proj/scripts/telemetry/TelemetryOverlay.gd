@@ -208,7 +208,8 @@ func _refresh_metrics() -> void:
 		var static_mb: float = float(OS.get_static_memory_usage()) / 1048576.0
 		var peak_mb: float = float(OS.get_static_memory_peak_usage()) / 1048576.0
 		var vram_mb: float = float(Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED)) / 1048576.0
-		_ram_label.text = "RAM: %.1f MB (Peak %.1f) | VRAM: %.1f MB" % [static_mb, peak_mb, vram_mb]
+		var vram_text := "%.1f MB" % vram_mb if vram_mb > 0.0 else "n/a"
+		_ram_label.text = "Godot RAM: %.1f MB (Peak %.1f) | VRAM: %s" % [static_mb, peak_mb, vram_text]
 
 	if show_cpu and _cpu_label:
 		var proc_ms: float = Performance.get_monitor(Performance.TIME_PROCESS) * 1000.0
@@ -226,7 +227,8 @@ func _refresh_metrics() -> void:
 			gpu_ms = RenderingServer.viewport_get_measured_render_time_gpu(vp.get_viewport_rid())
 		var draws: int = int(Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME))
 		var objs: int = int(Performance.get_monitor(Performance.RENDER_TOTAL_OBJECTS_IN_FRAME))
-		_gpu_label.text = "GPU: %.2f ms | Draws %d | Objs %d" % [gpu_ms, draws, objs] + " | " + RenderingServer.get_video_adapter_name()
+		var gpu_time_text := "%.2f ms" % gpu_ms if gpu_ms > 0.0 else "time n/a"
+		_gpu_label.text = "GPU time: %s | Draws %d | Objs %d" % [gpu_time_text, draws, objs] + " | " + RenderingServer.get_video_adapter_name()
 
 func _apply_safe_area() -> void:
 	if not _safe_root:
@@ -363,7 +365,9 @@ func _load_config() -> void:
 	if cfg.load(CONFIG_PATH) != OK:
 		return
 	show_fps = bool(cfg.get_value(CONFIG_SECTION, "show_fps", show_fps))
-	show_ram = bool(cfg.get_value(CONFIG_SECTION, "show_ram", show_ram))
+	# The earlier mobile config could persist RAM as disabled from the first overlay build.
+	# Read the versioned key so RAM is visible by default after this update.
+	show_ram = bool(cfg.get_value(CONFIG_SECTION, "show_ram_v2", true))
 	show_cpu = bool(cfg.get_value(CONFIG_SECTION, "show_cpu", show_cpu))
 	show_gpu = bool(cfg.get_value(CONFIG_SECTION, "show_gpu", show_gpu))
 
@@ -371,7 +375,7 @@ func _save_config() -> void:
 	var cfg := ConfigFile.new()
 	cfg.load(CONFIG_PATH)
 	cfg.set_value(CONFIG_SECTION, "show_fps", show_fps)
-	cfg.set_value(CONFIG_SECTION, "show_ram", show_ram)
+	cfg.set_value(CONFIG_SECTION, "show_ram_v2", show_ram)
 	cfg.set_value(CONFIG_SECTION, "show_cpu", show_cpu)
 	cfg.set_value(CONFIG_SECTION, "show_gpu", show_gpu)
 	cfg.save(CONFIG_PATH)
