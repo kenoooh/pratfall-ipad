@@ -384,6 +384,7 @@ public partial class MainMenuUIViewController : UIViewControllerBase
 				{
 					_optionsViewController.Show();
 				}
+			}
 			else
 			{
 				Log.Error("Cannot open options because the options scene is not assigned.", null, null, 0);
