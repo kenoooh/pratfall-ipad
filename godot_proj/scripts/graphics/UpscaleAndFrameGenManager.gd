@@ -127,12 +127,11 @@ func get_effective_render_scale() -> float:
 	return clampf((sx + sy) * 0.5, MIN_RENDER_SCALE, MAX_RENDER_SCALE)
 
 func get_effective_fps_multiplier() -> float:
-	if frame_generation_enabled and not _fg_safety_paused:
-		return 2.0
+	# This project only applies an FPS cap. It does not synthesize intermediate frames.
 	return 1.0
 
 func is_frame_generation_actively_interpolating() -> bool:
-	return frame_generation_enabled and not _fg_safety_paused
+	return false
 
 func _on_viewport_size_changed() -> void:
 	if super_resolution_enabled:
@@ -154,7 +153,7 @@ func _apply_super_resolution() -> void:
 	var scale := get_effective_render_scale()
 	var is_ios := OS.has_feature("ios") or OS.get_name() == "iOS"
 	var method := str(ProjectSettings.get_setting("rendering/renderer/rendering_method", "forward_plus"))
-	var is_mobile_renderer := is_ios or method == "mobile"
+	var is_mobile_renderer := is_ios or method == "mobile" or method == "gl_compatibility"
 
 	if is_ios and Engine.has_singleton("MetalFXBridge"):
 		vp.scaling_3d_mode = Viewport.SCALING_3D_MODE_METALFX_SPATIAL
