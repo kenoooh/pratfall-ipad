@@ -713,6 +713,12 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 			{
 				continue;
 			}
+			// Forward Mobile may not render SHADOWS_ONLY consistently. Hide local body geometry directly on mobile.
+			if (Game.IsRunningOnMobile)
+			{
+				geom.Visible = !hidden;
+				continue;
+			}
 			if (_shadowlessHiddenNodes == null)
 			{
 				_shadowlessHiddenNodes = new HashSet<GeometryInstance3D>();
