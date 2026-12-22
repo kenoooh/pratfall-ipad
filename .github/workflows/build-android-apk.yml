@@ -51,13 +51,16 @@ jobs:
 
       - name: Download Godot .NET and export templates
         run: |
-          curl -L --fail -o godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_RELEASE}/Godot_v${GODOT_VERSION}-stable_mono_linux.x86_64.zip"
+          curl -L --fail -o godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_RELEASE}/Godot_v${GODOT_RELEASE}_mono_linux_x86_64.zip"
           curl -L --fail -o templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_RELEASE}/Godot_v${GODOT_VERSION}-stable_mono_export_templates.tpz"
           unzip -q godot.zip -d godot-bin
           mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATES_DIR}"
           unzip -q templates.tpz -d templates
           cp -R templates/templates/. "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATES_DIR}/"
-          chmod +x godot-bin/Godot_v${GODOT_VERSION}-stable_mono_linux.x86_64
+          GODOT_BIN="$(find godot-bin -type f -name 'Godot*linux*x86_64' | head -n 1)"
+          test -n "$GODOT_BIN"
+          chmod +x "$GODOT_BIN"
+          echo "GODOT_BIN=$GITHUB_WORKSPACE/$GODOT_BIN" >> "$GITHUB_ENV"
 
       - name: Restore Android C# project
         working-directory: ${{ env.PROJECT_DIR }}
@@ -66,8 +69,8 @@ jobs:
       - name: Import assets and export ARM64 APK
         run: |
           mkdir -p build/android
-          godot-bin/Godot_v${GODOT_VERSION}-stable_mono_linux.x86_64 --headless --path "${PROJECT_DIR}" --editor --quit
-          godot-bin/Godot_v${GODOT_VERSION}-stable_mono_linux.x86_64 --headless --path "${PROJECT_DIR}" --export-debug Android build/android/Pratfall-android-arm64-debug.apk 2>&1 | tee build/android/export.log
+          "$GODOT_BIN" --headless --path "${PROJECT_DIR}" --editor --quit
+          "$GODOT_BIN" --headless --path "${PROJECT_DIR}" --export-debug Android build/android/Pratfall-android-arm64-debug.apk 2>&1 | tee build/android/export.log
 
       - name: Upload APK and build log
         if: always()
