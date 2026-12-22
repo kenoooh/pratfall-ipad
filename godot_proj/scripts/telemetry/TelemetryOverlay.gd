@@ -67,13 +67,15 @@ var _panel_open: bool = false
 @onready var _ll_check: CheckButton = $SafeRoot/Anchor/DrawerPanel/DrawerVBox/LlCheck
 @onready var _res_option: OptionButton = $SafeRoot/Anchor/DrawerPanel/DrawerVBox/ResOption
 @onready var _out_option: OptionButton = $SafeRoot/Anchor/DrawerPanel/DrawerVBox/OutOption
+@onready var _gfx_status_label: Label = $SafeRoot/Anchor/DrawerPanel/DrawerVBox/GfxStatusLabel
 
 const RENDER_PRESETS := [
-	{"label": "Render: 720p (1280x720)", "w": 1280, "h": 720},
-	{"label": "Render: 900p (1600x900)", "w": 1600, "h": 900},
-	{"label": "Render: 1080p (1920x1080)", "w": 1920, "h": 1080},
-	{"label": "Render: 75% (1770x1230)", "w": 1770, "h": 1230},
-	{"label": "Render: Native (2360x1640)", "w": 2360, "h": 1640},
+	{"label": "Render scale: 50%", "scale": 50},
+	{"label": "Render scale: 60%", "scale": 60},
+	{"label": "Render scale: 67%", "scale": 67},
+	{"label": "Render scale: 75%", "scale": 75},
+	{"label": "Render scale: 85%", "scale": 85},
+	{"label": "Render scale: Native (100%)", "scale": 100},
 ]
 
 const OUTPUT_PRESETS := [
@@ -280,6 +282,7 @@ func _wire_controls() -> void:
 			var gfx := get_node_or_null("/root/UpscaleAndFrameGenManager")
 			if gfx != null:
 				gfx.set("super_resolution_enabled", on)
+			_refresh_gfx_status()
 		)
 	if _fg_check:
 		_fg_check.toggled.connect(func(on: bool) -> void:
@@ -299,8 +302,9 @@ func _wire_controls() -> void:
 				return
 			var p: Dictionary = RENDER_PRESETS[idx]
 			var gfx := get_node_or_null("/root/UpscaleAndFrameGenManager")
-			if gfx != null and gfx.has_method("set_render_resolution"):
-				gfx.call("set_render_resolution", int(p["w"]), int(p["h"]))
+			if gfx != null and gfx.has_method("set_render_scale_percent"):
+				gfx.call("set_render_scale_percent", float(p["scale"]))
+			_refresh_gfx_status()
 		)
 	if _out_option:
 		_out_option.item_selected.connect(func(idx: int) -> void:
@@ -310,6 +314,7 @@ func _wire_controls() -> void:
 			var gfx := get_node_or_null("/root/UpscaleAndFrameGenManager")
 			if gfx != null and gfx.has_method("set_output_resolution"):
 				gfx.call("set_output_resolution", int(p["w"]), int(p["h"]))
+			_refresh_gfx_status()
 		)
 
 func _on_toggle_drawer() -> void:
@@ -337,6 +342,21 @@ func _sync_ui_states() -> void:
 			_fg_check.set_pressed_no_signal(bool(gfx.get("frame_generation_enabled")))
 		if _ll_check:
 			_ll_check.set_pressed_no_signal(bool(gfx.get("low_latency_sync")))
+	_refresh_gfx_status()
+
+func _refresh_gfx_status() -> void:
+	if not _gfx_status_label:
+		return
+	var gfx := get_node_or_null("/root/UpscaleAndFrameGenManager")
+	if gfx == null:
+		_gfx_status_label.text = "Upscale: unavailable"
+		return
+	if not bool(gfx.get("super_resolution_enabled")):
+		_gfx_status_label.text = "Upscale: disabled"
+		return
+	var backend := str(gfx.get("active_upscaler_backend"))
+	var scale := float(gfx.call("get_effective_render_scale")) * 100.0
+	_gfx_status_label.text = "Upscale: %s | render %d%%" % [backend, roundi(scale)]
 
 func _load_config() -> void:
 	var cfg := ConfigFile.new()
