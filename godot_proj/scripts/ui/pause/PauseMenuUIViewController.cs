@@ -554,6 +554,7 @@ public partial class PauseMenuUIViewController : UIViewControllerBase, ILifecycl
 				{
 					_optionsViewController.Show();
 				}
+			}
 			else
 			{
 				Log.Error("Cannot open options because the options scene is not assigned.", null, null, 0);
