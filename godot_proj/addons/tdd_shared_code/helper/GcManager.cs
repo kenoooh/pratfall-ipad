@@ -128,6 +128,15 @@ public partial class GcManager : Node
 
 	private void EnterGcBlock()
 	{
+		// The bundled .NET runtime does not implement the GC latency controls on Android.
+		// GC blocking is only a hitch-reduction hint, so keep the request bookkeeping but
+		// skip runtime calls that throw while the first scene is loading on mobile.
+		if (Game.IsRunningOnMobile)
+		{
+			_activeBlockMode = GcBlockMode.None;
+			return;
+		}
+
 		if (GCSettings.LatencyMode == GCLatencyMode.NoGCRegion)
 		{
 			try
