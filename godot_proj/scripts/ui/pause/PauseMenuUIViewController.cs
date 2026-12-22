@@ -540,12 +540,24 @@ public partial class PauseMenuUIViewController : UIViewControllerBase, ILifecycl
 		if (_isInputEnabled)
 		{
 			_isInputEnabled = true;
-			if (OptionsUiPrefab.IsValid() && !_optionsViewController.IsValid())
+			if (OptionsUiPrefab.IsValid())
 			{
-				_optionsViewController = OptionsUiPrefab.Instantiate<OptionsUIViewController>(PackedScene.GenEditState.Disabled);
-				RootLayer.AddChild(_optionsViewController, forceReadableName: false, InternalMode.Disabled);
+				if (!_optionsViewController.IsValid())
+				{
+					_optionsViewController = OptionsUiPrefab.Instantiate<OptionsUIViewController>(PackedScene.GenEditState.Disabled);
+					if (_optionsViewController.IsValid() && RootLayer.IsValid())
+					{
+						RootLayer.AddChild(_optionsViewController, forceReadableName: false, InternalMode.Disabled);
+					}
+				}
+				if (_optionsViewController.IsValid())
+				{
+					_optionsViewController.Show();
+				}
+			else
+			{
+				Log.Error("Cannot open options because the options scene is not assigned.", null, null, 0);
 			}
-			_optionsViewController.Show();
 		}
 	}
 
