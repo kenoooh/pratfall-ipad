@@ -277,7 +277,10 @@ public partial class TouchControlsController : Node
 		{
 			return;
 		}
-		RootLayer.Visible = IsEnabled && !_isPauseMenuOpen && !_isDebugUIOpen;
+		// Keep mobile controls available while pause/options screens are open.
+		// Hiding the whole touch layer here also removed the only touch input on
+		// devices without a keyboard or gamepad, leaving options inaccessible.
+		RootLayer.Visible = IsEnabled && !_isDebugUIOpen;
 		if (!RootLayer.Visible)
 		{
 			ReleaseAll();
