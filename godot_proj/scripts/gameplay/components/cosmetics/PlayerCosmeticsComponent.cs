@@ -111,6 +111,7 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 
 	public void OnReady()
 	{
+		ResolveSceneReferences();
 		Entity.NetworkComponent.RegisterVar(_noseColor);
 		Entity.NetworkComponent.RegisterVar(_shirtColor);
 		Entity.NetworkComponent.RegisterVar(_pantsColor);
@@ -135,6 +136,7 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 
 	public void SetOutlineEnabled(bool enabled)
 	{
+		ResolveSceneReferences();
 		MeshInstance3D[] meshesToInstantiate = MeshesToInstantiate;
 		for (int i = 0; i < meshesToInstantiate.Length; i++)
 		{
@@ -154,6 +156,12 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 
 	public void OnStart()
 	{
+		ResolveSceneReferences();
+		if (!MeshSlotShirt.IsValid())
+		{
+			GD.PushWarning("Player cosmetics could not resolve the shirt mesh; cosmetic setup was skipped.");
+			return;
+		}
 		_meshInstances.Add(CosmeticSlotType.Shirt, MeshSlotShirt);
 		_meshInstances.Add(CosmeticSlotType.Ears, MeshSlotEars);
 		_meshInstances.Add(CosmeticSlotType.Eyes, MeshSlotEyes);
@@ -245,6 +253,10 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 
 	private void SetupMeshMaterials(MeshInstance3D[] meshes)
 	{
+		if (meshes == null)
+		{
+			return;
+		}
 		foreach (MeshInstance3D meshInstance in meshes)
 		{
 			if (!meshInstance.IsValid())
@@ -266,6 +278,10 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 
 	private void SetupDefaultMeshes()
 	{
+		if (!MeshSlotShirt.IsValid() || !SkinColoredParticles.IsValid())
+		{
+			return;
+		}
 		IPersistentId[] allPersistendIds = PersistentIds.GetAllPersistendIds();
 		for (int i = 0; i < allPersistendIds.Length; i++)
 		{
@@ -423,6 +439,11 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 
 	public void UpdateColors()
 	{
+		ResolveSceneReferences();
+		if (!GameController.Instance.IsValid())
+		{
+			return;
+		}
 		Color skinColor = GetEntity<Player>().GetColor();
 		Color noseColor = GameController.Instance.NoseColorsConfig.GetColor(_noseColor.Value);
 		Color shirtColor = GameController.Instance.ShirtColorsConfig.GetColor(_shirtColor.Value);
@@ -441,7 +462,7 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 				particleMaterial.AlbedoColor = skinColor;
 			}
 		}
-		if (MeshSlotShirt.GetActiveMaterial(0) is ShaderMaterial shaderMaterial)
+		if (MeshSlotShirt.IsValid() && MeshSlotShirt.GetActiveMaterial(0) is ShaderMaterial shaderMaterial)
 		{
 			shaderMaterial.SetShaderParameter(Constants.ColorKey, shirtColor);
 		}
@@ -449,6 +470,10 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 
 	private void ApplyColorToMeshes(Color color, MeshInstance3D[] meshes)
 	{
+		if (meshes == null)
+		{
+			return;
+		}
 		foreach (MeshInstance3D meshInstance in meshes)
 		{
 			if (meshInstance.IsValid() && meshInstance.GetActiveMaterial(0) is StandardMaterial3D material)
@@ -460,6 +485,10 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 
 	private void ApplyColorToMeshesEmission(Color color, MeshInstance3D[] meshes)
 	{
+		if (meshes == null)
+		{
+			return;
+		}
 		foreach (MeshInstance3D meshInstance in meshes)
 		{
 			if (meshInstance.IsValid() && meshInstance.GetActiveMaterial(0) is StandardMaterial3D material)
@@ -468,6 +497,33 @@ public partial class PlayerCosmeticsComponent : Node3D, IComponent, ILifecycleHa
 				material.Emission = color;
 			}
 		}
+	}
+
+	private void ResolveSceneReferences()
+	{
+		const string modelRoot = "../diggahChar02/armature_default_pc/Skeleton3D/";
+		MeshSlotEars ??= GetNodeOrNull<MeshInstance3D>(modelRoot + "char_ears_01");
+		MeshSlotEyebrows ??= GetNodeOrNull<MeshInstance3D>(modelRoot + "char_eyebrows_01");
+		MeshSlotEyes ??= GetNodeOrNull<MeshInstance3D>(modelRoot + "char_eyeball_01");
+		MeshSlotEyelids ??= GetNodeOrNull<MeshInstance3D>(modelRoot + "char_eyelid_01");
+		MeshSlotTeeth ??= GetNodeOrNull<MeshInstance3D>(modelRoot + "char_teeth_01");
+		MeshSlotNose ??= GetNodeOrNull<MeshInstance3D>(modelRoot + "char_nose_01");
+		MeshSlotShirt ??= GetNodeOrNull<MeshInstance3D>(modelRoot + "char_top_01");
+		HatSlot ??= GetNodeOrNull<Node3D>(modelRoot + "PhysicsBoneAnchor/HatSlot");
+		PickaxeSlot ??= GetNodeOrNull<Node3D>(modelRoot + "LeftArm/Attachment/AxeNode");
+		Skeleton ??= GetNodeOrNull<Skeleton3D>(modelRoot.TrimEnd('/') );
+		if (MeshesToInstantiate == null || MeshesToInstantiate.Length == 0)
+		{
+			MeshesToInstantiate = new MeshInstance3D[] { MeshSlotEars, MeshSlotEyes, MeshSlotEyebrows, MeshSlotEyelids, GetNodeOrNull<MeshInstance3D>(modelRoot + "char_hands"), GetNodeOrNull<MeshInstance3D>(modelRoot + "char_hands_001"), GetNodeOrNull<MeshInstance3D>(modelRoot + "char_head"), GetNodeOrNull<MeshInstance3D>(modelRoot + "char_neck"), MeshSlotNose, GetNodeOrNull<MeshInstance3D>(modelRoot + "char_shoes_01"), MeshSlotTeeth, GetNodeOrNull<MeshInstance3D>(modelRoot + "char_top_01_001"), GetNodeOrNull<MeshInstance3D>(modelRoot + "char_tounge") };
+		}
+		if (SkinColoredMeshes == null || SkinColoredMeshes.Length == 0)
+		{
+			SkinColoredMeshes = new MeshInstance3D[] { MeshSlotEars, MeshSlotEyebrows, GetNodeOrNull<MeshInstance3D>(modelRoot + "char_hands"), GetNodeOrNull<MeshInstance3D>(modelRoot + "char_hands_001"), GetNodeOrNull<MeshInstance3D>(modelRoot + "char_head"), GetNodeOrNull<MeshInstance3D>(modelRoot + "char_neck"), MeshSlotEyelids, GetNodeOrNull<MeshInstance3D>("../GhostHeadParent/GhostHead/pratfall_skull/armature_default_pc/Skeleton3D/Skull") };
+		}
+		NoseColoredMeshes ??= new MeshInstance3D[] { MeshSlotNose };
+		PantsColoredMeshes ??= new MeshInstance3D[] { GetNodeOrNull<MeshInstance3D>(modelRoot + "char_top_01_001") };
+		ShoeColoredMeshes ??= new MeshInstance3D[] { GetNodeOrNull<MeshInstance3D>(modelRoot + "char_shoes_01") };
+		SkinColoredMeshesEmission ??= new MeshInstance3D[] { GetNodeOrNull<MeshInstance3D>("../GhostHeadParent/GhostHead/pratfall_skull/armature_default_pc/Skeleton3D/BoneAttachment3D/Eye_Right"), GetNodeOrNull<MeshInstance3D>("../GhostHeadParent/GhostHead/pratfall_skull/armature_default_pc/Skeleton3D/BoneAttachment3D/Eye_Left") };
 	}
 
 	public void ClearSaveGameOfEquippedCosmeticType(CosmeticSlotType slotType)

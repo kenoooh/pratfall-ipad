@@ -167,6 +167,10 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 	public override void _Ready()
 	{
 		base._Ready();
+		// Hide the local avatar before network/cosmetic initialization. Mobile
+		// exports may omit cosmetic NodePath arrays, and a cosmetic error must
+		// never leave the first-person camera inside the character mesh.
+		HideBodyPartsForLocalPlayer();
 		if (GodotHelper.GetRenderer() != GodotRenderer.ForwardPlus)
 		{
 			HelmetLight.ShadowEnabled = false;
