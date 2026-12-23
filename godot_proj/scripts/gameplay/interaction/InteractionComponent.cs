@@ -7,6 +7,8 @@ using Godot.Collections;
 [Icon("res://addons/tdd_shared_code/editor/icons/component.svg")]
 public partial class InteractionComponent : Node3D, IComponent
 {
+	private static bool IsMobileRuntime => Game.IsRunningOnMobile || OS.GetName() == "Android" || OS.GetName() == "iOS";
+
 	public enum InteractionType : byte
 	{
 		Interaction = 0,
@@ -178,7 +180,15 @@ public partial class InteractionComponent : Node3D, IComponent
 
 	private void UpdateInteractionAreaCollider()
 	{
-		(InteractionAreaCollider.Shape as CylinderShape3D).Radius = (InputManager.IsInputSourceGamepad(InputManager.LastInputSource) ? GamepadInteractionRadius : MouseInteractionRadius);
+		if (!InteractionAreaCollider.IsValid() || InteractionAreaCollider.Shape is not CylinderShape3D interactionShape)
+		{
+			return;
+		}
+		// Touch has no mouse cursor. Use the more forgiving gamepad radius so
+		// nearby mission objects and counters still show an interaction prompt.
+		interactionShape.Radius = IsMobileRuntime || InputManager.IsInputSourceGamepad(InputManager.LastInputSource)
+			? GamepadInteractionRadius
+			: MouseInteractionRadius;
 	}
 
 	public override void _Process(double delta)

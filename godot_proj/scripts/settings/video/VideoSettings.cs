@@ -212,6 +212,7 @@ public class VideoSettings
 			VSync = false;
 			MaxFps = 30;
 			ResolutionScaleFactor = Mathf.Min(ResolutionScaleFactor, 0.4f);
+			DynamicResolution = true;
 			ShadowQuality = ShadowQuality.VeryLow;
 			AmbientOcclusion = EffectQuality.Off;
 			VolumetricFog = EffectQuality.Off;
@@ -355,7 +356,7 @@ public class VideoSettings
 			}
 			if (DynamicResolution || _isHighFrameRateActive)
 			{
-				manager.MinScale = (_isHighFrameRateActive ? 0.67 : _defaultDynamicResolutionMinScale);
+				manager.MinScale = IsMobileRuntime ? 0.3 : (_isHighFrameRateActive ? 0.67 : _defaultDynamicResolutionMinScale);
 				UpdateDynamicResolutionTargetFrameMs();
 				manager.Enable(ResolutionScaleFactor, GetViewport());
 			}
@@ -594,7 +595,9 @@ public class VideoSettings
 	{
 		if (DynamicResolutionManager.Instance.IsValid())
 		{
-			DynamicResolutionManager.Instance.TargetFrameMs = (_isHighFrameRateActive ? 8.333333333333334 : ((double)(1000f / GetCurrentTargetFramerate())));
+			DynamicResolutionManager.Instance.TargetFrameMs = IsMobileRuntime
+				? 25.0
+				: (_isHighFrameRateActive ? 8.333333333333334 : ((double)(1000f / GetCurrentTargetFramerate())));
 		}
 	}
 

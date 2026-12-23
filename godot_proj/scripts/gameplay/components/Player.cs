@@ -155,9 +155,13 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 
 	public override void _EnterTree()
 	{
+		HideMobileAvatarForFirstPersonView();
 		base._EnterTree();
-		_originalLightParent = HelmetLight.GetParentNode3D();
-		_originalLightTransform = HelmetLight.Transform;
+		if (HelmetLight.IsValid())
+		{
+			_originalLightParent = HelmetLight.GetParentNode3D();
+			_originalLightTransform = HelmetLight.Transform;
+		}
 		if (!base.NetworkComponent.HasAuthority() && Camera.IsValid())
 		{
 			Camera.ClearCurrent(enableNext: false);
@@ -706,7 +710,8 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 
 	public void SetNodesHiddenLocally(bool hidden)
 	{
-		if (IsMobileRuntime && base.NetworkComponent.HasAuthority())
+		bool hasAuthority = base.NetworkComponent.IsValid() && base.NetworkComponent.HasAuthority();
+		if (IsMobileRuntime && hasAuthority)
 		{
 			// The mobile camera is first-person. Never reveal its owning avatar,
 			// even if a desktop-only camera transition requests it later.
@@ -714,11 +719,12 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 		}
 		_nodesHiddenLocally = hidden;
 		OnNodesHiddenLocally?.Invoke(hidden);
-		if (!base.NetworkComponent.HasAuthority())
+		if (!hasAuthority)
 		{
 			return;
 		}
-		Node3D[] nodesHiddenLocally = NodesHiddenLocally;
+		HideMobileAvatarForFirstPersonView();
+		Node3D[] nodesHiddenLocally = NodesHiddenLocally ?? Array.Empty<Node3D>();
 		for (int i = 0; i < nodesHiddenLocally.Length; i++)
 		{
 			if (!(nodesHiddenLocally[i] is GeometryInstance3D geom))
@@ -734,7 +740,7 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 			if (_shadowlessHiddenNodes == null)
 			{
 				_shadowlessHiddenNodes = new HashSet<GeometryInstance3D>();
-				Node3D[] nodesHiddenLocally2 = NodesHiddenLocally;
+				Node3D[] nodesHiddenLocally2 = NodesHiddenLocally ?? Array.Empty<Node3D>();
 				for (int j = 0; j < nodesHiddenLocally2.Length; j++)
 				{
 					if (nodesHiddenLocally2[j] is GeometryInstance3D { CastShadow: GeometryInstance3D.ShadowCastingSetting.Off } g)
@@ -752,13 +758,20 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 				geom.CastShadow = (GeometryInstance3D.ShadowCastingSetting)(hidden ? 3 : 1);
 			}
 		}
-		UpdateHatVisibility();
-		if (hidden)
+		if (HatSlot.IsValid())
+		{
+			UpdateHatVisibility();
+		}
+		if (!HelmetLight.IsValid())
+		{
+			return;
+		}
+		if (hidden && _originalLightParent.IsValid())
 		{
 			HelmetLight.Reparent(_originalLightParent);
 			HelmetLight.Transform = _originalLightTransform;
 		}
-		else
+		else if (!hidden && HelmetLightSocket.IsValid())
 		{
 			HelmetLight.Reparent(HelmetLightSocket);
 			HelmetLight.Transform = Transform3D.Identity;
@@ -767,24 +780,33 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 
 	private void HideBodyPartsForLocalPlayer()
 	{
-		if (base.NetworkComponent.HasAuthority())
+		bool hasAuthority = base.NetworkComponent.IsValid() && base.NetworkComponent.HasAuthority();
+		HideMobileAvatarForFirstPersonView();
+		if (hasAuthority)
 		{
 			SetNodesHiddenLocally(hidden: true);
-			if (IsMobileRuntime)
-			{
-				// Mobile exports can restore imported mesh visibility after the
-				// serialized NodePath hide. Hide the complete local model root so the
-				// first-person camera cannot clip through the head or neck.
-				Node3D model = GetNodeOrNull<Node3D>("diggahChar02");
-				if (model.IsValid())
-				{
-					model.Visible = false;
-				}
-			}
 			return;
 		}
-		Camera.QueueFree();
+		if (Camera.IsValid())
+		{
+			Camera.QueueFree();
+		}
 		Camera = null;
+	}
+
+	private void HideMobileAvatarForFirstPersonView()
+	{
+		if (!IsMobileRuntime)
+		{
+			return;
+		}
+		// The Android build is offline-only. Hide at EnterTree so even an error in
+		// the network/cosmetic lifecycle cannot render the face around the camera.
+		Node3D model = GetNodeOrNull<Node3D>("diggahChar02");
+		if (model.IsValid())
+		{
+			model.Visible = false;
+		}
 	}
 
 	public byte GetPlayerId()

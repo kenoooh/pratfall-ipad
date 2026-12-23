@@ -333,7 +333,10 @@ public partial class TouchControlsController : Node
 					if (entry.HasAppearance)
 					{
 						control.UpdateOpacity(entry.Opacity);
-						control.UpdateHidden(entry.IsHidden);
+						// Saved layouts from desktop or an earlier mobile build can mark
+						// every control hidden. Keep essential touch actions available on
+						// mobile so interaction, pickaxe, flare and pause remain usable.
+						control.UpdateHidden(Game.IsRunningOnMobile ? false : entry.IsHidden);
 					}
 				}
 			}
