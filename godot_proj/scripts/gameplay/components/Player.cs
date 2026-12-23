@@ -6,6 +6,8 @@ using Godot;
 
 public partial class Player : RigidBody3DEntity, ILifecycleHandler
 {
+	private static bool IsMobileRuntime => Game.IsRunningOnMobile || OS.GetName() == "Android" || OS.GetName() == "iOS";
+
 	public static Player LocalPlayer;
 
 	[Export(PropertyHint.None, "")]
@@ -700,6 +702,12 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 
 	public void SetNodesHiddenLocally(bool hidden)
 	{
+		if (IsMobileRuntime && base.NetworkComponent.HasAuthority())
+		{
+			// The mobile camera is first-person. Never reveal its owning avatar,
+			// even if a desktop-only camera transition requests it later.
+			hidden = true;
+		}
 		_nodesHiddenLocally = hidden;
 		OnNodesHiddenLocally?.Invoke(hidden);
 		if (!base.NetworkComponent.HasAuthority())
@@ -714,7 +722,7 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 				continue;
 			}
 			// Forward Mobile may not render SHADOWS_ONLY consistently. Hide local body geometry directly on mobile.
-			if (Game.IsRunningOnMobile)
+			if (IsMobileRuntime)
 			{
 				geom.Visible = !hidden;
 				continue;
@@ -758,7 +766,7 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 		if (base.NetworkComponent.HasAuthority())
 		{
 			SetNodesHiddenLocally(hidden: true);
-			if (Game.IsRunningOnMobile)
+			if (IsMobileRuntime)
 			{
 				// Mobile exports can restore imported mesh visibility after the
 				// serialized NodePath hide. Hide the complete local model root so the
