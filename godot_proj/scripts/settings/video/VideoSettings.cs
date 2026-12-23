@@ -23,6 +23,8 @@ public class VideoSettings
 
 	private static readonly StringName SetVSyncIntervalMethod = new StringName("window_set_vsync_interval");
 
+	private static bool IsMobileRuntime => Game.Platform.IsMobile() || OS.GetName() == "Android" || OS.GetName() == "iOS";
+
 	private static bool? _isVSyncIntervalSupported;
 
 	private const double HighFrameRateMinScale = 0.67;
@@ -204,7 +206,7 @@ public class VideoSettings
 		{
 			ShadowQuality = ShadowQuality.Medium;
 		}
-		if (Game.Platform.IsMobile())
+		if (IsMobileRuntime)
 		{
 			// Keep sustained GPU load and heat within a conservative mobile budget.
 			VSync = false;
@@ -298,7 +300,7 @@ public class VideoSettings
 		else
 		{
 			DisplayServer.WindowSetVsyncMode(DisplayServer.VSyncMode.Disabled);
-			Engine.MaxFps = MaxFps;
+			Engine.MaxFps = IsMobileRuntime ? Mathf.Clamp(MaxFps, 1, 30) : MaxFps;
 		}
 		if (IsVSyncIntervalSupported)
 		{

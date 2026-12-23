@@ -54,9 +54,14 @@ public partial class OptionsUIViewController : UIViewControllerBase
 	public override void _Ready()
 	{
 		base._Ready();
+		ResolveMobileTabReferences();
 		OptionsContentUIViewBase[] tabBarItems = TabBarItems;
 		foreach (OptionsContentUIViewBase obj in tabBarItems)
 		{
+			if (!obj.IsValid())
+			{
+				continue;
+			}
 			obj.Visible = false;
 			obj.OptionsViewController = this;
 		}
@@ -66,7 +71,10 @@ public partial class OptionsUIViewController : UIViewControllerBase
 	public override void ViewDidAppear()
 	{
 		base.ViewDidAppear();
-		TabBar.SetCurrentTab(_currentTabIndex);
+		if (TabBar.IsValid())
+		{
+			TabBar.SetCurrentTab(_currentTabIndex);
+		}
 		TouchScrollHelper.EnableDragScroll(this);
 	}
 
@@ -140,13 +148,13 @@ public partial class OptionsUIViewController : UIViewControllerBase
 		if (Input.IsActionJustPressed(InputActions.UiTabNext))
 		{
 			int currentTabIndex = _currentTabIndex;
-			currentTabIndex = (currentTabIndex + 1) % TabBar.TabCount;
+			currentTabIndex = (currentTabIndex + 1) % Mathf.Max(1, TabBar.TabCount);
 			TabBar.SetCurrentTab(currentTabIndex);
 		}
 		if (Input.IsActionJustPressed(InputActions.UiTabPrev))
 		{
 			int currentTabIndex2 = _currentTabIndex;
-			currentTabIndex2 = (currentTabIndex2 - 1 + TabBar.TabCount) % TabBar.TabCount;
+			currentTabIndex2 = (currentTabIndex2 - 1 + Mathf.Max(1, TabBar.TabCount)) % Mathf.Max(1, TabBar.TabCount);
 			TabBar.SetCurrentTab(currentTabIndex2);
 		}
 		if (Input.IsActionJustPressed(InputActions.UiResetOption))
@@ -218,13 +226,21 @@ public partial class OptionsUIViewController : UIViewControllerBase
 
 	public void SetTabActive(int index)
 	{
+		if (TabBarItems == null || TabBarItems.Length == 0)
+		{
+			ResolveMobileTabReferences();
+		}
+		if (TabBarItems == null || TabBarItems.Length == 0)
+		{
+			return;
+		}
 		OptionsContentUIViewBase currentTabView = GetActiveTabView();
 		if (currentTabView.IsValid() && currentTabView.IsVisible())
 		{
 			currentTabView.Visible = false;
 			currentTabView.OnViewDidDisappear();
 		}
-		_currentTabIndex = index;
+		_currentTabIndex = Mathf.Clamp(index, 0, TabBarItems.Length - 1);
 		currentTabView = GetActiveTabView();
 		if (currentTabView.IsValid())
 		{
@@ -235,7 +251,33 @@ public partial class OptionsUIViewController : UIViewControllerBase
 
 	private OptionsContentUIViewBase GetActiveTabView()
 	{
+		if (TabBarItems == null || TabBarItems.Length == 0)
+		{
+			ResolveMobileTabReferences();
+		}
+		if (TabBarItems == null || TabBarItems.Length == 0)
+		{
+			return null;
+		}
+		_currentTabIndex = Mathf.Clamp(_currentTabIndex, 0, TabBarItems.Length - 1);
 		return TabBarItems[_currentTabIndex];
+	}
+
+	private void ResolveMobileTabReferences()
+	{
+		TabBar ??= GetNodeOrNull<TabBar>("RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/TabBarContainer/TabBar");
+		if (TabBarItems != null && TabBarItems.Length > 0 && TabBarItems[0].IsValid())
+		{
+			return;
+		}
+		const string root = "RootCanvasLayer/Root/HBoxContainer/MarginContainer/MarginContainerContent/VBoxContainer/ScrollContainer2/";
+		TabBarItems = new OptionsContentUIViewBase[]
+		{
+			GetNodeOrNull<OptionsContentUIViewBase>(root + "GeneralTabItem"),
+			GetNodeOrNull<OptionsContentUIViewBase>(root + "VideoTabItem"),
+			GetNodeOrNull<OptionsContentUIViewBase>(root + "AudioTabItem"),
+			GetNodeOrNull<OptionsContentUIViewBase>(root + "InputTabItem")
+		};
 	}
 
 	private void ShowResetAllDialog()
