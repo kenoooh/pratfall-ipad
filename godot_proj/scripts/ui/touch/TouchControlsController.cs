@@ -86,7 +86,7 @@ public partial class TouchControlsController : Node
 		{
 			if (Instance.IsValid() && Instance.IsEnabled)
 			{
-				return Instance.RootLayer.Visible;
+				return Instance.RootLayer.IsValid() && Instance.RootLayer.Visible;
 			}
 			return false;
 		}
@@ -97,8 +97,11 @@ public partial class TouchControlsController : Node
 		base._EnterTree();
 		PauseMenuUIViewController.OnShow = (Action)Delegate.Combine(PauseMenuUIViewController.OnShow, new Action(OnPauseMenuShow));
 		PauseMenuUIViewController.OnHide = (Action)Delegate.Combine(PauseMenuUIViewController.OnHide, new Action(OnPauseMenuHide));
-		TouchCameraLook cameraLook = CameraLook;
-		cameraLook.OnDoubleTapped = (Action)Delegate.Combine(cameraLook.OnDoubleTapped, new Action(OnDoubleTapped));
+		ResolveSceneReferences();
+		if (CameraLook.IsValid())
+		{
+			CameraLook.OnDoubleTapped += OnDoubleTapped;
+		}
 		GetViewport().SizeChanged += OnViewportSizeChanged;
 	}
 
@@ -419,7 +422,7 @@ public partial class TouchControlsController : Node
 		{
 			MovementJoystick.ReleaseTouch();
 		}
-		TouchControl[] allControls = AllControls;
+		TouchControl[] allControls = AllControls ?? System.Array.Empty<TouchControl>();
 		foreach (TouchControl control in allControls)
 		{
 			if (control.IsValid())

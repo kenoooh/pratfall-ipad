@@ -650,7 +650,7 @@ public partial class CustomGameModeUIController : UIViewControllerBase
 		Array<string> materialNames = new Array<string>();
 		Array<int> materialIds = new Array<int>();
 		Array<Texture2D> materialIcons = new Array<Texture2D>();
-		MaterialConfig[] validMaterials = ValidMaterials;
+		MaterialConfig[] validMaterials = ValidMaterials ?? System.Array.Empty<MaterialConfig>();
 		foreach (MaterialConfig materialConfig in validMaterials)
 		{
 			if (materialConfig.IsValid())
@@ -660,7 +660,7 @@ public partial class CustomGameModeUIController : UIViewControllerBase
 				materialIcons.Add(materialConfig.Icon);
 			}
 		}
-		for (int j = 0; j < MaterialControls.Length; j++)
+		for (int j = 0; j < (MaterialControls?.Length ?? 0) && j < materialIds.Count; j++)
 		{
 			CarouselSegmentUIControl control = MaterialControls[j];
 			if (!control.IsValid())
@@ -668,6 +668,7 @@ public partial class CustomGameModeUIController : UIViewControllerBase
 				continue;
 			}
 			CustomGameSettings setting = CustomGameManager.GetGameSettingsForMaterial((byte)materialIds[j]);
+			if (!control.IconTitle.IsValid() || !control.IconValue.IsValid()) continue;
 			control.IconTitle.Visible = true;
 			control.IconTitle.Texture = materialIcons[j];
 			control.IconValue.Visible = true;

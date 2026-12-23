@@ -20,6 +20,13 @@ public partial class PlayerEmoteUIController : Control, ILifecycleHandler
 
 	private EmoteButton _lastHoveredButton;
 
+	private Vector2 _touchPosition;
+
+	private bool _hasTouchPosition;
+
+	private int _selectionTouch = -1;
+	private static bool IsMobile => OS.GetName() == "iOS" || OS.GetName() == "Android";
+
 	public void OnReady()
 	{
 		Instance = this;
@@ -28,8 +35,33 @@ public partial class PlayerEmoteUIController : Control, ILifecycleHandler
 	public override void _Input(InputEvent @event)
 	{
 		base._Input(@event);
-		if (@event is InputEventMouseButton && _isActive)
+		if (!IsMobile && @event is InputEventMouseButton && _isActive)
 		{
+			HideEmoteView();
+			return;
+		}
+		if (!_isActive)
+		{
+			return;
+		}
+		if (@event is InputEventScreenDrag drag && drag.Index == _selectionTouch)
+		{
+			_touchPosition = drag.Position;
+			_hasTouchPosition = true;
+			SetLastHoveredButton(GetEmoteButtonAtPosition(_touchPosition));
+		}
+		else if (@event is InputEventScreenTouch touch && touch.Pressed && _selectionTouch == -1)
+		{
+			_selectionTouch = touch.Index;
+			_touchPosition = touch.Position;
+			_hasTouchPosition = true;
+			SetLastHoveredButton(GetEmoteButtonAtPosition(_touchPosition));
+		}
+		else if (@event is InputEventScreenTouch released && !released.Pressed && released.Index == _selectionTouch)
+		{
+			_touchPosition = released.Position;
+			_hasTouchPosition = true;
+			SetLastHoveredButton(GetEmoteButtonAtPosition(_touchPosition));
 			HideEmoteView();
 		}
 	}
@@ -39,6 +71,8 @@ public partial class PlayerEmoteUIController : Control, ILifecycleHandler
 		if (Input.IsActionJustPressed(InputActions.Emote) && !InputManager.IsCursorVisible && !InputHelper.IsTrailerCameraActive() && Player.LocalPlayer.IsValid() && !Player.LocalPlayer.PlayerUnconsciousComponent.IsUnconscious)
 		{
 			_isActive = true;
+			_hasTouchPosition = false;
+			_selectionTouch = -1;
 			SetLastHoveredButton(null);
 			_tasks.Clear();
 			base.Visible = true;
@@ -49,13 +83,13 @@ public partial class PlayerEmoteUIController : Control, ILifecycleHandler
 		{
 			HideEmoteView();
 		}
-		if (Input.IsActionJustReleased(InputActions.Emote) && _isActive)
+		if (!IsMobile && Input.IsActionJustReleased(InputActions.Emote) && _isActive)
 		{
 			HideEmoteView();
 		}
 		if (_isActive)
 		{
-			SetLastHoveredButton(GetEmoteButtonAtMousePosition());
+			SetLastHoveredButton(_hasTouchPosition ? GetEmoteButtonAtPosition(_touchPosition) : (IsMobile ? null : GetEmoteButtonAtMousePosition()));
 		}
 	}
 
@@ -100,10 +134,15 @@ public partial class PlayerEmoteUIController : Control, ILifecycleHandler
 
 	public EmoteButton GetEmoteButtonAtMousePosition()
 	{
-		Vector2 localMousePosition = GetLocalMousePosition();
+		return GetEmoteButtonAtPosition(GetGlobalMousePosition());
+	}
+
+	private EmoteButton GetEmoteButtonAtPosition(Vector2 globalPosition)
+	{
+		Vector2 localMousePosition = GetGlobalTransformWithCanvas().AffineInverse() * globalPosition;
 		Vector2 center = base.Size / 2f;
 		Vector2 diff = localMousePosition - center;
-		if (InputManager.LastInputType == InputType.Gamepad)
+		if (!IsMobile && InputManager.LastInputType == InputType.Gamepad)
 		{
 			diff = InputHelper.GetMovementStickScreen();
 			if (diff.Length() < 0.5f)
@@ -112,6 +151,10 @@ public partial class PlayerEmoteUIController : Control, ILifecycleHandler
 			}
 		}
 		else if (diff.Length() > MaxDistance || diff.Length() < MinDistance)
+		{
+			return null;
+		}
+		if (EmoteButtons == null || EmoteButtons.Length == 0)
 		{
 			return null;
 		}

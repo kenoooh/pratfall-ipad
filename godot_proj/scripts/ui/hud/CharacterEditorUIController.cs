@@ -142,6 +142,13 @@ public partial class CharacterEditorUIController : UIViewControllerBase, ILifecy
 
 	public void OnReady()
 	{
+		// Mobile scene exports can omit serialized NodePath references. Keep the
+		// gameplay scene alive when the optional character editor UI is incomplete.
+		if (!PlayerColorGrid.IsValid() || !NoseColorGrid.IsValid() || SavegameManager.CurrentSavegame == null)
+		{
+			GD.PushWarning("Character editor UI references are unavailable; skipping character editor initialization.");
+			return;
+		}
 		PlayerColorGrid.IsCurrentlySelectedColor = (int i) => i == SavegameManager.CurrentSavegame.PlayerColorIndex;
 		CosmeticColorSlotGrid playerColorGrid = PlayerColorGrid;
 		playerColorGrid.OnSelectedColor = (Action<CosmeticColorSlotGrid, int>)Delegate.Combine(playerColorGrid.OnSelectedColor, (Action<CosmeticColorSlotGrid, int>)delegate(CosmeticColorSlotGrid grid, int i)

@@ -3,7 +3,7 @@ using Godot;
 [GlobalClass]
 public partial class TouchActionButton : TouchButton
 {
-	private const double MinPressSeconds = 0.05;
+	private const double MinPressSeconds = 0.15;
 
 	[Export(PropertyHint.None, "")]
 	public StringName Action;
@@ -35,12 +35,12 @@ public partial class TouchActionButton : TouchButton
 			return;
 		}
 		double heldSeconds = (double)(Time.GetTicksMsec() - _pressTicks) / 1000.0;
-		if (heldSeconds >= 0.05 || !IsInsideTree())
+		if (heldSeconds >= MinPressSeconds || !IsInsideTree())
 		{
 			SendAction(Action, isPressed: false);
 			return;
 		}
-		GetTree().CreateTimer(0.05 - heldSeconds, processAlways: true, processInPhysics: false, ignoreTimeScale: true).Timeout += delegate
+		GetTree().CreateTimer(MinPressSeconds - heldSeconds, processAlways: true, processInPhysics: false, ignoreTimeScale: true).Timeout += delegate
 		{
 			SendAction(Action, isPressed: false);
 		};
@@ -49,7 +49,7 @@ public partial class TouchActionButton : TouchButton
 	public static void Tap(SceneTree tree, StringName action)
 	{
 		SendAction(action, isPressed: true);
-		tree.CreateTimer(0.05, processAlways: true, processInPhysics: false, ignoreTimeScale: true).Timeout += delegate
+		tree.CreateTimer(MinPressSeconds, processAlways: true, processInPhysics: false, ignoreTimeScale: true).Timeout += delegate
 		{
 			SendAction(action, isPressed: false);
 		};

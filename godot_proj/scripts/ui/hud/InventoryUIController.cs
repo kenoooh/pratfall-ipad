@@ -121,10 +121,18 @@ public partial class InventoryUIController : Node
 
 	private void SetSlotIcon(int slot, Texture2D icon, string text)
 	{
-		if (slot != -1 && Slots[slot].IsValid())
+		if (slot < 0 || Slots == null || slot >= Slots.Length || !Slots[slot].IsValid())
 		{
-			Slots[slot].Icon.Texture = icon;
-			Slots[slot].Label.Text = text;
+			return;
+		}
+		InventorySlot inventorySlot = Slots[slot];
+		if (inventorySlot.Icon.IsValid())
+		{
+			inventorySlot.Icon.Texture = icon;
+		}
+		if (inventorySlot.Label.IsValid())
+		{
+			inventorySlot.Label.Text = text;
 		}
 	}
 }

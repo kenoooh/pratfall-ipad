@@ -155,7 +155,6 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 
 	public override void _EnterTree()
 	{
-		HideMobileAvatarForFirstPersonView();
 		base._EnterTree();
 		if (HelmetLight.IsValid())
 		{
@@ -711,19 +710,12 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 	public void SetNodesHiddenLocally(bool hidden)
 	{
 		bool hasAuthority = base.NetworkComponent.IsValid() && base.NetworkComponent.HasAuthority();
-		if (IsMobileRuntime && hasAuthority)
-		{
-			// The mobile camera is first-person. Never reveal its owning avatar,
-			// even if a desktop-only camera transition requests it later.
-			hidden = true;
-		}
 		_nodesHiddenLocally = hidden;
 		OnNodesHiddenLocally?.Invoke(hidden);
 		if (!hasAuthority)
 		{
 			return;
 		}
-		HideMobileAvatarForFirstPersonView();
 		Node3D[] nodesHiddenLocally = NodesHiddenLocally ?? Array.Empty<Node3D>();
 		for (int i = 0; i < nodesHiddenLocally.Length; i++)
 		{
@@ -781,9 +773,14 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 	private void HideBodyPartsForLocalPlayer()
 	{
 		bool hasAuthority = base.NetworkComponent.IsValid() && base.NetworkComponent.HasAuthority();
-		HideMobileAvatarForFirstPersonView();
 		if (hasAuthority)
 		{
+			if (IsMobileRuntime && Camera.IsValid())
+			{
+				// Head is scaled by three; offset the camera forward from the face.
+				Camera.Position = new Vector3(0, 0, 0.12f);
+				Camera.MakeCurrent();
+			}
 			SetNodesHiddenLocally(hidden: true);
 			return;
 		}
@@ -792,21 +789,6 @@ public partial class Player : RigidBody3DEntity, ILifecycleHandler
 			Camera.QueueFree();
 		}
 		Camera = null;
-	}
-
-	private void HideMobileAvatarForFirstPersonView()
-	{
-		if (!IsMobileRuntime)
-		{
-			return;
-		}
-		// The Android build is offline-only. Hide at EnterTree so even an error in
-		// the network/cosmetic lifecycle cannot render the face around the camera.
-		Node3D model = GetNodeOrNull<Node3D>("diggahChar02");
-		if (model.IsValid())
-		{
-			model.Visible = false;
-		}
 	}
 
 	public byte GetPlayerId()

@@ -53,7 +53,7 @@ public partial class ThrowFlareComponent : Node, IComponent, ILifecycleHandler
 	public void OnStart()
 	{
 		_currentFlares = MaxFlares;
-		_instantiatedFlareMaterial = (BaseMaterial3D)FlareMaterial.Duplicate();
+		_instantiatedFlareMaterial = FlareMaterial.IsValid() ? FlareMaterial.Duplicate() as BaseMaterial3D : null;
 		Player player = GetEntity<Player>();
 		player.OnPlayerColorChanged = (Action<Color>)Delegate.Combine(player.OnPlayerColorChanged, (Action<Color>)delegate(Color color)
 		{
@@ -64,6 +64,10 @@ public partial class ThrowFlareComponent : Node, IComponent, ILifecycleHandler
 
 	private void UpdateFlareColor(Color color)
 	{
+		if (!_instantiatedFlareMaterial.IsValid())
+		{
+			return;
+		}
 		_instantiatedFlareMaterial.AlbedoColor = color;
 		_instantiatedFlareMaterial.Emission = color;
 	}
@@ -105,9 +109,9 @@ public partial class ThrowFlareComponent : Node, IComponent, ILifecycleHandler
 		{
 			return;
 		}
-		if (_currentFlares <= 0 && NoFlareSound.IsValid())
+		if (_currentFlares <= 0)
 		{
-			NoFlareSound.Play(root.GlobalPosition);
+			if (NoFlareSound.IsValid()) NoFlareSound.Play(root.GlobalPosition);
 			return;
 		}
 		if (ThrowSound.IsValid())
@@ -121,7 +125,9 @@ public partial class ThrowFlareComponent : Node, IComponent, ILifecycleHandler
 			scene = HugeFlareScene;
 			power = 8f;
 		}
+		if (!scene.IsValid() || !Entity.InteractionComponent.IsValid() || !Entity.InteractionComponent.InteractableHolder.IsValid() || !Entity.InteractionComponent.InteractableHolder.HoldTransform.IsValid()) return;
 		RigidBody3DEntity flare = Network.ComponentManager.SpawnNetworkPrefab(scene).RootNode as RigidBody3DEntity;
+		if (!flare.IsValid()) return;
 		flare.GlobalPosition = Entity.InteractionComponent.InteractableHolder.HoldTransform.GlobalPosition;
 		flare.LinearVelocity = root.LinearVelocity;
 		flare.AddCollisionExceptionWith(root);
