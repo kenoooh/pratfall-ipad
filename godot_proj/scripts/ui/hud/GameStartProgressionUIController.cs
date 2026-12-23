@@ -55,6 +55,7 @@ public partial class GameStartProgressionUIController : UIViewControllerBase
 	public override void _Ready()
 	{
 		base._Ready();
+		Button[] startButtons = StartGameButtons ?? System.Array.Empty<Button>();
 		for (int i = 0; i < 9; i++)
 		{
 			if (IsDifficultyUnlocked((DifficultyLevel)i))
@@ -62,13 +63,16 @@ public partial class GameStartProgressionUIController : UIViewControllerBase
 				_selectedDifficulty = (DifficultyLevel)i;
 			}
 		}
-		for (int j = 0; j < StartGameButtons.Length; j++)
+		for (int j = 0; j < startButtons.Length; j++)
 		{
 			int index = j;
-			StartGameButtons[j].Pressed += delegate
+			if (startButtons[j].IsValid())
 			{
-				OnSelectDifficultyClicked(index);
-			};
+				startButtons[j].Pressed += delegate
+				{
+					OnSelectDifficultyClicked(index);
+				};
+			}
 		}
 	}
 
@@ -82,9 +86,13 @@ public partial class GameStartProgressionUIController : UIViewControllerBase
 			}
 			return false;
 		}
+		if (!PlayerManager.Instance.IsValid())
+		{
+			return false;
+		}
 		foreach (Player player in PlayerManager.Instance.GetAllPlayer())
 		{
-			if (player.IsValid() && player.PlayerProgressionComponent.IsDifficultyUnlocked(level))
+			if (player.IsValid() && player.PlayerProgressionComponent.IsValid() && player.PlayerProgressionComponent.IsDifficultyUnlocked(level))
 			{
 				return true;
 			}
@@ -111,7 +119,7 @@ public partial class GameStartProgressionUIController : UIViewControllerBase
 
 	private void UpdateUI()
 	{
-		if (!CustomGameManager.Instance.IsValid())
+		if (!CustomGameManager.Instance.IsValid() || !NameLabel.IsValid() || !DescriptionLabel.IsValid() || !ConsecutiveLabel.IsValid() || !RewardsContainer.IsValid() || !Icon.IsValid())
 		{
 			return;
 		}
@@ -124,21 +132,30 @@ public partial class GameStartProgressionUIController : UIViewControllerBase
 		DescriptionLabel.Text = difficulty.Description.GetLocalizedValue().ToString().Replace("{dot} ", "");
 		DescriptionLabel.Text = DescriptionLabel.Text.Replace("{dot}", "");
 		ConsecutiveLabel.Visible = difficulty.IsConsecutive;
-		for (int i = 0; i < StartGameButtons.Length; i++)
+		Button[] startButtons = StartGameButtons ?? System.Array.Empty<Button>();
+		for (int i = 0; i < startButtons.Length; i++)
 		{
-			SetButtonSelected(StartGameButtons[i], i == (int)_selectedDifficulty);
+			if (startButtons[i].IsValid())
+			{
+				SetButtonSelected(startButtons[i], i == (int)_selectedDifficulty);
+			}
 		}
 		RewardsContainer.Visible = difficulty.Rewards.IsNotNullAndEmpty();
-		for (int j = 0; j < RewardIcons.Length; j++)
+		TextureRect[] rewardIcons = RewardIcons ?? System.Array.Empty<TextureRect>();
+		for (int j = 0; j < rewardIcons.Length; j++)
 		{
+			if (!rewardIcons[j].IsValid())
+			{
+				continue;
+			}
 			if (difficulty.Rewards.IsNotNullAndEmpty() && difficulty.Rewards.Length > j)
 			{
-				RewardIcons[j].SelfModulate = (IsDifficultyUnlocked(_selectedDifficulty + 1, onlyLocalPlayer: true) ? Colors.White : Colors.Black);
-				RewardIcons[j].Texture = difficulty.Rewards[j].Icon;
+				rewardIcons[j].SelfModulate = (IsDifficultyUnlocked(_selectedDifficulty + 1, onlyLocalPlayer: true) ? Colors.White : Colors.Black);
+				rewardIcons[j].Texture = difficulty.Rewards[j].Icon;
 			}
 			else
 			{
-				RewardIcons[j].Texture = null;
+				rewardIcons[j].Texture = null;
 			}
 		}
 		Icon.Texture = difficulty.Icon;
@@ -193,19 +210,35 @@ public partial class GameStartProgressionUIController : UIViewControllerBase
 	{
 		if (!IsVisible())
 		{
-			StartButton.Disabled = !LevelManager.Instance.IsValid() || !LevelManager.Instance.NetworkComponent.HasAuthority();
-			InputManager.Instance.RequestShowCursor(this);
-			PlayerHudController.Instance.SetVisible(isVisible: false);
+			LevelManager levelManager = LevelManager.Instance;
+			bool canStartGame = !levelManager.IsValid() || !levelManager.NetworkComponent.IsValid() || levelManager.NetworkComponent.HasAuthority();
+			if (StartButton.IsValid())
+			{
+				StartButton.Disabled = !canStartGame;
+			}
+			if (InputManager.Instance.IsValid())
+			{
+				InputManager.Instance.RequestShowCursor(this);
+			}
+			if (PlayerHudController.Instance.IsValid())
+			{
+				PlayerHudController.Instance.SetVisible(isVisible: false);
+			}
 			for (int i = 0; i < 9; i++)
 			{
 				if (IsDifficultyUnlocked((DifficultyLevel)i))
 				{
 				}
 			}
-			for (int j = 0; j < StartGameButtons.Length; j++)
+			Button[] startButtons = StartGameButtons ?? System.Array.Empty<Button>();
+			for (int j = 0; j < startButtons.Length; j++)
 			{
+				if (!startButtons[j].IsValid())
+				{
+					continue;
+				}
 				DifficultyLevel difficulty = (DifficultyLevel)j;
-				Button button = StartGameButtons[j];
+				Button button = startButtons[j];
 				bool isUnlocked = IsDifficultyUnlocked(difficulty);
 				if (difficulty == DifficultyLevel.Easy || difficulty == DifficultyLevel.Peaceful)
 				{
@@ -233,8 +266,14 @@ public partial class GameStartProgressionUIController : UIViewControllerBase
 	{
 		if (IsVisible())
 		{
-			InputManager.Instance.ReleaseShowCursor(this);
-			PlayerHudController.Instance.SetVisible(isVisible: true);
+			if (InputManager.Instance.IsValid())
+			{
+				InputManager.Instance.ReleaseShowCursor(this);
+			}
+			if (PlayerHudController.Instance.IsValid())
+			{
+				PlayerHudController.Instance.SetVisible(isVisible: true);
+			}
 		}
 		base.Hide();
 	}

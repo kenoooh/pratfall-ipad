@@ -117,6 +117,10 @@ public partial class PlayerSpawnManager : Node3D, ILifecycleHandler
 
 	private PlayerSpawn GetPlayerSpawn()
 	{
+		if (PlayerSpawns == null)
+		{
+			return null;
+		}
 		foreach (PlayerSpawn playerSpawn in PlayerSpawns)
 		{
 			if (playerSpawn.IsValid())
